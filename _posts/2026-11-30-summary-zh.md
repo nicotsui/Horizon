@@ -5,722 +5,763 @@ date: 2026-11-30
 lang: zh
 ---
 
-> 从 106 条内容中筛选出 29 条重要资讯。
+> 从 138 条内容中筛选出 30 条重要资讯。
 
 ---
 
+**A 股与宏观**
+1. [A 股融资保证金比例下调影响分析](#item-cn-macro-1) ⭐️ 7.0/10
+2. [A 股大涨分析：性质、机制与事件后观察框架](#item-cn-macro-2) ⭐️ 7.0/10
+
 **全球市场**
-1. [OPEC+因伊拉克要求提高石油产量配额陷入僵局](#item-global-market-1) ⭐️ 7.0/10
-2. [阿塞拜疆石油产量下降改变欧洲市场格局](#item-global-market-2) ⭐️ 7.0/10
-3. [英国与阿根廷因福克兰群岛石油勘探再起争端](#item-global-market-3) ⭐️ 7.0/10
-4. [全球能源转型超越气候外交](#item-global-market-4) ⭐️ 7.0/10
-5. [阿斯麦与台积电扩大 EUV 光掩模尺寸，曝光效率翻倍](#item-global-market-5) ⭐️ 7.0/10
+1. [伊拉克寻求在 OPEC 协议中提高石油产量至 590 万桶/日](#item-global-market-1) ⭐️ 7.0/10
+2. [俄罗斯 LNG 巨头转向亚洲市场应对欧盟进口禁令](#item-global-market-2) ⭐️ 7.0/10
+3. [阿塞拜疆石油产量下降改变欧洲首选油桶](#item-global-market-3) ⭐️ 7.0/10
+4. [英国与阿根廷因福克兰群岛石油勘探再起争端](#item-global-market-4) ⭐️ 7.0/10
+5. [全球能源转型超越气候外交](#item-global-market-5) ⭐️ 7.0/10
+6. [亚马逊计划出售自研 AI 芯片，目标成为第四大业务支柱](#item-global-market-6) ⭐️ 7.0/10
+7. [阿斯麦与台积电扩大 EUV 光掩模尺寸，曝光效率翻倍](#item-global-market-7) ⭐️ 7.0/10
 
 **AI 前沿**
-1. [得克萨斯大学达拉斯分校团队开发活细胞 DNA 存储技术](#item-ai-frontier-1) ⭐️ 8.0/10
-2. [Anthropic has made a major breakthrough in theoretical cryptanalysis](#item-ai-frontier-2) ⭐️ 7.0/10
-3. [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [物原科技发布物理世界模拟器 TensorOrbit](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [蚂蚁集团开源 60 亿参数视觉设计模型 Ming-Image-0.2-Design](#item-ai-frontier-5) ⭐️ 7.0/10
-6. [教育部发布《中小学生人工智能素养框架（2026 年版）》](#item-ai-frontier-6) ⭐️ 7.0/10
-7. [亚马逊计划出售自研 AI 芯片，目标成为第四大业务支柱](#item-ai-frontier-7) ⭐️ 7.0/10
+1. [得克萨斯大学达拉斯分校开发活细胞 DNA 存储技术](#item-ai-frontier-1) ⭐️ 8.0/10
+2. [通过权重空间编程一次性攻击 VLM 后门：技术分析及社区讨论](#item-ai-frontier-2) ⭐️ 7.0/10
+3. [物原科技发布 TensorOrbit 物理世界模拟器](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [教育部发布《中小学生人工智能素养框架（2026 年版）》](#item-ai-frontier-4) ⭐️ 7.0/10
 
 **IT 与开源**
-1. [月球地下隧道发现](#item-it-opensource-1) ⭐️ 7.0/10
-2. [WordPress 网站 PHP 版本支持问题](#item-it-opensource-2) ⭐️ 7.0/10
+1. [RuneScape 用户密码泄露](#item-it-opensource-1) ⭐️ 7.0/10
 
 **效率工具**
-1. [Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存](#item-tools-windows-1) ⭐️ 7.0/10
-2. [ShareX v22.5.0 图像记录工具推荐](#item-tools-windows-2) ⭐️ 7.0/10
-3. [scrcpy-helper v1.7.4](#item-tools-windows-3) ⭐️ 7.0/10
-4. [GameScrcpy v2.2.1](#item-tools-windows-4) ⭐️ 7.0/10
-5. [思维导图工具推荐：自我创作的重要性](#item-tools-windows-5) ⭐️ 5.0/10
-6. [ArcZip：更关心「下一步」的解压工具](#item-tools-windows-6) ⭐️ 5.0/10
+1. [��Ļ��ͼ��¼�ƹ��� ShareX v22.5.0](#item-tools-windows-1) ⭐️ 7.0/10
+2. [scrcpy-helper v1.7.4](#item-tools-windows-2) ⭐️ 7.0/10
+3. [如何用 AI 卡片工作台盘活你的旧笔记？](#item-tools-windows-3) ⭐️ 5.0/10
+4. [思维导图工具推荐：自我创作的重要性](#item-tools-windows-4) ⭐️ 5.0/10
+5. [CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起](#item-tools-windows-5) ⭐️ 5.0/10
+6. [互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了](#item-tools-windows-6) ⭐️ 5.0/10
 7. [发现频道：10 款大家发现的好评软件\[2026 年第 48 期\]](#item-tools-windows-7) ⭐️ 5.0/10
-8. [本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄 RPG》](#item-tools-windows-8) ⭐️ 5.0/10
-9. [TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper](#item-tools-windows-9) ⭐️ 5.0/10
-10. [Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法](#item-tools-windows-10) ⭐️ 5.0/10
-11. [NAS 文件管理软件更新 v0.15.3](#item-tools-windows-11) ⭐️ 5.0/10
-12. [HWiNFO v8.60/Beta 8.61.6130 软件信息工具更新](#item-tools-windows-12) ⭐️ 5.0/10
-13. [Snow Shot 截图工具](#item-tools-windows-13) ⭐️ 5.0/10
-14. [Edgepad v5.2.3](#item-tools-windows-14) ⭐️ 5.0/10
-15. [Markdown 编辑器 v0.87.3 更新支持 Markdown 编辑](#item-tools-windows-15) ⭐️ 5.0/10
+8. [这香吗？Scramble Cloud 终身永久 20TB 网盘 \(支持 WebDAV / 适合长期备份\)](#item-tools-windows-8) ⭐️ 5.0/10
+9. [Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法](#item-tools-windows-9) ⭐️ 5.0/10
+10. [FlashPad v1.7.6](#item-tools-windows-10) ⭐️ 5.0/10
+11. [XMedia Recode v3.6.4.2 版本发布](#item-tools-windows-11) ⭐️ 5.0/10
+12. [文件管理工具 v0.15.3 更新](#item-tools-windows-12) ⭐️ 5.0/10
+13. [HWiNFO v8.60/Beta 8.61.6130 软件更新](#item-tools-windows-13) ⭐️ 5.0/10
+14. [Snow Shot 录像与 OCR 工具](#item-tools-windows-14) ⭐️ 5.0/10
+15. [Edgepad v5.2.3 笔记应用更新](#item-tools-windows-15) ⭐️ 5.0/10
+16. [Markdown 编辑器 v0.87.3 更新支持 Markdown 编辑](#item-tools-windows-16) ⭐️ 5.0/10
+
+---
+
+## A 股与宏观
+
+<a id="item-cn-macro-1"></a>
+### [A 股融资保证金比例下调影响分析](https://news.google.com/rss/articles/CBMiakFVX3lxTE9HTEpXZFJyeTg4V1hQc0NSdnF3dkFubm52UlprNDA5RVNwVHRqREpfTFdjTjYwMXZfVnZubDk4QmpQSUc5S3NSYTVTcmY5X1FWa05TblVQUWxsU3hvcVFxN1RLNFVSTG1Ca1E?oc=5) ⭐️ 7.0/10
+
+自今日起，A 股融资保证金比例下限从之前的 90%下调至 80%，这一政策调整将影响所有参与 A 股融资的投资者。
+
+google\_news · 温州新闻网 · 11月30日 11:12
+
+**「背景信息」** 根据相关新闻报道，中国证监会于 2026 年 11 月 22 日批准了沪深北交易所发布的《关于调整融资保证金比例等相关安排的通知》。这一政策调整旨在加强融资融券逆周期调节，促进融资融券业务的健康平稳发展。在此之前，A 股融资保证金比例的下限为 100%，而此次调整将下限降至 80%，预计将释放约 4000 亿元的增量资金。
+
+**「影响」** 这一调整将降低投资者的融资成本，可能刺激市场短期内的融资需求增加，对券商等相关金融服务行业构成利好。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://news.qq.com/rain/a/20261122A0AMSJ00">100%降至80%！融资保证金比例下调，预计4000亿增量资金在路上</a></li>
+<li><a href="https://finance.sina.com.cn/wm/2026-11-22/doc-inizrhuw5918701.shtml">刚刚官宣！融资保证金比例下限降至80%！有望释放4000亿元增量资金_新...</a></li>
+<li><a href="https://www.nbd.com.cn/articles/2026-11-22/4655177.html">融资保证金比例下限降至80%，有望带来近4000亿元增量资金！稳市场举措...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#A-share market`, `#policy change`, `#financing`, `#margin requirement`
+
+---
+
+<a id="item-cn-macro-2"></a>
+### [A 股大涨分析：性质、机制与事件后观察框架](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kMktDVVZIYW8wd2VzMFF2eHBBQ1BSalFfaWl4eDRsRU5SVGxCVEFYOEF1U3lCY0M0SnVQRUhYQWtQUktQNnFJLVRZZjZ3eVFDRGt2eXlGVzIyZ1hyVi1xM1pB?oc=5) ⭐️ 7.0/10
+
+A 股市场近期出现大幅上涨，其性质、机制及事件后的观察框架成为市场关注的焦点。此次上涨受到政策信息冲击，引发估值修复，对投资者和市场分析具有重要意义。
+
+google\_news · 证券之星 · 11月30日 09:09
+
+**「背景信息」** 在分析 A 股市场大涨的性质、机制与事件后观察框架时，需要考虑政策信息对市场的影响。近年来，中国政府对股市的监管政策不断调整，旨在促进市场的稳定和健康发展。这些政策包括但不限于对上市公司的财务报告要求、对投机行为的监管以及对外资进入的限制。这些政策的实施对 A 股市场的估值和投资者行为产生了显著影响。例如，近年来，政府推出了一系列旨在降低企业融资成本的政策，如降低贷款利率和简化上市流程，这些政策有助于提升市场信心和促进市场活跃。此外，政策信息的变化也会对市场预期产生影响，从而影响股价走势。
+
+**「影响分析」** 此次 A 股大涨对投资者而言，意味着市场对政策信息的敏感度提高，需关注政策动向对市场估值的影响。同时，投资者应建立事件后的观察框架，以更好地把握市场趋势。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=TRKLvOQBVjY">[20261130]... - YouTube</a></li>
+
+</ul>
+</details>
+
+**标签**: `#A-share Market`, `#Policy Information`, `#Valuation Restoration`, `#Market Analysis`
 
 ---
 
 ## 全球市场
 
 <a id="item-global-market-1"></a>
-### [OPEC+因伊拉克要求提高石油产量配额陷入僵局](https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html) ⭐️ 7.0/10
+### [伊拉克寻求在 OPEC 协议中提高石油产量至 590 万桶/日](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html) ⭐️ 7.0/10
 
-OPEC+在周日决定保持明年第一季度的石油产量目标不变，但未能就基于各成员国审查后的生产能力进一步的目标达成一致。伊拉克要求提高其产量配额，成为主要障碍，甚至威胁要效仿阿联酋离开，如果得不到更高的配额。
+伊拉克正在与 OPEC 协商，寻求将其石油产量能力提高到 590 万桶/日，这一决定将影响全球石油市场。
 
-rss · OilPrice · 11月30日 06:35
+rss · OilPrice · 11月30日 12:30
 
-**「背景信息」** OPEC+成立于 1960 年 9 月 14 日，最初由伊朗、伊拉克、科威特、沙特阿拉伯和委内瑞拉五个成员国组成。目前，该组织共有 11 个成员国，占全球石油生产的 38%。2026 年，OPEC+决定保持明年第一季度的石油生产目标不变，但未能就基于各成员国审查后的生产能力进一步的目标达成一致。今年早些时候启动的审查旨在提高生产目标的准确性，但伊拉克要求提高其配额，反映了其更大的生产能力。此外，所有 OPEC+的产出配额目前都将于 2026 年底到期。石油分析师公司 Rapidan Energy Group 预计，由于美国与伊朗战争的持续时间不确定及其对原油产量和出口的影响，生产目标不会发生变化。
+**「背景信息」** 伊拉克是 OPEC 的第二大产油国，目前正与 OPEC 进行谈判，寻求将其石油生产能力提高到每天 590 万桶。这一谈判是在 OPEC+正在评估参与成员的生产能力，以确定 2027 年石油生产配额基准的背景下进行的。此前，OPEC+在周日决定保持明年第一季度的石油生产目标不变，但未能就基于审查后的每个成员的生产能力进一步的目标达成一致。这次审查旨在提高生产目标的准确性，但伊拉克在要求其配额上调以反映其更大的生产能力时成为了一个主要的障碍。伊拉克甚至威胁要效仿阿联酋的例子，如果不得到更高的配额，就会退出。
 
-**「影响」** 伊拉克要求提高石油产量配额可能会影响全球石油市场的动态。
+**「影响」** 这一决定可能导致全球石油价格上涨，对依赖石油出口的国家和石油消费国产生经济影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/OPEC">OPEC - Wikipedia</a></li>
-<li><a href="https://www.dailysabah.com/business/energy/7-opec-nations-skip-to-mention-any-2027-quotas-after-meeting">7 OPEC+ nations skip to mention any 2027 quotas after... | Daily Sabah</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say">OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On - Bloomberg</a></li>
+<li><a href="https://www.mufgresearch.com/commodities/commodities-update-november-30-2026/">Oil update - OPEC+ passes on production decisions for 2027</a></li>
+<li><a href="https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/">OPEC+ fails to make progress on key 2027 decisions as rifts ...</a></li>
+<li><a href="https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175">Major OPEC+ members end meeting without disclosing 2027 ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#OPEC+`, `#Oil Production`, `#Market Dynamics`, `#Global Energy`, `#Iraq`
+**标签**: `#Oil Production`, `#OPEC`, `#Global Markets`, `#Energy Policy`, `#Commodity Prices`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [阿塞拜疆石油产量下降改变欧洲市场格局](https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html) ⭐️ 7.0/10
+### [俄罗斯 LNG 巨头转向亚洲市场应对欧盟进口禁令](https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html) ⭐️ 7.0/10
 
-阿塞拜疆石油产量下降导致欧洲石油市场发生变化，11 月份从塞姆南经塞伊汉运往欧洲的阿塞拜疆 BTC 石油装载量预计将达到 16 个月以来的最高水平，约为每天 480,000 桶，其中意大利预计将进口约 350,000 桶，占总量的四分之三。这种增长是在 10 月份该等级石油表现强劲之后出现的，当时其相对于 Dated Brent 的溢价达到每月约 20 美元的历史最高水平。
+俄罗斯最大的 LNG 出口商 Novatek 正在完成将销售转向亚洲的计划，因为欧盟将从 1 月 1 日起禁止所有俄罗斯 LNG 进口。Novatek 曾是欧盟的主要 LNG 供应商，但欧盟的这一决定是为了持续施压于俄罗斯并完全放弃俄罗斯天然气。
 
-rss · OilPrice · 11月30日 00:00
+rss · OilPrice · 11月30日 11:30
 
-**「背景信息」** 阿塞拜疆的石油产量下降正在影响欧洲的石油市场。这一变化是由于阿塞拜疆的石油产量下降，导致欧洲的石油供应动态发生了显著变化。据 IEA 的报告，全球石油产量在 2026 年 8 月下降了 1.6 百万桶/日，其中海湾地区的石油产量因安全风险而关闭了超过 10 百万桶/日。此外，阿塞拜疆的 AGC 油田的大部分投资仍然只用于减缓产量下降，而离岸的卡拉巴赫油田可能增加产量，但 BP 预计最终投资决定将在 2027 年做出。
+**「背景信息」** 俄罗斯最大的液化天然气出口商 Novatek 正在接近完成将其销售转向亚洲的计划，因为欧盟将从 1 月 1 日起禁止所有俄罗斯液化天然气进口。Novatek 近年来一直是欧盟液化天然气的主要供应商，其大部分股份来自雅马尔液化天然气项目。然而，作为对俄罗斯持续施压和放弃俄罗斯天然气计划的一部分，欧盟将禁止所有俄罗斯液化天然气的进口，该禁令将于新的一年生效。这一举措对 Novatek 构成了挑战，同时也对全球能源市场产生了重要影响。在此之前，欧盟已经批准了对俄罗斯天然气逐步实施禁令，并支付了 79 亿欧元用于俄罗斯北极液化天然气项目，同时记录了创纪录的进口量。此外，欧盟已经实施了针对俄罗斯液化天然气进口的短期禁令，即现货市场，而长期合同下的交付可能持续到年底。
 
-**「影响」** 这一变化对欧洲买家来说，意味着 BTC 混合物的吸引力增加，因为它可以缩短到主要炼油市场的航程，并且该等级的石油具有较好的收益特性。
+**「影响」** 这一举措可能导致亚洲市场对 LNG 的需求增加，同时欧盟的 LNG 供应可能面临短缺。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html">Azerbaijan ’ s Oil Decline Is Changing Europe ’ s Favourite Barrel</a></li>
-<li><a href="https://www.iea.org/reports/oil-market-report-september-2026">Oil Market Report - September 2026 - IEA</a></li>
-<li><a href="https://investingnews.com/daily/resource-investing/energy-investing/oil-and-gas-investing/top-oil-producing-countries/">10 Top Oil - producing Countries | INN</a></li>
+<li><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/01/26/russian-gas-imports-council-gives-final-greenlight-to-a-stepwise-ban/">Russian gas imports : Council gives final green light to a stepwise ban</a></li>
+<li><a href="https://www.euronews.com/2026/10/09/eu-paid-79bn-for-russian-arctic-lng-amid-record-imports">EU paid €7.9bn for Russian Arctic LNG amid record imports | Euronews</a></li>
+<li><a href="https://news.online.ua/en/eu-implements-ban-on-russian-lng-imports-903475/">EU implements ban on Russian LNG imports</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Oil Market`, `#Europe`, `#Azerbaijan`, `#Energy Supply`, `#Commodities`
+**标签**: `#Energy Market`, `#LNG Industry`, `#EU Energy Policy`, `#Novatek`, `#Russia`
 
 ---
 
 <a id="item-global-market-3"></a>
-### [英国与阿根廷因福克兰群岛石油勘探再起争端](https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html) ⭐️ 7.0/10
+### [阿塞拜疆石油产量下降改变欧洲首选油桶](https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html) ⭐️ 7.0/10
 
-英国与阿根廷因以色列-英国在福克兰群岛附近进行石油勘探的计划而重新燃起长期争端。阿根廷已就该项目对环境的影响提起法律诉讼。
+阿塞拜疆的石油产量下降正在影响欧洲的石油供应，预计意大利将承担大部分增加的阿塞拜疆 BTC 装载量，达到每日约 350,000 桶，占总额的三分之二以上。这一增长是在 10 月份该等级石油表现强劲之后出现的，当时其相对于 Dated Brent 的溢价达到约 20 美元/桶的历史最高水平。
 
-rss · OilPrice · 11月29日 20:00
+rss · OilPrice · 11月30日 00:00
 
-**「背景信息」** 英国和阿根廷因以色列-英国在福克兰群岛附近进行石油勘探的宣布而重新燃起了对福克兰群岛的长期主权争议。阿根廷已就该项目对环境的影响提起法律诉讼。以色列石油和天然气勘探公司 Navitas Petroleum 宣布计划于明年 3 月开始在位于福克兰群岛北部约 220 公里处的海狮北部开发区（NDA1）的第一阶段钻探。
+**「背景信息」** 阿塞拜疆的石油产量正在下降，这对欧洲的石油供应产生了影响。阿塞拜疆的石油产量下降，导致其石油出口量减少，这对依赖阿塞拜疆石油的欧洲国家产生了影响。此外，阿塞拜疆正在努力实现能源结构的多元化，减少对石油的依赖。这些努力包括在交通等重油依赖领域实现脱碳，尽管在航空等领域的替代能源（如电力）仍然无法与石油燃料的能量密度相匹配。阿塞拜疆还计划增加天然气产量，以满足不断增长的需求，并确保其能源供应的稳定性。
 
-**「影响」** 这一事件可能对全球金融市场产生重大影响，特别是在石油勘探和国际关系方面。
+**「影响」** 这一变化对市场产生了具体影响，尤其是对欧洲买家来说，BTC 混合物的吸引力在于其短途航行到主要炼油市场和该等级的收益特性。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html">Falklands Oil Boom Reignites Tensions Between Britain and ...</a></li>
-<li><a href="https://www.thenewscast.uk/falkland-islands-sea-lion-oil-project-environmental-dispute/">Falkland Islands Oil Plan Draws Environmental and Legal Pushback</a></li>
-<li><a href="https://ukpulse.co.uk/news/falkland-islands-oil-project-faces-environmental-and-legal-challenges">Falkland Islands oil project faces environmental and legal ...</a></li>
+<li><a href="https://www.iea.org/countries/azerbaijan/oil">Azerbaijan - Oil Production, Imports &amp; Exports - IEA</a></li>
+<li><a href="https://www.iea.org/countries/azerbaijan/energy-mix">Azerbaijan - Energy Sources &amp; Mix - IEA</a></li>
+<li><a href="https://www.intellinews.com/azerbaijan-s-oil-is-in-decline-but-gas-is-growing-309138/">Azerbaijan&#x27;s oil is in decline, but gas is growing - IntelliNews</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Geopolitical Tensions`, `#Oil Exploration`, `#International Relations`, `#Energy Markets`, `#Environmental Concerns`
+**标签**: `#Oil Market`, `#Europe Energy`, `#Azerbaijan Oil`, `#Commodity Prices`, `#Energy Supply`
 
 ---
 
 <a id="item-global-market-4"></a>
-### [全球能源转型超越气候外交](https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html) ⭐️ 7.0/10
+### [英国与阿根廷因福克兰群岛石油勘探再起争端](https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html) ⭐️ 7.0/10
 
-在土耳其举行的联合国 COP31 气候峰会以僵局告终，各国领导人未能就气候行动达成一致。尽管如此，全球范围内的绿色转型仍在继续，预计这将取代大量石油、天然气和煤炭。
+英国与阿根廷因以色列-英国合作在福克兰群岛进行石油勘探而重新燃起长期争端。阿根廷因该项目对环境的影响而提起法律诉讼。
 
-rss · OilPrice · 11月29日 16:00
+rss · OilPrice · 11月29日 20:00
 
-**「背景信息」** 2026 年 11 月 9 日至 22 日，在土耳其举行的联合国 COP31 气候峰会以僵局告终，各国领导人未能就气候行动达成一致。这次会议是在全球气候努力首次大检查——全球盘点（GST）之后举行的，各国在 COP30 上完成了设定新的资金目标——新的集体量化目标（NCQG）。尽管在峰会上的谈判未能克服关于化石燃料的分歧，导致会议在延长两天的加班后结束，但全球范围内的绿色转型仍在继续。
+**「背景」** 自 2000 年代巴西在离岸 300 英里深水区发现其最大的石油储备以来，拉丁美洲和加勒比海地区的各国纷纷加入南大西洋的石油勘探热潮。福克兰群岛的石油勘探成为这一热潮的新领域。福克兰群岛是英国在南大西洋的一个内部自治海外领地。早在 1990 年代初，地震研究表明该地区存在离岸石油储备，并已向外国公司发放勘探许可证。
 
-**「影响」** 这一绿色转型预计将对石油、天然气和煤炭市场产生重大影响，尽管 COP31 气候峰会未能达成协议。
+**「影响」** 此次争端可能对全球石油市场和中央银行政策产生影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://news.un.org/en/story/2026/11/1168855">COP31 ends without climate pact as UN chief warns there is ...</a></li>
-<li><a href="https://cop31.co.uk/">COP31 Climate Summit 2026: Guide and Key Outcomes Explained</a></li>
-<li><a href="https://research.europarl.europa.eu/EPRS_ATA%282026%29797056">COP31 climate change conference: Outcomes | European ...</a></li>
+<li><a href="https://www.theguardian.com/global-development/2026/nov/23/falkland-islands-argentina-sea-lion-oil-environment-sovereignty-wildlife-pollution">‘Once installed, there’s no getting rid of it’: what Falklands oil plans...</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/11/11/whats-the-falklands-oil-project-at-the-heart-of-latest-uk-argentina-spat">What’s the Falklands oil project at the heart of latest... | Al Jazeera</a></li>
+<li><a href="https://www.britannica.com/place/Falkland-Islands">Falkland Islands | History, Map, Capital, Population, &amp; Facts | Britannica</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Climate Diplomacy`, `#Energy Transition`, `#COP31`, `#Green Energy`, `#Market Impacts`
+**标签**: `#Geopolitical Tensions`, `#Oil Exploration`, `#Global Energy Markets`, `#Central Bank Policies`
 
 ---
 
 <a id="item-global-market-5"></a>
-### [阿斯麦与台积电扩大 EUV 光掩模尺寸，曝光效率翻倍](https://cn.nikkei.com/industry/itelectric-appliance/64910-2026-11-30-11-13-41.html) ⭐️ 7.0/10
+### [全球能源转型超越气候外交](https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html) ⭐️ 7.0/10
 
-阿斯麦与台积电计划将 EUV 光掩模尺寸从 6 英寸扩大至 6 英寸×12 英寸，预计将使曝光工序的生产效率提高至原来的两倍。这一变化将是 30 多年来的首次，预计将用于 2 纳米之后的制程，并计划在 2031 年前设立大型光掩模试制线，2033 年前实现新型曝光设备实用化。
+联合国 COP31 气候峰会在土耳其结束，未能就气候行动达成一致，导致气候活动家和受气候变化影响国家的政府批评全球领导人。尽管如此，全球范围内的绿色转型仍在进行中，预计将取代大量石油、天然气和煤炭。
 
-telegram · zaihuapd · 11月30日 06:42
+rss · OilPrice · 11月29日 16:00
 
-**「背景信息」** 极紫外（EUV）光刻技术是半导体制造领域的关键技术，用于制造更小、更高效的芯片。目前，EUV 光掩模的尺寸为 6 英寸见方。阿斯麦（ASML）和台积电（TSMC）计划将 EUV 光掩模的尺寸扩大至 6 英寸×12 英寸，这将显著提高曝光工序的生产效率。这一变化将是光掩模尺寸规格 30 多年来的首次更新，预计将用于 2 纳米之后的制程。两家公司计划在 2031 年前设立大型光掩模试制线，并在 2033 年前实现新型曝光设备的实用化。
+**「背景信息」** 2026 年 11 月 9 日至 22 日，在土耳其举行的联合国 COP31 气候峰会以僵局告终，各国领导人未能就气候行动达成一致。这一事件引发了气候活动家和受气候变化影响的国家政府的批评，因为他们对气候变化的持续担忧。尽管如此，全球范围内的绿色转型仍在进行中，尽管一些全球领导人的行动不足，预计这将取代大量的石油、天然气和煤炭。
 
-**「影响」** 这一变化将显著提高半导体制造的生产效率，预计将对半导体行业产生积极影响，尤其是在 2 纳米制程及以后的先进制程领域。
+**「影响」** 这一绿色转型预计将对全球资产和能源市场产生重大影响，尤其是在石油、天然气和煤炭行业。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.youtube.com/watch?v=yPxSsWBxiZA">美国封锁 光 刻机踢到铁板！ ASML遭逼宫反弹 中国343... - YouTube</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference">2026 United Nations Climate Change Conference - Wikipedia</a></li>
+<li><a href="https://news.un.org/en/story/2026/11/1168855">COP31 ends without climate pact as UN chief warns there is ...</a></li>
+<li><a href="https://unfccc.int/cop31">UN Climate Change Conference - Antalya, November 2026 - UNFCCC</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Semiconductor Industry`, `#EUV Technology`, `#ASML`, `#TSMC`, `#Manufacturing`
+**标签**: `#Climate Change`, `#Energy Transition`, `#Global Diplomacy`, `#Market Implications`, `#COP31`
+
+---
+
+<a id="item-global-market-6"></a>
+### [亚马逊计划出售自研 AI 芯片，目标成为第四大业务支柱](https://www.ithome.com/1/034/264.htm) ⭐️ 7.0/10
+
+亚马逊计划向其他企业出售其自研 AI 芯片，预计这项业务规模将达到数十亿美元，可能成为公司的第四大业务支柱。亚马逊 CEO 安迪·贾西和创始人杰夫·贝索斯对此表示乐观。
+
+telegram · zaihuapd · 11月30日 05:55
+
+**「背景信息」** 亚马逊此前主要专注于出租芯片使用权，而此次计划向其他企业出售自研 AI 芯片，标志着其业务策略的重大转变。这一举措旨在打造一项规模达数十亿美元的业务，并有望成为继 Prime 会员、在线商城和 AWS 之后的第四大支柱。亚马逊的这一战略调整与全球 AI 芯片市场的发展密切相关，同时也可能对全球科技和金融市场产生重要影响。
+
+**「影响」** 亚马逊的这一举措可能会对 AI 芯片市场产生重大影响，并可能对全球科技和金融市场产生广泛影响。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/amazon-coming-nvidia-customers-own-122208318.html?fr=sycsrp_catchall">Amazon Is Coming for Nvidia’s Customers With Its Own Trainium ...</a></li>
+<li><a href="https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia">Amazon’s AI Chip Ambitions Set It on a Course to Compete With ...</a></li>
+<li><a href="https://aws.amazon.com/cn/ai/machine-learning/inferentia/">AI 芯片 — Amazon Inferentia — AWS</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Amazon`, `#AI Chip`, `#Business Strategy`, `#Technology`, `#Market Impact`
+
+---
+
+<a id="item-global-market-7"></a>
+### [阿斯麦与台积电扩大 EUV 光掩模尺寸，曝光效率翻倍](https://cn.nikkei.com/industry/itelectric-appliance/64910-2026-11-30-11-13-41.html) ⭐️ 7.0/10
+
+阿斯麦与台积电计划将 EUV 光掩模尺寸从 6 英寸扩大至 6 英寸×12 英寸，预计将使曝光工序的生产效率提高至原来的两倍。这一变化将是 30 多年来的首次，新规格预计将用于 2 纳米之后的制程，并计划在 2031 年前设立大型光掩模试制线，2033 年前实现新型曝光设备实用化。
+
+telegram · zaihuapd · 11月30日 06:42
+
+**「背景信息」** 极紫外光刻技术是支撑最先进半导体芯片制造工艺的关键核心技术，有力推动了 3 纳米工艺节点的量产。EUV 光刻胶中的材料体系在分子尺寸、分布均一性方面存在挑战。此外，EUV 光刻设备具有较高的复杂性，需要两次掩模扫描来填充与早期系统中的单次掩模扫描相同区域。随着半导体制造工艺的不断进步，对光刻技术的需求也在不断提高。
+
+**「影响」** 这一技术进步将提高先进半导体生产的效率，预计将对整个半导体行业产生积极影响，尤其是在 2 纳米制程及以下的技术领域。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.researching.cn/ArticlePdf/m00001/2024/51/7/0701006.pdf">极紫外 光 刻 的 随机性问题及其研究进展</a></li>
+<li><a href="https://m.elecfans.com/article/2099284.html">一文看懂 EUV 光 刻-电子发烧友网</a></li>
+<li><a href="https://36kr.com/p/2303696917507330">这种 光 刻机，成为焦点-36氪</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Semiconductor Industry`, `#EUV Lithography`, `#ASML`, `#TSMC`, `#Technology Innovation`
 
 ---
 
 ## AI 前沿
 
 <a id="item-ai-frontier-1"></a>
-### [得克萨斯大学达拉斯分校团队开发活细胞 DNA 存储技术](https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/) ⭐️ 8.0/10
+### [得克萨斯大学达拉斯分校开发活细胞 DNA 存储技术](https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/) ⭐️ 8.0/10
 
-得克萨斯大学达拉斯分校团队开发了一种名为细胞内压缩混淆 DNA 编码技术（DNA CODEC）的 DNA 存储技术，该技术可以将数字信息编码为 DNA 序列并嵌入活体人体细胞基因组中，实现存储与加密的结合。该团队成功地将一首歌曲的 272 个字符写入人体肾细胞，并在细胞连续分裂 10 轮后仍能准确读取信息。
+得克萨斯大学达拉斯分校团队开发了一种名为细胞内压缩混淆 DNA 编码技术（DNA CODEC）的新技术，该技术可以将数字信息编码为 DNA 序列并嵌入活体人体细胞基因组中，实现了存储与加密的结合。该技术已成功将一首歌曲的 272 个字符写入人体肾细胞，并在细胞分裂过程中保持数据的准确性。
 
 telegram · zaihuapd · 11月30日 02:05
 
-**「背景信息」** DNA 存储技术是一种将数字信息编码为 DNA 序列并嵌入活体细胞基因组的技术。这种技术结合了存储和加密功能，可以保护信息免受未授权访问。得克萨斯大学达拉斯分校的研究人员开发了一种名为细胞内压缩混淆 DNA 编码技术（DNA CODEC）的方法，成功地将数字信息编码并嵌入人体肾细胞中，实现了信息的存储和加密。这项技术有望用于建立基因工程细胞的可追溯遗传档案。
+**「背景信息」** DNA 存储技术是一种将数据编码到 DNA 序列中的技术，它具有高密度、长期保存和生物兼容性等优点。近年来，随着生物技术和纳米技术的进步，DNA 存储技术得到了快速发展。得克萨斯大学达拉斯分校的研究团队在这一领域取得了重要进展，他们开发了一种将数字信息编码为 DNA 序列并嵌入活体人体细胞基因组的技术，实现了存储与加密的结合。这项技术有望在 AI 研究、AI 基础设施和基因工程细胞的可追溯遗传档案等领域发挥重要作用。
 
-**「影响」** 这项技术为 AI 研究和 AI 产品提供了新的数据存储和加密方法，有望用于建立基因工程细胞的可追溯遗传档案，对开发者、研究人员和用户具有实际意义。
+**「影响」** 这项技术有望用于建立基因工程细胞的可追溯遗传档案，为 AI 研究和 AI 基础设施的发展提供新的数据存储解决方案。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/">Team Develops Way To Protect Data in DNA of Living Cells</a></li>
 <li><a href="https://phys.org/news/2026-11-dna-storage-human-cells-access.html">DNA storage system holds data in living human cells and ...</a></li>
-<li><a href="https://phys.org/news/2026-11-dna-storage-human-cells-access.pdf">DNA storage system holds data in living human cells and ...</a></li>
+<li><a href="https://dfwnewsonline.com/metronews-aa8cb04f14cbbf7a5258/">UT Dallas Team Develops DNA Data Storage System for Living Cells</a></li>
 
 </ul>
 </details>
 
-**标签**: `#DNA Storage`, `#Data Encryption`, `#AI Research`, `#Genetic Engineering`
+**标签**: `#DNA Storage`, `#AI Research`, `#AI Infrastructure`, `#Genetic Archive`
 
 ---
 
 <a id="item-ai-frontier-2"></a>
-### [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) ⭐️ 7.0/10
+### [通过权重空间编程一次性攻击 VLM 后门：技术分析及社区讨论](https://arxiv.org/abs/2611.27425) ⭐️ 7.0/10
 
-Anthropic&\#x27;s potential breakthrough in theoretical cryptanalysis sparks discussion and skepticism among the community.
+本文对通过权重空间编程操纵大型语言模型的方法进行了技术分析。社区讨论表明，这种方法对 AI 研究和 AI 产品感兴趣的读者具有吸引力，并可能对 AI 安全产生重大影响。
 
-hackernews · bifftastic · 11月29日 19:54 · [社区讨论](https://news.ycombinator.com/item?id=50691466)
+hackernews · hvp1621 · 11月29日 17:12 · [社区讨论](https://news.ycombinator.com/item?id=50689903)
 
-**标签**: `#AI Research`, `#Cryptanalysis`, `#Anthropic`, `#AI Infrastructure`, `#Theoretical Breakthrough`
+**「背景」** Weight-space programming（权重空间编程）是一种在机器学习中使用的方法，其中通用的大型语言模型（LLM）读取、解释并直接写入另一个人工神经网络的权重，而不使用梯度下降或训练循环。这种方法允许 LLM 直接修改另一个模型的权重以实现特定目标。WeightBench 是一个评估 LLM 在 42 个 WSP 任务上的能力的基准，包括读取、修复和编写权重，识别不可能的编辑，以及数据无关的压缩等。这些研究为理解大型语言模型在权重空间编程中的作用提供了基础。
+
+**「影响」** 这项技术分析对大型语言模型的安全构成潜在威胁，因为它揭示了通过直接修改模型权重来操纵模型的方法。这要求开发者和研究者在部署大型语言模型时更加谨慎，并加强对模型的安全审计，以防止潜在的恶意行为。
+
+**「社区讨论」** 社区讨论中，有人提出这些所谓的‘后门’与传统意义上的后门不同，它们通过操纵 VLM 来处理特定的输入并产生攻击者选择的结果。还有观点认为，应该像对待未信任的二进制程序一样对待 AI 模型，不信任的模型不应该运行。此外，有人指出，大型 LLM 现在可以直接修改其他模型的权重以实现特定目标，这表明我们对这些模型的理解可能还不够深入。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Weight-space_programming">Weight-space programming - Wikipedia</a></li>
+<li><a href="https://arxiv.org/html/2611.18553v1">WeightBench: Evaluating Language Models as Weight-Space ...</a></li>
+<li><a href="https://arxiv.org/abs/2611.18553">[2611.18553] WeightBench: Evaluating Language Models as ...</a></li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/">Detecting sleeper agents hiding in AI model... | Microsoft Security Blog</a></li>
+<li><a href="https://www.aisi.gov.uk/">The AI Security Institute (AISI)</a></li>
+<li><a href="https://whatisagenticai.net/blog/what-is-weight-space-programming/">What Is Weight - Space Programming ? MIT’s Astra Test</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Security`, `#Large Language Models`, `#Weight Space Programming`, `#AI Research`, `#Cybersecurity`
 
 ---
 
 <a id="item-ai-frontier-3"></a>
-### [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) ⭐️ 7.0/10
+### [物原科技发布 TensorOrbit 物理世界模拟器](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247950054&amp;idx=1&amp;sn=7d965bd64384a6388c6efb79a36e83c7) ⭐️ 7.0/10
 
-Technical analysis of manipulating large language models through weight-space programming, with community discussion emphasizing the importance of post-download verification and cautious use of AI models.
+物原科技发布了物理世界模拟器 TensorOrbit，该模拟器能够在 10 秒内生成 AI 自主进化的训练场，旨在提高 AI 模型在物理预测方面的准确性。
 
-hackernews · hvp1621 · 11月29日 17:12 · [社区讨论](https://news.ycombinator.com/item?id=50689903)
+rss · 量子位 · 11月30日 05:10
 
-**标签**: `#AI Research`, `#Large Language Models`, `#Cybersecurity`, `#AI Manipulation`, `#Community Discussion`
+**「背景信息」** TensorWorld 物原科技成立于 2026 年 7 月，专注于世界模拟器（World Simulator）的开发。该公司的首个产品 TensorOrbit 是一个物理世界模拟器，旨在提高 AI 模型在物理预测方面的准确性。TensorOrbit 能够生成 AI 自主进化的训练场，通过模拟物理世界来帮助 AI 学习更复杂的技能。这种模拟器的发展是 AI 研究和 AI 基础设施领域的一个重要进展，因为它为 AI 提供了更真实、更有效的训练环境。
+
+**「影响」** TensorOrbit 的推出为 AI 训练提供了更真实的物理世界模拟环境，使得智能体能够在模拟世界中积累原本需要通过现实交互才能获得的经验。这有助于提高智能体的学习效率和技能复用性，从而加速 AI 技术的发展。
+
+**「社区讨论」** 目前没有可用的社区讨论。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://tech.china.com/articles/20261111/202611111976503.html">成立四个月， 融 资 过 亿 美 金： TensorWorld ...</a></li>
+<li><a href="https://www.ai-digest-1.com/zh/news/tensorworld-tensororbit-physics-world-simulator-26054">TensorWorld发布TensorOrbit：10秒生成AI训练场的物理世界模拟器</a></li>
+<li><a href="https://bigolab.com/news/2026-11-30-c91d398283">物原科技发布物理世界模拟器TensorOrbit，10秒生成AI训练场</a></li>
+<li><a href="https://www.sohu.com/a/1108333897_362225">物原科技推出TensorOrbit 10秒构建AI物理训练环境_智能_场景_仿真器</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Research`, `#AI Infrastructure`, `#Physical Simulation`, `#AI Training`
 
 ---
 
 <a id="item-ai-frontier-4"></a>
-### [物原科技发布物理世界模拟器 TensorOrbit](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247950054&amp;idx=1&amp;sn=7d965bd64384a6388c6efb79a36e83c7) ⭐️ 7.0/10
-
-物原科技发布了物理世界模拟器 TensorOrbit，该模拟器能够使 AI 在虚拟环境中自主学习和进化，无需传统仿真器或真实机器。TensorOrbit 能够在 10 秒内生成 AI 自主进化的训练场，支持数千个沙盒并行运行，为 AI 训练提供了新的可能性。
-
-rss · 量子位 · 11月30日 05:10
-
-**「背景信息」** 物理世界模拟器是人工智能领域的一项重要技术，它能够模拟现实世界的物理环境，使 AI 能够在虚拟环境中学习和训练。这种模拟器在机器人、自动驾驶汽车等领域有着广泛的应用前景。物原科技发布的 TensorOrbit 物理世界模拟器，是这一领域的一项重要进展，它能够实现 AI 自主进化训练，为 AI 训练提供了新的可能性。
-
-**「影响」** TensorOrbit 的出现为 AI 训练提供了更高效、更真实的模拟环境，有助于加速 AI 技能的学习和迭代，提高 AI 在真实世界中的应用能力。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://manus.im/">Manus: Hands On AI</a></li>
-<li><a href="https://sora.chatgpt.com/">Sora</a></li>
-<li><a href="https://www.1x.tech/">1X | Home Robots | 1X Tech</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`, `#AI Training`
-
----
-
-<a id="item-ai-frontier-5"></a>
-### [蚂蚁集团开源 60 亿参数视觉设计模型 Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) ⭐️ 7.0/10
-
-蚂蚁集团旗下 inclusionAI 开源了 60 亿参数的视觉设计模型 Ming-Image-0.2-Design，该模型在复杂构图、光照和文字渲染方面进行了改进，可生成电商主图、UI 设计稿和空间效果图。在 Artificial Analysis 文生图榜单的初步评测中，该模型以 1095 Elo 位列开放权重模型首位。
-
-telegram · zaihuapd · 11月29日 13:08
-
-**「背景信息」** 蚂蚁集团旗下的 inclusionAI 团队开源了 60 亿参数的视觉设计模型 Ming-Image-0.2-Design。该模型在复杂构图、光照和文字渲染方面进行了改进，可用于生成电商主图、UI 设计稿和空间效果图。此外，该模型在 Artificial Analysis 的文生图榜单中取得了 1095 Elo 的优异成绩，位列开放权重模型首位。配套的分层模型计划下周开源，能够将人物图像按部件拆分为独立图层。
-
-**「影响」** 该模型的发布为开发者提供了更强大的视觉设计工具，有助于提升电商产品展示、UI 设计以及空间效果图的生成质量。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design">inclusionAI/Ming-Image-0.2-Design · Hugging Face</a></li>
-<li><a href="https://technode.com/2026/11/30/ant-group-opens-weights-for-ming-image-model-targeting-design-work/">Ant Group opens weights for Ming image model targeting design ...</a></li>
-<li><a href="https://aiworldtoday.com/news/ant-group-ming-image-02-design-open-weights">Ant Group Releases Ming-Image-0.2-Design - aiworldtoday.com</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI Research`, `#Visual Design`, `#Model Release`, `#Ant Group`, `#Ming-Image-0.2-Design`
-
----
-
-<a id="item-ai-frontier-6"></a>
 ### [教育部发布《中小学生人工智能素养框架（2026 年版）》](http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html) ⭐️ 7.0/10
 
-教育部发布了《中小学生人工智能素养框架（2026 年版）》，该框架以“人机协同中的人类主导”为核心理念，旨在构建一个包含价值观、知识、技能、思维四个维度、共 12 项指标的素养体系，以引导学生正确认识和使用人工智能，并培养他们的独立思考、解决问题和创新创造能力。
+教育部发布了《中小学生人工智能素养框架（2026 年版）》，强调在人工智能教育中人的主导作用，并整合了不同学段的人工智能教育内容。该框架旨在引导学生正确认识和使用人工智能，培养独立思考和创新能力。
 
 telegram · zaihuapd · 11月30日 03:09
 
-**「背景」** 《中小学生人工智能素养框架（2026 年版）》的发布是教育部为了深入贯彻全国教育大会和全国基础教育工作会议精神，落实《教育强国建设规划纲要（2024—2035 年）》和《教育发展“十五五”规划》等部署要求，构建面向智能时代的人工智能素养培育体系的重要举措。该框架旨在提升中小学生的人工智能素养，强调在人工智能教育中人的主导作用，并构建了价值观、知识、技能、思维四个维度、共 12 项指标的素养体系。这一框架针对小学、初中、高中三个学段，分别侧重感知体验、理解应用、综合创新，为中小学推进人工智能教育课程建设、教学实施、资源开发、评价改革提供了依据。
+**「背景信息」** 人工智能素养框架的提出是为了在教育体系中融入人工智能教育，强调在人与计算机的协同中人类的主导地位。这一框架涵盖了价值观、知识、技能、思维四个维度，共 12 项指标，旨在引导学生正确认识和使用人工智能，培养独立思考和创新能力。该框架适用于小学、初中、高中三个学段，分别侧重感知体验、理解应用、综合创新，为中小学推进人工智能教育课程建设、教学实施、资源开发、评价改革提供了依据。
 
-**「影响」** 该框架的实施将有助于提升中小学生对人工智能的理解和应用能力，为未来人工智能技术的发展培养潜在的人才，并对人工智能教育资源的开发和教学质量评估体系的建立产生积极影响。
+**「影响」** 该框架的实施将有助于提升中小学生对人工智能的理解和应用能力，为培养未来的人工智能人才打下基础。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://baike.baidu.com/item/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%B4%A0%E5%85%BB%E6%A1%86%E6%9E%B6%EF%BC%882026%E5%B9%B4%E7%89%88%EF%BC%89/69911117">中小学生人工智能素养框架（2026年版）_百度百科</a></li>
-<li><a href="https://www.cernet.edu.cn/info/focus/zc/202611/t20261130_2800751.shtml">教育部印发《中小学生人工智能素养框架（2026年版）》-中国教育和科研...</a></li>
-<li><a href="https://finance.sina.com.cn/tjhz/2026-11-30/doc-inkannmn3654243.shtml">教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》...</a></li>
+<li><a href="https://www.globaltimes.cn/page/202611/1375330.shtml">China&#x27;s Ministry of Education releases AI literacy framework ...</a></li>
+<li><a href="https://pandaily.com/ministry-of-education-ai-literacy-framework-2026-edition">Ministry of Education Issues an AI Literacy Framework (2026 ...</a></li>
+<li><a href="https://en.moe.gov.cn/features/2026WorldDigitalEducationConference/Achievements/202605/t20260516_1436741.html">China releases AI literacy resources for schools - Ministry ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Education`, `#AI in Education`, `#Curriculum Development`, `#AI Literacy`, `#Policy`
-
----
-
-<a id="item-ai-frontier-7"></a>
-### [亚马逊计划出售自研 AI 芯片，目标成为第四大业务支柱](https://www.ithome.com/1/034/264.htm) ⭐️ 7.0/10
-
-亚马逊计划向其他企业出售其自研 AI 芯片，预计这将成为公司的第四大业务支柱。亚马逊 CEO 安迪·贾西在财报电话会议上宣布，这一举措旨在打造一个规模达数十亿美元的新业务，并有望在未来几年内实现显著增长。
-
-telegram · zaihuapd · 11月30日 05:55
-
-**「背景信息」** 亚马逊在人工智能芯片领域的发展可以追溯到其收购 Decart 的 AI 优化技术，这一技术有助于优化 AI 推理性能和自研芯片。亚马逊推出的 AZ 系列芯片在智能家居、移动设备等场景中实现了实时语音识别、计算机视觉等应用。此外，亚马逊自研 AI 芯片在端侧智能与云端协同的技术方面也取得了显著进展，包括设备端 AI 推理优化、低延迟响应、隐私保护、能效比设计及内存带宽优化等核心技术优势。
-
-**「影响」** 亚马逊计划向其他企业出售自研 AI 芯片，这将为其带来数十亿美元的业务规模，并有望成为公司的第四大业务支柱。这一举措将增强亚马逊在 AI 芯片市场的竞争力，对开发者而言，意味着将有更多选择的高性能 AI 芯片可用，可能推动 AI 技术的进一步创新和应用。
-
-**「社区讨论」** 目前没有可用的社区评论。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.ithome.com/1/031/262.htm">亚马逊收购 Decart 的 AI 优化技术，强化自研芯片竞争力 - IT之家</a></li>
-<li><a href="https://blog.csdn.net/weixin_31458015/article/details/162743771">亚马逊自研AI芯片技术解析：从架构设计到设备端应用-CSDN博客</a></li>
-<li><a href="https://blog.csdn.net/weixin_32830601/article/details/162743786">亚马逊自研AI芯片布局：端侧智能与云端协同的技术解析-CSDN博客</a></li>
-<li><a href="https://www.163.com/dy/article/LCVH2A2205198UNI.html">十年磨一剑！亚马逊 (AMZN.US)推进自研AI芯片外售 欲撼动英伟达霸主地...</a></li>
-<li><a href="https://www.sohu.com/a/985359002_122362510">亚马逊与谷歌“去英伟达化”：GPU巨头垄断地位遭撼动，AI芯片市场生变？...</a></li>
-<li><a href="https://www.sohu.com/a/1108141615_362225">亚马逊拟对外销售自研AI芯片，目标指向千亿美元业务</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI Chip`, `#Amazon`, `#Business Expansion`, `#Tech News`
+**标签**: `#AI Education`, `#Educational Framework`, `#Ministry of Education`, `#Primary and Secondary Education`, `#AI Literacy`
 
 ---
 
 ## IT 与开源
 
 <a id="item-it-opensource-1"></a>
-### [月球地下隧道发现](https://www.solidot.org/story?sid=86022) ⭐️ 7.0/10
+### [RuneScape 用户密码泄露](https://www.solidot.org/story?sid=86027) ⭐️ 7.0/10
 
-科学家在月球表面下发现了四条大型隧道的证据，这些隧道可能由古老的火山活动形成，宽度可能超过一公里，位于月岩之下约 100 米处。这一发现有助于了解月球的地质历史，并为未来的月球探险者提供庇护所。
+游戏《RuneScape》的开发商 Jagex 披露，其系统遭到未经授权的访问，导致超过 3 亿玩家账号的电子邮件、哈希密码和身份验证令牌可能泄露。Jagex 建议玩家修改密码并重新设置多因素身份验证。
 
-rss · Solidot · 11月29日 12:44
+rss · Solidot · 11月30日 08:07
 
-**「背景信息」** 长期以来，科学家们推测月球火山活动在月球内部形成了隧道，这些隧道是由很久以前的熔岩流冲刷掏空而成的。为了研究月球的内部结构，NASA 的 GRAIL 探测器对月球引力场进行了详细测绘。GRAIL 探测器通过分析月球引力的细微变化，发现了四条隧道的证据。这些隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。这一发现对于理解月球的地质历史具有重要意义，并为未来人类在月球上的探险提供了潜在的保护场所。
+**「背景信息」** Jagex Limited 是一家位于英国的视频游戏开发和发行商，总部位于米尔顿的剑桥科学公园。Jagex 以其游戏《RuneScape》而闻名，这是一款拥有超过 3 亿玩家账号的在线游戏。Jagex 致力于创造充满活力的、以玩家为中心的世界，并致力于诚信、创造力和社区建设。《RuneScape》系列游戏因其独特的游戏体验和长期的发展而受到玩家的喜爱。
 
-**「影响」** 这一发现对未来的月球探险具有重要意义，因为它不仅提供了关于月球地质历史的宝贵信息，还可能为未来的月球基地提供潜在的保护设施。
+**「影响」** 此次安全漏洞可能导致大量玩家账号信息泄露，对玩家个人隐私和财产安全构成威胁，同时也可能影响 Jagex 的声誉和用户信任。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/GRAIL">GRAIL - Wikipedia</a></li>
-<li><a href="https://science.nasa.gov/mission/grail/">GRAIL (Ebb and Flow) - Science@NASA</a></li>
-<li><a href="https://www.jpl.nasa.gov/missions/gravity-recovery-and-interior-laboratory-grail/">GRAIL - Moon Missions - NASA Jet Propulsion Laboratory</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jagex">Jagex - Wikipedia</a></li>
+<li><a href="https://www.jagex.com/">Jagex - The RuneScape Company</a></li>
+<li><a href="https://uk.linkedin.com/company/jagex">Jagex : The RuneScape Company | LinkedIn</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Astronomy`, `#Moon`, `#Geology`, `#NASA`, `#Space Exploration`
-
----
-
-<a id="item-it-opensource-2"></a>
-### [WordPress 网站 PHP 版本支持问题](https://www.solidot.org/story?sid=86021) ⭐️ 7.0/10
-
-超过一半的 WordPress 网站正在运行已结束支持或即将结束支持的 PHP 版本，这可能导致安全风险。其中，三分之一的项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持。
-
-rss · Solidot · 11月29日 12:00
-
-**「背景信息」** PHP 是一种广泛使用的脚本语言，它支持从博客到全球最受欢迎的网站的各种应用。每个 PHP 版本通常提供为期四年的官方安全修正支持，之后进入生命周期的结束阶段（EOF）。WordPress 网站使用 PHP 语言开发，其运行的 PHP 版本取决于托管主机服务商。由于 31%的 WordPress 网站运行的 PHP 版本已停止支持，而 53%的网站版本将于 2027 年 1 月 1 日起停止支持，这引发了关于网站安全的风险。
-
-**「影响」** 这一情况对开发者或网站所有者来说是一个重要的安全问题，因为过时的 PHP 版本可能带来安全风险。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.php.net/eol.php">PHP : Unsupported Branches</a></li>
-<li><a href="https://www.php.cn/faq/3194377.html">PHP7.4停止更新后安全吗-php教程-PHP中文网</a></li>
-<li><a href="https://www.newmobilelife.com/2026/11/30/wordpress-php-end-of-support/">逾半 WordPress 网站将于一月失去 PHP 官方安全更新 - 流动日报</a></li>
-
-</ul>
-</details>
-
-**标签**: `#WordPress`, `#PHP`, `#Security`, `#Software Updates`, `#Open Source`
+**标签**: `#Security Breach`, `#RuneScape`, `#Jagex`, `#Password Leak`, `#Online Gaming`
 
 ---
 
 ## 效率工具
 
 <a id="item-tools-windows-1"></a>
-### [Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存](https://www.appinn.com/strata-0-2-23/) ⭐️ 7.0/10
+### [��Ļ��ͼ��¼�ƹ��� ShareX v22.5.0](https://www.52pojie.cn/thread-2140354-1-1.html) ⭐️ 7.0/10
 
-Strata 0.2.23 版本更新，支持新模型 Inkling-2-Mini，性能与 Qwen3.8-27B 相当，最低仅需 4GB 显存。该工具适用于本地大模型推理，提供多种模型版本，支持文字和图片输入，适用于多种场景。
+ShareX v22.5.0 is a significant update with new features and improvements, enhancing its utility for Windows users.
 
-rss · 小众软件 · 11月29日 08:19
+rss · 吾爱精品软件区 · 11月30日 02:54
 
-**「背景」** Strata 0.2.23 的更新引入了新的模型 Inkling-2-Mini，该模型在性能上与 Qwen3.8-27B 相当，但具有更低的显存要求。这为本地大模型用户提供了更多选择，尤其是在硬件资源有限的情况下。Inkling-2-Mini 的发布由 Thinking Machines Lab 完成，该公司由前 OpenAI 首席技术官 Mira Murati 创立，专注于人工智能研究和产品开发。
-
-**「适用人群及注意事项」** Strata 0.2.23 的更新主要面向需要本地运行大模型推理的用户。对于拥有 24GB 显存的用户，推荐使用 SQ-20 版本，它能够无损保留原始模型权重的精度。12GB 显存的用户可以考虑 SQ-10 或 IQ3\_S。而对于只有 4～8GB 显存的用户，也可以通过 Strata 的显存与系统内存混合运行方式，尝试 SQ-10。需要注意的是，对于使用 Inkling-2-Mini 的用户，可能需要两份推理引擎，因为 Strata 为 Inkling-2-Mini 单独提供了引擎文件，并且版本号也不同了。
-
-**「社区讨论」** 目前没有可用的社区讨论。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Thinking_Machines_Lab">Thinking Machines Lab - Wikipedia</a></li>
-<li><a href="https://thinkingmachines.ai/">Thinking Machines Lab</a></li>
-<li><a href="https://aiwiki.ai/wiki/thinking_machines_lab">Thinking Machines Lab - AI Wiki</a></li>
-<li><a href="https://thinkingmachines.ai/news/inkling-2-mini/">Introducing Inkling 2 Mini - Thinking Machines Lab</a></li>
-<li><a href="https://artificialanalysis.ai/models/inkling-2-mini">Inkling 2 Mini: Intelligence, Performance &amp; Price Analysis</a></li>
-<li><a href="https://piyushai.com/inkling-2-mini-explained/">Inkling 2 Mini Explained: What It Is, How It Works, Limits ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Software Update`, `#AI Model`, `#Performance`, `#Strata`, `#Inkling-2-Mini`
+**标签**: `#Screenshot Tool`, `#File Sharing`, `#Windows`, `#Software Update`
 
 ---
 
 <a id="item-tools-windows-2"></a>
-### [ShareX v22.5.0 图像记录工具推荐](https://www.52pojie.cn/thread-2140354-1-1.html) ⭐️ 7.0/10
+### [scrcpy-helper v1.7.4](https://www.52pojie.cn/thread-2140307-1-1.html) ⭐️ 7.0/10
 
-ShareX v22.5.0 是一款针对 Windows 用户的主要更新，它引入了新功能和改进，增强了其作为多功能截图工具的实用性。该工具为免费开源软件，适用于需要高效截图和图像记录的 Windows 用户。
+scrcpy-helper v1.7.4 是一款用于 Scrcpy 的图形用户界面工具，它增强了用户的使用体验，并支持 Scrcpy 5.0+版本。该工具为 Scrcpy 项目提供额外的 GUI 功能，并兼容最新的 Scrcpy 版本。
 
-rss · 吾爱精品软件区 · 11月30日 02:54
+rss · 吾爱精品软件区 · 11月29日 19:24
 
-**「背景」** ShareX v22.5.0 是一个重大更新，引入了新功能和改进，增强了其在 Windows 用户中的实用性。它不仅是一个截图工具，还提供了一系列的捕获、编辑、自动化和分享功能，是一款免费的开源软件。
+**「背景」** scrcpy-helper 是一个用于 Scrcpy 的图形用户界面工具，旨在增强用户的使用体验。它支持 Scrcpy 5.0 及以上版本，并提供了额外的功能和兼容性。Scrcpy 是一个免费且开源的屏幕镜像应用程序，允许用户从桌面计算机控制 Android 设备。Scrcpy 5.0 引入了硬件解码和改进的视频缓冲，以提供更好的性能和更低的 CPU 使用率。
 
-**「影响」** 对于寻求高效截图和图像记录工具的 Windows 用户来说，ShareX v22.5.0 是一个理想的选择。它适用于个人用户和专业人士，无需迁移成本，且无平台限制。
+**「影响」** 对于希望提升 Scrcpy 使用体验的用户来说，scrcpy-helper v1.7.4 是一个不错的选择。它适用于 Android 平台，但需要注意的是，可能需要支付一定的费用才能使用所有高级功能。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://getsharex.com/changelog.html">Changelog - ShareX</a></li>
-<li><a href="https://www.neowin.net/software/sharex/">ShareX 22.5.0 - Neowin</a></li>
-<li><a href="https://forgepc.co.uk/news/sharex-22-5-update">ShareX 22.5: Local AI OCR, Pixel Editor and More | Forge PC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scrcpy">scrcpy - Wikipedia</a></li>
+<li><a href="https://alternativeto.net/news/2026/10/scrcpy-5-0-adds-hardware-decoding-and-improved-video-buffering-for-android-screen-mirroring/">scrcpy 5 .0 adds hardware decoding &amp; improved video... | AlternativeTo</a></li>
+<li><a href="https://www.software-mirrors.com/products/scrcpy">scrcpy 5 .0.1 - Software Mirrors</a></li>
 
 </ul>
 </details>
 
-**标签**: `#screenshot tool`, `#ShareX`, `#Windows`, `#software update`, `#utility`
+**标签**: `#Android`, `#Scrcpy`, `#GUI Tool`, `#Software Update`, `#Utility`
 
 ---
 
 <a id="item-tools-windows-3"></a>
-### [scrcpy-helper v1.7.4](https://www.52pojie.cn/thread-2140307-1-1.html) ⭐️ 7.0/10
+### [如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669) ⭐️ 5.0/10
 
-scrcpy-helper v1.7.4 是 Scrcpy 用户的有用更新，提供图形用户界面和额外功能，以改善工作流程。
+本文探讨了如何利用 AI 技术激活旧笔记，为读者提供提高生产力的实用方法。文章介绍了使用 AI 卡片工作台来组织和管理旧笔记的实用方法，可能对寻求生产力工具的读者有所帮助。
 
-rss · 吾爱精品软件区 · 11月29日 19:24
+rss · 少数派 · 11月30日 06:57
 
-**「背景」** scrcpy-helper v1.7.4 是 Scrcpy 用户的有用更新，它提供了一个图形用户界面和额外的功能，以改善工作流程。这个工具旨在帮助用户更好地使用 Scrcpy，特别是对于那些需要频繁使用 Scrcpy 的用户来说，它提供了实际的工作流程改进。
+**「背景」** 文章介绍了如何利用 AI 卡片工作台来激活和利用旧笔记，这可能为读者提供提高生产力的好处。该工具通过从用户的卡片库中自动提取信息来更新旧文档，例如从旧文中提取相关内容来更新说明书。这为那些希望利用 AI 技术来整理和增强旧笔记的用户提供了一个实用的方法。
 
-**「影响」** 经常使用 Scrcpy 的用户应该采用这个工具，因为它提供了图形用户界面和额外功能，可以显著提高工作效率。请注意，这是一个免费的开源工具，因此没有付费层级或迁移成本。
+**「适用人群及注意事项」** 对于希望提高工作效率和整理旧笔记的用户来说，AI 卡片工作台是一个不错的选择。然而，需要注意的是，该工具可能涉及付费层级，且在不同平台上的使用限制可能不同。此外，迁移到该工具可能涉及一定的成本。
+
+**「社区讨论」** 由于没有可用的社区评论，无法提供用户反馈。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/Genymobile/scrcpy">GitHub - Genymobile/scrcpy: Display and control your Android ...</a></li>
-<li><a href="https://scrcpy.dev/">Scrcpy - Free Android Screen Mirroring | Display &amp; Control ...</a></li>
-<li><a href="https://github.com/Genymobile/scrcpy/releases/">Releases · Genymobile/scrcpy · GitHub</a></li>
+<li><a href="https://sspai.com/post/119669">从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？ - ...</a></li>
+<li><a href="https://agnes-ai.com/agnescode">Agnes Code - Free AI Coding Tool &amp; AI Code Assistant</a></li>
+<li><a href="https://manus.im/">Manus: Hands On AI</a></li>
+<li><a href="https://claude.ai/">Sign in or create an account | Claude. ai</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Android`, `#Development Tools`, `#GUI`, `#Scrcpy`, `#Software Update`
+**标签**: `#AI Productivity`, `#Note Organization`, `#Digital Tools`, `#User Experience`, `#Software Review`
 
 ---
 
 <a id="item-tools-windows-4"></a>
-### [GameScrcpy v2.2.1](https://www.52pojie.cn/thread-2140251-1-1.html) ⭐️ 7.0/10
+### [思维导图工具推荐：自我创作的重要性](https://sspai.com/post/119533) ⭐️ 5.0/10
 
-GameScrcpy v2.2.1 是一款实用的工具，可以将 Android 游戏镜像到 PC，提供高质量的流媒体体验。该工具基于开源的 scrcpy 项目，支持通过 USB 连接将手机游戏直接投射到 PC 上，实现无缝的游戏体验。
+本文推荐了一款思维导图工具，强调自我创作的重要性，而非依赖他人的作品。该工具适用于需要提高思维导图制作能力的用户，但具体的功能、平台兼容性和定价信息未在文章中详细说明。
 
-rss · 吾爱精品软件区 · 11月29日 08:00
+rss · 少数派 · 11月30日 03:13
 
-**「背景」** GameScrcpy 是一款开源的安卓游戏镜像工具，它基于 scrcpy 项目，通过 USB 或 TCP/IP 协议将安卓手机屏幕镜像到 PC 上。该工具的主要功能是将安卓游戏直接投射到 PC 屏幕上，使用户能够以高画质和低延迟的方式体验安卓游戏。与传统的安卓模拟器相比，GameScrcpy 提供了更流畅的游戏体验，尤其适合需要使用键盘、鼠标或游戏手柄进行操作的玩家。
+**「背景」** 文章主要讨论了思维导图工具的重要性，强调了自我创作而非依赖他人作品的重要性。虽然文章没有提供关于工具的具体功能、平台兼容性和定价的详细信息，但可以推测该工具可能是一个用于个人和组织提高思维导图制作能力的软件。在当前市场上，存在多种思维导图工具，它们通常提供图形化界面和丰富的功能，以帮助用户更有效地组织和表达思想。这些工具可能包括在线和离线版本，适用于个人和团队使用。
 
-**「影响」** 适合希望将 Android 游戏投射到 PC 上的用户使用。该工具无需付费，对用户来说是一个经济实惠的选择。对于游戏爱好者来说，这是一个提升游戏体验的不错工具。
+**「适用人群及注意事项」** 对于追求个人思维导图制作能力的用户，尤其是那些希望避免依赖他人作品的读者，这款工具是一个不错的选择。需要注意的是，由于文章未提供具体的功能和定价信息，用户在考虑使用前可能需要进一步了解这些细节。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/NuoRan/GameScrcpy">GitHub - NuoRan/GameScrcpy: 在 Windows 上用键盘、鼠标和手柄玩安卓...</a></li>
-<li><a href="https://github.com/NuoRan/GameScrcpy/releases">Releases · NuoRan/GameScrcpy · GitHub</a></li>
-<li><a href="https://sourceforge.net/projects/gamescrcpy.mirror/files/v2.2.1/">GameScrcpy - Browse /v2.2.1 at SourceForge.net</a></li>
+<li><a href="https://softwarefinder.com/sales-tools/mindmatrix">Mindmatrix: Pricing, Free Demo &amp; Features | Software Finder</a></li>
+<li><a href="https://www.capterra.com/p/126063/Mindmatrix/">Mindmatrix Software Pricing, Alternatives &amp; More 2026 | Capterra The Ecosystem Platform for Partnership Leaders to Enable Mindmatrix PRM Pricing 2026 Mindmatrix PRM Reviews November 2026: Details, Pricing ... - G2 Mindmatrix - 2026 Pricing, Features, Reviews &amp; Alternatives Plans, pricing and subscriptions | MindManager</a></li>
+<li><a href="https://www.mindmatrix.net/">The Ecosystem Platform for Partnership Leaders to Enable</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Android`, `#Game Streaming`, `#PC`, `#Software Update`, `#Utility Tool`
+**标签**: `#Mind Mapping`, `#Productivity`, `#Software Recommendation`, `#Personal Experience`, `#Digital Tools`
 
 ---
 
 <a id="item-tools-windows-5"></a>
-### [思维导图工具推荐：自我创作的重要性](https://sspai.com/post/119533) ⭐️ 5.0/10
+### [CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起](https://www.appinn.com/cloudcone-cyber-monday-2026/) ⭐️ 5.0/10
 
-本文推荐一款专注于自我创作的思维导图工具，强调用户应自己绘制思维导图而非依赖他人的作品。该工具适用于需要提高思维导图制作能力的用户，支持自我探索和创意表达。
+CloudCone 在 Cyber Monday 期间推出洛杉矶 VPS 优惠活动，年付价格低至 11.99 美元。提供三种不同配置的 VPS 套餐，均位于美国洛杉矶机房，支持 SSD 存储，年付续费同价。
 
-rss · 少数派 · 11月30日 03:13
+rss · 小众软件 · 11月30日 11:43
 
-**「背景」** 文章推荐了一款思维导图工具，强调用户应自己绘制思维导图而非依赖他人的作品。这种工具旨在帮助用户提高思维组织和创意过程的能力。与传统的思维导图工具相比，这类工具可能更注重个性化定制和自我表达。例如，Xmind 提供了智能化的头脑风暴和思维导图功能，Mindmup 则是一个易于使用的在线思维导图画布，而 MindMap AI 则是一个基于人工智能的免费思维导图生成器，它通过聊天与用户互动，帮助用户完善思维导图。
+**「背景」** CloudCone 提供了位于美国洛杉矶的数据中心，提供基于洛杉矶的 VPS 主机服务。这些服务以低廉的价格和按小时计费的模式受到用户的青睐。CloudCone 的服务包括 SOC II、HIPAA 和 PCI 认证的数据中心，以及基于多个 1 Gbps 链接到互联网骨干网络的网络安全监控网络。用户可以快速重建服务器，并从全新的操作系统开始。
 
-**「适用人群及注意事项」** 适合寻求提升个人思维导图制作技能的用户使用。需要注意的是，该工具可能存在付费版本，用户需根据自身需求选择合适的版本。
+**「影响」** 对于寻求性价比高的 VPS 服务并希望在美国洛杉矶机房部署服务的用户来说，这是一个不错的选择。需要注意的是，促销套餐无法升级或更换，购买前请确保所选配置满足需求。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://app.xmind.com/">Xmind: The Best AI Brainstorming &amp; Mind Mapping Tool</a></li>
-<li><a href="https://www.mindmup.com/">Mindmup</a></li>
-<li><a href="https://mindmapai.app/">MindMap AI: AI Mind Map Generator with Fully Free Editing</a></li>
+<li><a href="https://cloudcone.com/vps/">Virtual Private Servers (VPS) - CloudCone</a></li>
+<li><a href="https://vpsdex.com/en/provider/cloudcone/">CloudCone Review: Hourly-Billed LA VPS from $14.99/Year</a></li>
+<li><a href="https://vpsium.com/en/provider/cloudcone">CloudCone VPS: Reviews, Plans &amp; Datacenters | VPSIUM</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Mind Mapping`, `#Productivity`, `#Software Recommendation`, `#Digital-Life Tool`
+**标签**: `#Cyber Monday`, `#VPS Hosting`, `#CloudCone`, `#Discount`, `#Los Angeles`
 
 ---
 
 <a id="item-tools-windows-6"></a>
-### [ArcZip：更关心「下一步」的解压工具](https://sspai.com/post/119133) ⭐️ 5.0/10
+### [互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了](https://www.appinn.com/archive95/) ⭐️ 5.0/10
 
-ArcZip 是一款以用户为中心的解压工具，适用于 Windows 和 Android 平台。它注重用户体验和实用性，提供便捷的解压功能，旨在帮助用户更高效地处理压缩文件。
+Archive95 retrieves web pages that were not saved in the Internet Archive, using data from old CDs.
 
-rss · 少数派 · 11月29日 07:54
+rss · 小众软件 · 11月30日 09:02
 
-**「背景」** ArcZip 是一款以用户为中心的解压工具，它旨在提供更便捷、更安全的解压体验。与其他解压工具相比，ArcZip 在处理任务失败或取消时能够保护原始文件，并清理未完成的文件。此外，ArcZip 的解析和核心操作在一个独立的服务中运行，确保了版本化的通信和验证的连接。Finder 请求是短暂的，并且只能使用一次。
-
-**「影响」** 对于需要频繁解压文件的用户来说，ArcZip 是一个值得考虑的工具。它适用于那些寻求简单、高效解压体验的用户，尤其是对于希望避免复杂操作的用户来说，ArcZip 提供了便利的解决方案。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://arczip.app/en/faq/">FAQ · ArcZip</a></li>
-<li><a href="https://arczip.app/en/">ArcZip · Archive tools, reimagined for macOS</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Software Review`, `#Utility Tool`, `#Windows`, `#Android`
+**标签**: `#Web Archiving`, `#Internet History`, `#Data Recovery`, `#Software Tool`
 
 ---
 
 <a id="item-tools-windows-7"></a>
 ### [发现频道：10 款大家发现的好评软件\[2026 年第 48 期\]](https://www.appinn.com/faxian-top10-2648/) ⭐️ 5.0/10
 
-本文介绍了 10 款在 2026 年第 48 期发现频道中受到好评的软件，包括万能下载 VersaDown、BooMO 书签整理、IPSEE、红军长征地图、Rede 电子书阅读器、语阅本地阅读器、ZPad 文本编辑器、残留清理者 ResidualCleaner、Krss RSS 阅读器和聊记微信聊天记录归档工具。这些软件适用于不同的平台，包括 Windows、macOS、Linux、Android 和 iOS，涵盖了下载、书签管理、IP 查询、地图、电子书阅读、本地阅读、文本编辑、清理、RSS 阅读和微信聊天记录归档等多种功能。
+本文推荐了 10 款在不同平台上的实用软件，包括 Windows、Android 和自托管平台。这些软件涵盖了下载、书签管理、IP 查询、电子书阅读、文本编辑、清理残留文件、RSS 阅读和微信聊天记录归档等多种功能。其中，部分软件为开源免费，部分为付费或免费增值模式。
 
 rss · 小众软件 · 11月30日 01:00
 
-**「背景」** 该文章列出了 10 款在 2026 年第 48 期小众软件论坛发现频道中受到好评的软件。这些软件覆盖了不同的平台和用途，包括下载工具、书签管理器、IP 查询工具、电子书阅读器、文本编辑器、清理工具、RSS 阅读器和微信聊天记录管理工具等。文章简要介绍了每款软件的功能和适用平台，但没有提供详细的描述和具体的使用案例。
+**「背景」** 该文章列出了 10 款在 Windows、Android 和自托管平台上受到好评的软件工具。这些工具包括万能下载 VersaDown、BooMO 书签整理、IPSEE、红军长征地图、Rede、语阅、ZPad 文本编辑器、残留清理者 ResidualCleaner、Krss 和聊记。这些工具涵盖了下载、书签管理、IP 查询、地图、电子书阅读、本地阅读、文本编辑、清理残留、RSS 阅读和微信聊天记录归档等多种功能。
 
-**「适用人群及注意事项」** 这些软件适用于需要下载、书签管理、IP 查询、地图、电子书阅读、本地阅读、文本编辑、清理、RSS 阅读和微信聊天记录归档的用户。需要注意的是，部分软件可能存在付费版本或平台限制，用户在选择时需根据自身需求进行考虑。
+**「适用人群及注意事项」** 对于需要在不同平台上寻找实用工具的用户来说，这些软件提供了丰富的选择。需要注意的是，部分软件可能存在平台限制或付费功能，用户在选择时需根据自身需求进行考虑。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://note.f5.pm/go-458038.html">发现频道：10款大家发现的好评软件 [2026年第48期]</a></li>
-<li><a href="https://x.com/appinn/status/2127206903696466044">小众软件 on X: &quot; #发现频道 发现频道：10款大家发现的好评软件 [2026...</a></li>
-<li><a href="https://www.appinn.com/faxian-top10-2644/">发现频道：10款大家发现的好评软件 [2026年第44期] - 小众软件</a></li>
+<li><a href="https://www.versadown.com/">VersaDown 万能下载 — 所有链接,终点是你的硬盘</a></li>
+<li><a href="https://www.appinn.com/faxian-top10-2648/">发现频道：10款大家发现的好评软 件 [2026年第48期] - 小众软 件</a></li>
+<li><a href="https://ipsee.io/">IPSee - IP 查 询 、IPv6检测与在线网络诊断 工 具</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Software Recommendations`, `#Listicle`, `#Windows`, `#Android`, `#Self-hosted`
+**标签**: `#Software Recommendations`, `#Tool Reviews`, `#Digital-Life Tools`, `#Platform Compatibility`
 
 ---
 
 <a id="item-tools-windows-8"></a>
-### [本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄 RPG》](https://www.appinn.com/eggs-261127/) ⭐️ 5.0/10
+### [这香吗？Scramble Cloud 终身永久 20TB 网盘 \(支持 WebDAV / 适合长期备份\)](https://www.iplaysoft.com/p/scramble-cloud) ⭐️ 5.0/10
 
-本周赛博领鸡蛋活动推出了三款游戏：《面包和年糕》是一款双人合作平台跳跃游戏，支持本地和在线合作；《小贴纸故事》是一款解谜冒险游戏，玩家可以通过收集贴纸来完成任务和布置岛屿；《火之石 – 放置点击英雄 RPG》是一款奇幻放置 RPG，玩家可以招募英雄，组成队伍进行闯关。这三款游戏均可在 Epic 平台免费领取，支持中文，适用于电脑、Android 和 iOS 平台。
+Scramble Cloud 提供了一个终身永久 20TB 的云存储服务，支持 WebDAV，适合用于长期数据备份。该服务以终身订阅的形式提供大容量存储，可能对寻求长期备份解决方案的用户具有吸引力。
 
-rss · 小众软件 · 11月29日 09:45
+rss · 异次元软件世界 · 11月29日 16:34
 
-**「游戏背景」** 本周赛博领鸡蛋推荐的三款游戏分别是《面包和年糕》、《小贴纸故事》和《火之石 – 放置点击英雄 RPG》。《面包和年糕》是一款双人合作平台跳跃游戏，需要玩家合作跳跃和攀爬；《小贴纸故事》是一款解谜冒险游戏，玩家需要收集贴纸来解开谜题和完成任务；《火之石 – 放置点击英雄 RPG》是一款奇幻放置 RPG，玩家可以招募英雄，组成队伍进行战斗。这三款游戏均支持中文，且在 Epic Games Store 上提供免费下载。
+**「背景」** Scramble Cloud 是一款提供终身永久存储空间的云存储服务，特别适合需要长期备份解决方案的用户。它支持通过 WebDAV 访问，并提供了多种容量档位的终身版订阅选项。与传统的云存储服务相比，Scramble Cloud 提供了更大的存储空间和更长的服务期限，但具体的价格和许可信息未在提供的资料中详细说明。
 
-**「影响」** 对喜欢合作游戏和冒险游戏的玩家来说，这三款游戏提供了丰富的游戏体验。对于希望尝试新游戏的玩家，这是一个不错的机会，因为它们都是免费领取的。
+**「影响」** 对于需要大量长期存储空间且预算有限的企业或个人用户，Scramble Cloud 提供的终身订阅模式可能是一个经济实惠的选择。然而，由于缺乏关于平台兼容性、定价和许可的详细信息，潜在用户在做出决定前可能需要进一步的研究。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://atari.com/products/bread-fred">Bread &amp; Fred – Atari®</a></li>
-<li><a href="https://store.steampowered.com/app/2322180/A_Tiny_Sticker_Tale/">A Tiny Sticker Tale on Steam A Tiny Sticker Tale - Epic Games Store A Tiny Sticker Tale for Nintendo Switch - Nintendo Official Site A Tiny Sticker Tale - Epic Games Store A Tiny Sticker Tale (2023) - MobyGames A Tiny Sticker Tale 50% off | GOG.COM Meridiem Games | A Tiny Sticker Tale</a></li>
-<li><a href="https://yandex.com/games/app/firestone-idle-clicker-online-rpg-423744">Firestone - Idle Clicker Online RPG - play online for free on Yandex...</a></li>
+<li><a href="https://info.scramble.cloud/en/">Scramble Cloud - End-to-End encrypted cloud storage</a></li>
+<li><a href="https://docs.scramble.cloud/en/">Scramble Cloud Documentation</a></li>
+<li><a href="https://docs.scramble.cloud/en/pwa/">PWA · Scramble Cloud Documentation</a></li>
+<li><a href="https://info.scramble.cloud/en/pricing/">Pricing - Scramble Cloud</a></li>
+<li><a href="https://www.thegeeksclub.com/platforms/scramble-cloud/pricing/">Scramble Cloud Pricing in 2026 - The Geeks Club</a></li>
+<li><a href="https://info.scramble.cloud/en/">Scramble Cloud - End-to-End encrypted cloud storage</a></li>
+<li><a href="https://info.scramble.cloud/en/pricing/">Pricing - Scramble Cloud</a></li>
+<li><a href="https://info.scramble.cloud/en/">Scramble Cloud - End-to-End encrypted cloud storage</a></li>
+<li><a href="https://www.thegeeksclub.com/platforms/scramble-cloud/">Scramble Cloud in 2026: Pricing, Plans and Alternatives</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Game Round-up`, `#Software Recommendations`, `#Digital-Life Tools`, `#Platform Availability`
+**标签**: `#Cloud Storage`, `#Backup`, `#Long-term Solution`, `#Scramble Cloud`, `#Storage`
 
 ---
 
 <a id="item-tools-windows-9"></a>
-### [TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper](https://www.appinn.com/telemetrycleaner/) ⭐️ 5.0/10
+### [Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法](https://www.iplaysoft.com/modelflare-ai.html) ⭐️ 5.0/10
 
-TelemetryCleaner is a free and open-source tool for detecting and removing pre-installed apps on certain Android devices that collect user data without requiring root access.
+Modelflare AI 中转站提供多种 AI 模型按量使用服务，性价比高。它允许用户以低成本访问 GPT、Claude、Grok 和 Gemini 等 AI 模型，适用于需要经济实惠 AI 服务的用户。Modelflare 支持中国大陆用户直接访问，注册即赠送 0.25 美元体验额度，适用于聊天、写作和 AI 编程等领域。
 
-rss · 小众软件 · 11月29日 09:15
+rss · 异次元软件世界 · 11月29日 15:25
 
-**标签**: `#Android`, `#Privacy`, `#Security`, `#Utility`, `#Software`
+**「背景」** Modelflare AI 中转站是一个高性价比的 AI 服务接口，它允许用户通过 API 按量使用多种 AI 模型，如 GPT、Claude、Grok 和 Gemini。这种服务特别适合那些寻求经济实惠的 AI 解决方案的用户，因为它提供了一个集中管理不同 AI 模型调用的平台，避免了分别与多家服务商打交道。Modelflare 支持中国大陆用户直接访问，并提供注册即赠的体验额度。
+
+**「影响」** 对于寻求经济实惠 AI 服务的个人和企业，Modelflare AI 中转站是一个理想的选择。它简化了模型调用管理，减少了不同服务商接口和账单的繁琐。然而，需要注意的是，该服务可能存在付费层级和平台限制。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://modelflare.dev/ru">Modelflare — API-шлюз для ИИ | GPT , Claude и Gemini</a></li>
+<li><a href="https://github.com/modelflare-ai/AnyModelBot">GitHub - modelflare - ai /AnyModelBot: Open-source, local-first...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Services`, `#Modelflare`, `#AI Models`, `#Cost-Effective`, `#Technology`
 
 ---
 
 <a id="item-tools-windows-10"></a>
-### [Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法](https://www.iplaysoft.com/modelflare-ai.html) ⭐️ 5.0/10
+### [FlashPad v1.7.6](https://www.52pojie.cn/thread-2140391-1-1.html) ⭐️ 5.0/10
 
-Modelflare AI 中转站是一个高性价比的 AI 模型接入平台，允许用户通过单一平台访问包括 GPT、Claude、Grok、Gemini 在内的多种 AI 模型。该服务对中国大陆用户开放，注册即可获得 0.25 美元的体验额度，适用于聊天、写作和 AI 编程等场景，简化了模型调用和管理过程。
+FlashPad v1.7.6 是一款具有键盘快捷键训练模式的工具，支持自定义快捷键（默认为 Alt+Z）以实现快速操作，如复制粘贴等。该工具适用于 Windows 和 Android 平台，但具体兼容性和许可信息未明确说明。
 
-rss · 异次元软件世界 · 11月29日 15:25
+rss · 吾爱精品软件区 · 11月30日 06:19
 
-**「背景」** Modelflare AI 中转站是一个高性价比的 AI 模型接入平台，它允许用户通过单一平台访问多种 AI 模型，如 GPT、Claude、Grok 和 Gemini。该服务特别适合寻求成本效益解决方案的用户，并且对中国大陆用户开放。用户注册即可获得 0.25 美元的体验额度，从而可以体验从聊天、写作到 AI 编程等多种应用场景。Modelflare 通过 API 按量使用，支持将模型接入到熟悉的 AI 客户端，并为编程工具和自己的应用提供模型服务。
+**「背景」** FlashPad 是一款旨在提高键盘快捷键使用效率的工具。它提供了一种训练模式，允许用户自定义快捷键，从而在操作中更快地完成任务。然而，目前缺乏关于该工具的平台兼容性和许可信息的详细信息。在考虑使用该工具时，用户可能需要考虑其与现有快捷键管理工具的竞争关系，以及是否需要迁移现有设置。
 
-**「适用人群及注意事项」** Modelflare AI 中转站适合寻求高性价比 AI 模型接入服务的用户，尤其适合那些需要同时使用多个 AI 模型但预算有限的企业和个人。需要注意的是，虽然 Modelflare 提供了多种 AI 模型接入，但具体的功能和性能可能因所选模型而异，用户在选择时应根据自身需求进行评估。
-
-**「社区讨论」** 目前没有可用的社区评论。
+**「影响」** 对于需要提高工作效率的用户，FlashPad v1.7.6 可能是一个有用的工具。然而，由于缺乏详细的平台兼容性和许可信息，用户在考虑使用前可能需要进一步确认。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.hvoy.ai/sites/modelflaredev/">Modelflare 中 转 站 详情与实测数据 - 禾维 AI</a></li>
-<li><a href="https://docai.cc/sites/originmodelflaredev/">Modelflare 中 转 站 详情与实测数据 - docai.cc</a></li>
-<li><a href="https://modelflare.dev/">Modelflare AI API Gateway | GPT, Claude &amp; Gemini</a></li>
-<li><a href="https://www.hvoy.ai/sites/modelflaredev/">Modelflare 中 转 站 详情与实测数据 - 禾维 AI</a></li>
-<li><a href="https://docai.cc/sites/originmodelflaredev/">Modelflare 中 转 站 详情与实测数据 - docai.cc</a></li>
-<li><a href="https://veridrop.app/r/ZtPSK8mS">modelflare .dev OpenAI 中 转 站 gpt-6.1-sol 实测:95/100 通过 | Veridrop</a></li>
+<li><a href="https://www.52pojie.cn/thread-2140391-1-1.html">记事本 FlashPad v1.7.6 - 吾爱破解 - 52pojie.cn</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Tools`, `#Modelflare`, `#AI Models`, `#Cost-Effective`, `#Chinese Users`
+**标签**: `#Keyboard Shortcuts`, `#Utility Tool`, `#Software Update`, `#Windows`, `#Android`
 
 ---
 
 <a id="item-tools-windows-11"></a>
-### [NAS 文件管理软件更新 v0.15.3](https://www.52pojie.cn/thread-2140373-1-1.html) ⭐️ 5.0/10
+### [XMedia Recode v3.6.4.2 版本发布](https://www.52pojie.cn/thread-2140390-1-1.html) ⭐️ 5.0/10
 
-NAS 文件管理软件 v0.15.3 版本更新，提供了基本的文件管理功能，支持将文件直接拖放到对应目录，并支持将文件上传到网站文件目录。该软件适用于 NAS 设备，但未提供详细的平台兼容性和许可信息。
+XMedia Recode v3.6.4.2 版本已发布，提供了未指定的更新。这是一个视频转换工具，适用于多种平台，包括免费开源版本。该版本可能包含一些新功能和改进，但具体信息未详细说明。
 
-rss · 吾爱精品软件区 · 11月30日 03:56
+rss · 吾爱精品软件区 · 11月30日 06:08
 
-**「背景」** 该工具旨在解决 NAS 设备上的文件管理问题，通过提供一个文件版本更新，使用户能够更方便地管理 NAS 设备上的文件。它允许用户将文件直接拖放到相应的目录，并支持基本的文件管理功能。与市场上其他 NAS 管理软件相比，该工具可能提供更简单的用户界面和操作流程，但可能缺乏一些高级功能。
+**「背景」** XMedia Recode 是一款视频转换工具，能够转换几乎所有常见的音频和视频格式，如 AAC、AC3、Blu-rays、DVD、FLAC、H.264、HEVC/H.265、SVT-AV1、Matroska \(MKV\)、MP4、WebM、WMA、WMV 等。该工具提供了对标准媒体格式的高兼容性。新版本 3.6.4.2 更新了 ffmpeg，并更新了 AOM AV1 编解码器（3.15.3），同时修复了一些小错误。
 
-**「影响」** 对于需要管理 NAS 设备文件的用户来说，这个更新可能是一个有用的工具。然而，由于缺乏关于平台兼容性和许可的详细信息，可能需要考虑迁移成本和付费层级。
+**「影响」** 视频编辑者和需要视频转换功能的用户应该关注这个更新。请注意，可能需要升级到付费版本才能访问某些新功能。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://worldmetrics.org/best/nas-management-software/">Top 8 Best Nas Management Software | Ranked for 2026</a></li>
-<li><a href="https://gitnux.org/best/network-attached-storage-software/">Best Network Attached Storage Software: 2026 Comparison</a></li>
-<li><a href="https://wifitalents.com/best/nas-management-software/">Best Nas Management Software: 2026 Comparison</a></li>
+<li><a href="https://www.videohelp.com/software/XMedia-Recode">XMedia Recode 3 . 6 . 4 . 2 Download Free - VideoHelp</a></li>
+<li><a href="https://www.xmedia-recode.de/en/">XMedia Recode - Free All-in-One video and audio converter</a></li>
+<li><a href="https://www.afterdawn.com/software/audio_video/convert_video/xmedia_recode.cfm/v3_2_7_1">Download XMedia Recode ... - AfterDawn: Software downloads</a></li>
 
 </ul>
 </details>
 
-**标签**: `#File Management`, `#NAS`, `#Software Update`, `#File Version`
+**标签**: `#Software Update`, `#Video Conversion`, `#XMedia Recode`, `#Tool Release`
 
 ---
 
 <a id="item-tools-windows-12"></a>
-### [HWiNFO v8.60/Beta 8.61.6130 软件信息工具更新](https://www.52pojie.cn/thread-2140358-1-1.html) ⭐️ 5.0/10
+### [文件管理工具 v0.15.3 更新](https://www.52pojie.cn/thread-2140373-1-1.html) ⭐️ 5.0/10
 
-HWiNFO v8.60/Beta 8.61.6130 是一款系统信息工具的新版本，提供硬件监控和信息。该版本为 Beta 测试版，可能包含新特性和改进，但具体信息未详细说明。
+文件管理工具 v0.15.3 版本更新，新增对更多文件类型的支持，并提升了功能性能。适用于 NAS 设备，用户可通过双击文件直接在对应目录中进行操作，支持文件预览功能。
 
-rss · 吾爱精品软件区 · 11月30日 03:06
+rss · 吾爱精品软件区 · 11月30日 03:56
 
-**「背景」** HWiNFO 是一款系统信息工具，最新发布的 Beta 版本 8.61.6130 提供了对硬件的监控和分析功能。该工具适用于 Windows 平台，用户可以通过官方网站下载最新的 Beta 版本。HWiNFO 以其详细的硬件信息收集和展示能力而闻名，适用于需要深入了解系统硬件配置的用户。
+**「背景」** 该文件管理器工具的更新主要增加了对更多文件类型的支持，并改进了功能。它适用于 NAS 设备，用户可以通过双击文件来打开和操作文件，同时支持预览图片等功能。与之前版本相比，这次更新并未引入根本性的工作流程改变或开创性的功能。
 
-**「影响」** 系统管理员和硬件爱好者应该关注此更新，因为它可能包含对系统性能监控的改进。请注意，这是一个 Beta 版本，可能存在不稳定因素。
+**「影响」** 适用于需要高效文件管理功能的用户，特别是使用 NAS 设备的用户。更新后的版本可能需要一定的时间来适应新功能，但总体上不会带来迁移成本。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.hwinfo.com/download/">Free Download HWiNFO Sofware | Installer &amp; Portable for Windows...</a></li>
-<li><a href="https://dappcdn.com/download/utilities/hwinfo">HWiNFO – Pro System Monitoring and Diagnostics Tool</a></li>
-<li><a href="https://www.free-codecs.com/hwinfo_download.htm">Download HWiNFO 8 . 60 / 8 . 61 Beta Free - Direct Links [2026]</a></li>
+<li><a href="https://cmacked.com/app/trellis-file-manager/">Trellis File Manager 2.5.1 » Cmacked</a></li>
+<li><a href="https://github.com/wenzorgan/Iobit-Unlocker-Full-Version">GitHub - wenzorgan/Iobit-Unlocker-Full- Version : IObit Unlocker is...</a></li>
+<li><a href="https://trashbox.ru/link/file-manager-alphainventor-android">Скачать File Manager + 3.8.5 для Android</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Software Update`, `#System Information`, `#Beta Release`, `#Hardware Monitoring`
+**标签**: `#File Manager`, `#Software Update`, `#File Management`, `#NAS`, `#Utility Tool`
 
 ---
 
 <a id="item-tools-windows-13"></a>
-### [Snow Shot 截图工具](https://www.52pojie.cn/thread-2140339-1-1.html) ⭐️ 5.0/10
+### [HWiNFO v8.60/Beta 8.61.6130 软件更新](https://www.52pojie.cn/thread-2140358-1-1.html) ⭐️ 5.0/10
 
-Snow Shot 是一款基于 C++/Qt 和 Rust 的截图工具，具备 OCR 功能。目前版本为 1.6.9，支持截图并标注，同时具有 OCR 识别图片文字的功能。关于平台兼容性和许可信息暂未提供。
+HWiNFO v8.60/Beta 8.61.6130 是最新版本的系统信息工具，用于监控硬件信息。该版本可能包含一些新功能和改进，但具体细节未在新闻中提及。该工具适用于所有平台，目前为免费开源软件。
 
-rss · 吾爱精品软件区 · 11月30日 02:12
+rss · 吾爱精品软件区 · 11月30日 03:06
 
-**「背景」** Snow Shot 是一款基于 C++/Qt 和 Rust 的截图工具，具有 OCR 功能。该工具旨在帮助用户在截图时添加注释，并能够进行 OCR 记录和图像拼接。目前，该工具的最新版本为 1.6.9。然而，关于其平台兼容性和许可信息目前尚不明确。
+**「背景」** HWiNFO 是一款系统信息和诊断工具，能够提供关于硬件组件和系统信息的详细报告。它包括监控硬件健康状况、实时系统监控、报告系统信息、诊断硬件问题等功能。HWiNFO 可以查看系统硬件组件的详细信息，包括处理器、内存、主板、显卡、硬盘等，并能够监控硬件温度和风扇转速，及时发现潜在的散热问题。此外，它还支持多种硬件组件的监控和报告，界面简洁易用。
 
-**「影响」** 适合需要截图并标注，以及从图片中提取文字的用户使用。由于缺乏平台兼容性和许可信息，可能需要进一步确认是否适用于您的操作系统，以及是否需要付费使用。
+**「影响」** 系统管理员和硬件爱好者应该关注此更新，因为它可能提供了新的监控功能和改进。请注意，虽然 HWiNFO 是免费开源的，但某些高级功能可能需要付费升级。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.youtube.com/watch?v=dSchjsKNf6k">THINKCAR 673BT OBD2 Scanner Review: Worth It? - YouTube</a></li>
-<li><a href="https://nodejs.org/en/download">Node.js — Download Node.js</a></li>
-<li><a href="https://www.apponbest.com/en/detail/com.roblox.client">Apponbest - Best App Free Downloads</a></li>
+<li><a href="https://www.ruize66.com/3069.html">专业系统信息诊断工具 | HWiNFO Pro v8.60 / 8.61.6130 多语便携版</a></li>
+<li><a href="https://www.5s6.com/article/13492">HWiNFO (硬件信息检测工具) Pro v8.60 / 8.61.6125 多语便携版</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Software Recommendation`, `#Screenshot Tool`, `#OCR`, `#C++/Qt`, `#Rust`
+**标签**: `#Software Update`, `#System Information`, `#Hardware Monitoring`, `#Tool News`
 
 ---
 
 <a id="item-tools-windows-14"></a>
-### [Edgepad v5.2.3](https://www.52pojie.cn/thread-2140308-1-1.html) ⭐️ 5.0/10
+### [Snow Shot 录像与 OCR 工具](https://www.52pojie.cn/thread-2140339-1-1.html) ⭐️ 5.0/10
 
-Edgepad v5.2.3 是一款针对 Android 设备的文本编辑器新版本，适用于移动用户。该版本提供了对 C\#和 Kotlin 等编程语言的编辑支持，并优化了移动设备上的文本编辑体验。
+Snow Shot 是一款基于 C++/Qt 和 Rust 开发的图像录制工具，具备 OCR 功能，适用于 Windows 平台。该工具的最新版本为 1.6.9，支持图像录制和注释，并能进行 OCR 识别以记录图像内容。
 
-rss · 吾爱精品软件区 · 11月29日 19:45
+rss · 吾爱精品软件区 · 11月30日 02:12
 
-**「背景」** Edgepad 是一款 Android 设备上的文本编辑器，它可以将 Android 手机变成一个触摸板、媒体遥控器和 Windows、Mac 或 Linux 笔记本电脑的控制面板。它通过直接蓝牙连接实现，无需任何中间设备，同时也可以通过 Wi-Fi 和 USB 连接。这款软件适用于需要远程控制电脑或进行文本编辑的 Android 用户。
+**「背景」** Snow Shot 是一款基于 C++/Qt 和 Rust 开发的图像录制工具，具有 OCR 功能，适用于 Windows 平台。该工具结合了屏幕截图、图像标注和 OCR 文字识别等功能，旨在帮助用户更方便地记录和分享屏幕内容。目前，Snow Shot 的最新版本为 1.6.9，但具体的价格和许可信息并未在提供的资料中明确说明。
 
-**「影响」** 对于需要移动端文本编辑功能的开发者或用户，Edgepad v5.2.3 是一个值得关注的更新。它适用于 Android 平台，但具体的价格和许可信息未提及。
+**「影响」** 对于需要录制屏幕并进行内容识别的用户，Snow Shot 是一个有用的工具。它适用于那些需要从图像中提取文本或记录屏幕活动的用户。由于缺乏详细的实用信息、平台可用性和许可或定价的明确说明，可能需要进一步了解其功能完整性和成本效益。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://getedgepad.com/docs">Edgepad — documentation</a></li>
-<li><a href="https://getedgepad.com/">Edgepad — your laptop, from across the room</a></li>
-<li><a href="https://github.com/akshit-bansal11/edgepad">GitHub - akshit-bansal11/edgepad: Turn an Android phone into ...</a></li>
+<li><a href="https://www.gezginler.net/indir/snow-shot.html">Snow Shot İndir - Gezginler</a></li>
+<li><a href="https://snowshot.top/index.html">Snow Shot | Free Open-Source Screenshot Tool</a></li>
+<li><a href="https://snowshot.top/pricing.html">Snow Shot</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Android`, `#Text Editor`, `#Software Update`, `#Mobile App`
+**标签**: `#Image Recording`, `#OCR`, `#C++`, `#Qt`, `#Rust`
 
 ---
 
 <a id="item-tools-windows-15"></a>
-### [Markdown 编辑器 v0.87.3 更新支持 Markdown 编辑](https://www.52pojie.cn/thread-2140302-1-1.html) ⭐️ 5.0/10
+### [Edgepad v5.2.3 笔记应用更新](https://www.52pojie.cn/thread-2140308-1-1.html) ⭐️ 5.0/10
 
-Markdown 编辑器 v0.87.3 版本发布，支持 Markdown 编辑功能。该工具适用于文本编辑，具体更新内容未详细说明。版本为免费开源，可在指定链接下载。适用于需要 Markdown 编辑功能的用户。
+Edgepad v5.2.3 是一款笔记应用的新版本，支持在移动设备上直接通过代码进行笔记，使用 C\#和 Kotlin 进行开发。该版本提供了新的特性和开发细节，但具体的使用场景和平台可用性信息有限。
 
-rss · 吾爱精品软件区 · 11月29日 15:54
+rss · 吾爱精品软件区 · 11月29日 19:45
 
-**「背景」** Markdown 编辑器是用于编写和格式化 Markdown 文本的工具。这类编辑器通常提供实时预览功能，方便用户在编写文档时查看格式效果。目前市场上存在多种 Markdown 编辑器，如 Vesperino/MerMarkEditor 和 MarkText 等，它们提供了丰富的功能和用户界面，以满足不同用户的需求。此次更新的 Markdown 编辑器 v0.87.3 可能包含了一些功能改进和性能优化，但具体的新特性和实际应用效果尚未明确。
+**「背景」** Edgepad 是一个将 Android 手机变成触控板、媒体遥控器和 Windows 笔记本电脑控制面板的应用程序。它由 Akshit Bansal 开发，支持蓝牙连接，无需 Wi-Fi 或云服务即可实现功能。Edgepad 利用 Android 手机的物理触控板，通过配置的边缘区域读取接触，并将未声明的接触通过虚拟触控板转发。此外，Edgepad 还支持 Linux/Wayland 的触控板边缘手势，为用户提供更多控制选项。
 
-**「影响」** 需要 Markdown 编辑功能的用户，特别是那些寻求免费开源文本编辑工具的用户，可以考虑使用这个更新版本。请注意，由于缺乏具体更新信息，可能需要自行测试以确认新功能的实用性和兼容性。
+**「影响」** 开发者和技术爱好者可能会对 Edgepad v5.2.3 感兴趣，特别是那些对移动端笔记应用和编程语言开发有兴趣的用户。需要注意的是，该版本可能需要一定的编程知识来充分利用其功能。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/Vesperino/MerMarkEditor/releases">Releases · Vesperino/MerMarkEditor · GitHub</a></li>
-<li><a href="https://marktext.me/">MarkText — The Markdown editor that gets out of your way</a></li>
-<li><a href="https://openmarkdown.dev/docs/start/install/">Install | OpenMarkdown Docs</a></li>
+<li><a href="https://alternativeto.net/software/edgepad/about/">Edgepad : Use an Android phone as a Bluetooth... | AlternativeTo</a></li>
+<li><a href="https://github.com/assembledev/edgepad">GitHub - assembledev/ edgepad : Touchpad edge gestures for...</a></li>
+<li><a href="https://reporank.net/en/repo/akshit-bansal11-edgepad.html">Edgepad : Android Bluetooth Control for Windows - Open Source...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Markdown Editor`, `#Software Update`, `#Text Editing`, `#Version 0.87.3`
+**标签**: `#Note-taking App`, `#Software Update`, `#Mobile Development`, `#C\# and Kotlin`
+
+---
+
+<a id="item-tools-windows-16"></a>
+### [Markdown 编辑器 v0.87.3 更新支持 Markdown 编辑](https://www.52pojie.cn/thread-2140302-1-1.html) ⭐️ 5.0/10
+
+Markdown 编辑器 v0.87.3 版本发布，支持 Markdown 编辑功能。该工具适用于 Windows 平台，为用户提供了一个专用的文本编辑环境，特别适合编写和格式化 Markdown 文档。版本更新可能包含一些未指定的改进，但具体新功能和实用效果未详细说明。
+
+rss · 吾爱精品软件区 · 11月29日 15:54
+
+**「背景」** Markdown 编辑器是一种轻量级的标记语言，用于在纯文本编辑器中创建格式化的文本。它被广泛应用于博客、即时消息、大型语言模型、在线论坛、协作软件、笔记软件、文档页面和 README 文件中。随着技术的发展，Markdown 编辑器不断更新，以提供更丰富的功能和更好的用户体验。例如，Marknote 1.7 版本引入了完整的 Markdown 嵌套功能，允许用户在列表中嵌套代码，以及各种元素组合。StackEdit 是一个基于 PageDown 的全功能、开源的 Markdown 编辑器，它为用户提供了便捷的在线编辑体验。
+
+**「影响」** 对于需要频繁编辑 Markdown 文档的用户，尤其是那些使用 Windows 平台的用户，这个更新可能是一个有用的工具。然而，由于缺乏具体的新功能信息，用户可能需要进一步测试以确定其对新功能的满意度。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Markdown">Markdown - Wikipedia</a></li>
+<li><a href="https://blogs.kde.org/2026/11/29/marknote-1.7-the-editor-update/">Marknote 1.7 - The Editor Update - KDE Blogs</a></li>
+<li><a href="https://stackedit.io/">StackEdit – In-browser Markdown editor</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Markdown Editor`, `#Software Update`, `#Text Editor`, `#Version 0.87.3`, `#huihot`
 
 ---

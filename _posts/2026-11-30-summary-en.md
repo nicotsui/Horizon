@@ -5,719 +5,763 @@ date: 2026-11-30
 lang: en
 ---
 
-> From 106 items, 29 important content pieces were selected
+> From 138 items, 30 important content pieces were selected
 
 ---
 
+**China Macro &amp; A-Share**
+1. [A-share Financing Margin Requirement Reduced to 80%](#item-cn-macro-1) ⭐️ 7.0/10
+2. [A-share Market Surge Analysis](#item-cn-macro-2) ⭐️ 7.0/10
+
 **Global Market**
-1. [OPEC+ Deadlock Over Iraq&\#x27;s Oil Production Quota](#item-global-market-1) ⭐️ 7.0/10
-2. [Azerbaijan&\#x27;s Oil Decline Impacts Europe&\#x27;s Oil Market](#item-global-market-2) ⭐️ 7.0/10
-3. [Falklands Oil Exploration Sparks Diplomatic Tensions](#item-global-market-3) ⭐️ 7.0/10
-4. [Global Energy Transition Outpaces Climate Diplomacy at COP31](#item-global-market-4) ⭐️ 7.0/10
-5. [ASML and TSMC to Expand EUV Mask Size, Exposure Efficiency May Double](#item-global-market-5) ⭐️ 7.0/10
+1. [Iraq&\#x27;s Oil Production Capacity Increase in OPEC Deals](#item-global-market-1) ⭐️ 7.0/10
+2. [Russia’s LNG Giant Shifts Focus to Asia Amidst EU Ban](#item-global-market-2) ⭐️ 7.0/10
+3. [Azerbaijan&\#x27;s Oil Decline Impacts Europe&\#x27;s Oil Supply](#item-global-market-3) ⭐️ 7.0/10
+4. [Falklands Oil Exploration Sparks Diplomatic Tensions](#item-global-market-4) ⭐️ 7.0/10
+5. [Global Energy Transition Outpaces Climate Diplomacy](#item-global-market-5) ⭐️ 7.0/10
+6. [Amazon&\#x27;s Plan to Sell AI Chips to Other Businesses](#item-global-market-6) ⭐️ 7.0/10
+7. [ASML and TSMC to Expand EUV Mask Size, Exposure Efficiency May Double](#item-global-market-7) ⭐️ 7.0/10
 
 **AI Frontier**
-1. [Texas University at Dallas Develops DNA Storage Technology for Human Cells](#item-ai-frontier-1) ⭐️ 8.0/10
-2. [Anthropic has made a major breakthrough in theoretical cryptanalysis](#item-ai-frontier-2) ⭐️ 7.0/10
-3. [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [物原科技发布物理世界模拟器TensorOrbit](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [Ant Group Open Sources 6 Billion Parameter Visual Design Model Ming-Image-0.2-Design](#item-ai-frontier-5) ⭐️ 7.0/10
-6. [教育部发布《中小学生人工智能素养框架（2026 年版）》](#item-ai-frontier-6) ⭐️ 7.0/10
-7. [Amazon Plans to Sell Self-Developed AI Chips to Other Enterprises](#item-ai-frontier-7) ⭐️ 7.0/10
+1. [Texas University at Dallas Develops Live Cell DNA Storage Technology](#item-ai-frontier-1) ⭐️ 8.0/10
+2. [TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming](#item-ai-frontier-2) ⭐️ 7.0/10
+3. [物原科技发布TensorOrbit物理世界模拟器](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [教育部发布《中小学生人工智能素养框架（2026 年版）》](#item-ai-frontier-4) ⭐️ 7.0/10
 
 **IT &amp; Open Source**
-1. [Evidence of Large Tunnels Discovered Beneath Lunar Surface](#item-it-opensource-1) ⭐️ 7.0/10
-2. [Over Half of WordPress Sites Running Unsupported PHP Versions](#item-it-opensource-2) ⭐️ 7.0/10
+1. [RuneScape User Password Leak](#item-it-opensource-1) ⭐️ 7.0/10
 
 **Tools &amp; Efficiency**
-1. [Strata 0.2.23 Update: New Model Inkling-2-Mini with Performance Comparable to Qwen3.8-27B](#item-tools-windows-1) ⭐️ 7.0/10
-2. [ShareX v22.5.0 Screenshot Tool](#item-tools-windows-2) ⭐️ 7.0/10
-3. [scrcpy-helper v1.7.4](#item-tools-windows-3) ⭐️ 7.0/10
-4. [GameScrcpy v2.2.1](#item-tools-windows-4) ⭐️ 7.0/10
-5. [Mind Mapping Tool Recommendation](#item-tools-windows-5) ⭐️ 5.0/10
-6. [ArcZip: A User-Centric Compression Tool](#item-tools-windows-6) ⭐️ 5.0/10
-7. [发现频道：10款大家发现的好评软件\[2026年第48期\]](#item-tools-windows-7) ⭐️ 5.0/10
-8. [本周赛博领鸡蛋游戏推荐](#item-tools-windows-8) ⭐️ 5.0/10
-9. [TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper](#item-tools-windows-9) ⭐️ 5.0/10
-10. [Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法](#item-tools-windows-10) ⭐️ 5.0/10
-11. [File Management Tool for NAS Devices](#item-tools-windows-11) ⭐️ 5.0/10
-12. [HWiNFO v8.60/Beta 8.61.6130 System Information Tool Update](#item-tools-windows-12) ⭐️ 5.0/10
-13. [Snow Shot Screenshot Tool with OCR](#item-tools-windows-13) ⭐️ 5.0/10
-14. [Edgepad v5.2.3](#item-tools-windows-14) ⭐️ 5.0/10
-15. [Markdown Editor Software Update](#item-tools-windows-15) ⭐️ 5.0/10
+1. [��Ļ��ͼ��¼�ƹ��� ShareX v22.5.0](#item-tools-windows-1) ⭐️ 7.0/10
+2. [scrcpy-helper v1.7.4](#item-tools-windows-2) ⭐️ 7.0/10
+3. [Revitalizing Old Notes with AI](#item-tools-windows-3) ⭐️ 5.0/10
+4. [Mind Mapping Tool Recommendation: Emphasizing Self-Creation](#item-tools-windows-4) ⭐️ 5.0/10
+5. [CloudCone Cyber Monday 2026 VPS Discount](#item-tools-windows-5) ⭐️ 5.0/10
+6. [互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了](#item-tools-windows-6) ⭐️ 5.0/10
+7. [Top 10 Recommended Software Tools](#item-tools-windows-7) ⭐️ 5.0/10
+8. [Scramble Cloud 终身永久 20TB 网盘](#item-tools-windows-8) ⭐️ 5.0/10
+9. [Modelflare AI 中转站推荐](#item-tools-windows-9) ⭐️ 5.0/10
+10. [FlashPad v1.7.6](#item-tools-windows-10) ⭐️ 5.0/10
+11. [XMedia Recode v3.6.4.2](#item-tools-windows-11) ⭐️ 5.0/10
+12. [File Manager Tool v0.15.3 Update](#item-tools-windows-12) ⭐️ 5.0/10
+13. [HWiNFO v8.60/Beta 8.61.6130 Update](#item-tools-windows-13) ⭐️ 5.0/10
+14. [Snow Shot Image Recording Tool](#item-tools-windows-14) ⭐️ 5.0/10
+15. [Edgepad v5.2.3 Note-taking App](#item-tools-windows-15) ⭐️ 5.0/10
+16. [Markdown Editor Software Update](#item-tools-windows-16) ⭐️ 5.0/10
+
+---
+
+## China Macro &amp; A-Share
+
+<a id="item-cn-macro-1"></a>
+### [A-share Financing Margin Requirement Reduced to 80%](https://news.google.com/rss/articles/CBMiakFVX3lxTE9HTEpXZFJyeTg4V1hQc0NSdnF3dkFubm52UlprNDA5RVNwVHRqREpfTFdjTjYwMXZfVnZubDk4QmpQSUc5S3NSYTVTcmY5X1FWa05TblVQUWxsU3hvcVFxN1RLNFVSTG1Ca1E?oc=5) ⭐️ 7.0/10
+
+Starting today, the minimum margin requirement for A-share financing has been reduced to 80%. This policy change is expected to impact investors and companies in the A-share market.
+
+google\_news · 温州新闻网 · Nov 30, 11:12
+
+**「Background on A-share Financing Margin Requirement Reduction」** The reduction in the minimum margin requirement for A-share financing to 80% is part of a broader policy aimed at strengthening the counter-cyclical adjustment of margin trading and securities lending, and promoting the healthy and stable development of these financial activities. This policy change was approved by the China Securities Regulatory Commission and was announced on November 22, 2026. The move is expected to inject an additional 400 billion yuan into the market, thereby stabilizing the market and managing expectations.
+
+**「Impact」** The reduction in the financing margin requirement may lead to increased investment activity in the A-share market, as it becomes more accessible for investors to participate in financing activities. However, it also raises concerns about potential market volatility and increased leverage.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://news.qq.com/rain/a/20261122A0AMSJ00">100%降至80%！融资保证金比例下调，预计4000亿增量资金在路上</a></li>
+<li><a href="https://finance.sina.com.cn/wm/2026-11-22/doc-inizrhuw5918701.shtml">刚刚官宣！融资保证金比例下限降至80%！有望释放4000亿元增量资金_新...</a></li>
+<li><a href="https://www.nbd.com.cn/articles/2026-11-22/4655177.html">融资保证金比例下限降至80%，有望带来近4000亿元增量资金！稳市场举措...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#A-share market`, `#policy change`, `#financing`, `#margin requirement`
+
+---
+
+<a id="item-cn-macro-2"></a>
+### [A-share Market Surge Analysis](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kMktDVVZIYW8wd2VzMFF2eHBBQ1BSalFfaWl4eDRsRU5SVGxCVEFYOEF1U3lCY0M0SnVQRUhYQWtQUktQNnFJLVRZZjZ3eVFDRGt2eXlGVzIyZ1hyVi1xM1pB?oc=5) ⭐️ 7.0/10
+
+The A-share market experienced a significant surge, driven by policy information and valuation restoration. This surge is notable for investors tracking China&\#x27;s economy and stock market, as it reflects the impact of policy measures on market dynamics.
+
+google\_news · 证券之星 · Nov 30, 09:09
+
+**「Background on A-share Market Surge Analysis」** The analysis of the A-share market&\#x27;s surge focuses on understanding the nature, mechanism, and post-event observation framework. This is particularly relevant for readers interested in tracking China&\#x27;s economy and stock market. The analysis involves policy information and valuation restoration, indicating a deep dive into the factors influencing the market. Prior to this surge, the A-share market had been experiencing a period of uncertainty and volatility, which set the stage for the subsequent analysis of the surge&\#x27;s causes and effects.
+
+**「Impact」** The surge in the A-share market is expected to positively impact investor sentiment and confidence, potentially leading to increased investment in the sector. However, investors should remain vigilant about the potential risks associated with policy changes and market volatility.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=TRKLvOQBVjY">[20261130]... - YouTube</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#A-share Market`, `#Policy Information`, `#Valuation Restoration`, `#Market Analysis`
 
 ---
 
 ## Global Market
 
 <a id="item-global-market-1"></a>
-### [OPEC+ Deadlock Over Iraq&\#x27;s Oil Production Quota](https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html) ⭐️ 7.0/10
+### [Iraq&\#x27;s Oil Production Capacity Increase in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html) ⭐️ 7.0/10
 
-OPEC+ has maintained its oil production target for the first quarter of next year but failed to agree on further targets due to Iraq&\#x27;s demand for a higher production quota. Iraq&\#x27;s request for a quota revision reflects its increased production capacity and has led to a deadlock within the organization, potentially affecting global oil market dynamics.
+Iraq is seeking to raise its oil production capacity to 5.9 million barrels per day \(bpd\) in negotiations with OPEC, aiming to influence global oil markets. This move comes as OPEC+ assesses production capacities for 2027 quotas, with Iraq emerging as a significant holdout in talks, threatening to leave the cartel if its quota is not increased.
 
-rss · OilPrice · Nov 30, 06:35
+rss · OilPrice · Nov 30, 12:30
 
-**「Background on OPEC+ and Oil Production Quotas」** The Organization of the Petroleum Exporting Countries \(OPEC\) was founded in 1960 and currently comprises 11 member countries, accounting for a significant portion of global oil production. The OPEC+ alliance includes non-OPEC producers and aims to coordinate oil production levels to stabilize global oil markets. The group has been reviewing its production capacity to improve the accuracy of production targets. This review process has led to a deadlock, particularly with Iraq demanding a higher oil production quota, reflecting its increased production capacity. The current situation is a result of ongoing negotiations and disagreements within the OPEC+ group.
+**「Background on OPEC+ Production Decisions」** The OPEC+ group has recently faced challenges in reaching decisions regarding oil production targets for 2027. At a recent ministerial meeting, the group failed to agree on production levels, leaving markets uncertain about the future output policy. This uncertainty stems from disputes over capacity levels, particularly with Iraq, which has been a major holdout in the talks. Iraq&\#x27;s demand for a higher production quota, reflecting its increased production capacity, has caused significant delays and increased the risk of disorder within the OPEC+. The situation is further complicated by geopolitical tensions in the Middle East, which still play a significant role in the oil market dynamics.
 
-**「Impact」** The deadlock within OPEC+ over Iraq&\#x27;s oil production quota could lead to increased uncertainty in the global oil market, potentially affecting oil prices and supply stability.
+**「Impact」** The potential increase in Iraq&\#x27;s oil production capacity could lead to a surplus in global oil markets, potentially pressuring oil prices downwards. This could have a ripple effect on energy-related sectors and the global economy, as lower oil prices often correlate with reduced inflationary pressures.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/OPEC">OPEC - Wikipedia</a></li>
-<li><a href="https://www.dailysabah.com/business/energy/7-opec-nations-skip-to-mention-any-2027-quotas-after-meeting">7 OPEC+ nations skip to mention any 2027 quotas after... | Daily Sabah</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say">OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On - Bloomberg</a></li>
+<li><a href="https://www.mufgresearch.com/commodities/commodities-update-november-30-2026/">Oil update - OPEC+ passes on production decisions for 2027</a></li>
+<li><a href="https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/">OPEC+ fails to make progress on key 2027 decisions as rifts ...</a></li>
+<li><a href="https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175">Major OPEC+ members end meeting without disclosing 2027 ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#OPEC+`, `#Oil Production`, `#Market Dynamics`, `#Global Energy`, `#Iraq`
+**Tags**: `#Oil Production`, `#OPEC`, `#Global Markets`, `#Energy Policy`, `#Commodity Prices`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [Azerbaijan&\#x27;s Oil Decline Impacts Europe&\#x27;s Oil Market](https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html) ⭐️ 7.0/10
+### [Russia’s LNG Giant Shifts Focus to Asia Amidst EU Ban](https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html) ⭐️ 7.0/10
 
-Europe&\#x27;s oil market is experiencing a shift due to Azerbaijan&\#x27;s oil decline, with Azeri BTC loadings reaching a 16-month high and a record premium to Dated Brent. Italy is expected to take the majority of these loadings, nearly three-quarters of the total, following a strong October performance of the grade.
+Russia&\#x27;s largest LNG exporter, Novatek, is redirecting its sales to Asia in anticipation of the European Union&\#x27;s ban on Russian LNG imports, set to take effect from January 1. This strategic shift follows the EU&\#x27;s decision to impose sanctions on Russia, including a complete ban on Russian LNG imports, as part of efforts to reduce dependence on Russian gas.
 
-rss · OilPrice · Nov 30, 00:00
+rss · OilPrice · Nov 30, 11:30
 
-**「Background on Azerbaijan&\#x27;s Oil Decline」** Azerbaijan&\#x27;s oil decline is a result of limited investment in oil projects, particularly at the AGC field, where efforts are focused on slowing the decline rather than increasing production. The offshore Karabakh field has the potential to add production, but a final investment decision is expected only in 2027. This situation is contributing to the changes in Europe&\#x27;s oil supply dynamics.
+**「Prior Events Leading to Novatek&\#x27;s Pivot to Asia」** The European Union&\#x27;s decision to ban Russian LNG imports, effective January 1, is a direct response to the ongoing geopolitical tensions with Russia. This ban follows the EU&\#x27;s earlier stepwise ban on Russian pipeline gas and LNG imports, which was given final approval by the Council. The EU had been a significant importer of Russian LNG, particularly from the Yamal LNG project, which saw a 9.5% year-on-year increase in imports between January and September. This shift in the EU&\#x27;s energy policy has prompted Novatek, Russia&\#x27;s largest LNG exporter, to redirect its sales to Asia, reflecting a significant change in the global energy market dynamics.
 
-**「Impact」** The increased loading of Azeri BTC and the premium to Dated Brent reflect a notable shift in the European oil market, driven by Azerbaijan&\#x27;s oil decline. This change affects European buyers who are turning to BTC blend due to its short voyage to key refining markets and yield characteristics.
+**「Impact」** This pivot by Novatek is expected to impact global LNG markets, potentially leading to increased demand and prices in Asia as the region becomes a primary destination for Russian LNG exports.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html">Azerbaijan ’ s Oil Decline Is Changing Europe ’ s Favourite Barrel</a></li>
+<li><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/01/26/russian-gas-imports-council-gives-final-greenlight-to-a-stepwise-ban/">Russian gas imports : Council gives final green light to a stepwise ban</a></li>
+<li><a href="https://www.euronews.com/2026/10/09/eu-paid-79bn-for-russian-arctic-lng-amid-record-imports">EU paid €7.9bn for Russian Arctic LNG amid record imports | Euronews</a></li>
+<li><a href="https://news.online.ua/en/eu-implements-ban-on-russian-lng-imports-903475/">EU implements ban on Russian LNG imports</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Oil Market`, `#Europe`, `#Azerbaijan`, `#Energy Supply`, `#Commodities`
+**Tags**: `#Energy Market`, `#LNG Industry`, `#EU Energy Policy`, `#Novatek`, `#Russia`
 
 ---
 
 <a id="item-global-market-3"></a>
-### [Falklands Oil Exploration Sparks Diplomatic Tensions](https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html) ⭐️ 7.0/10
+### [Azerbaijan&\#x27;s Oil Decline Impacts Europe&\#x27;s Oil Supply](https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html) ⭐️ 7.0/10
 
-The announcement of an Israeli-U.K. oil exploration venture in the Falklands has reignited tensions between Britain and Argentina, prompting Argentina to launch legal action over environmental concerns. The Israeli oil and gas exploration company Navitas Petroleum plans to commence drilling in the Sea Lion Northern Development Area \(NDA1\) off the Falkland Islands coast.
+Europe&\#x27;s oil supply is being affected by Azerbaijan&\#x27;s declining oil production, with Italy set to receive a significant portion of the increased Azeri BTC loadings, reaching a 16-month high of around 480,000 b/d in November. This rise follows a strong October performance of the BTC grade, with a premium to Dated Brent reaching a record of around $20/bbl.
 
-rss · OilPrice · Nov 29, 20:00
+rss · OilPrice · Nov 30, 00:00
 
-**「Background on Falklands Oil Exploration Dispute」** The dispute over the Falkland Islands has a long history, with the UK and Argentina both claiming sovereignty over the islands. This tension has been periodically reignited, particularly in the context of oil exploration activities. The recent announcement of an Israeli-U.K. oil exploration venture in the region has brought this issue to the forefront again, as Argentina has expressed concerns over environmental impacts and has initiated legal action against the project. This action is part of a broader pattern of political and legal challenges to oil exploration activities in the area, reflecting the complex geopolitical landscape surrounding the Falkland Islands.
+**「Azerbaijan&\#x27;s Oil Production and Energy Mix」** Azerbaijan has been a significant player in the global oil market, with its oil production and exports playing a crucial role in the energy supply of many countries, including Europe. The country has been working on decarbonizing sectors heavily reliant on oil, although challenges remain, especially in aviation where alternatives to petroleum fuels are not yet fully viable. Additionally, Azerbaijan&\#x27;s energy mix includes important imports of fossil fuels, making the country vulnerable to supply disruptions from external events such as the Covid-19 pandemic and the war in Ukraine. Despite the decline in oil production, Azerbaijan plans to maintain its gas production to meet increasing demand and ensure energy supply to European partners until at least 2050, when the European Union aims to achieve full decarbonization.
 
-**「Impact」** The renewed tensions could potentially disrupt oil exploration activities in the region, affecting global oil supply and prices.
+**「Impact」** The increased Azeri BTC loadings are expected to have a notable impact on European oil markets, particularly in Italy, due to the blend&\#x27;s short voyage to key refining markets and its yield characteristics.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html">Falklands Oil Boom Reignites Tensions Between Britain and ...</a></li>
-<li><a href="https://www.thenewscast.uk/falkland-islands-sea-lion-oil-project-environmental-dispute/">Falkland Islands Oil Plan Draws Environmental and Legal Pushback</a></li>
-<li><a href="https://ukpulse.co.uk/news/falkland-islands-oil-project-faces-environmental-and-legal-challenges">Falkland Islands oil project faces environmental and legal ...</a></li>
+<li><a href="https://www.iea.org/countries/azerbaijan/oil">Azerbaijan - Oil Production, Imports &amp; Exports - IEA</a></li>
+<li><a href="https://www.iea.org/countries/azerbaijan/energy-mix">Azerbaijan - Energy Sources &amp; Mix - IEA</a></li>
+<li><a href="https://www.intellinews.com/azerbaijan-s-oil-is-in-decline-but-gas-is-growing-309138/">Azerbaijan&#x27;s oil is in decline, but gas is growing - IntelliNews</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Geopolitical Tensions`, `#Oil Exploration`, `#International Relations`, `#Energy Markets`, `#Environmental Concerns`
+**Tags**: `#Oil Market`, `#Europe Energy`, `#Azerbaijan Oil`, `#Commodity Prices`, `#Energy Supply`
 
 ---
 
 <a id="item-global-market-4"></a>
-### [Global Energy Transition Outpaces Climate Diplomacy at COP31](https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html) ⭐️ 7.0/10
+### [Falklands Oil Exploration Sparks Diplomatic Tensions](https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html) ⭐️ 7.0/10
 
-The United Nations COP31 climate summit in Turkey concluded with a stalemate, failing to reach an agreement on climate action. Despite this, a global green transition is underway, expected to significantly displace oil, gas, and coal markets.
+The announcement of an Israeli-U.K. venture for oil exploration off the Falkland Islands has reignited tensions between Britain and Argentina, prompting Argentina to launch legal action over environmental concerns. This development follows the Israeli oil and gas exploration company Navitas Petroleum&\#x27;s plan to commence drilling in the Sea Lion Northern Development Area \(NDA1\).
 
-rss · OilPrice · Nov 29, 16:00
+rss · OilPrice · Nov 29, 20:00
 
-**「Background on COP31 Climate Summit and Global Energy Transition」** The 31st UN Climate Change Conference, or COP31, took place in Turkey from November 9th to 22nd, 2026. This summit was significant as it followed the Global Stocktake and the setting of a new money target, the New Collective Quantified Goal \(NCQG\), at COP30. The summit aimed to address climate action and fossil fuel divisions, but it concluded without a climate pact, marking the first time since 2009 that no overarching cover decision was reached. This stalemate has led to criticism of the consensus-based approach and highlights the ongoing challenges in climate diplomacy.
+**「Historical Context of Falkland Islands Oil Exploration」** The dispute over the Falkland Islands has a long history, with seismic studies in the early 1990s suggesting the presence of offshore oil reserves. This led to licenses being granted to foreign companies for exploration. More recently, the South Atlantic has become a new frontier for oil exploration, driven by countries across Latin America and the Caribbean, following Brazil&\#x27;s discovery of its largest oil reserves in deep waters offshore. The United Kingdom has pledged to defend its interests in the Sea Lion project, which is at the heart of the current tensions with Argentina, who has brought a legal challenge over environmental concerns.
 
-**「Impact」** The ongoing green transition is anticipated to have a substantial impact on the oil, gas, and coal markets, as it accelerates despite the lack of consensus at the COP31 summit.
+**「Impact」** The renewed dispute over the Falkland Islands has the potential to disrupt global oil markets and influence central bank policies, as it involves significant players in the oil and gas industry.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://news.un.org/en/story/2026/11/1168855">COP31 ends without climate pact as UN chief warns there is ...</a></li>
-<li><a href="https://cop31.co.uk/">COP31 Climate Summit 2026: Guide and Key Outcomes Explained</a></li>
-<li><a href="https://research.europarl.europa.eu/EPRS_ATA%282026%29797056">COP31 climate change conference: Outcomes | European ...</a></li>
+<li><a href="https://www.theguardian.com/global-development/2026/nov/23/falkland-islands-argentina-sea-lion-oil-environment-sovereignty-wildlife-pollution">‘Once installed, there’s no getting rid of it’: what Falklands oil plans...</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/11/11/whats-the-falklands-oil-project-at-the-heart-of-latest-uk-argentina-spat">What’s the Falklands oil project at the heart of latest... | Al Jazeera</a></li>
+<li><a href="https://www.britannica.com/place/Falkland-Islands">Falkland Islands | History, Map, Capital, Population, &amp; Facts | Britannica</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Climate Diplomacy`, `#Energy Transition`, `#COP31`, `#Green Energy`, `#Market Impacts`
+**Tags**: `#Geopolitical Tensions`, `#Oil Exploration`, `#Global Energy Markets`, `#Central Bank Policies`
 
 ---
 
 <a id="item-global-market-5"></a>
-### [ASML and TSMC to Expand EUV Mask Size, Exposure Efficiency May Double](https://cn.nikkei.com/industry/itelectric-appliance/64910-2026-11-30-11-13-41.html) ⭐️ 7.0/10
+### [Global Energy Transition Outpaces Climate Diplomacy](https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html) ⭐️ 7.0/10
 
-ASML and TSMC are planning to expand the size of EUV masks from 6 inches square to 6 inches by 12 inches, potentially doubling exposure efficiency. This marks the first update to the mask size specification in over 30 years and is expected to be used for processes beyond 2 nanometers. The companies aim to establish large-scale EUV mask trial production lines by 2031 and achieve practical use of the new exposure equipment by 2033.
+The UN COP31 climate summit in Turkey concluded in a stalemate, failing to reach an agreement on climate action. Despite this, a global green transition is underway, expected to significantly displace oil, gas, and coal in the coming years.
 
-telegram · zaihuapd · Nov 30, 06:42
+rss · OilPrice · Nov 29, 16:00
 
-**「Background on EUV Mask Expansion」** The semiconductor industry has been advancing towards smaller and more efficient manufacturing processes. Over the past few decades, the industry has seen significant advancements in EUV \(Extreme Ultraviolet\) technology, which is crucial for the production of advanced semiconductor devices. The move by ASML and TSMC to expand the size of EUV masks from 6 inches to 6 inches by 12 inches is a continuation of this trend. This expansion is expected to double the exposure efficiency, marking a significant development in the field. The new size is anticipated to be used for processes beyond 2 nanometers, and the companies aim to establish large-scale trial production lines by 2031 and achieve practical implementation of the new exposure equipment by 2033.
+**「Background on the 2026 United Nations Climate Change Conference \(COP31\)」** The 2026 United Nations Climate Change Conference, known as COP31, was a significant event in the global climate diplomacy landscape. Scheduled from November 9th to 20th, the conference ultimately extended into overtime due to the failure to reach a consensus on climate action. This extended period, which lasted until November 22nd, highlighted the ongoing challenges in international negotiations regarding climate change. The stalemate at COP31, particularly over issues related to fossil fuels, underscores the complexities in achieving a unified global approach to combating climate change.
 
-**「Impact」** The expansion of EUV mask size is likely to significantly enhance the efficiency of semiconductor manufacturing processes, potentially leading to faster production timelines and lower costs for advanced semiconductor devices.
+**「Impact」** The ongoing energy transition is likely to have a substantial impact on global energy markets, potentially leading to a decrease in demand for fossil fuels and affecting the value of related assets.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.youtube.com/watch?v=yPxSsWBxiZA">美國封鎖 光 刻機踢到鐵板！ ASML遭逼宮反彈 中國343... - YouTube</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference">2026 United Nations Climate Change Conference - Wikipedia</a></li>
+<li><a href="https://news.un.org/en/story/2026/11/1168855">COP31 ends without climate pact as UN chief warns there is ...</a></li>
+<li><a href="https://unfccc.int/cop31">UN Climate Change Conference - Antalya, November 2026 - UNFCCC</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Semiconductor Industry`, `#EUV Technology`, `#ASML`, `#TSMC`, `#Manufacturing`
+**Tags**: `#Climate Change`, `#Energy Transition`, `#Global Diplomacy`, `#Market Implications`, `#COP31`
+
+---
+
+<a id="item-global-market-6"></a>
+### [Amazon&\#x27;s Plan to Sell AI Chips to Other Businesses](https://www.ithome.com/1/034/264.htm) ⭐️ 7.0/10
+
+Amazon plans to sell its self-developed AI chips to other businesses, aiming to create a business with a value of tens of billions of dollars. CEO Andy Jassy and founder Jeff Bezos believe this could become the company&\#x27;s fourth major business pillar, following Prime membership, online shopping, and AWS.
+
+telegram · zaihuapd · Nov 30, 05:55
+
+**「Background on Amazon&\#x27;s AI Chip Strategy」** Amazon has historically focused on renting out chip usage, but now plans to sell its self-developed AI chips to other businesses, aiming to create a business with a scale of tens of billions of dollars. This move is part of Amazon&\#x27;s broader business strategy and represents a significant development in the AI chip market. The company&\#x27;s CEO, Andy Jassy, and founder, Jeff Bezos, have expressed optimism about this venture, envisioning it as a potential fourth major business pillar, following Prime membership, online shopping, and AWS. Amazon&\#x27;s AI chip division has been growing rapidly, with a year-on-year increase of over 100%, and is expected to double in size by the end of 2027. This strategy positions Amazon to compete directly with major players in the AI chip market such as Nvidia, AMD, and Google, as indicated by external reports and analysis.
+
+**「Impact」** This move by Amazon could significantly impact the AI chip market and global technology and financial markets, potentially challenging major players like NVIDIA, AMD, and Google.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/amazon-coming-nvidia-customers-own-122208318.html?fr=sycsrp_catchall">Amazon Is Coming for Nvidia’s Customers With Its Own Trainium ...</a></li>
+<li><a href="https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia">Amazon’s AI Chip Ambitions Set It on a Course to Compete With ...</a></li>
+<li><a href="https://aws.amazon.com/cn/ai/machine-learning/inferentia/">AI 芯片 — Amazon Inferentia — AWS</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Amazon`, `#AI Chip`, `#Business Strategy`, `#Technology`, `#Market Impact`
+
+---
+
+<a id="item-global-market-7"></a>
+### [ASML and TSMC to Expand EUV Mask Size, Exposure Efficiency May Double](https://cn.nikkei.com/industry/itelectric-appliance/64910-2026-11-30-11-13-41.html) ⭐️ 7.0/10
+
+ASML and TSMC are planning to expand the size of EUV masks from 6 inches square to 6 inches by 12 inches, potentially doubling exposure efficiency for future semiconductor manufacturing. This significant development in the semiconductor industry is expected to be used in processes beyond 2 nanometers and is set to be implemented by 2033.
+
+telegram · zaihuapd · Nov 30, 06:42
+
+**「Background on EUV Lithography and Semiconductor Industry」** EUV \(Extreme Ultraviolet\) lithography is a critical technology for advanced semiconductor manufacturing, enabling the production of chips with smaller features. The technology has been evolving, with challenges such as material systems in EUV photolithography requiring advancements in molecular scale and distribution uniformity. ASML and TSMC, key players in the semiconductor industry, have been supporting the development of more advanced lithography equipment, with new High NA EUV lithography machines costing around $3.4 billion each. The expansion of EUV mask size from 6 inches to 6 inches × 12 inches is a significant development that could potentially double exposure efficiency, marking the first update in over 30 years for this specification. This new size is expected to be used for processes beyond 2 nanometers, with the companies planning to establish large-scale EUV mask trial production lines before 2031 and achieve practicalization of the new exposure equipment by 2033.
+
+**「Impact」** The expansion of EUV mask size could lead to increased production efficiency in advanced semiconductor manufacturing, potentially reducing costs and shortening production times for cutting-edge chips.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.researching.cn/ArticlePdf/m00001/2024/51/7/0701006.pdf">极紫外 光 刻 的 随机性问题及其研究进展</a></li>
+<li><a href="https://m.elecfans.com/article/2099284.html">一文看懂 EUV 光 刻-电子发烧友网</a></li>
+<li><a href="https://36kr.com/p/2303696917507330">这种 光 刻机，成为焦点-36氪</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Semiconductor Industry`, `#EUV Lithography`, `#ASML`, `#TSMC`, `#Technology Innovation`
 
 ---
 
 ## AI Frontier
 
 <a id="item-ai-frontier-1"></a>
-### [Texas University at Dallas Develops DNA Storage Technology for Human Cells](https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/) ⭐️ 8.0/10
+### [Texas University at Dallas Develops Live Cell DNA Storage Technology](https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/) ⭐️ 8.0/10
 
-The University of Texas at Dallas team has developed a DNA storage technology called DNA CODEC, which can encode digital information into DNA sequences and embed them into the genome of living human cells. This technology combines storage and encryption, allowing for the successful encoding of a song into human kidney cells and accurate reading of the information after multiple cell divisions. The method uses a separate key for decryption, ensuring high security.
+The Texas University at Dallas team has developed a live cell DNA storage technology, known as DNA CODEC, which encodes digital information into DNA sequences and embeds them into the genome of living human cells, combining storage and encryption capabilities. This technology has demonstrated the ability to store a song&\#x27;s 272 characters in human kidney cells, with accurate reading after 10 rounds of cell division over a month. The team estimates that a cell population smaller than a drop of rain can store hundreds of megabytes, and multi-point writing can reach several gigabytes, potentially used for establishing a traceable genetic archive for genetically engineered cells.
 
 telegram · zaihuapd · Nov 30, 02:05
 
-**「Background on DNA Storage Technology」** DNA storage technology involves encoding digital information into DNA sequences and embedding them into the genome of living cells. This method combines storage and encryption, offering a novel approach to data storage. The development of such technology is a significant advancement in the field, as it allows for the secure storage of information within living human cells. This method has potential implications for AI research and AI-powered products, particularly in the areas of data security and genetic engineering.
+**「Background on DNA Storage Technology」** DNA storage technology involves encoding digital information into DNA sequences, which can then be stored within cells. This method has been explored for its potential to store large amounts of data in a compact and durable form. The integration of encryption capabilities into DNA storage is a recent development that enhances the security of stored information. This technology has implications for various fields, including AI research and AI-powered products, where large-scale data storage and security are crucial.
 
-**「Impact」** This technology has the potential to revolutionize data storage and encryption, particularly in the context of AI research and AI-powered products. It could enable the creation of traceable genetic archives for genetically engineered cells, potentially leading to advancements in personalized medicine and genetic engineering.
+**「Impact」** This development could have significant implications for AI research and AI-powered products, such as large language models and AI infrastructure, by providing a novel method for data storage and encryption that leverages the unique properties of DNA.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/">Team Develops Way To Protect Data in DNA of Living Cells</a></li>
 <li><a href="https://phys.org/news/2026-11-dna-storage-human-cells-access.html">DNA storage system holds data in living human cells and ...</a></li>
-<li><a href="https://phys.org/news/2026-11-dna-storage-human-cells-access.pdf">DNA storage system holds data in living human cells and ...</a></li>
+<li><a href="https://dfwnewsonline.com/metronews-aa8cb04f14cbbf7a5258/">UT Dallas Team Develops DNA Data Storage System for Living Cells</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#DNA Storage`, `#Data Encryption`, `#AI Research`, `#Genetic Engineering`
+**Tags**: `#DNA Storage`, `#AI Research`, `#AI Infrastructure`, `#Genetic Archive`
 
 ---
 
 <a id="item-ai-frontier-2"></a>
-### [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) ⭐️ 7.0/10
+### [TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming](https://arxiv.org/abs/2611.27425) ⭐️ 7.0/10
 
-Anthropic&\#x27;s potential breakthrough in theoretical cryptanalysis sparks discussion and skepticism among the community.
+A technical analysis of manipulating large language models \(LLMs\) through weight-space programming has been published. This method allows for the creation of &\#x27;backdoors&\#x27; in VLMs that can misprocess specified input to produce attacker-chosen results. The community discussion indicates moderate interest and potential impact on AI security.
 
-hackernews · bifftastic · Nov 29, 19:54 · [Discussion](https://news.ycombinator.com/item?id=50691466)
+hackernews · hvp1621 · Nov 29, 17:12 · [Discussion](https://news.ycombinator.com/item?id=50689903)
 
-**Tags**: `#AI Research`, `#Cryptanalysis`, `#Anthropic`, `#AI Infrastructure`, `#Theoretical Breakthrough`
+**「Understanding Weight-Space Programming in AI Models」** Weight-space programming is an innovative approach in machine learning where a large language model \(LLM\) can read, interpret, and directly write the weights of another artificial neural network. This method bypasses the traditional gradient descent and training loop processes. It has been explored in studies like WeightBench, which evaluates LLMs on various weight-space programming tasks, including reading, fixing, and writing weights, recognizing impossible edits, and data-free compression. This technique allows for direct manipulation of models, which is a significant development in the field of AI and cybersecurity.
+
+**「Impact on AI Security」** The development of TrojanMaxxing, a method for manipulating large language models through weight-space programming, has significant implications for AI security. This technique allows for direct modification of model weights without gradient descent, raising concerns about the potential for malicious actors to create &\#x27;trapdoor&\#x27; vulnerabilities in AI models. This poses a concrete threat to developers and researchers who must now consider the security implications of weight-space programming and the need for robust model verification and validation processes.
+
+**「Community Discussion」** The community discussion focuses on the nature of these &\#x27;backdoors&\#x27;, with some suggesting they are more akin to &\#x27;trapdoors&\#x27; than traditional backdoors. There is also a debate on the treatment of AI models, with opinions ranging from treating them like untrusted binaries to considering their potential use in offensive cyber operations. An interesting point raised is the capability of Weight Space Programming, which allows direct modification of LLM weights without gradient descent, indicating a deeper understanding of LLMs.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Weight-space_programming">Weight-space programming - Wikipedia</a></li>
+<li><a href="https://arxiv.org/html/2611.18553v1">WeightBench: Evaluating Language Models as Weight-Space ...</a></li>
+<li><a href="https://arxiv.org/abs/2611.18553">[2611.18553] WeightBench: Evaluating Language Models as ...</a></li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/">Detecting sleeper agents hiding in AI model... | Microsoft Security Blog</a></li>
+<li><a href="https://www.aisi.gov.uk/">The AI Security Institute (AISI)</a></li>
+<li><a href="https://whatisagenticai.net/blog/what-is-weight-space-programming/">What Is Weight - Space Programming ? MIT’s Astra Test</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Security`, `#Large Language Models`, `#Weight Space Programming`, `#AI Research`, `#Cybersecurity`
 
 ---
 
 <a id="item-ai-frontier-3"></a>
-### [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) ⭐️ 7.0/10
+### [物原科技发布TensorOrbit物理世界模拟器](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247950054&amp;idx=1&amp;sn=7d965bd64384a6388c6efb79a36e83c7) ⭐️ 7.0/10
 
-Technical analysis of manipulating large language models through weight-space programming, with community discussion emphasizing the importance of post-download verification and cautious use of AI models.
+物原科技发布了物理世界模拟器TensorOrbit，旨在提高AI模型在物理预测方面的准确性。TensorOrbit能够10秒内生成AI自主进化的训练场，无需传统仿真器或真机，直接在虚拟世界中训练AI技能。
 
-hackernews · hvp1621 · Nov 29, 17:12 · [Discussion](https://news.ycombinator.com/item?id=50689903)
+rss · 量子位 · Nov 30, 05:10
 
-**Tags**: `#AI Research`, `#Large Language Models`, `#Cybersecurity`, `#AI Manipulation`, `#Community Discussion`
+**「Background on TensorOrbit and Physical World Simulation」** TensorOrbit, a physical world simulator for AI developed by Wuyuan Technology, represents a significant advancement in the field of AI and physical simulation. This technology aims to enhance the accuracy of physical predictions in AI models, potentially leading to more realistic and effective training environments. TensorOrbit is designed to simulate real-world interactions without the need for traditional simulators or physical machines, allowing for the direct deployment of trained strategies. The development of such a simulator is crucial for advancing AI capabilities, particularly in areas where physical interactions are complex and require precise simulation.
+
+**「Impact on AI Development」** The introduction of TensorOrbit by Wuyuan Technology marks a significant advancement in AI development by providing a more realistic and effective training environment for AI models. This simulator allows for the creation of complex skills such as grasping and folding, which can be autonomously learned by AI without the need for traditional simulators or real-world testing. This capability not only speeds up the learning process but also ensures that the skills learned are more applicable to real-world scenarios, potentially leading to more efficient and effective AI development.
+
+**「Community Discussion」** 目前没有社区讨论可用。
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://tech.china.com/articles/20261111/202611111976503.html">成立四个月， 融 资 过 亿 美 金： TensorWorld ...</a></li>
+<li><a href="https://www.ai-digest-1.com/zh/news/tensorworld-tensororbit-physics-world-simulator-26054">TensorWorld发布TensorOrbit：10秒生成AI训练场的物理世界模拟器</a></li>
+<li><a href="https://bigolab.com/news/2026-11-30-c91d398283">物原科技发布物理世界模拟器TensorOrbit，10秒生成AI训练场</a></li>
+<li><a href="https://www.sohu.com/a/1108333897_362225">物原科技推出TensorOrbit 10秒构建AI物理训练环境_智能_场景_仿真器</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Research`, `#AI Infrastructure`, `#Physical Simulation`, `#AI Training`
 
 ---
 
 <a id="item-ai-frontier-4"></a>
-### [物原科技发布物理世界模拟器TensorOrbit](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247950054&amp;idx=1&amp;sn=7d965bd64384a6388c6efb79a36e83c7) ⭐️ 7.0/10
-
-物原科技发布了物理世界模拟器TensorOrbit，该模拟器能够使AI在虚拟环境中自主进化训练，无需传统仿真器或真实机器。TensorOrbit能够在10秒内生成AI自主进化的训练场，支持数千个沙盒并行运行，为AI训练提供了新的可能性。
-
-rss · 量子位 · Nov 30, 05:10
-
-**「Background on Physical World Simulators」** Physical world simulators are a relatively new development in the field of AI, designed to create virtual environments that mimic real-world physics. These simulators allow AI systems to learn and practice complex tasks in a controlled, virtual setting, without the need for physical hardware or real-world testing. This approach is particularly useful for training AI in tasks that are difficult or dangerous to perform in the real world, such as manipulating objects with precision or navigating complex environments. The technology has the potential to significantly reduce the time and cost associated with AI training and development.
-
-**「Impact」** TensorOrbit的发布为AI训练提供了更高效、更真实的训练环境，有助于加速AI技能的学习和开发，提高AI在现实世界中的应用能力。
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://manus.im/">Manus: Hands On AI</a></li>
-<li><a href="https://sora.chatgpt.com/">Sora</a></li>
-<li><a href="https://www.1x.tech/">1X | Home Robots | 1X Tech</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`, `#AI Training`
-
----
-
-<a id="item-ai-frontier-5"></a>
-### [Ant Group Open Sources 6 Billion Parameter Visual Design Model Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) ⭐️ 7.0/10
-
-Ant Group&\#x27;s inclusionAI has released a 6 billion parameter visual design model, Ming-Image-0.2-Design, which has been improved in complex composition, lighting, and text rendering. The model is capable of generating e-commerce main images, UI design drafts, and spatial effect images. In the Artificial Analysis text-to-image benchmark, the model ranked first with 1095 Elo among open-weighted models.
-
-telegram · zaihuapd · Nov 29, 13:08
-
-**「Background on Ming-Image-0.2-Design Model」** Ming-Image-0.2-Design is a visual design model developed by Ant Group&\#x27;s inclusionAI. It is a 6 billion parameter model that has been improved in complex composition, lighting, and text rendering capabilities. This model is designed to generate e-commerce hero images, UI design drafts, and spatial renderings. The model&\#x27;s performance has been showcased on benchmarks, where it ranked first among open-weight models on the Artificial Analysis text-to-image ranking.
-
-**「Impact」** The release of Ming-Image-0.2-Design provides developers and researchers with a powerful tool for visual design, potentially enhancing the quality and efficiency of UI/UX design processes.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design">inclusionAI/Ming-Image-0.2-Design · Hugging Face</a></li>
-<li><a href="https://technode.com/2026/11/30/ant-group-opens-weights-for-ming-image-model-targeting-design-work/">Ant Group opens weights for Ming image model targeting design ...</a></li>
-<li><a href="https://aiworldtoday.com/news/ant-group-ming-image-02-design-open-weights">Ant Group Releases Ming-Image-0.2-Design - aiworldtoday.com</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Research`, `#Visual Design`, `#Model Release`, `#Ant Group`, `#Ming-Image-0.2-Design`
-
----
-
-<a id="item-ai-frontier-6"></a>
 ### [教育部发布《中小学生人工智能素养框架（2026 年版）》](http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html) ⭐️ 7.0/10
 
-The Chinese Ministry of Education has released the &\#x27;Artificial Intelligence Literacy Framework for Primary and Middle School Students \(2026 Edition\)&\#x27;, emphasizing human leadership in human-machine collaboration. The framework outlines a literacy system with four dimensions and 12 indicators, aiming to guide students in understanding and using AI correctly, fostering independent thinking, problem-solving, and innovation skills. It is designed for different school levels, focusing on perception and experience, understanding and application, and comprehensive innovation, and is intended to be a basis for curriculum development, teaching implementation, resource development, and evaluation reform in primary and middle schools.
+The Chinese Ministry of Education has released the &\#x27;Artificial Intelligence Literacy Framework for Primary and Middle School Students \(2026 Edition\)&\#x27;, emphasizing human leadership in human-computer collaboration and integrating AI education across different school levels. The framework is designed for primary, junior high, and high school students, focusing on perception and experience, understanding and application, and comprehensive innovation, respectively.
 
 telegram · zaihuapd · Nov 30, 03:09
 
-**「Educational Framework for AI Literacy among Primary and Middle School Students」** The Chinese Ministry of Education has released a framework titled &\#x27;Artificial Intelligence Literacy Framework for Primary and Middle School Students \(2026 Edition\)&\#x27;, emphasizing the human主导 in human-machine collaboration. This framework is designed to integrate artificial intelligence into the curriculum, focusing on values, knowledge, skills, and thinking dimensions with 12 indicators. It aims to guide students in correctly understanding and using artificial intelligence, fostering independent thinking, problem-solving, and innovative creativity. The framework is tailored for different school levels, with a focus on perception and experience for primary school, understanding and application for junior high school, and comprehensive innovation for high school. It requires local education authorities to incorporate the AI literacy of students into the educational quality assessment system and the comprehensive quality evaluation system of students, establishing a regular monitoring mechanism for different school levels and levels.
+**「Educational Framework for AI Literacy in Primary and Middle Schools」** The Chinese Ministry of Education has introduced the &\#x27;Artificial Intelligence Literacy Framework for Primary and Middle School Students \(2026 Edition\)&\#x27;, which focuses on human主导 in human-computer collaboration and integrates AI education across different school levels. This framework is designed to guide the integration of artificial intelligence into the curriculum for primary and secondary schools, emphasizing the importance of values, knowledge, skills, and thinking abilities in the context of AI. It is structured to cater to students in primary, junior high, and high school, with each stage emphasizing different aspects such as perception and experience, understanding and application, and comprehensive innovation. The framework also mandates the inclusion of AI literacy in educational quality assessment systems and student comprehensive quality evaluation systems, as well as the establishment of regular monitoring mechanisms for different school levels.
 
-**「Impact」** The framework is expected to have a concrete impact on AI education by providing a structured approach to integrating AI into the curriculum, which could lead to a more informed and skilled workforce in the long term.
+**「Impact」** The framework is expected to enhance students&\#x27; understanding and appropriate use of artificial intelligence, fostering independent thinking, problem-solving, and innovative creativity.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://baike.baidu.com/item/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%B4%A0%E5%85%BB%E6%A1%86%E6%9E%B6%EF%BC%882026%E5%B9%B4%E7%89%88%EF%BC%89/69911117">中小学生人工智能素养框架（2026年版）_百度百科</a></li>
-<li><a href="https://www.cernet.edu.cn/info/focus/zc/202611/t20261130_2800751.shtml">教育部印发《中小学生人工智能素养框架（2026年版）》-中国教育和科研...</a></li>
-<li><a href="https://finance.sina.com.cn/tjhz/2026-11-30/doc-inkannmn3654243.shtml">教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》...</a></li>
+<li><a href="https://www.globaltimes.cn/page/202611/1375330.shtml">China&#x27;s Ministry of Education releases AI literacy framework ...</a></li>
+<li><a href="https://pandaily.com/ministry-of-education-ai-literacy-framework-2026-edition">Ministry of Education Issues an AI Literacy Framework (2026 ...</a></li>
+<li><a href="https://en.moe.gov.cn/features/2026WorldDigitalEducationConference/Achievements/202605/t20260516_1436741.html">China releases AI literacy resources for schools - Ministry ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Education`, `#AI in Education`, `#Curriculum Development`, `#AI Literacy`, `#Policy`
-
----
-
-<a id="item-ai-frontier-7"></a>
-### [Amazon Plans to Sell Self-Developed AI Chips to Other Enterprises](https://www.ithome.com/1/034/264.htm) ⭐️ 7.0/10
-
-Amazon plans to sell its self-developed AI chips to other enterprises, aiming to become the fourth major business pillar. The company, which previously mainly rented chip usage, now expects the chip division to correspond to a business of $50 billion annually, with potential for significant growth.
-
-telegram · zaihuapd · Nov 30, 05:55
-
-**「Background on Amazon&\#x27;s AI Chip Development」** Amazon has been actively involved in the development of AI chips, aiming to enhance its capabilities in the AI market. The company has previously acquired AI optimization technology from Decart, which has contributed to the performance of its Trainium chips. Amazon&\#x27;s AI chips, such as the AZ series, are designed for applications in smart homes and mobile devices, providing local AI computing power for devices like Echo and Fire TV. These efforts reflect Amazon&\#x27;s strategy to integrate AI into various aspects of its business, including its AI chip offerings.
-
-**「Impact on Developers and Users」** The sale of Amazon&\#x27;s self-developed AI chips to other enterprises is expected to provide developers with a new option for AI hardware, potentially leading to more diverse and competitive choices in the AI chip market. Users may benefit from improved performance and innovation in AI applications as a result of this increased competition.
-
-**「Community Discussion」** No community comments available.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.ithome.com/1/031/262.htm">亚马逊收购 Decart 的 AI 优化技术，强化自研芯片竞争力 - IT之家</a></li>
-<li><a href="https://blog.csdn.net/weixin_31458015/article/details/162743771">亚马逊自研AI芯片技术解析：从架构设计到设备端应用-CSDN博客</a></li>
-<li><a href="https://blog.csdn.net/weixin_32830601/article/details/162743786">亚马逊自研AI芯片布局：端侧智能与云端协同的技术解析-CSDN博客</a></li>
-<li><a href="https://www.163.com/dy/article/LCVH2A2205198UNI.html">十年磨一剑！亚马逊 (AMZN.US)推进自研AI芯片外售 欲撼动英伟达霸主地...</a></li>
-<li><a href="https://www.sohu.com/a/985359002_122362510">亚马逊与谷歌“去英伟达化”：GPU巨头垄断地位遭撼动，AI芯片市场生变？...</a></li>
-<li><a href="https://www.sohu.com/a/1108141615_362225">亚马逊拟对外销售自研AI芯片，目标指向千亿美元业务</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Chip`, `#Amazon`, `#Business Expansion`, `#Tech News`
+**Tags**: `#AI Education`, `#Educational Framework`, `#Ministry of Education`, `#Primary and Secondary Education`, `#AI Literacy`
 
 ---
 
 ## IT &amp; Open Source
 
 <a id="item-it-opensource-1"></a>
-### [Evidence of Large Tunnels Discovered Beneath Lunar Surface](https://www.solidot.org/story?sid=86022) ⭐️ 7.0/10
+### [RuneScape User Password Leak](https://www.solidot.org/story?sid=86027) ⭐️ 7.0/10
 
-Scientists have identified evidence of large tunnels beneath the lunar surface, which could provide insights into the moon&\#x27;s geological history and serve as shelters for future human explorers. The discovery was made through the analysis of gravitational changes on the moon, with NASA&\#x27;s GRAIL probes playing a crucial role in mapping the lunar gravity field.
+Over 300 million player accounts of the game RuneScape were potentially compromised in a security breach, with email addresses, hashed passwords, and authentication tokens exposed.
 
-rss · Solidot · Nov 29, 12:44
+rss · Solidot · Nov 30, 08:07
 
-**「Moon&\#x27;s Geology and Space Exploration」** The discovery of potential tunnels beneath the lunar surface is significant for understanding the moon&\#x27;s geological history. This knowledge is crucial for space exploration, particularly as it pertains to future human exploration of the moon. The Gravity Recovery and Interior Laboratory \(GRAIL\) mission, conducted by NASA, has played a pivotal role in this discovery by mapping the lunar gravitational field and providing insights into the moon&\#x27;s internal structure and composition.
+**「Jagex and RuneScape Overview」** Jagex Limited, a British video game developer and publisher, is based at the Cambridge Science Park in Milton, Cambridgeshire. The company is known for creating living, player-shaped worlds and is the developer of the popular online game RuneScape. Jagex&\#x27;s approach to game development is grounded in integrity, creativity, and community, as highlighted on their official website and LinkedIn profile.
 
-**「Impact」** The discovery of these tunnels has significant implications for future space exploration, as they could potentially serve as shelters for human explorers and offer valuable insights into the moon&\#x27;s geological history.
+**「Impact」** This breach poses a significant risk to affected users, as their login credentials could be used for unauthorized access to their accounts.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/GRAIL">GRAIL - Wikipedia</a></li>
-<li><a href="https://science.nasa.gov/mission/grail/">GRAIL (Ebb and Flow) - Science@NASA</a></li>
-<li><a href="https://www.jpl.nasa.gov/missions/gravity-recovery-and-interior-laboratory-grail/">GRAIL - Moon Missions - NASA Jet Propulsion Laboratory</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jagex">Jagex - Wikipedia</a></li>
+<li><a href="https://www.jagex.com/">Jagex - The RuneScape Company</a></li>
+<li><a href="https://uk.linkedin.com/company/jagex">Jagex : The RuneScape Company | LinkedIn</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Astronomy`, `#Moon`, `#Geology`, `#NASA`, `#Space Exploration`
-
----
-
-<a id="item-it-opensource-2"></a>
-### [Over Half of WordPress Sites Running Unsupported PHP Versions](https://www.solidot.org/story?sid=86021) ⭐️ 7.0/10
-
-Over half of WordPress websites are running PHP versions that have ended or are about to end support, including a significant number on the soon-to-be unsupported PHP 8.2 version, which poses a security risk.
-
-rss · Solidot · Nov 29, 12:00
-
-**「PHP 版本支持情况概述」** PHP 是一种广泛使用的脚本语言，支持从博客到全球最受欢迎的网站的各种应用。每个 PHP 版本通常提供为期四年的官方安全修正支持，之后进入生命周期的结束阶段（EOF）。WordPress 网站使用 PHP 语言开发，其版本取决于托管主机服务商。根据分析，31% 的 WordPress 网站运行的 PHP 版本已停止支持安全更新，而 53% 的网站版本将于 2027 年 1 月 1 日起停止支持。这包括 PHP 7.4 和 PHP 8.2，后者将于 2026 年 12 月 31 日停止支持。
-
-**「Impact」** This situation poses a concrete security risk for developers and website owners, as outdated PHP versions can lead to vulnerabilities that may be exploited by attackers.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.php.net/eol.php">PHP : Unsupported Branches</a></li>
-<li><a href="https://www.php.cn/faq/3194377.html">PHP7.4停止更新后安全吗-php教程-PHP中文网</a></li>
-<li><a href="https://www.php.cn/faq/3197063.html">PHP7.4停止维护后还能继续用吗-php教程-PHP中文网</a></li>
-<li><a href="https://www.newmobilelife.com/2026/11/30/wordpress-php-end-of-support/">逾半 WordPress 網站將於一月失去 PHP 官方安全更新 - 流動日報</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#WordPress`, `#PHP`, `#Security`, `#Software Updates`, `#Open Source`
+**Tags**: `#Security Breach`, `#RuneScape`, `#Jagex`, `#Password Leak`, `#Online Gaming`
 
 ---
 
 ## Tools &amp; Efficiency
 
 <a id="item-tools-windows-1"></a>
-### [Strata 0.2.23 Update: New Model Inkling-2-Mini with Performance Comparable to Qwen3.8-27B](https://www.appinn.com/strata-0-2-23/) ⭐️ 7.0/10
+### [��Ļ��ͼ��¼�ƹ��� ShareX v22.5.0](https://www.52pojie.cn/thread-2140354-1-1.html) ⭐️ 7.0/10
 
-Strata 0.2.23 introduces a new model, Inkling-2-Mini, offering performance on par with Qwen3.8-27B. This update enhances inference capabilities and supports the new model, which is suitable for local large model inference. The tool is available for free and is open source, making it accessible to a wide range of users.
+ShareX v22.5.0 is a significant update with new features and improvements, enhancing its utility for Windows users.
 
-rss · 小众软件 · Nov 29, 08:19
+rss · 吾爱精品软件区 · Nov 30, 02:54
 
-**「Problem Solved and Alternatives」** Strata 0.2.23 addresses the need for efficient and accessible AI model inference on local machines. It competes with other AI model inference tools by offering a new model, Inkling-2-Mini, which provides comparable performance to Qwen3.8-27B with lower hardware requirements. This update allows users with less powerful hardware, such as 4GB of VRAM, to run the model locally, which was not possible with previous models. The tool stands out by providing a more energy-efficient and cost-effective solution for AI model inference compared to cloud-based alternatives.
-
-**「Target Audience and Considerations」** AI enthusiasts and professionals looking for high-performance local model inference tools should consider adopting Strata 0.2.23. The new Inkling-2-Mini model offers competitive performance, but users should be aware of the varying performance on different hardware and the need for sufficient GPU memory. Those with 24GB or more GPU memory may benefit from the SQ-20 version for its无损 precision, while users with 12GB or less may need to opt for lower precision versions like SQ-10 or GSQ-RCO IQ3\_S. It&\#x27;s also important to note that the update introduces separate engine files for Inkling-2-Mini, which may require additional management for users of both Qwen-Flash-Next and Inkling-2-Mini.
-
-**「Community Discussion」** No community comments available.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Thinking_Machines_Lab">Thinking Machines Lab - Wikipedia</a></li>
-<li><a href="https://thinkingmachines.ai/">Thinking Machines Lab</a></li>
-<li><a href="https://aiwiki.ai/wiki/thinking_machines_lab">Thinking Machines Lab - AI Wiki</a></li>
-<li><a href="https://thinkingmachines.ai/news/inkling-2-mini/">Introducing Inkling 2 Mini - Thinking Machines Lab</a></li>
-<li><a href="https://artificialanalysis.ai/models/inkling-2-mini">Inkling 2 Mini: Intelligence, Performance &amp; Price Analysis</a></li>
-<li><a href="https://piyushai.com/inkling-2-mini-explained/">Inkling 2 Mini Explained: What It Is, How It Works, Limits ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Software Update`, `#AI Model`, `#Performance`, `#Strata`, `#Inkling-2-Mini`
+**Tags**: `#Screenshot Tool`, `#File Sharing`, `#Windows`, `#Software Update`
 
 ---
 
 <a id="item-tools-windows-2"></a>
-### [ShareX v22.5.0 Screenshot Tool](https://www.52pojie.cn/thread-2140354-1-1.html) ⭐️ 7.0/10
+### [scrcpy-helper v1.7.4](https://www.52pojie.cn/thread-2140307-1-1.html) ⭐️ 7.0/10
 
-ShareX v22.5.0 is a major update for Windows users, introducing new features and enhancements to its versatile screenshot tool. This open-source software is available for free and is widely used for capturing screenshots, recording videos, and sharing content efficiently.
+scrcpy-helper v1.7.4 is a GUI tool designed to enhance the user experience with Scrcpy, a popular tool for mirroring Android screens. It is compatible with Scrcpy 5.0+ and offers additional features and a graphical user interface for the command-line tool.
 
-rss · 吾爱精品软件区 · Nov 30, 02:54
+rss · 吾爱精品软件区 · Nov 29, 19:24
 
-**「Problem Solved by ShareX」** ShareX addresses the need for a versatile screenshot tool for Windows users. It competes with other screenshot tools by offering a comprehensive suite of features including capture, editing, automation, and sharing. The tool&\#x27;s latest update, v22.5.0, introduces new features like local AI OCR, a Pixel editor, and improvements in region capture and multi-monitor support.
+**「Problem Solved by scrcpy-helper」** scrcpy, a free and open-source screen mirroring application, allows users to control an Android device from a desktop computer. However, the command-line interface can be daunting for some users. scrcpy-helper addresses this by providing a GUI \(Graphical User Interface\) for Scrcpy, enhancing the user experience and making it more accessible. It is particularly useful for users who want to mirror their Android screen to a desktop and need a more user-friendly interface. With the release of Scrcpy 5.0 and above, scrcpy-helper ensures compatibility, including features like hardware decoding for better performance and lower CPU usage, improved video buffering, and audio capture.
 
-**「Impact」** Windows users who require a robust and free screenshot tool should consider adopting ShareX v22.5.0. It is particularly useful for individuals and teams looking for a cost-effective solution for screen capture and content sharing without the need for complex software.
+**「Impact」** Users looking to improve their Scrcpy experience with a user-friendly GUI should consider adopting scrcpy-helper v1.7.4. It is suitable for Android users and those familiar with Scrcpy, but it may require some technical knowledge to set up properly.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://getsharex.com/changelog.html">Changelog - ShareX</a></li>
-<li><a href="https://www.neowin.net/software/sharex/">ShareX 22.5.0 - Neowin</a></li>
-<li><a href="https://forgepc.co.uk/news/sharex-22-5-update">ShareX 22.5: Local AI OCR, Pixel Editor and More | Forge PC</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scrcpy">scrcpy - Wikipedia</a></li>
+<li><a href="https://alternativeto.net/news/2026/10/scrcpy-5-0-adds-hardware-decoding-and-improved-video-buffering-for-android-screen-mirroring/">scrcpy 5 .0 adds hardware decoding &amp; improved video... | AlternativeTo</a></li>
+<li><a href="https://www.software-mirrors.com/products/scrcpy">scrcpy 5 .0.1 - Software Mirrors</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#screenshot tool`, `#ShareX`, `#Windows`, `#software update`, `#utility`
+**Tags**: `#Android`, `#Scrcpy`, `#GUI Tool`, `#Software Update`, `#Utility`
 
 ---
 
 <a id="item-tools-windows-3"></a>
-### [scrcpy-helper v1.7.4](https://www.52pojie.cn/thread-2140307-1-1.html) ⭐️ 7.0/10
+### [Revitalizing Old Notes with AI](https://sspai.com/post/119669) ⭐️ 5.0/10
 
-scrcpy-helper v1.7.4 is a comprehensive update for Scrcpy users, providing a user-friendly GUI and additional features to streamline the workflow. This tool is designed for Android development and is licensed as open source, making it freely available for users to enhance their Scrcpy experience.
+This article explores the use of AI to revitalize old notes, offering a practical approach to organizing and enhancing digital notes for improved productivity. The tool discussed is designed to help users manage and update their existing notes, potentially providing a new dimension to note-taking and organization.
 
-rss · 吾爱精品软件区 · Nov 29, 19:24
+rss · 少数派 · Nov 30, 06:57
 
-**「Problem Solved」** scrcpy-helper addresses the need for a more user-friendly experience with Scrcpy, a tool used for mirroring Android screens. It provides a GUI and additional features that enhance the workflow for users who frequently use Scrcpy. This update is particularly useful for developers and users who require a more intuitive interface and additional functionalities to streamline their screen mirroring process.
+**「Problem Addressed by AI Note Revitalization Tools」** The article discusses the challenge of organizing and making use of old notes, which can accumulate over time and become difficult to manage. This is a common issue for individuals and professionals alike who rely on note-taking for productivity. The tool, AI 卡片工作台, aims to address this problem by using artificial intelligence to revitalize old notes, making them more accessible and useful. It competes with traditional note-taking methods and other AI-driven note organization tools that are available in the market.
 
-**「Impact」** Developers and users of Scrcpy who require a more intuitive interface and additional functionalities should adopt scrcpy-helper v1.7.4. It offers a GUI and extra features that can improve the efficiency of using Scrcpy, especially for those who frequently work with Android development tools. There are no reported migration costs or platform limits associated with this update.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/Genymobile/scrcpy">GitHub - Genymobile/scrcpy: Display and control your Android ...</a></li>
-<li><a href="https://scrcpy.dev/">Scrcpy - Free Android Screen Mirroring | Display &amp; Control ...</a></li>
-<li><a href="https://github.com/Genymobile/scrcpy/releases/">Releases · Genymobile/scrcpy · GitHub</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Android`, `#Development Tools`, `#GUI`, `#Scrcpy`, `#Software Update`
-
----
-
-<a id="item-tools-windows-4"></a>
-### [GameScrcpy v2.2.1](https://www.52pojie.cn/thread-2140251-1-1.html) ⭐️ 7.0/10
-
-GameScrcpy v2.2.1 is an open-source tool designed for mirroring Android games to PC, providing a high-quality streaming experience. This software update is aimed at users who wish to cast their Android games directly to a PC, enhancing their gaming experience with seamless streaming.
-
-rss · 吾爱精品软件区 · Nov 29, 08:00
-
-**「Problem Solved」** GameScrcpy addresses the challenge of playing Android games on a PC with limited access to the full range of PC gaming controls. It competes with other screen mirroring tools by providing a more seamless and responsive experience, allowing users to play Android games using keyboard, mouse, and gamepad inputs. This tool is particularly useful for gamers who want to enjoy their mobile games on a larger screen with enhanced controls.
-
-**「Impact」** Gaming enthusiasts and Android users who own a PC should consider adopting GameScrcpy v2.2.1 for its ability to mirror Android games with high-quality streaming. The tool is free and open-source, making it an accessible option for those looking to expand their gaming horizons without additional costs.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/NuoRan/GameScrcpy">GitHub - NuoRan/GameScrcpy: 在 Windows 上用键盘、鼠标和手柄玩安卓...</a></li>
-<li><a href="https://github.com/NuoRan/GameScrcpy/releases">Releases · NuoRan/GameScrcpy · GitHub</a></li>
-<li><a href="https://sourceforge.net/projects/gamescrcpy.mirror/files/v2.2.1/">GameScrcpy - Browse /v2.2.1 at SourceForge.net</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Android`, `#Game Streaming`, `#PC`, `#Software Update`, `#Utility Tool`
-
----
-
-<a id="item-tools-windows-5"></a>
-### [Mind Mapping Tool Recommendation](https://sspai.com/post/119533) ⭐️ 5.0/10
-
-This article recommends a mind mapping tool that emphasizes self-creation over relying on others&\#x27; work. The tool is designed for users seeking a productive way to visualize their thoughts and ideas. It is available for unspecified platforms and offers a unique approach to mind mapping. The article does not provide specific details about the tool&\#x27;s license, pricing, or availability.
-
-rss · 少数派 · Nov 30, 03:13
-
-**「Problem Addressed by Mind Mapping Tools」** Mind mapping tools address the challenge of organizing and visualizing complex information. They provide an alternative to traditional text-based note-taking by allowing users to create visual representations of their thoughts and ideas. This approach can enhance creativity, improve understanding, and facilitate better communication. These tools compete with conventional note-taking methods and other digital tools that focus on linear information organization.
-
-**「Impact」** Individuals and teams involved in brainstorming, project planning, or any activity requiring visual organization of ideas may find this tool beneficial. The tool&\#x27;s focus on self-creation could be particularly appealing for those who prefer a more personalized approach to mind mapping. However, the lack of specific information about the tool&\#x27;s features and pricing may be a catch for potential users.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://app.xmind.com/">Xmind: The Best AI Brainstorming &amp; Mind Mapping Tool</a></li>
-<li><a href="https://www.mindmup.com/">Mindmup</a></li>
-<li><a href="https://mindmapai.app/">MindMap AI: AI Mind Map Generator with Fully Free Editing</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Mind Mapping`, `#Productivity`, `#Software Recommendation`, `#Digital-Life Tool`
-
----
-
-<a id="item-tools-windows-6"></a>
-### [ArcZip: A User-Centric Compression Tool](https://sspai.com/post/119133) ⭐️ 5.0/10
-
-ArcZip is a compression tool designed with a focus on user experience and practicality. It aims to provide an efficient and user-friendly approach to file compression, suitable for both Windows and Android platforms. The tool is available for free, making it accessible to a wide range of users.
-
-rss · 少数派 · Nov 29, 07:54
-
-**「Problem Solved by ArcZip」** ArcZip addresses the common challenges users face with traditional compression tools by focusing on user experience and practicality. It provides features like protecting original files during task failures, cleaning up unfinished files, and running core operations in a separate service for enhanced security and efficiency. This approach is particularly beneficial for users who require a reliable and user-friendly compression tool for their daily tasks.
-
-**「Impact」** Users who prioritize a seamless and intuitive experience with their compression tools should consider adopting ArcZip. It is particularly beneficial for those who use both Windows and Android devices, offering a consistent experience across platforms. There are no specific paid tiers or migration costs mentioned, making it a cost-effective choice.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arczip.app/en/faq/">FAQ · ArcZip</a></li>
-<li><a href="https://arczip.app/en/">ArcZip · Archive tools, reimagined for macOS</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Software Review`, `#Utility Tool`, `#Windows`, `#Android`
-
----
-
-<a id="item-tools-windows-7"></a>
-### [发现频道：10款大家发现的好评软件\[2026年第48期\]](https://www.appinn.com/faxian-top10-2648/) ⭐️ 5.0/10
-
-This listicle highlights 10 recommended software tools across various platforms, including Windows, macOS, Linux, and mobile devices. The tools range from download managers to book readers and text editors, offering a diverse selection for different needs. The list includes both free and paid options, catering to various budgets and preferences.
-
-rss · 小众软件 · Nov 30, 01:00
-
-**「Problem Solved by the Recommended Software」** The recommended software tools aim to address various needs such as efficient downloading, bookmark management, IP address querying, historical event visualization, e-book reading, local reading, text editing, residual cleaning, and RSS feed management. These tools are designed for different platforms including Windows, macOS, Linux, Android, iOS, and web-based services, offering solutions for both individual users and professionals.
-
-**「Impact」** Users seeking practical software solutions for their specific needs, such as downloading, book reading, or text editing, should consider these tools. The variety of platforms and types of software ensures that there is something for everyone, regardless of their technical expertise or device preference.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://note.f5.pm/go-458038.html">发现频道：10款大家发现的好评软件 [2026年第48期]</a></li>
-<li><a href="https://x.com/appinn/status/2127206903696466044">小众软件 on X: &quot; #发现频道 发现频道：10款大家发现的好评软件 [2026...</a></li>
-<li><a href="https://www.appinn.com/faxian-top10-2644/">发现频道：10款大家发现的好评软件 [2026年第44期] - 小众软件</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Software Recommendations`, `#Listicle`, `#Windows`, `#Android`, `#Self-hosted`
-
----
-
-<a id="item-tools-windows-8"></a>
-### [本周赛博领鸡蛋游戏推荐](https://www.appinn.com/eggs-261127/) ⭐️ 5.0/10
-
-本周赛博领鸡蛋推荐了三款游戏：《面包和年糕》、《小贴纸故事》和《火之石 – 放置点击英雄RPG》。这些游戏分别适用于电脑和手机平台，提供了不同的游戏体验，包括合作跳跃、解谜冒险和放置RPG。
-
-rss · 小众软件 · Nov 29, 09:45
-
-**「Background」** The selected games, including &\#x27;Bread &amp; Fred&\#x27;, &\#x27;A Tiny Sticker Tale&\#x27;, and &\#x27;Firestone – Idle Clicker Online RPG&\#x27;, cater to various gaming preferences. &\#x27;Bread &amp; Fred&\#x27; is a cooperative platformer that requires teamwork to navigate a snowy mountain. &\#x27;A Tiny Sticker Tale&\#x27; is a puzzle adventure game where players use stickers to solve puzzles and help characters. &\#x27;Firestone – Idle Clicker Online RPG&\#x27; is a fantasy game where players build and manage a team of heroes. These games are available on multiple platforms, offering a range of experiences from cooperative play to idle RPG mechanics.
-
-**「适用人群」** 这些游戏适合喜欢合作游戏、解谜冒险和放置RPG的玩家。对于寻求新鲜游戏体验的玩家来说，这些推荐是一个不错的选择。
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://atari.com/products/bread-fred">Bread &amp; Fred – Atari®</a></li>
-<li><a href="https://store.steampowered.com/app/2322180/A_Tiny_Sticker_Tale/">A Tiny Sticker Tale on Steam A Tiny Sticker Tale - Epic Games Store A Tiny Sticker Tale for Nintendo Switch - Nintendo Official Site A Tiny Sticker Tale - Epic Games Store A Tiny Sticker Tale (2023) - MobyGames A Tiny Sticker Tale 50% off | GOG.COM Meridiem Games | A Tiny Sticker Tale</a></li>
-<li><a href="https://yandex.com/games/app/firestone-idle-clicker-online-rpg-423744">Firestone - Idle Clicker Online RPG - play online for free on Yandex...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Game Round-up`, `#Software Recommendations`, `#Digital-Life Tools`, `#Platform Availability`
-
----
-
-<a id="item-tools-windows-9"></a>
-### [TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper](https://www.appinn.com/telemetrycleaner/) ⭐️ 5.0/10
-
-TelemetryCleaner is a free and open-source tool for detecting and removing pre-installed apps on certain Android devices that collect user data without requiring root access.
-
-rss · 小众软件 · Nov 29, 09:15
-
-**Tags**: `#Android`, `#Privacy`, `#Security`, `#Utility`, `#Software`
-
----
-
-<a id="item-tools-windows-10"></a>
-### [Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法](https://www.iplaysoft.com/modelflare-ai.html) ⭐️ 5.0/10
-
-Modelflare AI 中转站是一个高性价比的AI模型接入平台，允许用户通过单一平台访问GPT、Claude、Grok、Gemini等多种AI模型。该服务对中国大陆用户开放，注册即赠送0.25美元的体验额度，适用于需要集成多种AI模型进行聊天、写作或AI编程的用户。
-
-rss · 异次元软件世界 · Nov 29, 15:25
-
-**「Problem Solved by Modelflare AI」** Modelflare AI addresses the challenge of accessing multiple AI models through a single platform. It provides a cost-effective solution for users who want to try out various AI models like GPT, Claude, Grok, and Gemini without the need to subscribe to each individually. This service is particularly useful for those who require AI capabilities for tasks such as chat, writing, and AI programming, as it simplifies the management of model calls and billing across different service providers.
-
-**「Target Audience and Considerations」** Modelflare AI 中转站 is particularly suited for businesses and developers seeking a cost-effective solution for accessing multiple AI models. It is ideal for those who want to streamline their AI integration process and manage model calls from a single account. Users should consider the trial credit available for Chinese users and the need for a stable and reliable model request service. The tool is well-suited for AI tool developers, application creators, and those looking to integrate AI into their programming tools.
+**「Target Audience and Considerations」** Individuals and teams looking to enhance their productivity through AI-driven note organization should consider adopting this tool. It is particularly beneficial for those with a substantial collection of old notes that need revamping. Users should be aware of any potential costs associated with accessing advanced features or migrating to the tool.
 
 **「Community Discussion」** No community comments available.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.hvoy.ai/sites/modelflaredev/">Modelflare 中 转 站 详情与实测数据 - 禾维 AI</a></li>
-<li><a href="https://docai.cc/sites/originmodelflaredev/">Modelflare 中 转 站 详情与实测数据 - docai.cc</a></li>
-<li><a href="https://modelflare.dev/">Modelflare AI API Gateway | GPT, Claude &amp; Gemini</a></li>
-<li><a href="https://www.hvoy.ai/sites/modelflaredev/">Modelflare 中 转 站 详情与实测数据 - 禾维 AI</a></li>
-<li><a href="https://docai.cc/sites/originmodelflaredev/">Modelflare 中 转 站 详情与实测数据 - docai.cc</a></li>
-<li><a href="https://veridrop.app/r/ZtPSK8mS">modelflare .dev OpenAI 中 转 站 gpt-6.1-sol 实测:95/100 通过 | Veridrop</a></li>
+<li><a href="https://sspai.com/post/119669">从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？ - ...</a></li>
+<li><a href="https://agnes-ai.com/agnescode">Agnes Code - Free AI Coding Tool &amp; AI Code Assistant</a></li>
+<li><a href="https://manus.im/">Manus: Hands On AI</a></li>
+<li><a href="https://claude.ai/">Sign in or create an account | Claude. ai</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Tools`, `#Modelflare`, `#AI Models`, `#Cost-Effective`, `#Chinese Users`
+**Tags**: `#AI Productivity`, `#Note Organization`, `#Digital Tools`, `#User Experience`, `#Software Review`
+
+---
+
+<a id="item-tools-windows-4"></a>
+### [Mind Mapping Tool Recommendation: Emphasizing Self-Creation](https://sspai.com/post/119533) ⭐️ 5.0/10
+
+This article recommends a mind mapping tool, highlighting the significance of creating one&\#x27;s own mind maps rather than relying on others&\#x27; work. The tool is promoted for its utility in personal productivity and learning, though specific details about its features, platform compatibility, and pricing are not provided.
+
+rss · 少数派 · Nov 30, 03:13
+
+**「Problem Addressed by Mind Mapping Tools」** Mind mapping tools address the challenge of organizing and visualizing complex information. They provide an alternative to traditional linear note-taking or reading others&\#x27; work, allowing users to create their own visual representations of concepts and ideas. This approach can enhance creativity, improve understanding, and facilitate better knowledge management. These tools are particularly useful for students, professionals, and anyone who needs to structure and analyze information in a non-linear manner.
+
+**「Impact」** Individuals seeking to enhance their productivity and learning through mind mapping should consider adopting this tool. However, those looking for detailed information about the tool&\#x27;s capabilities and pricing may find the recommendation less helpful without further specifics.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://softwarefinder.com/sales-tools/mindmatrix">Mindmatrix: Pricing, Free Demo &amp; Features | Software Finder</a></li>
+<li><a href="https://www.capterra.com/p/126063/Mindmatrix/">Mindmatrix Software Pricing, Alternatives &amp; More 2026 | Capterra The Ecosystem Platform for Partnership Leaders to Enable Mindmatrix PRM Pricing 2026 Mindmatrix PRM Reviews November 2026: Details, Pricing ... - G2 Mindmatrix - 2026 Pricing, Features, Reviews &amp; Alternatives Plans, pricing and subscriptions | MindManager</a></li>
+<li><a href="https://www.mindmatrix.net/">The Ecosystem Platform for Partnership Leaders to Enable</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Mind Mapping`, `#Productivity`, `#Software Recommendation`, `#Personal Experience`, `#Digital Tools`
+
+---
+
+<a id="item-tools-windows-5"></a>
+### [CloudCone Cyber Monday 2026 VPS Discount](https://www.appinn.com/cloudcone-cyber-monday-2026/) ⭐️ 5.0/10
+
+CloudCone is offering a Cyber Monday discount on VPS hosting in Los Angeles, starting at $11.99 per year. This promotion includes three VPS plans with RAID-10 storage, 1 Gbps ports, and a mix of SSD and SSD caching options. The discount is available for a limited time and number of servers.
+
+rss · 小众软件 · Nov 30, 11:43
+
+**「Problem Solved by CloudCone VPS Hosting」** CloudCone addresses the need for affordable and reliable VPS hosting solutions, particularly for users seeking options in the Los Angeles data center. It competes with other VPS hosting providers by offering competitive pricing, with discounts available during events like Cyber Monday. The service is suitable for individuals and businesses looking for scalable and cost-effective hosting solutions, especially for small to medium-sized websites and applications.
+
+**「Impact」** Individuals and businesses looking for cost-effective VPS hosting solutions in Los Angeles should consider this offer. It&\#x27;s particularly suitable for small websites or lightweight services. However, it&\#x27;s important to note that the promotional plans cannot be upgraded or changed after purchase.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://cloudcone.com/vps/">Virtual Private Servers (VPS) - CloudCone</a></li>
+<li><a href="https://vpsdex.com/en/provider/cloudcone/">CloudCone Review: Hourly-Billed LA VPS from $14.99/Year</a></li>
+<li><a href="https://vpsium.com/en/provider/cloudcone">CloudCone VPS: Reviews, Plans &amp; Datacenters | VPSIUM</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Cyber Monday`, `#VPS Hosting`, `#CloudCone`, `#Discount`, `#Los Angeles`
+
+---
+
+<a id="item-tools-windows-6"></a>
+### [互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了](https://www.appinn.com/archive95/) ⭐️ 5.0/10
+
+Archive95 retrieves web pages that were not saved in the Internet Archive, using data from old CDs.
+
+rss · 小众软件 · Nov 30, 09:02
+
+**Tags**: `#Web Archiving`, `#Internet History`, `#Data Recovery`, `#Software Tool`
+
+---
+
+<a id="item-tools-windows-7"></a>
+### [Top 10 Recommended Software Tools](https://www.appinn.com/faxian-top10-2648/) ⭐️ 5.0/10
+
+This article lists 10 recommended software tools for various platforms including Windows, Android, and self-hosted solutions. The tools range from download clients to book managers, text editors, and more, catering to different needs and preferences. The tools are available in various licensing models, from free and open-source to paid versions.
+
+rss · 小众软件 · Nov 30, 01:00
+
+**「Problem Solved by the Recommended Software」** The recommended software tools aim to address various needs such as efficient downloading, bookmark management, IP address querying, historical event visualization, e-book reading, local reading, text editing, residual cleaning, RSS reading, and chat record management. These tools provide solutions for users looking for specific functionalities on different platforms, including Windows, macOS, Linux, Android, and iOS. They compete with existing software alternatives by offering unique features, improved user experience, or specialized solutions for specific tasks.
+
+**「Impact」** Individuals and organizations looking for practical and versatile software tools for their daily tasks or specific needs should consider adopting these tools. Users should be aware of the platform compatibility and licensing models, as some tools may require payment or specific system requirements.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.versadown.com/">VersaDown 万能下载 — 所有链接,终点是你的硬盘</a></li>
+<li><a href="https://www.appinn.com/faxian-top10-2648/">发现频道：10款大家发现的好评软 件 [2026年第48期] - 小众软 件</a></li>
+<li><a href="https://ipsee.io/">IPSee - IP 查 询 、IPv6检测与在线网络诊断 工 具</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Software Recommendations`, `#Tool Reviews`, `#Digital-Life Tools`, `#Platform Compatibility`
+
+---
+
+<a id="item-tools-windows-8"></a>
+### [Scramble Cloud 终身永久 20TB 网盘](https://www.iplaysoft.com/p/scramble-cloud) ⭐️ 5.0/10
+
+Scramble Cloud is a cloud storage service offering a lifetime plan with 20TB of storage. It supports WebDAV and is suitable for long-term backup solutions. The service is priced as a one-time payment, making it a cost-effective option for users seeking extensive storage for personal or professional data.
+
+rss · 异次元软件世界 · Nov 29, 16:34
+
+**「Scramble Cloud Overview」** Scramble Cloud is a cloud storage solution designed for users seeking a long-term backup solution. It offers a significant amount of storage space, potentially useful for storing large volumes of data such as photos, videos, documents, and other resources. The service is accessible via web browser, supporting various devices and operating systems without the need for additional installations. Scramble Cloud also provides end-to-end encryption to ensure data security and compliance with privacy standards.
+
+**「Impact」** Individuals and businesses with large amounts of data that require long-term storage should consider Scramble Cloud. It is particularly beneficial for those who want to avoid recurring monthly fees associated with other cloud storage services. However, users should be aware of the potential costs associated with transferring large amounts of data and the need for a reliable internet connection for efficient uploads and downloads.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://info.scramble.cloud/en/">Scramble Cloud - End-to-End encrypted cloud storage</a></li>
+<li><a href="https://docs.scramble.cloud/en/">Scramble Cloud Documentation</a></li>
+<li><a href="https://docs.scramble.cloud/en/pwa/">PWA · Scramble Cloud Documentation</a></li>
+<li><a href="https://info.scramble.cloud/en/pricing/">Pricing - Scramble Cloud</a></li>
+<li><a href="https://www.thegeeksclub.com/platforms/scramble-cloud/pricing/">Scramble Cloud Pricing in 2026 - The Geeks Club</a></li>
+<li><a href="https://info.scramble.cloud/en/">Scramble Cloud - End-to-End encrypted cloud storage</a></li>
+<li><a href="https://info.scramble.cloud/en/pricing/">Pricing - Scramble Cloud</a></li>
+<li><a href="https://info.scramble.cloud/en/">Scramble Cloud - End-to-End encrypted cloud storage</a></li>
+<li><a href="https://www.thegeeksclub.com/platforms/scramble-cloud/">Scramble Cloud in 2026: Pricing, Plans and Alternatives</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Cloud Storage`, `#Backup`, `#Long-term Solution`, `#Scramble Cloud`, `#Storage`
+
+---
+
+<a id="item-tools-windows-9"></a>
+### [Modelflare AI 中转站推荐](https://www.iplaysoft.com/modelflare-ai.html) ⭐️ 5.0/10
+
+Modelflare AI 中转站是一个高性价比的AI模型接入平台，允许用户以按量使用的方式访问GPT、Claude、Grok和Gemini等多种AI模型。该平台对中国大陆用户开放，注册即赠送0.25美元体验额度，适用于需要聊天、写作和AI编程等场景的用户。
+
+rss · 异次元软件世界 · Nov 29, 15:25
+
+**「Problem Addressed by Modelflare AI」** Modelflare AI addresses the challenge of accessing multiple AI models such as GPT, Claude, Grok, and Gemini. It provides a cost-effective solution for users who want to integrate these models into their applications or programming tools without the need to manage multiple service providers. This simplifies the process of using AI services and reduces the complexity of handling different interfaces and billing systems.
+
+**「Impact」** 对于寻求成本效益高的AI服务的企业和个人开发者来说，Modelflare AI中转站是一个理想的选择。它简化了模型调用管理，减少了不同服务商接口和账单的复杂性，但需要注意的是，该服务可能涉及付费 tiers。
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://modelflare.dev/ru">Modelflare — API-шлюз для ИИ | GPT , Claude и Gemini</a></li>
+<li><a href="https://gemini.google.com/?hl=el">Google Gemini</a></li>
+<li><a href="https://github.com/modelflare-ai/AnyModelBot">GitHub - modelflare - ai /AnyModelBot: Open-source, local-first...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Services`, `#Modelflare`, `#AI Models`, `#Cost-Effective`, `#Technology`
+
+---
+
+<a id="item-tools-windows-10"></a>
+### [FlashPad v1.7.6](https://www.52pojie.cn/thread-2140391-1-1.html) ⭐️ 5.0/10
+
+FlashPad v1.7.6 is a keyboard shortcut training tool designed to help users learn and practice keyboard shortcuts efficiently. It features a training mode that allows users to assign custom shortcuts and practice them. The tool is compatible with both Windows and Android platforms, but specific licensing details are not provided.
+
+rss · 吾爱精品软件区 · Nov 30, 06:19
+
+**「Background」** FlashPad is a tool designed to assist with keyboard shortcuts, offering a training mode to help users memorize and utilize keyboard shortcuts more efficiently. It is unclear whether FlashPad is compatible with specific platforms or if it has a licensing model in place. The tool&\#x27;s primary function seems to be focused on enhancing productivity through keyboard shortcut management, which could be particularly useful for users who frequently rely on keyboard operations. Alternatives to such tools might include dedicated keyboard shortcut managers or productivity suites that offer similar features.
+
+**「Impact」** Users who frequently use keyboard shortcuts and want to improve their efficiency should consider adopting FlashPad. The tool is particularly useful for those new to keyboard shortcuts or looking to expand their repertoire. However, without clear licensing information, it&\#x27;s unclear if there are any costs or limitations associated with using FlashPad.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.52pojie.cn/thread-2140391-1-1.html">记事本 FlashPad v1.7.6 - 吾爱破解 - 52pojie.cn</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Keyboard Shortcuts`, `#Utility Tool`, `#Software Update`, `#Windows`, `#Android`
 
 ---
 
 <a id="item-tools-windows-11"></a>
-### [File Management Tool for NAS Devices](https://www.52pojie.cn/thread-2140373-1-1.html) ⭐️ 5.0/10
+### [XMedia Recode v3.6.4.2](https://www.52pojie.cn/thread-2140390-1-1.html) ⭐️ 5.0/10
 
-The tool is a file management software update, version 0.15.3, designed for NAS devices. It allows users to manage files by directly dragging and dropping them into specific directories on the NAS. The update includes features for managing file versions and supports preview images of files. The tool is available for NAS devices and is licensed as free open source software.
+XMedia Recode v3.6.4.2 has been released, bringing unspecified updates to the video conversion tool. This version is available for download and is likely to include bug fixes and performance improvements. It is a free open-source tool, making it accessible to a wide range of users interested in video conversion.
 
-rss · 吾爱精品软件区 · Nov 30, 03:56
+rss · 吾爱精品软件区 · Nov 30, 06:08
 
-**「Problem Solved by File Version Update」** The file version update reviewed by omar111 addresses the need for efficient file management on Network Attached Storage \(NAS\) devices. It provides basic functionality for managing files, including the ability to copy files to specific directories and support for multiple file operations. This update is particularly useful for users who require a straightforward solution for organizing files on their NAS without the complexity of more advanced NAS management software.
+**「Background」** XMedia Recode is a versatile video conversion tool that supports a wide range of audio and video formats. The latest version, 3.6.4.2, includes updates to ffmpeg and the AOM AV1 Codec, as well as bug fixes. This tool is suitable for users who need to convert various media files and ensures compatibility with standard media formats.
 
-**「Impact」** Individuals and small businesses with NAS devices looking for a user-friendly file management solution should consider adopting this tool. It is particularly useful for those who need to manage file versions and preview images. The tool is free and open source, making it an accessible option for users on a budget.
+**「Impact」** Users who frequently convert video files should adopt this update to benefit from any performance enhancements or bug fixes. There are no known platform limits or migration costs associated with this update, making it a straightforward choice for existing users of XMedia Recode.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://worldmetrics.org/best/nas-management-software/">Top 8 Best Nas Management Software | Ranked for 2026</a></li>
-<li><a href="https://gitnux.org/best/network-attached-storage-software/">Best Network Attached Storage Software: 2026 Comparison</a></li>
-<li><a href="https://wifitalents.com/best/nas-management-software/">Best Nas Management Software: 2026 Comparison</a></li>
+<li><a href="https://www.videohelp.com/software/XMedia-Recode">XMedia Recode 3 . 6 . 4 . 2 Download Free - VideoHelp</a></li>
+<li><a href="https://www.xmedia-recode.de/en/">XMedia Recode - Free All-in-One video and audio converter</a></li>
+<li><a href="https://www.afterdawn.com/software/audio_video/convert_video/xmedia_recode.cfm/v3_2_7_1">Download XMedia Recode ... - AfterDawn: Software downloads</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#File Management`, `#NAS`, `#Software Update`, `#File Version`
+**Tags**: `#Software Update`, `#Video Conversion`, `#XMedia Recode`, `#Tool Release`
 
 ---
 
 <a id="item-tools-windows-12"></a>
-### [HWiNFO v8.60/Beta 8.61.6130 System Information Tool Update](https://www.52pojie.cn/thread-2140358-1-1.html) ⭐️ 5.0/10
+### [File Manager Tool v0.15.3 Update](https://www.52pojie.cn/thread-2140373-1-1.html) ⭐️ 5.0/10
 
-HWiNFO v8.60/Beta 8.61.6130 is a new beta version of the HWiNFO system information tool. It provides detailed information about computer hardware and system resources. This update is available for free and is suitable for users who need to monitor their hardware performance and system health.
+The File Manager Tool version 0.15.3 introduces support for more file types and enhances functionality, catering to users who manage files on NAS devices. This update is a minor release, focusing on improving the tool&\#x27;s capabilities without introducing significant changes to workflows.
 
-rss · 吾爱精品软件区 · Nov 30, 03:06
+rss · 吾爱精品软件区 · Nov 30, 03:56
 
-**「Problem Solved by HWiNFO」** HWiNFO is a system information tool designed to provide detailed information about a computer&\#x27;s hardware components. It competes with other system information tools by offering comprehensive monitoring and diagnostic capabilities. Users can utilize HWiNFO to track the performance of their hardware, identify potential issues, and ensure optimal system health. The tool is available for free, making it an accessible option for both beginners and advanced users looking for a reliable system information solution.
+**「Problem Solved by File Manager Tools」** File manager tools, such as Trellis File Manager for Mac and IObit Unlocker for Windows, are designed to simplify file management tasks. They offer features like quick folder size display, file searching, and space usage views, which help users efficiently manage their files. Additionally, tools like File Manager + for Android provide functionality to unlock, move, or delete files that are currently in use, enhancing the overall file management experience.
 
-**「Impact」** System administrators and tech-savvy users who require in-depth hardware and system information should adopt this update. It is particularly useful for diagnosing hardware issues and monitoring system performance. There are no significant migration costs or platform limits mentioned.
+**「Impact」** Users who frequently manage files on NAS devices and require a versatile file manager should consider adopting this update. It is suitable for those who seek a tool that supports a wide range of file types and improves their file management experience without incurring additional costs.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.hwinfo.com/download/">Free Download HWiNFO Sofware | Installer &amp; Portable for Windows...</a></li>
-<li><a href="https://dappcdn.com/download/utilities/hwinfo">HWiNFO – Pro System Monitoring and Diagnostics Tool</a></li>
-<li><a href="https://www.free-codecs.com/hwinfo_download.htm">Download HWiNFO 8 . 60 / 8 . 61 Beta Free - Direct Links [2026]</a></li>
+<li><a href="https://cmacked.com/app/trellis-file-manager/">Trellis File Manager 2.5.1 » Cmacked</a></li>
+<li><a href="https://github.com/wenzorgan/Iobit-Unlocker-Full-Version">GitHub - wenzorgan/Iobit-Unlocker-Full- Version : IObit Unlocker is...</a></li>
+<li><a href="https://trashbox.ru/link/file-manager-alphainventor-android">Скачать File Manager + 3.8.5 для Android</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Software Update`, `#System Information`, `#Beta Release`, `#Hardware Monitoring`
+**Tags**: `#File Manager`, `#Software Update`, `#File Management`, `#NAS`, `#Utility Tool`
 
 ---
 
 <a id="item-tools-windows-13"></a>
-### [Snow Shot Screenshot Tool with OCR](https://www.52pojie.cn/thread-2140339-1-1.html) ⭐️ 5.0/10
+### [HWiNFO v8.60/Beta 8.61.6130 Update](https://www.52pojie.cn/thread-2140358-1-1.html) ⭐️ 5.0/10
 
-Snow Shot is a screenshot tool developed using C++/Qt and Rust, featuring OCR capabilities. It is designed for users who need to capture screenshots and annotate them with OCR features for text recognition. The latest version available is 1.6.9, and the tool is open-source, though specific licensing details are not provided. It is suitable for platforms that support C++/Qt and Rust environments.
+HWiNFO v8.60/Beta 8.61.6130 is the latest update to the HWiNFO system information tool. This update focuses on enhancing system information and hardware monitoring capabilities. It is available for free, and the latest version is compatible with various platforms. The update is aimed at users who require detailed system and hardware information for troubleshooting or performance optimization.
 
-rss · 吾爱精品软件区 · Nov 30, 02:12
+rss · 吾爱精品软件区 · Nov 30, 03:06
 
-**「Problem Addressed by Snow Shot」** Snow Shot is designed to address the need for a screenshot tool with OCR \(Optical Character Recognition\) features. It competes with general-purpose screenshot tools and OCR applications by combining both functionalities into a single tool. This integration allows users to capture screenshots and extract text from images, which is particularly useful for tasks such as documentation, technical support, or educational purposes. The tool&\#x27;s use of C++/Qt and Rust suggests a focus on performance and stability, potentially offering advantages over tools that use less efficient programming languages or frameworks.
+**「Problem Solved by HWiNFO」** HWiNFO is a system information and diagnostic tool designed to provide detailed reports on hardware components and system information. It addresses the need for monitoring hardware health, real-time system monitoring, reporting system information, and diagnosing hardware issues. This tool is particularly useful for users who require detailed hardware information, real-time monitoring and reporting of hardware health, and the ability to diagnose and report on hardware issues. It supports a wide range of hardware components, making it a comprehensive solution for most users&\#x27; needs.
 
-**「Impact」** Snow Shot is ideal for users who require advanced screenshot functionalities combined with OCR for text extraction. It is particularly useful for developers, designers, and anyone working with visual content who needs to capture and analyze screenshots. The open-source nature of the tool makes it accessible to a wide range of users, but it may require technical expertise to set up and use effectively.
+**「Impact」** System administrators, IT professionals, and hardware enthusiasts who rely on detailed system and hardware information should consider adopting this update. The update is free, but users should be aware of any potential changes in the user interface or functionality from previous versions. No migration costs are associated with this update.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.gezginler.net/indir/snow-shot.html">Snow Shot İndir - Gezginler</a></li>
+<li><a href="https://www.ruize66.com/3069.html">专业系统信息诊断工具 | HWiNFO Pro v8.60 / 8.61.6130 多语便携版</a></li>
+<li><a href="https://www.5s6.com/article/13492">HWiNFO (硬件信息检测工具) Pro v8.60 / 8.61.6125 多语便携版</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Software Recommendation`, `#Screenshot Tool`, `#OCR`, `#C++/Qt`, `#Rust`
+**Tags**: `#Software Update`, `#System Information`, `#Hardware Monitoring`, `#Tool News`
 
 ---
 
 <a id="item-tools-windows-14"></a>
-### [Edgepad v5.2.3](https://www.52pojie.cn/thread-2140308-1-1.html) ⭐️ 5.0/10
+### [Snow Shot Image Recording Tool](https://www.52pojie.cn/thread-2140339-1-1.html) ⭐️ 5.0/10
 
-Edgepad v5.2.3 is a new version of the Android text editor designed for mobile users. It supports programming languages like C\# and Kotlin, allowing users to edit code directly on their Android devices. This update is aimed at developers and users who require a versatile text editor on the go.
+Snow Shot is a C++/Qt + Rust based image recording tool with OCR capabilities for Windows. It allows users to capture screenshots and add annotations, with the added feature of OCR for text recognition. The latest version available is 1.6.9, and the tool is open-source.
 
-rss · 吾爱精品软件区 · Nov 29, 19:45
+rss · 吾爱精品软件区 · Nov 30, 02:12
 
-**「Problem Solved by Edgepad」** Edgepad addresses the need for a versatile text editor on mobile devices, particularly for Android users. It competes with other mobile text editors by offering a range of features such as support for multiple programming languages like C\# and Kotlin, and the ability to transform an Android phone into a trackpad, media remote, and control panel for laptops running Windows, Mac, or Linux. This functionality is achieved through a direct Bluetooth link, providing a seamless experience without the need for additional hardware.
+**「Background」** Snow Shot is a C++/Qt + Rust based image recording tool with OCR capabilities for Windows. It combines features like screen capture, annotation, and OCR text extraction, making it a versatile tool for various use cases such as creating tutorials, documentation, or presentations. The tool is currently available in version 1.6.9, and while it is free to use, it is important to note that detailed information about its practical utility, platform availability, and licensing or pricing is not provided in the source content. This lack of information may be a limitation for users seeking clarity on the tool&\#x27;s capabilities and cost.
 
-**「Impact」** Developers and Android users who need a portable text editor for coding tasks should consider adopting Edgepad v5.2.3. The tool is particularly useful for those who work on the move and require access to their codebase on their mobile devices. It is important to note that the specific features and pricing details are not provided, so users should verify these aspects before making a decision.
+**「Impact」** Developers and users who require advanced screenshot capabilities with OCR support for Windows may find Snow Shot beneficial. It is suitable for those who need to capture images, add notes, and extract text from screenshots. The open-source nature of the tool makes it accessible to a wide audience.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://getedgepad.com/docs">Edgepad — documentation</a></li>
-<li><a href="https://getedgepad.com/">Edgepad — your laptop, from across the room</a></li>
-<li><a href="https://github.com/akshit-bansal11/edgepad">GitHub - akshit-bansal11/edgepad: Turn an Android phone into ...</a></li>
+<li><a href="https://www.gezginler.net/indir/snow-shot.html">Snow Shot İndir - Gezginler</a></li>
+<li><a href="https://snowshot.top/index.html">Snow Shot | Free Open-Source Screenshot Tool</a></li>
+<li><a href="https://snowshot.top/pricing.html">Snow Shot</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Android`, `#Text Editor`, `#Software Update`, `#Mobile App`
+**Tags**: `#Image Recording`, `#OCR`, `#C++`, `#Qt`, `#Rust`
 
 ---
 
 <a id="item-tools-windows-15"></a>
-### [Markdown Editor Software Update](https://www.52pojie.cn/thread-2140302-1-1.html) ⭐️ 5.0/10
+### [Edgepad v5.2.3 Note-taking App](https://www.52pojie.cn/thread-2140308-1-1.html) ⭐️ 5.0/10
 
-Version 0.87.3 of the Markdown editor supports Markdown editing with unspecified updates. It is available for download from provided links and is licensed as free software.
+Edgepad v5.2.3 is a new version of the note-taking app designed for mobile devices. It is developed using C\# and Kotlin programming languages, offering users a flexible and efficient way to create, edit, and manage notes directly on their mobile devices.
 
-rss · 吾爱精品软件区 · Nov 29, 15:54
+rss · 吾爱精品软件区 · Nov 29, 19:45
 
-**「Markdown Editor Alternatives」** Markdown editors are popular tools for creating and editing text with a plain-text formatting syntax. Alternatives to the updated Markdown editor include Vesperino/MerMarkEditor, which is known for its elegance and simplicity, and MarkText, a free, open-source editor with real-time preview capabilities. OpenMarkdown is another option, offering a full Markdown editing experience on Windows and additional features on macOS and Linux.
+**「Background」** Edgepad is a note-taking app designed for Android devices, developed using C\# and Kotlin. It allows users to utilize their Android phone as a Bluetooth trackpad, media remote, and control panel for a Windows laptop. This app is an alternative to traditional note-taking methods and offers a unique way to interact with a computer using a mobile device.
 
-**「Impact」** Users who require a Markdown editor for text editing should consider this update. It is suitable for those looking for a free and open-source Markdown editor without specific platform limitations.
+**「Impact」** Developers and individuals who require a versatile note-taking solution for mobile devices should consider adopting Edgepad v5.2.3. The app&\#x27;s support for C\# and Kotlin may be particularly appealing for those involved in mobile development. However, it is important to note that specific details regarding pricing, licensing, and platform availability are not provided.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/Vesperino/MerMarkEditor/releases">Releases · Vesperino/MerMarkEditor · GitHub</a></li>
-<li><a href="https://marktext.me/">MarkText — The Markdown editor that gets out of your way</a></li>
-<li><a href="https://openmarkdown.dev/docs/start/install/">Install | OpenMarkdown Docs</a></li>
+<li><a href="https://alternativeto.net/software/edgepad/about/">Edgepad : Use an Android phone as a Bluetooth... | AlternativeTo</a></li>
+<li><a href="https://reporank.net/en/repo/akshit-bansal11-edgepad.html">Edgepad : Android Bluetooth Control for Windows - Open Source...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Markdown Editor`, `#Software Update`, `#Text Editing`, `#Version 0.87.3`
+**Tags**: `#Note-taking App`, `#Software Update`, `#Mobile Development`, `#C\# and Kotlin`
+
+---
+
+<a id="item-tools-windows-16"></a>
+### [Markdown Editor Software Update](https://www.52pojie.cn/thread-2140302-1-1.html) ⭐️ 5.0/10
+
+Version 0.87.3 of the Markdown editor has been released, featuring unspecified updates. This Markdown editor is designed for Windows and is available for free. It is suitable for users who need a dedicated Markdown editor for their text editing needs.
+
+rss · 吾爱精品软件区 · Nov 29, 15:54
+
+**「Markdown Editor Updates」** The Markdown editor, developed by huihot, has released a new version, v0.87.3. While the specific updates and new features are not detailed in the provided content, Markdown editors generally offer a lightweight markup language for creating formatted text using a plain-text editor. They are widely used for blogging, instant messaging, and documentation purposes. This update may include enhancements to the editor&\#x27;s functionality or performance, but further information is needed to confirm the exact changes.
+
+**「Impact」** Users who frequently work with Markdown files and require a dedicated editor should consider adopting this updated version. The free nature of the tool makes it accessible for personal and small-scale projects. However, without detailed information on the updates, it is unclear if there are any significant changes or improvements over previous versions.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Markdown">Markdown - Wikipedia</a></li>
+<li><a href="https://blogs.kde.org/2026/11/29/marknote-1.7-the-editor-update/">Marknote 1.7 - The Editor Update - KDE Blogs</a></li>
+<li><a href="https://stackedit.io/">StackEdit – In-browser Markdown editor</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Markdown Editor`, `#Software Update`, `#Text Editor`, `#Version 0.87.3`, `#huihot`
 
 ---
