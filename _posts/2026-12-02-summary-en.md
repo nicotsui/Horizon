@@ -5,53 +5,55 @@ date: 2026-12-02
 lang: en
 ---
 
-> From 316 items, 40 important content pieces were selected
+> From 338 items, 40 important content pieces were selected
 
 ---
 
 **Global Market**
 1. [Warren Buffett&\#x27;s Passing at 96](#item-global-market-1) ⭐️ 9.0/10
-2. [Oil Prices Rise Following Attack on Strait of Hormuz Shipping](#item-global-market-2) ⭐️ 8.0/10
+2. [Oil Prices Rise Following Attacks in Strait of Hormuz](#item-global-market-2) ⭐️ 8.0/10
 3. [China&\#x27;s Export Restrictions on Humanoid Robots](#item-global-market-3) ⭐️ 7.0/10
-4. [Market Volatility and Dollar Strengthening Amid Hawkish Fed Expectations](#item-global-market-4) ⭐️ 7.0/10
-5. [巴菲特投资日本商社推动日经指数涨势](#item-global-market-5) ⭐️ 7.0/10
-6. [US House Passes Landmark Energy Permitting Bill](#item-global-market-6) ⭐️ 7.0/10
-7. [US Inflation Rate May Soon Reach 2%, Caution Advised](#item-global-market-7) ⭐️ 7.0/10
-8. [Central Banks Concerned About Global Payments Systems Attacks](#item-global-market-8) ⭐️ 7.0/10
-9. [UN Secretary-General Calls US Attack on Iran &\#x27;Miscalculation&\#x27;, Sees Deal Possible](#item-global-market-9) ⭐️ 7.0/10
-10. [Wall Street Brokerages Anticipate 2027 Rate Hike Amid Inflation](#item-global-market-10) ⭐️ 7.0/10
-11. [Global Leaders Debate on Politics, AI, and Investment Future](#item-global-market-11) ⭐️ 7.0/10
-12. [Iran Reports Tanker Attacks Near Strait of Hormuz](#item-global-market-12) ⭐️ 7.0/10
-13. [Euro Zone Inflation Eases, December Rate Hike Likely](#item-global-market-13) ⭐️ 7.0/10
-14. [World Economic Forum Leadership Change](#item-global-market-14) ⭐️ 7.0/10
-15. [UN Accuses Israel of War Crimes in Lebanon](#item-global-market-15) ⭐️ 7.0/10
-16. [Oil Shock Fails to Halt 2026 Economic Growth, Leaves Fed in Doubt](#item-global-market-16) ⭐️ 7.0/10
-17. [Gulf Markets Decline Amid Saudi-Houthi Conflict Expansion](#item-global-market-17) ⭐️ 7.0/10
-18. [Canada Sanctions Russia&\#x27;s Missile Programme](#item-global-market-18) ⭐️ 7.0/10
-19. [EU Agrees to Expand and Strengthen Carbon Emissions Border Levy](#item-global-market-19) ⭐️ 7.0/10
-20. [Estonia Closes Border with Russia Amid Suspected Sabotage](#item-global-market-20) ⭐️ 7.0/10
-21. [Exclusive: UAE in Advanced Talks to Buy BrahMos Missile System from India](#item-global-market-21) ⭐️ 7.0/10
-22. [Nvidia&\#x27;s $13 Billion Deal with Alibaba Unit and Inspur-Linked Supplier](#item-global-market-22) ⭐️ 7.0/10
-23. [Oil Prices Rise Amid Iran&\#x27;s Threats to Gulf Exports](#item-global-market-23) ⭐️ 7.0/10
-24. [Argentina&\#x27;s $51 Billion LNG Gamble Aims at Asian Demand](#item-global-market-24) ⭐️ 7.0/10
-25. [Record Diesel Prices Impacting U.S. Shale Margins](#item-global-market-25) ⭐️ 7.0/10
-26. [Russia Loses Major Turkish Oil Buyer](#item-global-market-26) ⭐️ 7.0/10
-27. [Armenia&\#x27;s Constitutional Battle Threatens Peace Deal with Azerbaijan](#item-global-market-27) ⭐️ 7.0/10
-28. [Iran Threatens Persian Gulf Oil Infrastructure](#item-global-market-28) ⭐️ 7.0/10
-29. [Russia Targets Ukraine’s Energy Grid Impact on Financial Markets](#item-global-market-29) ⭐️ 7.0/10
-30. [Tech Budget Shifts Amid U.S. Data Center Restrictions](#item-global-market-30) ⭐️ 7.0/10
+4. [Jensen Huang&\#x27;s Return to Nvidia Highlights U.S.-China AI Talent Competition](#item-global-market-4) ⭐️ 7.0/10
+5. [Mizuho Freezes Commodity Financing Post-Radiant World](#item-global-market-5) ⭐️ 7.0/10
+6. [NATO Foreign Ministers Meeting in Brussels](#item-global-market-6) ⭐️ 7.0/10
+7. [UAE Withdrawal from Sudan Peace Quad Grouping](#item-global-market-7) ⭐️ 7.0/10
+8. [Kenya&\#x27;s Oil Production in Great Rift Valley to Commence After 15-Year Delay](#item-global-market-8) ⭐️ 7.0/10
+9. [Pressure on Bank of Japan Amid Hawkish Fed and Strong Dollar](#item-global-market-9) ⭐️ 7.0/10
+10. [鲁比奥前往北约，外界对美国处理乌克兰战争的方式日益不满](#item-global-market-10) ⭐️ 7.0/10
+11. [Dollar Near 21-Month High, Yen Faces Intervention Risk](#item-global-market-11) ⭐️ 7.0/10
+12. [Indonesian Rupiah Hits Record Low Against US Dollar](#item-global-market-12) ⭐️ 7.0/10
+13. [Tech Giants Shift Budgets to Domestic Chips Post US Restrictions](#item-global-market-13) ⭐️ 7.0/10
+14. [Market Volatility and Dollar Strengthening Amid Hawkish Fed Bets](#item-global-market-14) ⭐️ 7.0/10
+15. [US House Passes Landmark Energy Permitting Bill](#item-global-market-15) ⭐️ 7.0/10
+16. [Trump Announces Turkey&\#x27;s Decision to Abandon Russian S-400 System](#item-global-market-16) ⭐️ 7.0/10
+17. [US Inflation Forecast Analysis](#item-global-market-17) ⭐️ 7.0/10
+18. [Central Banks Concerned About Global Payments Systems Attacks](#item-global-market-18) ⭐️ 7.0/10
+19. [UN Secretary-General&\#x27;s Stance on US-Iran Conflict](#item-global-market-19) ⭐️ 7.0/10
+20. [Wall Street Brokerages Anticipate 2027 Fed Rate Hike](#item-global-market-20) ⭐️ 7.0/10
+21. [Polish Defence Minister&\#x27;s Statement on NATO Eastern Flank Support](#item-global-market-21) ⭐️ 7.0/10
+22. [Iran&\#x27;s Plan to Counter US Blockade](#item-global-market-22) ⭐️ 7.0/10
+23. [Global Leaders Debate on Politics, AI, and Investment Future](#item-global-market-23) ⭐️ 7.0/10
+24. [Iran Reports Tanker Attacks Near Strait of Hormuz](#item-global-market-24) ⭐️ 7.0/10
+25. [欧元区通胀有所缓和，但12月仍可能加息](#item-global-market-25) ⭐️ 7.0/10
+26. [Vitol Highlights Long-Term LNG Risk Premium Due to Hormuz Crisis](#item-global-market-26) ⭐️ 7.0/10
+27. [EU&\#x27;s Russian LNG Imports Reach $11B Before Ban](#item-global-market-27) ⭐️ 7.0/10
+28. [U.S. House Passes Energy Permitting Reform Bill](#item-global-market-28) ⭐️ 7.0/10
+29. [Oil Prices Rise Amid Iran&\#x27;s Threats to Gulf Exports](#item-global-market-29) ⭐️ 7.0/10
+30. [Argentina&\#x27;s $51 Billion LNG Gamble Aims at Asian Demand](#item-global-market-30) ⭐️ 7.0/10
+31. [Record Diesel Prices Impacting U.S. Shale Margins](#item-global-market-31) ⭐️ 7.0/10
+32. [Russia Loses Major Turkish Oil Buyer](#item-global-market-32) ⭐️ 7.0/10
+33. [Tech Giants Adjust Chip Budgets Amid US Restrictions](#item-global-market-33) ⭐️ 7.0/10
 
 **AI Frontier**
-1. [Amazon Ergo: A fast, cost-effective open-weights model](#item-ai-frontier-1) ⭐️ 8.0/10
-2. [Astral&\#x27;s Python Type Checker ty Reaches Version 1.0](#item-ai-frontier-2) ⭐️ 8.0/10
-3. [Google DeepMind Releases Open Model CellGemma for Drug Response Prediction](#item-ai-frontier-3) ⭐️ 8.0/10
-4. [Michael Levin&\#x27;s Platonic Space Hypothesis Explains Emergent Behavior](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [ATProto&\#x27;s Private Data Protocol Enters Beta](#item-ai-frontier-5) ⭐️ 7.0/10
-6. [CellGemma: Predicting cell responses to accelerate cancer research](#item-ai-frontier-6) ⭐️ 7.0/10
-7. [AT Protocol: Spaces Public Beta Launches](#item-ai-frontier-7) ⭐️ 7.0/10
-8. [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](#item-ai-frontier-8) ⭐️ 7.0/10
-9. [报名从速｜来MEET2027！听AI前沿实践者交出“判断”](#item-ai-frontier-9) ⭐️ 7.0/10
-10. [STEVO-Bench模型在NeurIPS&\#x27;26中取得总分第一](#item-ai-frontier-10) ⭐️ 7.0/10
+1. [DeepMind Releases Open Model CellGemma for Drug Reaction Prediction](#item-ai-frontier-1) ⭐️ 8.0/10
+2. [Chinese Academy of Sciences Achieves Highest Rate Laser Communication Experiment](#item-ai-frontier-2) ⭐️ 8.0/10
+3. [ATProto&\#x27;s Private Data Protocol Enters Beta](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [Code-driven AI illustrations are more useful than images from image models](#item-ai-frontier-4) ⭐️ 7.0/10
+5. [Amazon Ergo: A Fast, Cost-Effective Open-Weights Model](#item-ai-frontier-5) ⭐️ 7.0/10
+
+**IT &amp; Open Source**
+1. [亚马逊发布首个开放权重模型 Ergo](#item-it-opensource-1) ⭐️ 8.0/10
+2. [Indoor Environments Contain Microplastics and Nanoplastics](#item-it-opensource-2) ⭐️ 7.0/10
 
 ---
 
@@ -60,257 +62,539 @@ lang: en
 <a id="item-global-market-1"></a>
 ### [Warren Buffett&\#x27;s Passing at 96](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) ⭐️ 9.0/10
 
-Warren Buffett, the iconic investor and CEO of Berkshire Hathaway, has passed away at the age of 96. Buffett, known for his long-term investment strategy and philanthropy, leaves behind a legacy that has profoundly influenced the global financial market. His death marks the end of an era for investors and the financial industry.
+Warren Buffett, the influential investor and CEO of Berkshire Hathaway, has passed away at the age of 96. His death has significant implications for the global financial market, as he was a major figure in the investment world and his influence on the market, his role in shaping investment strategies, and his legacy as an investor make this news of high importance.
 
 rss · CNBC Finance · Dec 2, 01:10
 
-**「Warren Buffett&\#x27;s Investment Legacy」** Warren Buffett, often referred to as the &\#x27;Oracle of Omaha,&\#x27; was a prominent figure in the global financial market. He was known for his value investing strategy, which emphasized buying stocks of companies with strong fundamentals at attractive prices. Buffett&\#x27;s career began with a focus on textiles, but he later transformed Berkshire Hathaway into a diversified holding company with significant investments in insurance, utilities, and other industries. His investment philosophy, which included a focus on long-term value creation and a willingness to hold stocks for extended periods, has had a lasting impact on the investment world. Buffett&\#x27;s approach to investing has been widely studied and emulated, and his success has made him one of the most respected and influential investors of all time.
+**「Warren Buffett&\#x27;s Investment Legacy」** Warren Buffett, the influential investor and CEO of Berkshire Hathaway, was known for his value investing strategy, which emphasized long-term investments in high-quality businesses. Buffett&\#x27;s investment philosophy was heavily influenced by Benjamin Graham, a value-investing guru. He started his career by investing in small, underpriced stocks, but later evolved to focus on buying excellent companies at fair prices. Buffett&\#x27;s approach to investing, characterized by a margin of safety, emotional discipline, and a focus on long-term value, has been a cornerstone of his success. His strategy has delivered legendary returns since 1965, and he has been a prominent figure in the investment world, known for his annual Berkshire Hathaway shareholders meetings, which were often referred to as the &\#x27;Woodstock of Capitalism&\#x27;.
 
-**「Impact」** The passing of Warren Buffett is expected to have a significant impact on the investment landscape, with many investors and financial institutions likely to reevaluate their strategies in light of Buffett&\#x27;s unique approach to investing and leadership style.
+**「Impact」** The passing of Warren Buffett may lead to market uncertainty and a shift in investment strategies, as his unique perspective and investment philosophy have been a guiding force in the financial industry for decades.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.investopedia.com/articles/01/071801.asp">Warren Buffett’s Value Investing Strategy Explained</a></li>
 <li><a href="https://dunham.com/insights/warren-buffett-investing-lessons-strategies-wisdom">Warren Buffett&#x27;s Investment Strategy: Key Principles, Lessons ...</a></li>
-<li><a href="https://www.cnbc.com/video/2026/12/02/warren-buffetts-lasting-impact-on-global-markets.html">Warren Buffett&#x27;s lasting impact on global markets - CNBC Warren Buffett, titan of the investment world, taught the ... Why Buffett’s Philosophy Is More Relevant Than Ever - WSJ Warren Buffett’s Value Investing Strategy ... - Investopedia Warren Buffett’s Investment Strategy and Rules - Investing.com</a></li>
+<li><a href="https://www.investopedia.com/warren-buffett-s-value-investing-strategy-for-wealth-patience-and-quality-12172246">Warren Buffett’s Value Investing Strategy ... - Investopedia</a></li>
+<li><a href="https://www.investopedia.com/articles/01/071801.asp">Warren Buffett’s Value Investing Strategy Explained</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Warren Buffett`, `#Investment`, `#Financial Market`, `#Legacy`, `#Berkshire Hathaway`
+**Tags**: `#Investment`, `#Financial Market`, `#Warren Buffett`, `#Berkshire Hathaway`, `#Legacy`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [Oil Prices Rise Following Attack on Strait of Hormuz Shipping](https://reut.rs/4jvu8RP) ⭐️ 8.0/10
+### [Oil Prices Rise Following Attacks in Strait of Hormuz](https://reut.rs/4jvu8RP) ⭐️ 8.0/10
 
-Oil prices have continued to rise following an attack on shipping in the Strait of Hormuz. This event has led to a significant deviation from expectations, causing a notable increase in oil prices.
+Oil prices have continued to rise following attacks on shipping in the Strait of Hormuz, a significant event affecting global oil supply.
 
 rss · 路透社 Reuters · Dec 2, 06:39
 
-**「Historical Context of Strait of Hormuz Attacks」** The Strait of Hormuz has been a focal point for geopolitical tensions in recent years. In 2026, the situation escalated with Iran initiating attacks on commercial vessels in the Strait of Hormuz, which led to a ceasefire collapse. This was followed by an offensive by Iran&\#x27;s Houthi allies, escalating the Yemeni civil war and resulting in a series of drone and missile attacks on Saudi Arabia. These events have created a volatile environment in the region, with the potential for disruptions in global oil supply.
+**「Background on the Strait of Hormuz」** The Strait of Hormuz is a vital waterway that connects the Persian Gulf to the open ocean, making it one of the most strategically important choke points globally. It is crucial for oil transport, as over 20% of the world&\#x27;s liquefied natural gas and 25% of seaborne oil trade passed through the strait annually from 2023 to 2025. This strait&\#x27;s importance has been a source of tension and conflict, particularly since the 1979 Iranian Revolution, when Iran claimed authority over it.
 
-**「Impact」** The attack on shipping in the Strait of Hormuz has had a concrete impact on global oil markets, leading to a notable increase in oil prices.
+**「Impact」** The incident has led to a continuation of the upward trend in oil prices, impacting commodities and currencies markets.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Iran_war">2026 Iran war - Wikipedia</a></li>
-<li><a href="https://www.nytimes.com/2026/08/18/business/strait-of-hormuz-ship-attack.html">Two Ships Passing Through the Strait of Hormuz Are Attacked</a></li>
-<li><a href="https://www.britannica.com/event/2026-Iran-war">2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Strait_of_Hormuz">Strait of Hormuz - Wikipedia</a></li>
+<li><a href="https://www.history.com/articles/7-historical-fights-over-strait-of-hormuz">The Strait of Hormuz: A Timeline of Tensions - HISTORY</a></li>
+<li><a href="https://www.thoughtco.com/strait-of-hormuz-1435398">Strait of Hormuz - History and Importance - ThoughtCo Strait of Hormuz | Map, Importance, Conflict and Closure ... Strait of Hormuz - Wikipedia The Strategic Importance of the Strait of Hormuz: a ... What is the Strait of Hormuz, and Why Does it Matter? The Strait of Hormuz: A historical perspective on oil’s most ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Oil Prices`, `#Strait of Hormuz`, `#Geopolitical Events`, `#Market Impact`
+**Tags**: `#Oil Prices`, `#Strait of Hormuz`, `#Commodity Market`, `#Geopolitical Event`
 
 ---
 
 <a id="item-global-market-3"></a>
 ### [China&\#x27;s Export Restrictions on Humanoid Robots](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) ⭐️ 7.0/10
 
-China has imposed export restrictions on humanoid robots and related technology, effective from December 29, due to national security concerns. These restrictions apply to robots weighing at least 80 kilograms with a battery or at least 65 kilograms without a battery, and those capable of operating in extreme temperatures or at high speeds. The move is expected to impact global supply chains and the robotics industry, potentially leading to increased compliance costs for Chinese companies and accelerated supply chain diversification.
+China has announced plans to restrict exports of large humanoid robots and related technology starting December 29, citing national security concerns. This move affects robots weighing at least 80 kilograms with a battery or at least 65 kilograms without a battery, and those capable of operating in extreme temperatures or at high speeds. The restrictions also include specific robotic joints and related software and technology. Companies will need to apply for export licenses from the Commerce Ministry.
 
-rss · CNBC Finance · Dec 2, 06:18
+rss · CNBC Finance · Dec 2, 13:11
 
-**「Prior Context of China&\#x27;s Export Controls on Humanoid Robots」** China&\#x27;s decision to impose export restrictions on humanoid robots and related technology stems from a growing concern over national security. This move follows a series of measures aimed at controlling the export of technology, including rules that restrict individuals from leaving the country if they violate tech export controls. The U.S. has also implemented restrictions on imports of advanced robotic devices due to cybersecurity concerns. Despite China being a dominant player in humanoid robot hardware, it relies on parts from other countries, indicating the interconnected nature of the global robotics industry.
+**「Background on China&\#x27;s Humanoid Robot Export Controls」** China has been a major player in the global humanoid robot market, supplying a significant portion of the world&\#x27;s humanoid robots. However, recent developments indicate a shift in China&\#x27;s approach to its technology exports. In July 2026, the U.S. Federal Communications Commission announced restrictions on imports of humanoids and other advanced robotic devices from foreign countries due to cybersecurity concerns. Following this, China responded by planning to impose export controls on some of its most advanced humanoid robots and related technology. These measures are part of a broader effort by China to regulate its burgeoning humanoid robot industry, which includes guidelines for developing &\#x27;smart robots&\#x27; that prioritize human control and safety. The new export controls, effective from December 29, 2026, are aimed at addressing national security concerns and are expected to impact global supply chains and market dynamics.
 
-**「Market Impact」** The imposition of export restrictions on humanoid robots and related technology by China is expected to disrupt global supply chains and complicate international robotics relations, potentially leading to increased compliance costs for Chinese humanoid robot companies and accelerated supply chain diversification.
+**「Market Impact」** The new export controls on humanoid robots and related technology in China are expected to disrupt global supply chains and complicate international robotics relations, potentially leading to increased compliance costs for Chinese humanoid robot companies and accelerated supply chain diversification.
 
 <details><summary>References</summary>
 <ul>
+<li><a href="https://www.cnn.com/2026/07/29/tech/us-china-robot-ban-intl-hnk">China’s humanoid robots have been taking over the global ...</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns">China Restricts Exports of Advanced Humanoid Robots on ...</a></li>
 <li><a href="https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html">China restricts exports of humanoid robots — and underlying tech</a></li>
-<li><a href="https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242">China tightens export controls on advanced robots | AP News</a></li>
-<li><a href="https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots">Why China is tightening export controls on advanced robots</a></li>
+<li><a href="https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html">China restricts exports of humanoid robots — and underlying tech</a></li>
 <li><a href="https://www.therobotreport.com/china-imposes-export-controls-on-robotics/">China imposes export controls on robotics - therobotreport.com</a></li>
-<li><a href="https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242">China tightens export controls on advanced robots | AP News</a></li>
-<li><a href="https://interestingengineering.com/ai-robotics/china-to-restrict-humanoid-robots-exports">China to limit exports of advanced humanoid robots and their ...</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns">China Curbs Some Humanoid Robot Exports Over Security Concerns</a></li>
-<li><a href="https://www.straitstimes.com/asia/east-asia/china-curbs-humanoid-robot-exports-over-security-concerns">China curbs humanoid robot exports over security concerns</a></li>
-<li><a href="https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1">China controls export of ‘legged’ robots with possible ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#China`, `#Robotics`, `#Export Controls`, `#Technology`, `#National Security`
+**Tags**: `#China`, `#Robotics`, `#Export Controls`, `#Technology Policy`, `#Global Supply Chain`
 
 ---
 
 <a id="item-global-market-4"></a>
-### [Market Volatility and Dollar Strengthening Amid Hawkish Fed Expectations](https://reut.rs/4B66z96) ⭐️ 7.0/10
+### [Jensen Huang&\#x27;s Return to Nvidia Highlights U.S.-China AI Talent Competition](https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html) ⭐️ 7.0/10
 
-Market volatility has increased as the dollar strengthens, driven by expectations of a hawkish stance from the Federal Reserve. This shift in market sentiment has been influenced by the anticipation of the Federal Reserve&\#x27;s policy decisions, rather than any official statements.
+Jensen Huang&\#x27;s return to Nvidia as CEO highlights the significance of tech talent in the U.S.-China AI race. This event underscores the broader market dynamics and policy implications, as Chinese AI companies are closing the gap with their U.S. counterparts in engineering and research talent.
 
-rss · 路透社 Reuters · Dec 2, 07:12
+rss · CNBC Finance · Dec 2, 13:21
 
-**「Background on Federal Reserve&\#x27;s Stance and Market Movement」** The recent market volatility and strengthening of the dollar are attributed to expectations of a hawkish stance by the Federal Reserve. This expectation is based on the Federal Reserve&\#x27;s economic projections and policy decisions. In June 2026, the Federal Reserve Board members and presidents provided economic projections under their individual assumptions of projected appropriate monetary policy. Additionally, in March 2026, the Federal Reserve maintained the interest rate paid on reserve balances at 3.65 percent, reflecting a policy stance aimed at controlling inflation and maintaining price stability. The focus of the Fed&\#x27;s policy trajectory in 2026 has been on inflation progress, job-market strength, and the balance between growth and price stability.
+**「Prior U.S.-China AI Competition Dynamics」** The U.S.-China competition in the AI sector has been intensifying, with the U.S. traditionally outspending China on AI research and development. However, the performance gap has narrowed significantly, with the gap between the two nations shrinking to 2.7%. This competition involves various aspects, including models, compute, capital, and the overall geopolitical landscape. Experts have been scrutinizing the robotics competition, manufacturing resilience, economic disruption, public trust, and barriers to widespread adoption in the context of this AI race.
 
-**「Impact」** The strengthening dollar has led to increased volatility in the stock market, reflecting the broader market&\#x27;s reaction to the anticipated Federal Reserve policy.
+**「Impact on Global Financial Markets」** Jensen Huang&\#x27;s return to Nvidia as CEO has significant implications for global financial markets. The competition for AI talent between the U.S. and China, highlighted by Huang&\#x27;s situation, could lead to increased investment in AI research and development, potentially boosting the stock prices of companies in both countries involved in AI technology. This competition also underscores the importance of semiconductor technology and could influence policy decisions regarding trade and technology transfer, affecting the broader tech industry.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm">The Fed - June 17, 2026: FOMC Projections materials ...</a></li>
-<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a1.htm">Implementation Note issued March 18, 2026 - Federal Reserve Board</a></li>
-<li><a href="https://wallstreeteconomicists.com/articles/fed-policy-2026-pathways">fed-policy-2026-pathways: Fed Policy Trajectories 2026</a></li>
+<li><a href="https://digitalinasia.com/china-vs-us-ai-race/">The US–China AI Competition: Models, Compute, Capital and ...</a></li>
+<li><a href="https://www.forbes.com/sites/johnwerner/2026/11/26/the-ai-race-the-us-versus-china-and-our-shared-world/">The AI Race: The U.S. Versus China And Our Shared World</a></li>
+<li><a href="https://digitalstrategy-ai.com/2026/04/17/us-china-standford-ai-index/">US vs China AI Race: Stanford AI Index 2026 Compared</a></li>
+<li><a href="https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html">Opinion | Jensen Huang ’ s Return Won’t Solve China’s A . I . Problems</a></li>
+<li><a href="https://www.theguardian.com/technology/2026/nov/12/jensen-huang-built-an-ai-kingdom-now-hes-gone-will-nvidias-ramparts-be-breached">Jensen Huang built an AI kingdom. Now he’ s gone, will... | The Guardian</a></li>
+<li><a href="https://shattered.io/altman-hard-to-imagine-ai-revolution-without-jensen-huang-zero-answer-on-return/">Altman: AI Boom Unthinkable Without 1 Man, Huang</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Market Volatility`, `#Federal Reserve`, `#Currency Movement`, `#Dollar`, `#Central Bank Policy`
+**Tags**: `#Tech Talent`, `#AI Industry`, `#U.S.-China Tech Competition`, `#Global Financial Markets`, `#Nvidia`
 
 ---
 
 <a id="item-global-market-5"></a>
-### [巴菲特投资日本商社推动日经指数涨势](https://reut.rs/4AjXM3l) ⭐️ 7.0/10
+### [Mizuho Freezes Commodity Financing Post-Radiant World](https://reut.rs/4AgcWGR) ⭐️ 7.0/10
 
-Warren Buffett&\#x27;s significant investment in Japanese trading companies has spurred a strong rally in the Nikkei index, influencing global financial markets.
+Mizuho Financial Group, a major financial institution, has implemented a freeze on certain commodity financing activities in response to the aftermath of the Radiant World situation. This action, confirmed by sources and documents, is expected to have significant implications for the global commodity market.
 
-rss · 路透社 Reuters · Dec 2, 06:55
+rss · 路透社 Reuters · Dec 2, 13:03
 
-**「Background on Warren Buffett&\#x27;s Investment in Japanese Trading Companies」** Warren Buffett&\#x27;s investment in Japanese trading companies is a significant event in the financial world. This investment has been instrumental in driving the Nikkei 225 index, which is a key indicator of the Japanese stock market. The Nikkei 225, which showcases top blue-chip companies, has been influenced by Buffett&\#x27;s early investment in Japan&\#x27;s trading houses. This move has been attributed to governance reforms and global interest reshaping market valuations. The impact of Buffett&\#x27;s investment has been amplified due to the index&\#x27;s prominence, as many financial products linked to the Nikkei 225 are traded worldwide.
+**「Background on Radiant World Situation and Commodity Financing」** The situation with Radiant World has been a significant event in the commodity financing sector. Radiant World, a company involved in iron ore trade finance, has faced allegations and has been under scrutiny. This has led to a cautious approach in the commodity financing market, with major financial institutions like Mizuho reviewing their practices. The impact of these events has been noted in the industry, with lenders and investors keeping a close watch on the developments. This context is crucial in understanding the recent decision by Mizuho to freeze some commodity financing activities.
 
-**「Impact」** This investment has led to a notable increase in the Nikkei index, impacting global financial markets and potentially influencing investor sentiment towards Japanese equities.
+**「Impact」** The freeze in commodity financing by Mizuho is likely to disrupt global commodity trade, potentially leading to increased prices and supply chain disruptions in affected sectors.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Nikkei_225">Nikkei 225 - Wikipedia Berkshire Hathaway&#x27;s Japan trading house bet helped drive ... Index Information - Nikkei Indexes</a></li>
-<li><a href="https://www.investopedia.com/terms/n/nikkei.asp">Nikkei 225: Unraveling Japan&#x27;s Premier Stock Index - Investopedia</a></li>
-<li><a href="https://fastercapital.com/content/The-Nikkei-Effect--How-Japan-s-Market-Impacts-the-Global-Economy-update.html">The Nikkei Effect: How Japan s Market Impacts the Global ...</a></li>
+<li><a href="https://discoveryalert.com/glencore-radiant-world-exposure-iron-ore-trade-finance/">Glencore&#x27;s Radiant World Exposure: Risk &amp; Impact</a></li>
+<li><a href="https://www.gtreview.com/news/global/radiant-world-the-allegations-creditors-and-what-happens-next/">Radiant World: The allegations, creditors and what happens next</a></li>
+<li><a href="https://discoveryalert.com/radiant-world-iron-ore-trade-finance-fragility-crisis/">Radiant World Layoffs: Lenders Back Away From Iron Ore</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Equities`, `#Investment`, `#Central Banks`, `#Nikkei Index`
+**Tags**: `#commodity financing`, `#Mizuho`, `#financial market`, `#Reuters`, `#global markets`
 
 ---
 
 <a id="item-global-market-6"></a>
-### [US House Passes Landmark Energy Permitting Bill](https://reut.rs/4jktKFu) ⭐️ 7.0/10
+### [NATO Foreign Ministers Meeting in Brussels](https://youtube.com/live/xE8dYA3E7LA) ⭐️ 7.0/10
 
-The US House of Representatives has passed a significant energy permitting bill, marking a pivotal legislative development in the energy sector. The bill&\#x27;s passage could have substantial implications for both the domestic energy market and global energy markets.
+NATO foreign ministers convened in Brussels for a meeting, a significant event with potential implications for geopolitical and financial market analysis. The meeting is expected to discuss various international relations and security matters, which could influence global financial markets.
 
-rss · 路透社 Reuters · Dec 2, 02:55
+rss · 路透社 Reuters · Dec 2, 11:43
 
-**「Background on the Energy Permitting Bill」** The energy permitting bill that was passed by the US House is part of a broader legislative effort to streamline the approval process for energy projects. This bill, which was previously passed by the Senate, aims to accelerate the development of various energy projects, including those involving fossil fuels and clean energy, as well as to support datacenter expansion. The bill has faced criticism from environmental groups, who are concerned about the potential environmental impact of speeding up energy projects. The Senate&\#x27;s passage of the bill was marked by a bipartisan vote, indicating a significant level of agreement on the need for energy infrastructure development. The measure&\#x27;s future in the House was uncertain at the time of the Senate&\#x27;s passage.
+**「Background on NATO Foreign Ministers Meeting」** The meeting of NATO Foreign Ministers on December 2, 2026, in Brussels, Belgium, is a significant event in the realm of geopolitical and financial market analysis. This gathering comes after a series of media advisories and preparations, including a detailed media programme released on November 13, 2026. The meeting is expected to focus on key issues such as burden-sharing and the scaling of the integrated transatlantic defense industrial base among NATO allies. U.S. Secretary of State Marco Rubio is among the key participants, emphasizing the importance of these discussions for international relations and potentially affecting global financial markets.
 
-**「Impact」** The passage of this bill is expected to stimulate investment in the energy sector, potentially leading to increased energy production and a shift in market dynamics for energy-related stocks and commodities.
+**「Impact」** The outcome of the NATO foreign ministers&\#x27; meeting could lead to policy changes or statements that might impact global financial markets, including currency values and investment trends.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries">US House advances Trump-backed energy permitting bill</a></li>
-<li><a href="https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2owNkxLMUVoSHJUdV9sWWFtTmlDZ0FQAQ?hl=en-US&amp;gl=US&amp;ceid=US:en">Senate passes bipartisan energy permitting reform bill - Overview</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-20/senate-passes-landmark-bill-to-overhaul-us-energy-permitting">Senate Passes Landmark Bill to Overhaul US Energy Permitting</a></li>
+<li><a href="https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs">Meeting of NATO Ministers of Foreign Affairs, 02-Dec-2026 ...</a></li>
+<li><a href="https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/13/meeting-of-nato-ministers-of-foreign-affairs">Meeting of NATO Ministers of Foreign Affairs | NATO Media ...</a></li>
+<li><a href="https://www.state.gov/secretary-travel/secretary-rubios-travel-to-belgium-december-2-2026/">Secretary Rubio’s Travel to Belgium, December 2, 2026</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Energy Policy`, `#Legislation`, `#US House`, `#Market Implications`, `#Energy Sector`
+**Tags**: `#NATO`, `#Foreign Ministers`, `#Geopolitics`, `#International Relations`, `#Financial Markets`
 
 ---
 
 <a id="item-global-market-7"></a>
-### [US Inflation Rate May Soon Reach 2%, Caution Advised](https://reut.rs/3XZSsUw) ⭐️ 7.0/10
+### [UAE Withdrawal from Sudan Peace Quad Grouping](https://reut.rs/4AkbMKr) ⭐️ 7.0/10
 
-The US inflation rate is expected to soon reach 2%, according to a commentary from Reuters. However, the analysis cautions about the potential consequences of this development.
+The United Arab Emirates \(UAE\) has withdrawn from the quad grouping established to end the war in Sudan. This action could significantly impact ongoing peace efforts and regional stability in the region.
 
-rss · 路透社 Reuters · Dec 1, 19:43
+rss · 路透社 Reuters · Dec 2, 11:43
 
-**「Background on US Inflation Dynamics」** The discussion on the potential decrease of the US inflation rate to 2% is rooted in the broader economic context of the United States. Recent insights from Deloitte suggest that rising inflation, a slowing labor market, and debt-related stress have significantly impacted consumer sentiment. The Bureau of Economic Analysis has reported on the growth of the US economy, which has implications for inflation dynamics. Additionally, U.S. Bank provides analysis on how inflation affects investments, highlighting its impact on purchasing power and business costs. These sources collectively provide a comprehensive view of the economic landscape that informs the current discussion on inflation rates.
+**「Background on UAE&\#x27;s Withdrawal from Sudan Quad Mechanism」** The United Arab Emirates \(UAE\) had been part of a four-country group established with the aim of brokering a peaceful resolution to the ongoing conflict in Sudan. This group, known as the Sudan Quad, included the United States, Saudi Arabia, and Egypt. The withdrawal of the UAE from this mechanism comes amidst ongoing diplomatic efforts to end the war in Sudan. The decision to withdraw was made public, with the UAE citing differences over priorities such as ceasefire and civilian transition. This withdrawal could potentially complicate the already challenging peace process in Sudan and has significant geopolitical implications.
 
-**「Impact」** The potential decrease in inflation to 2% could have significant implications for financial markets and the US economy, although the specific consequences are not detailed in the commentary.
+**「Impact」** The withdrawal of the UAE from the quad grouping may lead to uncertainty in the region, potentially affecting global financial markets and the stability of the Sudanese economy.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.deloitte.com/us/en/insights/topics/economy/spotlight/us-inflation-dynamics-effect-us-economy.html">US inflation dynamics effect on US economy | Deloitte Insights</a></li>
-<li><a href="https://www.ft.com/us-inflation">US inflation - Financial Times</a></li>
-<li><a href="https://www.usbank.com/investing/financial-perspectives/investing-insights/how-does-inflation-affect-investments.html">Analysis: Assessing inflation’s impact - U.S. Bank</a></li>
+<li><a href="https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/">UAE withdraws from Quad grouping set up to end war in Sudan</a></li>
+<li><a href="https://sudantribune.com/article/321896">UAE withdraws from Sudan Quad mechanism with immediate ...</a></li>
+<li><a href="https://www.mofa.gov.ae/en/MediaHub/News/2026/12/2/uae-Sudan">UAE withdraws from Quad on Sudan with immediate effect</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Economic Indicators`, `#Inflation`, `#US Economy`, `#Financial Markets`, `#Central Banks`
+**Tags**: `#Geopolitical Event`, `#Peace Efforts`, `#Regional Stability`, `#Financial Markets`
 
 ---
 
 <a id="item-global-market-8"></a>
-### [Central Banks Concerned About Global Payments Systems Attacks](https://reut.rs/48V29G8) ⭐️ 7.0/10
+### [Kenya&\#x27;s Oil Production in Great Rift Valley to Commence After 15-Year Delay](https://reut.rs/3VniWP5) ⭐️ 7.0/10
 
-A study reveals that central banks are increasingly concerned about attacks on global payment systems, which is expected to impact financial markets significantly.
+Kenya is poised to initiate oil production in the Great Rift Valley following a 15-year delay. This significant development in Kenya&\#x27;s energy sector is expected to influence the oil market and potentially affect global commodity prices.
 
-rss · 路透社 Reuters · Dec 1, 19:11
+rss · 路透社 Reuters · Dec 2, 09:35
 
-**「Background on Central Banks&\#x27; Concerns Over Global Payments Systems Attacks」** Recent studies and reports have highlighted the increasing risks posed by cyber attacks on global financial systems. In October 2026, the International Monetary Fund \(IMF\) identified three key risks: an artificial intelligence-driven market correction, a sharper rise in sovereign bond yields, and cyberattacks. These risks have the potential for broader implications, affecting financial markets and central bank policies. Specifically, central banks are increasingly concerned that sophisticated cyber attacks could take down the world&\#x27;s main payments systems and cause significant damage to economies. This concern was further echoed in a report published by Reuters, which highlighted the growing worries among central banks about global payments systems attacks. These concerns are rooted in the rising cyber threats that pose serious risks to financial stability, as seen in a 2024 IMF report that discussed the impact of cyber risks from increasing digitalization and geopolitical tensions.
+**「Historical Context of the Great Rift Valley Oil Production」** The Great Rift Valley, a complex rift system in East Africa, has been a geological and economic focal point for decades. The region, which includes parts of Kenya, Ethiopia, Uganda, and South Sudan, has been known for its significant oil reserves. Kenya, in particular, has been exploring these reserves for years. The Turkana Basin, a large endorheic basin within the rift system, has been a key area of interest. Previous reports indicate that Kenya has discovered substantial amounts of crude oil in the South Lokichar region, with estimates reaching 600 million barrels. This background information highlights the long-standing potential of the Great Rift Valley as a significant oil-producing region, setting the stage for Kenya&\#x27;s recent announcement to begin oil production after a 15-year delay.
 
-**「Impact」** This concern is likely to lead to increased security measures in the global payment systems, potentially affecting transaction speeds and costs for financial institutions.
+**「Impact」** The commencement of oil production in the Great Rift Valley could lead to increased oil supply in the market, potentially influencing global commodity prices and affecting the oil market dynamics.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.imf.org/en/blogs/articles/2026/10/12/global-financial-markets-face-rising-risks-from-ai-bond-yields-and-cyberattacks">Global Financial Markets Face Rising Risks From AI, Bond ...</a></li>
-<li><a href="https://www.reuters.com/business/central-banks-concerned-about-global-payments-systems-attacks-study-shows-2026-12-01/">Central banks concerned about global payments systems attacks ...</a></li>
-<li><a href="https://www.imf.org/en/blogs/articles/2024/04/09/rising-cyber-threats-pose-serious-concerns-for-financial-stability">Rising Cyber Threats Pose Serious Concerns for Financial ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Turkana_Basin">Turkana Basin - Wikipedia</a></li>
+<li><a href="https://geology.com/articles/east-africa-rift.shtml">East Africa&#x27;s Great Rift Valley : A Complex Rift System</a></li>
+<li><a href="https://www.theeastafrican.co.ke/business/Kenya-to-go-it-alone-in-oil-pipeline-project/-/2560/3104700/-/80dswk/-/index.html">Kenya to go it alone in oil pipeline project - The EastAfrican</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Central Banks`, `#Financial Markets`, `#Payment Systems`, `#Security Threats`
+**Tags**: `#Energy Sector`, `#Oil Production`, `#Kenya`, `#Global Commodity Prices`, `#Market Development`
 
 ---
 
 <a id="item-global-market-9"></a>
-### [UN Secretary-General Calls US Attack on Iran &\#x27;Miscalculation&\#x27;, Sees Deal Possible](https://reut.rs/4AlP30N) ⭐️ 7.0/10
+### [Pressure on Bank of Japan Amid Hawkish Fed and Strong Dollar](https://reut.rs/4AfVj9D) ⭐️ 7.0/10
 
-The UN Secretary-General has labeled the recent US attack on Iran as a &\#x27;miscalculation&\#x27; and expressed optimism that a diplomatic deal with Iran is still achievable.
+The Bank of Japan is under pressure in policy communication and interest rate hike plans due to the hawkish stance of the Federal Reserve and a strong dollar. This pressure stems from the Federal Reserve&\#x27;s policies and the impact of a strong dollar on global financial markets.
 
-rss · 路透社 Reuters · Dec 1, 18:55
+rss · 路透社 Reuters · Dec 2, 09:19
 
-**「Background on US-Iran Relations and Geopolitical Tensions」** The relationship between the United States and Iran has been strained for decades, with recent tensions escalating following the US withdrawal from the Iran nuclear deal in 2018. This withdrawal has led to increased sanctions against Iran, causing economic hardship and contributing to regional instability. The recent attack on Iran by the US has further heightened tensions, with both countries on the brink of conflict. This situation has significant implications for global financial markets, as it could disrupt oil supplies and lead to a broader geopolitical crisis.
+**「Background on the Bank of Japan&\#x27;s Policy Pressure」** The Bank of Japan is currently under pressure in its policy communication and interest rate hike plans. This pressure stems from the hawkish stance of the Federal Reserve and the strong dollar, which have significant implications for global financial markets. The Federal Reserve&\#x27;s recent statements and actions have been interpreted as a shift towards a more hawkish policy, which has led to expectations of higher interest rates. Additionally, the strong dollar has put further pressure on the Bank of Japan, as it needs to navigate the complexities of its monetary policy in response to these external factors.
 
-**「Impact」** This statement could potentially ease market tensions related to US-Iran relations, potentially leading to a more stable geopolitical environment and potentially affecting global financial markets positively.
+**「Impact」** The pressure on the Bank of Japan could lead to a delay in its interest rate hike plans, affecting the currency markets and potentially impacting the global financial landscape.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.bbc.com/news/topics/cx2jyv8j8gwt">US -Israel war with Iran | Latest News and Updates | BBC News</a></li>
-<li><a href="https://www.aljazeera.com/tag/israel-iran-conflict/">US -Israel war on Iran | US -Israel war... | Today&#x27;s latest from Al Jazeera</a></li>
-<li><a href="https://www.theguardian.com/world/us-israel-war-on-iran">US -Israel war on Iran | The Guardian</a></li>
+<li><a href="https://warrenyang.blog.caixin.com/archives/209442">warrenyang.blog.caixin.com/archives/209442</a></li>
+<li><a href="https://www.theblockbeats.info/flash/320567">theblockbeats.info/flash/320567</a></li>
+<li><a href="https://m.21jingji.com/article/20260829/herald/07d828b95715d81500137c564febb68f.html">沃什释放 鹰 派 信号 美 联 储 为何再度聚焦通胀？ - 21财经</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Geopolitical Events`, `#International Relations`, `#Market Sentiment`, `#US-Iran Relations`
+**Tags**: `#Central Banks`, `#Interest Rates`, `#Currency Markets`, `#Global Financial News`
 
 ---
 
 <a id="item-global-market-10"></a>
-### [Wall Street Brokerages Anticipate 2027 Rate Hike Amid Inflation](https://reut.rs/4Bam7ZL) ⭐️ 7.0/10
+### [鲁比奥前往北约，外界对美国处理乌克兰战争的方式日益不满](https://reut.rs/3Vp9Z7F) ⭐️ 7.0/10
 
-Wall Street brokerages are forecasting that the Federal Reserve will raise interest rates in 2027, driven by the persistence of inflation. This expectation is based on market speculation and not official statements from the Federal Reserve.
+Sen. Rubio&\#x27;s visit to NATO amid growing frustration over the US handling of the Ukraine war.
 
-rss · 路透社 Reuters · Dec 1, 17:35
+rss · 路透社 Reuters · Dec 2, 08:47
 
-**「Prior Federal Reserve Rate Decisions and Economic Context」** The anticipation of the Federal Reserve increasing interest rates in 2027 is rooted in the recent rate decisions and economic conditions. In September 2026, the Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 3.75%-4%, marking its first increase since 2023. This decision was a response to the ongoing economic challenges, including inflation. The possibility of further rate hikes in 2027 is a continuation of this policy path, reflecting the Federal Reserve&\#x27;s commitment to controlling inflation. For context, the Federal Reserve has historically used interest rate adjustments as a tool to manage economic growth and inflation.
-
-**「Impact」** The anticipation of higher interest rates in 2027 could lead to increased borrowing costs for consumers and businesses, potentially slowing down economic growth and affecting various sectors of the economy.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html">Fed rate decision September 2026: Rates rise to 3.75%-4%</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Inflation`, `#Federal Reserve`, `#Interest Rates`, `#Market Expectations`, `#Economic Policy`
+**Tags**: `#Geopolitical Events`, `#NATO`, `#Ukraine War`, `#US Foreign Policy`, `#Global Financial Markets`
 
 ---
 
 <a id="item-global-market-11"></a>
-### [Global Leaders Debate on Politics, AI, and Investment Future](https://reut.rs/49u2oIq) ⭐️ 7.0/10
+### [Dollar Near 21-Month High, Yen Faces Intervention Risk](https://reut.rs/4fIT86N) ⭐️ 7.0/10
 
-Global leaders engaged in a debate at the Reuters NEXT New York event, focusing on politics, the impact of artificial intelligence \(AI\), and the future of investment. The discussion covered significant topics affecting global financial markets.
+The US dollar remains close to a 21-month high, while the Japanese yen is facing increasing risk of intervention, reflecting significant movements in the global currency markets.
+
+rss · 路透社 Reuters · Dec 2, 08:47
+
+**「Currency Market Dynamics」** The recent movements in the currency markets have been influenced by a combination of economic data and policy expectations. The dollar&\#x27;s rise to a 21-month high can be attributed to strong economic data and market expectations of further interest rate hikes by the Federal Reserve. Meanwhile, the yen&\#x27;s depreciation and the increasing risk of intervention by the Japanese government reflect concerns over the country&\#x27;s economic outlook and the effectiveness of previous intervention measures.
+
+**「Impact」** This situation could lead to increased volatility in currency markets, potentially affecting global trade and investment flows.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://finance.sina.com.cn/stock/bxjj/2026-12-02/doc-inkatrpf2609977.shtml">美元触及21个月高位后小幅回落，美股科技股涨势降温</a></li>
+<li><a href="https://www.fxbrokertrust.com/zh-cn/insights/9368">美元创21个月新高金价承压 市场等待美国就业数据定方向 | FXBrokerTru...</a></li>
+<li><a href="https://zh.tradingeconomics.com/united-states/currency/news/606110">强劲数据支撑美元徘徊于二十一个月高位</a></li>
+<li><a href="https://news.10jqka.com.cn/20260717/c678246487.shtml">口头 干 预 失灵！ 日 本财长释放数周最强稳汇信号， 日 元 仍逼近40年低位</a></li>
+<li><a href="https://www.yicai.com/news/103357663.html">yicai.com/news/103357663.html</a></li>
+<li><a href="https://www.fhjituancn.com/news-content/3649489/">日 元 ： 干 预 风 险 影响外汇关注点 – BNY</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#currency markets`, `#dollar`, `#yen`, `#intervention risk`, `#financial news`
+
+---
+
+<a id="item-global-market-12"></a>
+### [Indonesian Rupiah Hits Record Low Against US Dollar](https://reut.rs/4ty0n7q) ⭐️ 7.0/10
+
+The Indonesian rupiah has reached a new historical low, trading at 18,400 per US dollar. This significant depreciation of the currency has implications for global financial markets, particularly those focused on emerging market currencies.
+
+rss · 路透社 Reuters · Dec 2, 08:15
+
+**「Background on Indonesia&\#x27;s Rupiah Decline」** The decline of the Indonesian Rupiah to a record low against the US dollar can be attributed to several factors. Firstly, the US Dollar has gained strength due to the anticipation of a rate hike by the US Federal Reserve, with markets pricing in a 93.5% chance of a December hike. Additionally, disappointing October Retail Sales and Industrial Production data from China, a major trading partner for Indonesia, have also contributed to the weakening of the Rupiah. The US Dollar Index \(DXY\) has been hovering at elevated levels, and the 10-year US Treasury yield has remained above five percent, further strengthening the US Dollar. These global economic factors have had a significant impact on emerging market currencies, including the Indonesian Rupiah.
+
+**「Impact」** The record low of the Indonesian rupiah against the US dollar is likely to impact emerging market currencies and could lead to increased volatility in the global financial markets.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.fxstreet.com/news/indonesian-rupiah-struggles-as-us-dollar-gains-on-hawkish-fed-odds-202611160518">Indonesian Rupiah struggles as US Dollar gains on hawkish Fed odds</a></li>
+<li><a href="https://bernamabiz.com/news.php?id=2634849">BernamaBiz - Ringgit Opens Almost Flat Against US Dollar Amid...</a></li>
+<li><a href="https://nairametrics.com/2026/11/25/naira-hits-eight-month-low-against-us-dollar-prompting-cbn-intervention/">Naira hits eight-month low against US dollar , prompting... - Nairametrics</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#currency`, `#exchange rate`, `#Indonesia`, `#financial market`, `#emerging market`
+
+---
+
+<a id="item-global-market-13"></a>
+### [Tech Giants Shift Budgets to Domestic Chips Post US Restrictions](https://reut.rs/4kNYwZS) ⭐️ 7.0/10
+
+Major Chinese tech companies, including Tencent, Alibaba, and ByteDance, are reallocating budgets from Nvidia to domestic chips in response to recent US restrictions. This shift is expected to impact the technology and finance sectors significantly.
+
+rss · 路透社 Reuters · Dec 2, 07:59
+
+**「Background on US Restrictions and Chinese Tech Company Response」** The recent shift in budget allocation by major Chinese tech companies, such as Tencent, Alibaba, and ByteDance, from Nvidia to domestic chips is a direct response to the new export controls implemented by the United States. These controls, which became effective on October 7, 2022, are aimed at restricting China&\#x27;s access to and development of advanced computing and semiconductor manufacturing items. The restrictions have made it challenging for Chinese companies to obtain high-tech AI chips, leading to a search for alternative solutions, including the development and adoption of domestic chips. This shift in strategy reflects the broader impact of geopolitical tensions on the technology sector and corporate strategies.
+
+**「Impact」** The reallocation of budgets from Nvidia to domestic chips is likely to boost the domestic semiconductor industry, potentially leading to increased investment and innovation in this sector.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China">United States New Export Controls on Advanced... - Wikipedia</a></li>
+<li><a href="https://www.dw.com/en/how-chinese-companies-circumvent-chips-sanctions-in-southeast-asia/a-80041002">US tries to restrict Chinese offshore computing capacity</a></li>
+<li><a href="https://www.bloomberg.com/graphics/2024-us-china-containment/">Why the US Is Struggling to Stop China ’s Tech Supremacy Push</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Technology`, `#Financial Markets`, `#Geopolitical`, `#Corporate Strategy`
+
+---
+
+<a id="item-global-market-14"></a>
+### [Market Volatility and Dollar Strengthening Amid Hawkish Fed Bets](https://reut.rs/4B66z96) ⭐️ 7.0/10
+
+Market volatility has increased as the dollar strengthens, driven by bets on a hawkish stance from the Federal Reserve. This shift in market sentiment has been influenced by recent rate decisions and data releases that deviated from expectations, impacting both the dollar and equities.
+
+rss · 路透社 Reuters · Dec 2, 07:12
+
+**「Background on Federal Reserve&\#x27;s Hawkish Stance」** The current market volatility and the strengthening of the dollar are attributed to the Federal Reserve&\#x27;s recent hawkish stance. This shift has been a significant topic of discussion in financial markets, with the Fed&\#x27;s hawkish direction reshaping currency markets and influencing expectations for rate cuts and equity volatility. The surprise hawkish note from the Federal Reserve&\#x27;s new Chairman Kevin Warsh has prompted a step-change in U.S. dollar sentiment and a new direction in market expectations. This follows the Federal Reserve&\#x27;s decision to raise rates to 4.00%, which has been interpreted as a hawkish move by the market.
+
+**「Impact」** The strengthening dollar has led to increased volatility in the stock market, as investors react to the possibility of a more aggressive monetary policy from the Federal Reserve.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.valuethemarkets.com/cryptocurrency/news/the-federal-reserves-shift-impacts-on-currency-and-equity-markets">The Federal Reserve&#x27;s Shift: Impacts on Currency and Equity ...</a></li>
+<li><a href="https://www.morningstar.com/news/marketwatch/20260619111/why-the-feds-hawkish-stance-signals-a-step-change-in-us-dollar-sentiment-and-a-new-direction">Why the Fed&#x27;s hawkish stance signals a step-change in U.S ...</a></li>
+<li><a href="https://www.hfm.com/int/en/analysis/hawkish-fed-hike-whats-next-markets">A Hawkish Fed Hike: What’s Next For the Market? - hfm.com</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Financial Markets`, `#Federal Reserve`, `#Dollar`, `#Equities`, `#Rate Decisions`
+
+---
+
+<a id="item-global-market-15"></a>
+### [US House Passes Landmark Energy Permitting Bill](https://reut.rs/4jktKFu) ⭐️ 7.0/10
+
+The US House of Representatives has passed a significant energy permitting bill, which could have a substantial impact on energy markets and policy. The bill&\#x27;s passage marks a significant legislative development in the United States.
+
+rss · 路透社 Reuters · Dec 2, 02:55
+
+**「Background on the Energy Permitting Bill」** The US House of Representatives recently passed a landmark energy permitting bill, which is a significant legislative development. This bill is designed to streamline the process of building power lines, pipelines, and other infrastructure necessary for modernizing power grids and promoting clean energy development. It has received overwhelming support from Democrats in both the House and the Senate, although some members, such as Rep. Huffman and Sen. Merkley, opposed it due to its permitting provisions.
+
+**「Impact」** The passage of this bill is expected to lead to increased efficiency and reduced regulatory hurdles in the energy sector, potentially boosting investment and innovation in renewable energy sources.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://hotair.com/tree-hugging-sister/2026/12/01/the-house-has-passed-the-permitting-bill-n3821514">The House Has Passed the Permitting Bill – HotAir</a></li>
+<li><a href="https://www.theguardian.com/us-news/2026/nov/20/what-to-know-permitting-bill-energy-passed">What to know about the US permitting bill , from... | The Guardian</a></li>
+<li><a href="https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform">It’s now or never for permitting reform in Congress</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Energy Policy`, `#Legislation`, `#US House`, `#Energy Markets`
+
+---
+
+<a id="item-global-market-16"></a>
+### [Trump Announces Turkey&\#x27;s Decision to Abandon Russian S-400 System](https://reut.rs/4f9J6eL) ⭐️ 7.0/10
+
+President Trump announced that Turkey has agreed to abandon the Russian S-400防空系统, a significant geopolitical move that could impact global security and defense markets.
+
+rss · 路透社 Reuters · Dec 1, 20:47
+
+**「Background on Turkey&\#x27;s Decision to Abandon Russian S-400 Air Defense System」** In 2019, Turkey purchased the Russian S-400 air defense system, leading to tensions with the United States. The U.S. responded by removing Turkey from the F-35 fighter jet program and imposing sanctions. The situation has been a point of contention between Turkey and the U.S. for seven years. On December 1, 2026, former President Trump announced that Turkey had agreed to abandon the Russian-made S-400 air defense system, potentially paving the way for the U.S. to provide Turkey with F-35 fighter jets. This decision comes after years of negotiations and could have significant implications for global security and defense markets.
+
+**「Impact」** This decision may lead to a realignment of defense policies in the region, potentially affecting defense contracts and military alliances.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.sohu.com/a/1109382676_122654188">折腾了七年，土耳其终于要放弃俄防空了？美国这关可没那么好过_特朗普...</a></li>
+<li><a href="https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_02_910715.shtml">“土耳其已同意放弃俄制S-400，换美制F-35”</a></li>
+<li><a href="https://ua.news/cn/world/turechchina-gotova-vidmovitisia-vid-rosiiskikh-s-400-zaradi-amerikanskikh-vinishchuvachiv-f-35-bloomberg">据彭博社报道，土耳其准备放弃俄罗斯的S-400系统，以换取美国的F-35战...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Geopolitical Events`, `#Defense Policy`, `#Turkey`, `#Russia`, `#Global Security`
+
+---
+
+<a id="item-global-market-17"></a>
+### [US Inflation Forecast Analysis](https://reut.rs/3XZSsUw) ⭐️ 7.0/10
+
+The analysis suggests that US inflation may soon decrease to 2%, a level that is generally considered desirable. However, it cautions about the broader implications of such a decrease, urging readers to be cautious in their expectations.
+
+rss · 路透社 Reuters · Dec 1, 19:43
+
+**「Historical Inflation Trends and Federal Reserve Policies」** The discussion on the potential decrease of US inflation to 2% is rooted in the historical trends of inflation in the United States. Over the years, the Federal Reserve has implemented various policies to manage inflation rates. For instance, the Federal Reserve has been closely monitoring the Consumer Price Index \(CPI\) to gauge inflation trends. The CPI forecast for the years 2026, 2027, and 2028 indicates a gradual decrease in inflation rates, which has led to the current speculation about inflation possibly dropping to 2%. This trend is further supported by the Federal Reserve Bank of Cleveland&\#x27;s inflation expectations, which provide a long-term outlook on inflation. These forecasts and expectations are crucial in understanding the current economic climate and the potential impact of inflation reaching 2%.
+
+**「Impact」** The potential decrease in US inflation to 2% could positively impact financial markets by reducing borrowing costs and increasing consumer spending. However, it may also indicate a slower economic growth, which could have implications for sectors like real estate and consumer goods.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.forecasts.org/inflation.htm">U.S. Inflation Rate Forecast | Financial Forecast Center</a></li>
+<li><a href="https://www.clevelandfed.org/indicators-and-data/inflation-expectations">Inflation Expectations - Federal Reserve Bank of Cleveland CPI FORECAST 2026, 2027, 2028 - Long Forecast 26-Year Expected Inflation - FRED | St. Louis Fed Top Stories 2026 U.S. Inflation Rate &amp; CPI United States Inflation CPI Forecast 2026/2027 Our economic outlook for the United States | Vanguard</a></li>
+<li><a href="https://longforecast.com/us-cpi">CPI FORECAST 2026, 2027, 2028 - Long Forecast</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Inflation`, `#US Economy`, `#Financial Markets`, `#Central Banks`, `#Economic Forecast`
+
+---
+
+<a id="item-global-market-18"></a>
+### [Central Banks Concerned About Global Payments Systems Attacks](https://reut.rs/48V29G8) ⭐️ 7.0/10
+
+A study reveals that central banks are expressing concerns over potential attacks on global payment systems, which could have significant implications for various financial markets.
+
+rss · 路透社 Reuters · Dec 1, 19:11
+
+**「Background on Global Payments Systems and Central Bank Concerns」** The global payments system has evolved significantly with the advent of digital currencies and blockchain technology. Central banks have been monitoring these developments closely, as they are increasingly concerned about the security and stability of these systems. Previous studies and reports have highlighted the potential vulnerabilities in the global payments infrastructure, which could be exploited by malicious actors. This concern has been further exacerbated by the rapid growth of digital payments and the increasing reliance on global financial systems for cross-border transactions.
+
+**「Impact」** This concern among central banks may lead to increased security measures in global payment systems, potentially affecting transaction speeds and costs across financial markets.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.mckinsey.com/industries/financial-services/our-insights/the-stable-door-opens-how-tokenized-cash-enables-next-gen-payments">Stablecoins payments infrastructure for modern finance | McKinsey</a></li>
+<li><a href="https://www.americanbanker.com/payments-intelligence">Payments Intelligence | Expert Insights for... | American Banker</a></li>
+<li><a href="https://www.payoneer.com/resources/">Financial Resources &amp; Global Business Guides | Payoneer</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Central Banks`, `#Global Payments`, `#Security Threats`, `#Financial Markets`
+
+---
+
+<a id="item-global-market-19"></a>
+### [UN Secretary-General&\#x27;s Stance on US-Iran Conflict](https://reut.rs/4AlP30N) ⭐️ 7.0/10
+
+The UN Secretary-General has termed a potential US attack on Iran as a &\#x27;miscalculation&\#x27; and expressed hope that a deal with Iran is still possible. This statement comes amidst heightened geopolitical tensions and has significant implications for global financial markets.
+
+rss · 路透社 Reuters · Dec 1, 18:55
+
+**「Background on Iran-US Relations and Geopolitical Tensions」** The relationship between Iran and the United States has been strained for decades, with historical events such as the 1953 coup, the 1979 hostage crisis, and ongoing tensions over nuclear programs and regional influence contributing to the current state of affairs. During the Biden administration \(2021–2025\), efforts were made to revive the 2015 nuclear agreement, which aimed to limit Iran&\#x27;s nuclear capabilities in exchange for the lifting of sanctions. However, these efforts were met with challenges, including regional tensions, sanctions, cyberattacks, and proxy conflicts. The recent statement by the UN Secretary-General regarding a potential US attack on Iran and the optimism about reaching a deal reflect the ongoing complexity and delicacy of the Iran-US relationship in the geopolitical landscape.
+
+**「Market Impact」** The UN Secretary-General&\#x27;s statement regarding the US attack on Iran as a &\#x27;miscalculation&\#x27; and optimism about the possibility of reaching a deal has significant implications for global financial markets. This could potentially ease geopolitical tensions, leading to a stabilizing effect on oil prices and currency markets, thereby reducing the risk of a recession in Gulf countries and mitigating the impact on energy markets and global trade.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Iran%E2%80%93United_States_relations">Iran–United States relations - Wikipedia</a></li>
+<li><a href="https://www.britannica.com/topic/US-Iran-Relations-A-Timeline">U.S.-Iran Relations: A Timeline | 1953 Coup, Hostage Crisis ...</a></li>
+<li><a href="https://www.cfr.org/articles/us-relations-iran">U.S. Relations With Iran - Council on Foreign Relations</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war">Economic impact of the 2026 Iran war - Wikipedia</a></li>
+<li><a href="https://www.linkedin.com/posts/marcy-block_the-escalation-in-tensions-between-the-us-activity-7436028569849376768-FYf1">US Iran Tensions Impact Energy Markets and Global ... | LinkedIn</a></li>
+<li><a href="https://icdstudies.com/hormuz-a-looming-danger-can-the-global-economy-survive/">Hormuz: A Looming Danger… Can the Global Economy Survive?</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Geopolitical Tensions`, `#Iran-US Relations`, `#Global Financial Markets`, `#Geopolitical Events`
+
+---
+
+<a id="item-global-market-20"></a>
+### [Wall Street Brokerages Anticipate 2027 Fed Rate Hike](https://reut.rs/4Bam7ZL) ⭐️ 7.0/10
+
+Wall Street brokerages are forecasting that the Federal Reserve will increase interest rates in 2027, attributing this expectation to the persistence of inflation.
+
+rss · 路透社 Reuters · Dec 1, 17:35
+
+**「Federal Reserve Meeting Schedule and Inflation Context」** The anticipation of the Federal Reserve raising interest rates in 2027 is rooted in the ongoing inflationary pressures. The Federal Reserve&\#x27;s Federal Open Market Committee \(FOMC\) holds eight regularly scheduled meetings annually, with the last meeting of 2026 scheduled for December 8-9. The 2027 meeting schedule begins with a meeting from January 26-27. These meetings are crucial for monitoring and making decisions on monetary policy, including interest rate adjustments. The Federal Reserve&\#x27;s focus on inflation, as reflected in its meeting schedules and policy statements, is a key factor in the expectation of interest rate hikes in 2027.
+
+**「Impact」** This anticipation could lead to increased borrowing costs for consumers and businesses, potentially slowing down economic growth and affecting various sectors sensitive to interest rate changes.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Meeting calendars and information - Federal Reserve Board</a></li>
+<li><a href="https://economyandmarkets.org/policy/fed-meeting-schedule">Fed meeting schedule 2026–2027: every FOMC date and what to ...</a></li>
+<li><a href="https://interestratedecision.com/central-bank-calendar-2027/">Central Bank Calendar 2027 Printable: Every Rate Decision Date</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Inflation`, `#Federal Reserve`, `#Interest Rates`, `#Monetary Policy`, `#Economic Forecast`
+
+---
+
+<a id="item-global-market-21"></a>
+### [Polish Defence Minister&\#x27;s Statement on NATO Eastern Flank Support](https://reut.rs/4lobHkh) ⭐️ 7.0/10
+
+Poland&\#x27;s Defence Minister announced that the country will provide immediate support to NATO if the eastern flank is attacked, highlighting the country&\#x27;s commitment to the alliance&\#x27;s security.
 
 rss · 路透社 Reuters · Dec 1, 16:15
 
-**「Background on Reuters NEXT New York Event」** The Reuters NEXT New York event is a significant gathering that brings together global policymakers, CEOs, investors, and innovators. It serves as a platform to discuss and interpret the year&\#x27;s shifting influence across power, capital, and technology. The event, held in December 2026, is known for convening heads of state, CEOs, and policymakers for candid discussions on the forces shaping the global economy. This annual event is part of Reuters Events&\#x27; global leadership franchise, which focuses on setting a course of action for the upcoming year.
+**「NATO and its Eastern Flank」** The North Atlantic Treaty Organization \(NATO\) is a military alliance consisting of 32 member states, primarily in Europe with two in North America. NATO&\#x27;s role includes supporting the security of its member states. The eastern flank of NATO is a significant area of focus, with multinational battlegroups located in member countries to enhance security. This region has been a point of emphasis due to geopolitical tensions, with Poland playing a growing role in NATO&\#x27;s eastern military infrastructure, including missile defence.
 
-**「Impact」** The debate is expected to have a concrete impact on investment trends and policies, as global leaders&\#x27; insights on AI and political landscapes could shape future market directions and regulatory frameworks.
+**「Impact」** This statement could potentially enhance market stability by reinforcing the security of NATO member states, which may positively influence investor confidence in the region.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/NATO">NATO - Wikipedia</a></li>
+<li><a href="https://www.nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank">Strengthening NATO ’s eastern flank | NATO Topic</a></li>
+<li><a href="https://defencematters.eu/trump-article-5-poland-nato-eastern-flank-deterrence/">Trump’s Article 5 Assurance to Poland Puts NATO ’s Eastern Flank ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#NATO`, `#Geopolitical`, `#Security`, `#Financial Markets`, `#Poland`
+
+---
+
+<a id="item-global-market-22"></a>
+### [Iran&\#x27;s Plan to Counter US Blockade](https://reut.rs/3Vm7Fyg) ⭐️ 7.0/10
+
+Iran has announced plans to counter the US blockade, which could potentially impact global financial markets, particularly in the context of oil prices and regional stability.
+
+rss · 路透社 Reuters · Dec 1, 16:15
+
+**「Historical Context of Iran-US Relations」** The recent announcement by Iran of its plans to counter the US blockade is part of a broader context of strained relations between Iran and the United States. This tension has been evident in various forms, including military buildups and conflicts in the region. For instance, in August 2026, Banque Misr in the UAE was targeted with secondary sanctions due to its relations with the Iranian regime. The situation is further complicated by the ongoing conflict between the US and Israel, which has implications for regional stability and geopolitical dynamics.
+
+**「Impact」** The implementation of Iran&\#x27;s plan to counter the US blockade may lead to increased volatility in global financial markets, especially in the oil sector, due to concerns over oil supply and regional stability.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Economic_D-Day">Economic D-Day - Wikipedia</a></li>
+<li><a href="https://www.aljazeera.com/tag/israel-iran-conflict/">US -Israel war on Iran | US -Israel war... | Today&#x27;s latest from Al Jazeera</a></li>
+<li><a href="https://www.bbc.com/news/topics/cx2jyv8j8gwt">US -Israel war with Iran | Latest News and Updates | BBC News</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Geopolitical Events`, `#Iran`, `#US Relations`, `#Financial Markets`, `#Oil Prices`
+
+---
+
+<a id="item-global-market-23"></a>
+### [Global Leaders Debate on Politics, AI, and Investment Future](https://reut.rs/49u2oIq) ⭐️ 7.0/10
+
+Global leaders engaged in a live debate at the Reuters NEXT New York event, focusing on politics, artificial intelligence, and the future of investment. The discussion is expected to have significant implications for various financial markets.
+
+rss · 路透社 Reuters · Dec 1, 16:15
+
+**「Background on Reuters NEXT New York Event」** The Reuters NEXT New York event is a significant gathering that brings together global policymakers, CEOs, investors, and innovators. It serves as a platform to discuss the forces reshaping the global economy. The event, held in December 2026, is known for its candid discussions and its role in setting a course of action for the upcoming year. It is a flagship edition of Reuters Events&\#x27; global leadership franchise, attracting heads of state, CEOs, and policymakers for a two-day program focused on the economic landscape.
+
+**「Impact」** The debate is likely to influence investment strategies and market trends, as leaders&\#x27; insights on political and technological developments can shape the direction of financial markets.
 
 <details><summary>References</summary>
 <ul>
@@ -321,311 +605,153 @@ rss · 路透社 Reuters · Dec 1, 16:15
 </ul>
 </details>
 
-**Tags**: `#Global Financial Markets`, `#Leadership Debate`, `#AI in Finance`, `#Investment Trends`
-
----
-
-<a id="item-global-market-12"></a>
-### [Iran Reports Tanker Attacks Near Strait of Hormuz](https://reut.rs/49wLZTu) ⭐️ 7.0/10
-
-Iran has reported that three tankers were struck by naval mines near the Strait of Hormuz, a strategically vital waterway for global oil supply.
-
-rss · 路透社 Reuters · Dec 1, 15:43
-
-**「Background on the Strait of Hormuz」** The Strait of Hormuz is a strategically vital waterway located between the Persian Gulf and the Gulf of Oman. It is a major shipping route for oil, with a significant portion of the world&\#x27;s oil supply passing through it. The strait is bordered by Iran to the north and the Musandam Peninsula under the Musandam Governorate of Oman, with a portion of the southwest of the peninsula under the United Arab Emirates \(UAE\). The area has a history of maritime incidents and tensions, particularly involving oil shipments and security risks.
-
-**「Impact」** The incident has the potential to disrupt global oil markets, as the Strait of Hormuz is a key shipping route for oil exports.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Strait_of_Hormuz">Strait of Hormuz - Wikipedia</a></li>
-<li><a href="https://www.brookesbell.com/news-and-knowledge/the-maritime-history-of-the-strait-of-hormuz/">The Maritime History of the Strait of Hormuz - Brookes Bell</a></li>
-<li><a href="https://www.history.com/articles/7-historical-fights-over-strait-of-hormuz">The Strait of Hormuz: A Timeline of Tensions - HISTORY</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Iran`, `#Strait of Hormuz`, `#Tanker Attack`, `#Maritime Security`, `#Oil Market`
-
----
-
-<a id="item-global-market-13"></a>
-### [Euro Zone Inflation Eases, December Rate Hike Likely](https://reut.rs/4tyuoUL) ⭐️ 7.0/10
-
-Euro zone inflation has shown signs of easing, but the European Central Bank is still expected to raise interest rates in December. This decision is influenced by the ongoing inflationary pressures in the region.
-
-rss · 路透社 Reuters · Dec 1, 15:11
-
-**「Prior Euro Zone Inflation Trends」** The Euro zone has recently experienced a decline in inflation rates, reaching a two-year low of 2%. This is notable as it is lower than the rates seen in Germany, the largest economy in the Euro zone, which stands at 2.3%, and France at 2.1%. This development follows a period of increased inflation, with the Euro Zone&\#x27;s inflation rate rising to 2.5% in March, indicating a significant inflationary pressure that has not yet been fully resolved. These figures and trends provide context for the current discussion of a potential rate hike in December.
-
-**「Impact」** The potential rate hike by the European Central Bank is likely to strengthen the Euro against other major currencies, affecting exchange rates and potentially influencing international trade and investment in the Euro zone.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://guangmingribao.com/inflation-across-eurozone-falls-two-year-low/">欧 元 区 通 胀 率降至两年来的最低点，为2%。 - 光明日报</a></li>
-<li><a href="https://post.smzdm.com/p/al3gnqmp/">post.smzdm.com/p/al3gnqmp</a></li>
-<li><a href="https://d1gzkfbv62hj5e.cloudfront.net/">d1gzkfbv62hj5e.cloudfront.net</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Inflation`, `#Central Bank`, `#Euro Zone`, `#Rate Hike`, `#Currency`
-
----
-
-<a id="item-global-market-14"></a>
-### [World Economic Forum Leadership Change](https://reut.rs/4AmsKrM) ⭐️ 7.0/10
-
-The World Economic Forum \(WEF\) board is planning to elect Christine Lagarde as its chair on Friday, according to a reliable source. This decision marks a significant leadership change within the WEF.
-
-rss · 路透社 Reuters · Dec 1, 13:03
-
-**「Background on Christine Lagarde and the World Economic Forum」** Christine Lagarde, a prominent figure in the global financial community, is set to become the chair of the World Economic Forum \(WEF\). Lagarde, a lawyer by background, has an extensive career in international law and public service. She previously served as the President of the European Central Bank and has been involved in the French government. The WEF, known for its annual meetings in Davos, Switzerland, is a key platform for global economic discussions. Lagarde&\#x27;s appointment as chair is expected to bring her extensive experience in central banking and international finance to the forefront of these discussions.
-
-**「Impact」** The election of Christine Lagarde as the chair of the WEF could influence global financial markets, as her leadership may shape the forum&\#x27;s policies and discussions on economic matters.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Christine_Lagarde">Christine Lagarde - Wikipedia</a></li>
-<li><a href="https://www.weforum.org/people/christine-lagarde">Christine Lagarde | World Economic Forum</a></li>
-<li><a href="https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb">Christine Lagarde set to be named as chair of Davos organiser WEF</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#World Economic Forum`, `#Leadership Change`, `#Financial Markets`, `#Christine Lagarde`, `#Central Banking`
-
----
-
-<a id="item-global-market-15"></a>
-### [UN Accuses Israel of War Crimes in Lebanon](https://reut.rs/4B4HfR4) ⭐️ 7.0/10
-
-A United Nations investigation has accused Israel of committing war crimes, including murder and forced population transfers, in Lebanon. This development is significant due to its potential impact on geopolitical relations and market sentiment.
-
-rss · 路透社 Reuters · Dec 1, 12:47
-
-**「Historical Context of Israeli and Lebanese Conflicts」** The conflict between Israel and Lebanon has a long history, with significant events including the 2006 Lebanon War where both the Israel Defense Forces and Hezbollah engaged in artillery and missile attacks on civilian areas. This has been documented as a major component of the war. Additionally, there have been allegations of Israeli war crimes, including violations of international criminal law, since the founding of Israel in 1948. These historical events provide a backdrop to the current UN investigation into alleged war crimes by Israel in Lebanon.
-
-**「Impact」** The allegations could lead to increased tensions in the Middle East, potentially affecting global oil prices and investor confidence in the region.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/War_crimes_in_the_2006_Lebanon_War">War crimes in the 2006 Lebanon War - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Israeli_war_crimes">Israeli war crimes - Wikipedia</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026">UN investigation says Israel committed war crimes in Lebanon</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical Events`, `#International Relations`, `#War Crimes`, `#Middle East`, `#Israel`
-
----
-
-<a id="item-global-market-16"></a>
-### [Oil Shock Fails to Halt 2026 Economic Growth, Leaves Fed in Doubt](https://reut.rs/4jbMEzF) ⭐️ 7.0/10
-
-The oil shock in 2026 did not prevent global economic growth, leaving the Federal Reserve in a state of uncertainty. Despite the impact of rising oil prices, the economy continued to grow, challenging the Fed&\#x27;s policy decisions.
-
-rss · 路透社 Reuters · Dec 1, 12:31
-
-**「Background on 2026 Oil Shock and Global Economic Impact」** The 2026 oil shock was primarily triggered by tensions in the Strait of Hormuz during the Iran–United States conflict. This led to significant disruptions in global energy and aviation markets, as reported in April 2026. The closure of the Strait of Hormuz, a major oil transit route, caused a major energy crisis. This crisis had a profound impact on global inflation, growth, and monetary policy, as analyzed in various studies. The conflict also resulted in substantial damage to oil infrastructure in Iran and beyond, affecting the global supply of oil and other key commodities.
-
-**「Impact」** The continued economic growth despite the oil shock has raised concerns among market analysts, as it may lead to a delay in the Federal Reserve&\#x27;s interest rate hike, affecting global financial markets and currency values.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis">2026 Iran war fuel crisis - Wikipedia</a></li>
-<li><a href="https://taceconomics.com/en/2026-iranian-oil-shock-global-stagflation/">2026 Iranian Oil Shock: Inflation, Growth and Global ...</a></li>
-<li><a href="https://www.chicagofed.org/publications/chicago-fed-letter/2026/523">The Aftermath of the 2026 Oil Shock: Some Alternative ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Economic Growth`, `#Oil Prices`, `#Federal Reserve`, `#Economic Policy`, `#Market Analysis`
-
----
-
-<a id="item-global-market-17"></a>
-### [Gulf Markets Decline Amid Saudi-Houthi Conflict Expansion](https://reut.rs/4l4BwWL) ⭐️ 7.0/10
-
-Major Gulf markets have experienced a decline following the expansion of the conflict between Saudi Arabia and the Houthi rebels. This development has had a significant impact on financial markets, affecting central banks, equities, bonds, commodities, and currencies.
-
-rss · 路透社 Reuters · Dec 1, 12:15
-
-**「Background on Saudi-Houthi Conflict」** The conflict between Saudi Arabia and the Houthi rebels in Yemen has been ongoing since 2014. The Houthis, a Shia Muslim group, have been fighting against a Saudi-led coalition that supports Yemen&\#x27;s internationally recognized government. The conflict initially quieted under a UN-brokered ceasefire in 2022 but has recently reignited, with Houthi strikes on Saudi Arabia&\#x27;s Abha Airport in July 2026. This escalation in the conflict has historical roots, with Saudi Arabia historically supporting the royalists against Egypt and Israel clandestinely backing the Zaydi Royalists. The situation is further complicated by external interventions, such as the Obama administration&\#x27;s support for the Saudi war. The current conflict is a continuation of these historical tensions.
-
-**「Market Impact」** The widening conflict has led to a concrete consequence for financial markets, with a notable decline observed in the Gulf region&\#x27;s major markets.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.cfr.org/global-conflict-tracker/conflict/war-yemen">Conflict in Yemen and the Red Sea | Global Conflict Tracker</a></li>
-<li><a href="https://www.brookings.edu/articles/who-are-the-houthis-and-why-are-we-at-war-with-them/">The Houthis : Who They Are and Why Conflict Exists</a></li>
-<li><a href="https://theconversation.com/who-are-yemens-houthis-106423">Who are Yemen’s Houthis ? | The Conversation</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical Events`, `#Financial Markets`, `#Conflict`, `#Market Decline`, `#Gulf Region`
-
----
-
-<a id="item-global-market-18"></a>
-### [Canada Sanctions Russia&\#x27;s Missile Programme](https://reut.rs/4f5F2MB) ⭐️ 7.0/10
-
-Canada has imposed sanctions on Russia&\#x27;s missile programme, a move that is expected to have significant implications for global financial markets.
-
-rss · 路透社 Reuters · Dec 1, 10:23
-
-**「Background on Canada&\#x27;s Sanctions on Russia&\#x27;s Missile Programme」** On November 9, 2026, Canada announced the imposition of additional sanctions on Russia under the Special Economic Measures \(Russia\) Regulations. These sanctions were announced by Minister of Foreign Affairs Anita Anand on the margins of the G7 Foreign Ministers&\#x27; Meeting in Paris, France. The sanctions target 38 entities and 24 individuals involved in Russia&\#x27;s defence industry, ballistic missile development, cyber operations, and financial networks, including cryptocurrency exchanges supporting Moscow&\#x27;s war against Ukraine. Canada&\#x27;s stated aim is to reduce Russia&\#x27;s missile capabilities and raise economic costs associated with its aggressive actions.
-
-**「Impact」** The sanctions are likely to impact global financial markets, particularly those related to defense and technology sectors, as well as affecting the value of the Russian ruble.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-additional-sanctions-to-reduce-russias-missile-capabilities-and-raise-economic-costs.html">Minister Anand announces additional sanctions to reduce ...</a></li>
-<li><a href="https://sanctions.com/articles/canada-sanctions-62-russian-individuals-and-entities-targeting-missile-production-and-financial-networks">Canada sanctions Russian missile supply chains and financial ...</a></li>
-<li><a href="https://www.lexology.com/library/detail.aspx?g=a77e50ad-9e2a-45f2-af6d-3ee13b6aed27">Canada Sanctions Russia’s Missile Supply Chain and Financial ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Sanctions`, `#Geopolitical Events`, `#Russia`, `#Canada`, `#Global Markets`
-
----
-
-<a id="item-global-market-19"></a>
-### [EU Agrees to Expand and Strengthen Carbon Emissions Border Levy](https://reut.rs/4Cxdp95) ⭐️ 7.0/10
-
-The European Union has agreed to expand and strengthen its carbon emissions border levy, which will impact global markets significantly.
-
-rss · 路透社 Reuters · Dec 1, 09:35
-
-**「Background on EU Carbon Border Levy Expansion」** The European Union&\#x27;s decision to expand and strengthen its carbon emissions border levy, known as the Carbon Border Adjustment Mechanism \(CBAM\), is a significant policy shift aimed at mitigating carbon dioxide emissions. The CBAM was introduced to charge imported products based on their embedded emissions, effectively taxing carbon emissions. This policy is part of the EU&\#x27;s broader commitment to climate change mitigation and international trade regulation. The expansion and strengthening of the CBAM indicate a doubling down on the EU&\#x27;s climate commitments, reflecting a strategic approach to encourage emission reduction by pricing pollution.
-
-**「Impact」** This decision is expected to lead to increased costs for carbon-intensive imports into the EU, potentially affecting various sectors and currencies globally.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://ewilshireumc.org/article/europe-expands-carbon-border-levy-impact-on-global-trade-and-climate-policy">Europe Expands Carbon Border Levy : Impact on Global Trade and...</a></li>
-<li><a href="https://www.nature.com/articles/s43247-026-03357-7?error=cookies_not_supported&amp;code=8782fb01-525c-42f6-96a8-a0138618ccc6">Returning European Union carbon border adjustment revenues to...</a></li>
-<li><a href="https://theconversation.com/why-the-eus-proposed-carbon-border-levy-is-an-important-test-for-global-action-on-climate-change-154041">Why the EU ’s proposed carbon border levy is an important test for...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Climate Change`, `#EU Policy`, `#Carbon Emissions`, `#International Trade`, `#Environmental Policy`
-
----
-
-<a id="item-global-market-20"></a>
-### [Estonia Closes Border with Russia Amid Suspected Sabotage](https://youtube.com/live/zqrJQGrEpt0) ⭐️ 7.0/10
-
-Estonia has closed its border crossings with Russia following suspected sabotage activities. The closure is a response to the recent incidents and could impact the geopolitical landscape and market reactions.
-
-rss · 路透社 Reuters · Dec 1, 09:03
-
-**「Background on Estonia-Russia Border Dispute」** The Estonia-Russia border has been a point of contention between the two nations. Estonia, a member of the EU and NATO, and Russia, a member of the CIS and CSTO, have had ongoing territorial disputes. These disputes have been exacerbated by the historical context of Estonia&\#x27;s annexation by Russia after World War II and the subsequent dissolution of the Soviet Union. More recently, the diplomatic phase of the Estonia-Russia border standoff intensified in November 2026, with Russia&\#x27;s Foreign Ministry issuing a warning of &\#x27;open war&\#x27; following Estonia&\#x27;s decision to suspend road crossings in response to suspected sabotage and broader security threats.
-
-**「Impact」** The closure of the border may increase geopolitical tensions between Estonia and Russia, potentially affecting global financial markets by raising concerns over regional stability and its implications for trade and investment.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Estonia%E2%80%93Russia_border">Estonia–Russia border - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Estonian%E2%80%93Russian_territorial_dispute">Estonian–Russian territorial dispute - Wikipedia</a></li>
-<li><a href="https://www.diplomacyandlaw.com/post/estonia-russia-border">Estonia–Russia Border Standoff: Moscow&#x27;s &#x27;Open War&#x27; Warning ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical Risk`, `#Estonia`, `#Russia`, `#Border Security`, `#Market Reactions`
-
----
-
-<a id="item-global-market-21"></a>
-### [Exclusive: UAE in Advanced Talks to Buy BrahMos Missile System from India](https://reut.rs/3XgQUoW) ⭐️ 7.0/10
-
-The United Arab Emirates \(UAE\) is in advanced negotiations with India to purchase an $8 billion BrahMos missile system. This significant arms deal could potentially alter geopolitical dynamics and military capabilities in the region.
-
-rss · 路透社 Reuters · Dec 1, 08:32
-
-**「Background on BrahMos Missile System」** The BrahMos missile system, which is the subject of the negotiation between the UAE and India, is a joint venture between Russia and India. It is known for its high-speed and high-precision capabilities. The BrahMos-NG \(Next Generation\) or BrahMos-MA is a variant of the existing BrahMos system, with a model of the new variant revealed in 2013. The BrahMos-II, another variant, has an operational range initially restricted to 290 kilometers due to international regulations. The missile system is a two-stage design, with the first stage being a solid propellant booster engine that achieves supersonic speed, followed by the second stage, a liquid ramjet, which takes the missile closer to 2.8 Mach speed during the cruise phase.
-
-**「Impact」** The acquisition of the BrahMos missile system by the UAE could enhance its military capabilities, potentially affecting regional security dynamics and strategic balances.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/BrahMos">BrahMos - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/BrahMos-II">BrahMos-II - Wikipedia</a></li>
-<li><a href="https://www.brahmos.com/page/brahmos-missile">Brahmos Missile</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical`, `#Arms Deal`, `#Military`, `#UAE`, `#India`
-
----
-
-<a id="item-global-market-22"></a>
-### [Nvidia&\#x27;s $13 Billion Deal with Alibaba Unit and Inspur-Linked Supplier](https://reut.rs/49akT4N) ⭐️ 7.0/10
-
-Nvidia has entered into a significant $13 billion deal with an Alibaba unit and an Inspur-linked supplier, as revealed by Megaspeed records. This transaction is a major development in the technology and financial sectors.
-
-rss · 路透社 Reuters · Dec 1, 08:32
-
-**「Background on Nvidia&\#x27;s Deal with Alibaba and Inspur-Linked Supplier」** Nvidia, a leading technology company, has been actively involved in partnerships to integrate its products into various applications, including physical AI such as robots and self-driving cars. This strategic move has been positively received by the market, leading to a rise in Nvidia&\#x27;s stock. Alibaba Group Holding Ltd., recognizing the potential of AI, has been increasing its AI spending and has seen its share price surge to a four-year high. Inspur, a key player in computing equipment and software, is closely associated with this deal, further solidifying its position in the technology sector. The Megaspeed records provide a detailed account of the transactions between Nvidia, an Alibaba unit, and an Inspur-linked supplier, covering a significant period of contract approvals and financial agreements.
-
-**「Impact」** The deal is expected to have a substantial impact on the technology sector, potentially boosting Nvidia&\#x27;s market position and strengthening its partnership with key industry players.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.barrons.com/articles/nvidia-stock-alibaba-ai-deal-robots-b4b29c17">Nvidia Stock Rises After Alibaba AI Deal . How Robots Offer... - Barron&#x27;s</a></li>
-<li><a href="https://www.youtube.com/watch?v=FpoPGxhkVb4">Alibaba is integrating Nvidia tools to build AI for the real... - YouTube</a></li>
-<li><a href="https://www.livemint.com/us/trending/alibaba-share-price-hits-four-year-high-after-nvidia-partnership-and-53b-global-ai-infrastructure-plan-11758713539445.html">Alibaba share price hits four-year high after Nvidia partnership and...</a></li>
-<li><a href="https://en.inspur.com/en/2822784/index.html">About Inspur</a></li>
-<li><a href="https://www.tbsnews.net/world/megaspeed-records-reveal-133b-nvidia-deals-involving-alibaba-unit-inspur-linked-supplier">Megaspeed records reveal $13.3b in Nvidia deals involving ...</a></li>
-<li><a href="https://www.huffpost.com/entry/megaspeed-records-nvidia_n_6b0e8250e4b075a289b530c7">Megaspeed Records Reveal $13 Billion In Nvidia Deals With ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Technology`, `#Financial News`, `#Nvidia`, `#Alibaba`, `#Business Deals`
-
----
-
-<a id="item-global-market-23"></a>
-### [Oil Prices Rise Amid Iran&\#x27;s Threats to Gulf Exports](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html) ⭐️ 7.0/10
-
-Oil prices have surged as Iran intensifies its threats to Gulf oil exports, leading to a climb in global oil prices. Brent crude was trading at $95.03 per barrel, while West Texas Intermediate was at $86.68 per barrel, following reports of tankers hitting mines in the Strait of Hormuz.
-
-rss · OilPrice · Dec 2, 06:30
-
-**「Historical Context of Iran&\#x27;s Threats to Gulf Oil Exports」** Iran&\#x27;s threats to Gulf oil exports have been a recurring issue in the global energy market. The Strait of Hormuz, a crucial waterway for oil transportation, has been a focal point of conflict. Previous analyses have highlighted the significant impact of such threats on the global economy and energy markets. For instance, a report by Dr. Mohamed Chtatou discusses the shockwaves from the Gulf and the Iran war&\#x27;s impact on the global economy and energy markets. Additionally, a Congressional Research Service report emphasizes the importance of the Strait of Hormuz for global economy, noting that until clear alternatives develop, its significance is unlikely to diminish. Furthermore, an Al Jazeera article maps the strikes on Gulf energy and discusses the impact on the future of oil, indicating the risks associated with Iran&\#x27;s actions in the region.
-
-**「Impact」** The rise in oil prices is expected to have a significant impact on global financial markets, particularly affecting sectors reliant on energy and transportation.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.eurasiareview.com/28062026-shockwaves-from-the-gulf-the-iran-war-and-its-impact-on-the-global-economy-and-energy-markets-analysis/">Shockwaves From The Gulf: The Iran War And Its Impact On The ...</a></li>
-<li><a href="https://www.congress.gov/crs_external_products/R/PDF/R45281/R45281.6.pdf">Iran Conflict and the Strait of Hormuz: Impacts on Oil, Gas ...</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/8/30/mapping-the-iran-wars-strikes-on-gulf-energy-and-what-comes-next-for-oil">Mapping Iran war’s strikes on Gulf energy and its impact on ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Oil Prices`, `#Iran Threats`, `#Gulf Oil Exports`, `#Market Impact`, `#Energy News`
+**Tags**: `#Global Leaders`, `#Financial Markets`, `#AI`, `#Investment`, `#Political Debate`
 
 ---
 
 <a id="item-global-market-24"></a>
+### [Iran Reports Tanker Attacks Near Strait of Hormuz](https://reut.rs/49wLZTu) ⭐️ 7.0/10
+
+Iran has reported that three tankers were struck by naval mines near the Strait of Hormuz, a significant geopolitical area. This incident could potentially impact oil prices and regional stability.
+
+rss · 路透社 Reuters · Dec 1, 15:43
+
+**「Background on the Strait of Hormuz」** The Strait of Hormuz is a vital maritime route connecting the Persian Gulf to the open ocean, making it one of the world&\#x27;s most strategically important choke points. It is the only sea passage for oil exports from the Persian Gulf and is crucial for global energy trade. During 2023–2025, approximately 20% of the world&\#x27;s liquefied natural gas and 25% of seaborne oil trade passed through the strait annually. This strait has been a site of historical conflicts and tensions, particularly involving Iran since the 1979 Iranian Revolution.
+
+**「Impact」** The attack on the tankers near the Strait of Hormuz may lead to increased volatility in oil prices and raise concerns about regional stability.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Strait_of_Hormuz">Strait of Hormuz - Wikipedia</a></li>
+<li><a href="https://www.history.com/articles/7-historical-fights-over-strait-of-hormuz">The Strait of Hormuz: A Timeline of Tensions - HISTORY</a></li>
+<li><a href="https://www.thoughtco.com/strait-of-hormuz-1435398">Strait of Hormuz - History and Importance - ThoughtCo Strait of Hormuz | Map, Importance, Conflict and Closure ... Strait of Hormuz - Wikipedia The Strategic Importance of the Strait of Hormuz: a ... What is the Strait of Hormuz, and Why Does it Matter? The Strait of Hormuz: A historical perspective on oil’s most ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Geopolitical Event`, `#Strait of Hormuz`, `#Tanker Attack`, `#Oil Prices`, `#Regional Stability`
+
+---
+
+<a id="item-global-market-25"></a>
+### [欧元区通胀有所缓和，但12月仍可能加息](https://reut.rs/4tyuoUL) ⭐️ 7.0/10
+
+Euro zone inflation eases, but December rate hike still expected.
+
+rss · 路透社 Reuters · Dec 1, 15:11
+
+**Tags**: `#Inflation`, `#Central Bank`, `#Euro Zone`, `#Interest Rates`, `#Currency`
+
+---
+
+<a id="item-global-market-26"></a>
+### [Vitol Highlights Long-Term LNG Risk Premium Due to Hormuz Crisis](https://oilprice.com/Latest-Energy-News/World-News/Vitol-Says-Hormuz-Crisis-Has-Left-a-Lasting-Risk-Premium-on-LNG.html) ⭐️ 7.0/10
+
+Vitol Group, a leading oil and LNG trader, has indicated that the Hormuz crisis has resulted in a lasting risk premium on LNG, impacting trade and pricing in the market. This development is attributed to the Iran war and the reduced flows of LNG through the Strait of Hormuz.
+
+rss · OilPrice · Dec 2, 13:30
+
+**「Background on Hormuz Strait and LNG Trade」** The Strait of Hormuz has been a critical bottleneck for global oil and LNG trade, with a significant volume of oil exports passing through it. The limited options to bypass this strait mean that any disruption to flows would have substantial consequences for world oil markets. In recent years, the Hormuz Strait has faced various challenges, including the Iran war, which has led to reduced flows of LNG through the strait. This situation has created a durable risk premium for LNG trade and pricing, affecting the global market.
+
+**「Impact」** The risk premium on LNG is expected to become a constant factor in the market, affecting global financial markets, particularly those tracking commodities and currencies.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz">Strait of Hormuz : Oil and LNG Trade Facts - IEA - About - IEA</a></li>
+<li><a href="https://www.presstv.co.uk/Detail/2026/11/16/780844/hormuz-oil-flows-plunge-nearly-50-below-pre-war-levels-total-liquid-flows-fall-57-tracker">Hormuz oil flows plunge nearly 50% below pre-war levels; total liquid...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#LNG Market`, `#Hormuz Strait`, `#Commodity Prices`, `#Risk Premium`, `#Global Financial Markets`
+
+---
+
+<a id="item-global-market-27"></a>
+### [EU&\#x27;s Russian LNG Imports Reach $11B Before Ban](https://oilprice.com/Latest-Energy-News/World-News/The-EUs-Russian-LNG-Import-Bill-Hits-11-Billion-Ahead-of-Ban.html) ⭐️ 7.0/10
+
+The European Union imported approximately $11.2 billion worth of Russian LNG from Yamal, exceeding the total value of 2025 imports by $3.3 billion, ahead of the impending full ban on Russian LNG imports.
+
+rss · OilPrice · Dec 2, 10:25
+
+**「Background on EU&\#x27;s Russian LNG Imports」** The European Union&\#x27;s decision to impose a full ban on imports of Russian LNG was announced in early 2026, with the ban set to take effect on January 1, 2027. This decision was part of a broader strategy to reduce dependence on Russian energy sources. Prior to the ban, the EU had been importing significant amounts of LNG from Russia&\#x27;s Yamal export project. In October 2026, EU imports of Russian LNG fell by 10% month-on-month, reflecting the impact of the impending ban. The Council of the European Union had given its final approval to a stepwise ban on importing Russian pipeline gas and LNG, which included a transition period for existing contracts to limit the impact on prices and markets. This stepwise approach was aimed at managing the shift in energy market dynamics and ensuring a smoother transition for EU member states.
+
+**「Impact」** This significant import surge indicates a shift in energy market dynamics, potentially affecting global LNG prices and the EU&\#x27;s energy security landscape.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms">EU ’s Russian LNG bill hits €10bn as import ban looms | Euronews</a></li>
+<li><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/01/26/russian-gas-imports-council-gives-final-greenlight-to-a-stepwise-ban/">Russian gas imports : Council gives final green light to a stepwise ban</a></li>
+<li><a href="https://energyandcleanair.org/october-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/">October 2026 — Monthly analysis of Russian fossil fuel exports and...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Energy Markets`, `#Commodities`, `#EU Energy Policy`, `#Russian LNG Imports`, `#Market Dynamics`
+
+---
+
+<a id="item-global-market-28"></a>
+### [U.S. House Passes Energy Permitting Reform Bill](https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html) ⭐️ 7.0/10
+
+The U.S. House of Representatives has passed a landmark energy permitting reform bill, known as the Bipartisan American Affordability and Jobs Act \(BAAJA\), with a vote of 249 to 176. This bill is expected to expedite the approval process for energy infrastructure projects, including pipelines, power plants, renewable projects, and transmission lines.
+
+rss · OilPrice · Dec 2, 10:20
+
+**「Background on the Bipartisan American Affordability and Jobs Act」** The Bipartisan American Affordability and Jobs Act \(BAAJA\) of 2026 was introduced in the Senate on September 30, 2026, by a group of senators from both major political parties. The bill aims to reform energy permitting processes, which could potentially expedite the approval of energy infrastructure projects such as pipelines, power plants, renewable energy projects, and transmission lines. The legislation has been a subject of discussion and analysis, with various sources providing detailed walk-throughs and summaries of its provisions.
+
+**「Impact」** The passage of this bill is likely to have a significant impact on the energy sector, potentially leading to increased investment in energy infrastructure projects and faster deployment of renewable energy sources.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.waterfallunityalliance.org/constitutionpipline/baaja">BAAJA | WUA</a></li>
+<li><a href="https://bipartisanpolicy.org/event/a-detailed-walkthrough-of-the-bipartisan-american-affordability-and-jobs-act/">A Detailed Walkthrough of the Bipartisan American Affordability ...</a></li>
+<li><a href="https://www.c2es.org/document/comprehensive-summary-of-the-bipartisan-american-affordability-and-jobs-act/">Comprehensive Summary of the Bipartisan American Affordability ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Energy Policy`, `#Legislation`, `#Energy Infrastructure`, `#Market Dynamics`, `#U.S. House`
+
+---
+
+<a id="item-global-market-29"></a>
+### [Oil Prices Rise Amid Iran&\#x27;s Threats to Gulf Exports](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html) ⭐️ 7.0/10
+
+Oil prices have surged as Iran intensifies threats to Gulf oil exports, leading to a daily attack on tankers in the Strait of Hormuz. Brent crude is now trading at $95.03 per barrel, while West Texas Intermediate is at $86.68 per barrel. This climb is further supported by a decrease in crude oil inventory reported by the American Petroleum Institute.
+
+rss · OilPrice · Dec 2, 06:30
+
+**「Background on Oil Price Rise and Iran&\#x27;s Threats」** The recent rise in oil prices is attributed to Iran&\#x27;s intensified threats to Gulf oil exports. This situation has been exacerbated by Iran&\#x27;s actions in the Strait of Hormuz, where tankers have been struck by mines on a daily basis. For instance, the latest update from Tehran reported three tankers struck mines on a single day. Additionally, the American Petroleum Institute&\#x27;s weekly inventory report has shown a dip in crude oil inventory, contributing to the price climb. The API&\#x27;s Weekly Statistical Bulletin provides a detailed survey report on petroleum data, including crude and products, which helps in understanding the current market dynamics.
+
+**「Impact」** The rise in oil prices is expected to impact global markets, particularly affecting sectors reliant on energy and commodities.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.aljazeera.com/tag/israel-iran-conflict/">US-Israel war on Iran | US-Israel war... | Today&#x27;s latest from Al Jazeera</a></li>
+<li><a href="https://www.jpost.com/middle-east/iran-news/article-916815">Ship carrying Russian cargo sinks in Iran port, oil tankers explode in...</a></li>
+<li><a href="https://www.presstv.co.uk/Detail/2026/11/18/780997/third-trespassing-oil-tanker-explodes-after-striking-naval-mine-in-strait-of-hormuz-irgc-navy">Third trespassing oil tanker explodes after striking naval mine in Strait ...</a></li>
+<li><a href="https://www.api.org/energy-insights/statistics/wsb">Weekly Statistical Bulletin | American Petroleum Institute | API</a></li>
+<li><a href="https://en.macromicro.me/series/3387/us-api-crude-oil-stock">US - API Weekly Crude Oil Inventories | Series | MacroMicro</a></li>
+<li><a href="https://www.gate.com/news/detail/api-to-release-us-weekly-crude-oil-inventories-for-week-ended-nov-27-in-10-26004967">API to Release U.S. Weekly Crude Oil Inventories for Week ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Oil Prices`, `#Iran`, `#Gulf Oil Exports`, `#Commodities`, `#Market News`
+
+---
+
+<a id="item-global-market-30"></a>
 ### [Argentina&\#x27;s $51 Billion LNG Gamble Aims at Asian Demand](https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html) ⭐️ 7.0/10
 
-Argentina&\#x27;s YPF has announced a $51 billion liquefied natural gas \(LNG\) export project, with the aim of producing 12 million tons annually. This project is set to begin amidst a global supply squeeze, driven by the war in the Persian Gulf, and is expected to be completed by 2031, sourcing gas from the Vaca Muerta shale formation.
+Argentina&\#x27;s YPF has announced a $51 billion liquefied natural gas \(LNG\) export project, set to produce 12 million tons annually. This project, expected to be completed by 2031, is a response to the global supply constraints caused by the Persian Gulf war.
 
 rss · OilPrice · Dec 2, 01:00
 
-**「Background on Argentina&\#x27;s LNG Export Project」** Argentina&\#x27;s YPF has announced a significant investment in the liquefied natural gas \(LNG\) sector with a $51 billion export project. This project is set to produce 12 million tons of LNG annually and is expected to be operational by 2031. The natural gas for this project will be sourced from the Vaca Muerta shale formation, a region known for its substantial deposits of shale oil and gas. The Vaca Muerta Formation, located in the Neuquén Basin in northern Patagonia, has transformed Argentina into a global shale powerhouse, ranking among the world&\#x27;s top five holders of shale oil and gas resources.
+**「Background on Argentina&\#x27;s LNG Export Project」** Argentina&\#x27;s YPF has announced a significant investment in the liquefied natural gas \(LNG\) sector with a $51 billion export project. This project is set to produce 12 million tons of LNG annually. The decision to proceed with this project comes in the context of global supply constraints, primarily due to the ongoing conflict in the Persian Gulf. The project, which is expected to be completed by 2031, will utilize natural gas from the Vaca Muerta shale formation, a region known for its substantial reserves of shale oil and gas. The Vaca Muerta Formation, located in the Neuquén Basin in northern Patagonia, has transformed Argentina into a significant player in the global shale industry, ranking among the top five holders of shale oil and gas resources worldwide.
 
-**「Impact」** The project could potentially increase LNG supply in the global market, potentially affecting prices and competition, especially in the Asian market where demand is high.
+**「Impact」** The project could potentially increase LNG supply to Asian markets, potentially affecting global energy prices and market dynamics.
 
 <details><summary>References</summary>
 <ul>
@@ -636,20 +762,20 @@ rss · OilPrice · Dec 2, 01:00
 </ul>
 </details>
 
-**Tags**: `#Energy`, `#LNG`, `#Argentina`, `#Global Markets`, `#Geopolitical`
+**Tags**: `#Energy Markets`, `#LNG Industry`, `#Argentina`, `#Global Supply Dynamics`, `#Geopolitical Factors`
 
 ---
 
-<a id="item-global-market-25"></a>
+<a id="item-global-market-31"></a>
 ### [Record Diesel Prices Impacting U.S. Shale Margins](https://oilprice.com/Energy/Energy-General/Record-Diesel-Prices-Are-Quietly-Squeezing-US-Shale-Margins.html) ⭐️ 7.0/10
 
-Record-high diesel prices, driven by global distillate tightness and supply disruptions, are squeezing U.S. shale margins. U.S. retail diesel prices reached an all-time high of over $6.50 a gallon in September and have remained above $5 a gallon since mid-July.
+Record-high diesel prices, reaching over $6.50 a gallon in September, are squeezing U.S. shale margins due to global distillate tightness and supply disruptions. These prices have remained above $5 a gallon since mid-July, affecting drilling budgets and crude-hauling costs.
 
 rss · OilPrice · Dec 1, 21:00
 
-**「Global Oil Market Dynamics」** The global oil market has been experiencing significant changes in recent months. According to the Oil Market Report from the International Energy Agency \(IEA\), world oil supply is projected to average 100.7 million barrels per day \(mb/d\) in 2026, down 5.7 mb/d year-over-year, and 1.3 mb/d lower than in the previous report. This decrease is attributed to a full recovery in supplies from Middle East producers being deferred until 2027. Additionally, the Middle East Oil Flows report indicates that despite signs of oversupply, flows from the region are recovering and reaching pre-war levels on some days, which has weakened both the Dubai and Murban prices. These developments, along with concerns over global supply disruptions, have contributed to the current state of the oil market.
+**「Global Oil Market Dynamics」** The current situation is influenced by a combination of global distillate tightness and supply disruptions in the Middle East. The International Energy Agency \(IEA\) reported that world oil supply is projected to average 100.7 million barrels per day \(mb/d\) in 2026, down from the previous year and lower than the last report, with a full recovery in supplies from Middle East producers not expected until 2027. Additionally, the Middle East&\#x27;s crude oil flows are far from normal, with prices slumping as flows from the region recover to pre-war levels. The IEA also cut its 2026 global crude oil demand forecast, reflecting concerns over global supply disruptions.
 
-**「Impact」** The surge in diesel prices is inflating drilling and completion budgets, triggering crude-hauling surcharges, and prompting a scramble for natural gas-powered oilfield equipment, negatively impacting the U.S. shale industry.
+**「Impact」** The surge in diesel prices is leading to increased costs for the U.S. oil industry, particularly in the shale sector, as companies face higher expenses for drilling and transportation.
 
 <details><summary>References</summary>
 <ul>
@@ -660,368 +786,219 @@ rss · OilPrice · Dec 1, 21:00
 </ul>
 </details>
 
-**Tags**: `#Diesel Prices`, `#U.S. Shale Margins`, `#Oil Industry`, `#Supply Disruptions`
+**Tags**: `#Diesel Prices`, `#U.S. Shale Margins`, `#Oil Industry`, `#Commodity Market`
 
 ---
 
-<a id="item-global-market-26"></a>
+<a id="item-global-market-32"></a>
 ### [Russia Loses Major Turkish Oil Buyer](https://oilprice.com/Latest-Energy-News/World-News/Russia-Loses-Major-Turkish-Oil-Buyer.html) ⭐️ 7.0/10
 
-Russia has lost a significant Turkish oil buyer due to European Union restrictions. SOCAR&\#x27;s STAR refinery, Turkey&\#x27;s largest single-site refinery, has ceased purchasing Russian Urals crude oil and has shifted to other suppliers like Iraq, as reported by Vortexa data via Bloomberg.
+Russia loses a major Turkish oil buyer due to European Union restrictions, with Turkey&\#x27;s SOCAR&\#x27;s STAR refinery switching to other suppliers.
 
 rss · OilPrice · Dec 1, 19:30
 
-**「Background on Russian Oil Market Shifts」** The European Union&\#x27;s restrictions on Russian oil have been in place for some time, impacting the global oil market. These sanctions have been part of a broader strategy to exert economic pressure on Russia. In response, Russia has been seeking alternative markets and suppliers for its oil exports. The recent decision by Turkey&\#x27;s SOCAR&\#x27;s STAR refinery to stop purchasing Russian Urals crude oil is a significant development, reflecting the broader shift in supply dynamics due to the sanctions. This shift is indicative of the ongoing efforts by various countries to comply with the EU&\#x27;s restrictions and diversify their energy sources.
-
-**「Impact」** This shift in supply dynamics could impact the global oil market, potentially affecting prices and supply stability.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.theguardian.com/world/2025/may/21/european-unity-against-putin-will-be-in-peril-if-trump-moves-to-ease-sanctions">European unity against Putin in peril if Trump moves to... | The Guardian</a></li>
-<li><a href="https://www.nytimes.com/2023/02/07/business/russia-oil-embargo.html">How Russia Is Surviving the Tightening Grip on Its Oil Revenue - The...</a></li>
-<li><a href="https://gcaptain.com/sanctioned-russian-oil-tanker-goes-not-under-command-in-mediterranean-off-algeria/">Sanctioned Russian Oil Tanker Goes ‘Not Under Command’ in...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Oil Market`, `#Russia`, `#Turkey`, `#European Union`, `#Energy Policy`
+**Tags**: `#Russian Oil`, `#Supply Chain`, `#European Union`, `#Energy Policy`, `#Commodity Market`
 
 ---
 
-<a id="item-global-market-27"></a>
-### [Armenia&\#x27;s Constitutional Battle Threatens Peace Deal with Azerbaijan](https://oilprice.com/Geopolitics/Asia/Armenias-Constitutional-Battle-Threatens-Landmark-Peace-Deal-With-Azerbaijan.html) ⭐️ 7.0/10
+<a id="item-global-market-33"></a>
+### [Tech Giants Adjust Chip Budgets Amid US Restrictions](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) ⭐️ 7.0/10
 
-Armenia is facing a political standoff as Prime Minister Nikol Pashinyan&\#x27;s proposal for a new constitution and a peace deal with Azerbaijan encounters strong opposition in the parliament. The draft constitution, published on November 23, requires authorization for a nationwide referendum, which necessitates six additional votes beyond those from Pashinyan&\#x27;s Civil Contract party.
-
-rss · OilPrice · Dec 1, 19:00
-
-**「Background on Armenia&\#x27;s Constitutional Battle and Nikol Pashinyan」** The Constitution of Armenia was adopted in 1995, establishing the country as a democratic, sovereign, social, and constitutional state. Armenia has a history of constitutional reforms, with the most recent significant reforms occurring in 2015. Prime Minister Nikol Pashinyan, who came to power through the Velvet Revolution in 2018, has been involved in political reforms and efforts to resolve internal political situations. Pashinyan&\#x27;s Civil Contract party has been at the center of recent constitutional debates in Armenia, particularly regarding the adoption of a new constitution and the finalization of a peace deal with Azerbaijan.
-
-**「Impact on Geopolitical Relations」** The constitutional battle in Armenia over the new constitution and peace deal with Azerbaijan could lead to increased political tensions and instability in the region. This could potentially undermine the fragile peace agreement between the two countries, affecting regional security and geopolitical dynamics.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Constitution_of_Armenia">Constitution of Armenia - Wikipedia</a></li>
-<li><a href="https://armenianweekly.com/2026/11/25/armenias-proposed-constitution-what-is-changing-what-is-at-stake-and-why-it-matters/">Armenia’s proposed Constitution: What is changing, what is at ...</a></li>
-<li><a href="https://law.stanford.edu/publications/country-report-armenia-2015-constitutional-reforms/">Country Report – Armenia – 2015 Constitutional Reforms</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Nikol_Pashinyan">Nikol Pashinyan - Wikipedia</a></li>
-<li><a href="https://www.gov.am/en/primeminister-1">Nikol Pashinyan • Government of the Republic of Armenia</a></li>
-<li><a href="https://the-epoch-institute.org/encyclopedia/nikol-pashinyan">Nikol Pashinyan (b. 1975): Armenian journalist and politician</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Armenia%E2%80%93Azerbaijan_peace_agreement">Armenia–Azerbaijan peace agreement - Wikipedia</a></li>
-<li><a href="https://newlinesinstitute.org/intl-law-peace/implications-of-an-armenia-azerbaijan-peace-deal/">Implications of an Armenia-Azerbaijan Peace Deal</a></li>
-<li><a href="https://www.rand.org/pubs/commentary/2026/01/what-prospects-for-lasting-peace-between-armenia-and-azerbaijan.html">Prospects for Lasting Peace Between Armenia and Azerbaijan?</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical`, `#Armenia`, `#Azerbaijan`, `#Constitutional Reform`, `#Peace Deal`
-
----
-
-<a id="item-global-market-28"></a>
-### [Iran Threatens Persian Gulf Oil Infrastructure](https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html) ⭐️ 7.0/10
-
-Iran has threatened to attack oil infrastructure across the Persian Gulf, including tankers, export terminals, and pipelines, in response to the U.S. blocking Iranian crude shipments. This action could significantly impact global oil markets.
-
-rss · OilPrice · Dec 1, 18:30
-
-**「Background on Iran&\#x27;s Threat to Oil Infrastructure」** Iran has been exporting millions of barrels of oil through the Strait of Hormuz, a crucial waterway for global oil trade. The Strait of Hormuz is not only a vital route for Iran&\#x27;s oil exports but also for the oil exports of other Gulf countries. Disruption in the strait can significantly impact global oil markets, as it has in the past. This recent threat by Iran to attack oil infrastructure across the Persian Gulf, including tankers, export terminals, and pipelines, adds to the existing geopolitical tensions in the region.
-
-**「Impact」** The threat by Iran to attack oil infrastructure in the Persian Gulf may lead to increased geopolitical risk in commodity markets, potentially affecting oil prices and global supply chains.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.cnn.com/2026/03/16/business/iranian-oil-exports-hormuz-strait-intl-cmd">Iran still exporting millions of barrels of oil through Strait of Hormuz ...</a></li>
-<li><a href="https://www.bbc.com/news/articles/c78n6p09pzno">Iran war: What is the Strait of Hormuz and why does it matter?</a></li>
-<li><a href="https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz">Strait of Hormuz : Oil and LNG Trade Facts - IEA - About - IEA</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical Risk`, `#Commodity Markets`, `#Oil Infrastructure`, `#Iran`, `#Strait of Hormuz`
-
----
-
-<a id="item-global-market-29"></a>
-### [Russia Targets Ukraine’s Energy Grid Impact on Financial Markets](https://oilprice.com/Geopolitics/Europe/Russia-Targets-Ukraines-Energy-Grid-as-Ceasefire-Diplomacy-Continues.html) ⭐️ 7.0/10
-
-Russia conducted strikes on energy facilities across Ukraine on November 30, following President Trump&\#x27;s acknowledgment of President Zelenskyy&\#x27;s willingness to halt fighting. This action, occurring amidst ongoing ceasefire diplomacy, has significant implications for global financial markets, particularly in the context of energy prices and geopolitical tensions.
-
-rss · OilPrice · Dec 1, 17:00
-
-**「Background on Russia&\#x27;s Attacks on Ukraine&\#x27;s Energy Grid」** The ongoing conflict between Russia and Ukraine has seen a consistent pattern of attacks on energy facilities in Ukraine. Throughout the war, Russia has claimed that its forces are only targeting military or military-related targets, or those used in the interest of the Ukrainian armed forces. However, multiple reports and evidence suggest otherwise. Ukraine has been actively rebuilding its energy grid in response to these attacks, learning from the frontline experiences. These actions have significant implications for global financial markets, particularly in the context of energy prices and geopolitical tensions.
-
-**「Impact」** The strikes on Ukraine&\#x27;s energy grid are expected to disrupt energy supply, potentially leading to increased energy prices globally and exacerbating geopolitical tensions, which may further impact financial markets.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.independent.co.uk/news/world/europe/russia-ukraine-war-crimes-putin-zelensky-un-b3073875.html">Russia committed war crimes in Ukraine by attacking its energy grid ...</a></li>
-<li><a href="https://www.bloomberg.com/graphics/2025-ukraine-rebuilds-energy-grid-as-russia-war-continues/">Ukraine Is Rebuilding Its Energy Grid As Russia War Continues</a></li>
-<li><a href="https://www.cleanenergywire.org/news/ukraine-war-tracking-impacts-german-energy-and-climate-policy">War in Ukraine : Tracking the impacts on German... | Clean Energy Wire</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical Tensions`, `#Energy Market`, `#Ukraine Conflict`, `#Financial Markets`, `#Central Bank Policy`
-
----
-
-<a id="item-global-market-30"></a>
-### [Tech Budget Shifts Amid U.S. Data Center Restrictions](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) ⭐️ 7.0/10
-
-Tencent plans to halve its budget for NVIDIA chips, with Alibaba and ByteDance increasing investments in domestic chip power. This shift is in response to U.S. restrictions on high-end data center computing power, affecting their 2027 budgets and technology strategies.
+Tencent plans to cut its budget for NVIDIA chips by half, while Alibaba and ByteDance are increasing their investment in domestic chip production. This shift is in response to the US restrictions on high-end data center computing power, with Tencent&\#x27;s original budget of 300 billion yuan for NVIDIA chips now being redirected to domestic options.
 
 telegram · zaihuapd · Dec 2, 05:34
 
-**「Background on U.S. Restrictions and Global Tech Market Shifts」** In November 2026, the U.S. Department of Commerce implemented new export controls on advanced computing power, aimed at preventing foreign actors from using U.S.-based technology to threaten national security and foreign policy interests. These restrictions have led to significant shifts in the global technology market, with major tech companies like Tencent, Alibaba, and ByteDance responding by reallocating their budgets for high-end data center computing power. The U.S. restrictions require a special license for exporting advanced computing items to data centers that provide access to more than 12 million aggregate total processing power, impacting the global supply chain and prompting companies to invest in domestic chip power.
+**「Background on US Data Center Restrictions and Global Tech Landscape」** The global technology landscape has been significantly impacted by the United States&\#x27; tightening of restrictions on the overseas use of high-end data center computing power. These restrictions have prompted major tech companies like Tencent, Alibaba, and ByteDance to reassess their strategies regarding the use of domestic chips and the procurement of high-end computing hardware. This shift is part of a broader trend where companies are increasingly focusing on domestic solutions to mitigate the impact of geopolitical tensions and supply chain disruptions. The situation underscores the growing importance of domestic chip production and the potential implications for global technology markets.
 
-**「Impact」** The increased investment in domestic chip power by Tencent, Alibaba, and ByteDance is expected to drive demand for domestic chips, potentially impacting global supply chains and the competitive landscape in the technology sector.
+**「Impact」** The reallocation of budgets towards domestic chip production is expected to impact the global chip market, potentially leading to increased demand for domestic chips and affecting the supply chain dynamics.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.tradecomplianceresourcehub.com/2026/11/16/bis-restricts-remote-access-to-advanced-computing-power/">BIS restricts remote access to advanced computing power</a></li>
-<li><a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">Federal Register :: Addressing Remote Access to Advanced ...</a></li>
-<li><a href="https://kpmg.com/us/en/taxnewsflash/news/2026/11/commerce-advanced-semiconductor-export-controls.html">U.S. Commerce restricts remote access to advanced ...</a></li>
+<li><a href="https://spectator.org/can-the-ai-revolution-survive-the-war-on-data-centers/">Can the AI Revolution Survive the War on Data Centers ?</a></li>
+<li><a href="https://cointelegraph.com/news/us-data-center-restrictions-bitcoin-miners-edge-ai">US data center restrictions could benefit Bitcoin miners’ AI plans</a></li>
+<li><a href="https://www.sciencefocus.com/future-technology/its-truly-staggering-theres-a-bigger-problem-with-data-centres-than-water-or-power-warn-experts">&#x27;It&#x27;s truly staggering&#x27;: There&#x27;s a bigger problem with data centres ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Tech News`, `#Budget Allocation`, `#Data Center`, `#U.S. Restrictions`, `#Global Technology Market`
+**Tags**: `#Technology`, `#Market Dynamics`, `#Corporate Strategy`, `#Geopolitical Impact`, `#Data Centers`
 
 ---
 
 ## AI Frontier
 
 <a id="item-ai-frontier-1"></a>
-### [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) ⭐️ 8.0/10
+### [DeepMind Releases Open Model CellGemma for Drug Reaction Prediction](https://x.com/GoogleDeepMind/status/2127810443485851867) ⭐️ 8.0/10
 
-Amazon has released its first open-weight model, Ergo, which is known for its speed and cost-effectiveness. Ergo features 1.1 trillion parameters and uses the MoE architecture, with each token activating 55 billion parameters. It is available on Amazon Bedrock and offers competitive pricing at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens. While it ranks first or second in open-weight model benchmarks, it is still behind OpenAI and Anthropic&\#x27;s closed-source models.
-
-hackernews · mtw14 · Dec 1, 17:52 · [Discussion](https://news.ycombinator.com/item?id=50718402)
-
-**「Background on Amazon Ergo」** Amazon Ergo is an open-weights model designed for software engineering and agentic workflows. It features a total parameter count of 1.1 trillion and utilizes the MoE \(Mixture of Experts\) architecture. This model is notable for its cost-effectiveness and speed, with each token activation involving 550 billion parameters. Amazon Ergo is integrated with Amazon Bedrock and offers a pricing model of $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens. It is capable of processing over 400 output tokens per second, making it significantly faster than comparable models. The model&\#x27;s performance has been positively received, with Amazon claiming it ranks first or second in open-weights models, just behind Kimi, and it is significantly cheaper than models like Claude Opus 5.5 and Kimi K3.1 Pro.
-
-**「Impact on Developers and Users」** The introduction of Amazon Ergo offers developers and users a cost-effective and fast open-weights model, which can significantly reduce the computational costs associated with AI tasks. This accessibility could lead to wider adoption of AI technologies in various industries, fostering innovation and efficiency.
-
-**「Community Discussion」** Community members have expressed mixed opinions on Ergo. Some argue that it is not truly open due to restrictions on modifying its weights, while others praise its performance and cost-effectiveness. One user noted that Ergo is the best Western open-weight model and has outperformed several other models. Another user highlighted its impressive speed, running at over 400 output tokens per second on Amazon Bedrock, which is more than twice as fast as comparable models.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://aws.amazon.com/products/ergo/">Amazon Ergo : Fast, Low-Cost AI on AWS - AWS</a></li>
-<li><a href="https://huggingface.co/Amazon-FMR/Ergo">Amazon -FMR/ Ergo · Hugging Face</a></li>
-<li><a href="https://interestingengineering.com/ai-robotics/amazon-ergo-1-1-trillion-parameter-open-model">Amazon &#x27;s open - weight 1.1T Ergo model beats GPT-5.5 by 18% in...</a></li>
-<li><a href="https://artificialanalysis.ai/models/amazon-ergo">Amazon Ergo: Intelligence, Performance &amp; Price Analysis</a></li>
-<li><a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo: A fast, cost-effective open-weights ...</a></li>
-<li><a href="https://xenospectrum.com/en/amazon-ergo-coding-benchmarks/">Amazon Releases Ergo, a 1.1-Trillion-Parameter Coding Model ...</a></li>
-<li><a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo: A fast, cost-effective open-weights ...</a></li>
-<li><a href="https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/">Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most ...</a></li>
-<li><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">Amazon releases its first open-weight model, Ergo, to protect ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Amazon Ergo`, `#Open-Weights Model`, `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`
-
----
-
-<a id="item-ai-frontier-2"></a>
-### [Astral&\#x27;s Python Type Checker ty Reaches Version 1.0](https://simonwillison.net/2026/Dec/1/ty/) ⭐️ 8.0/10
-
-Astral&\#x27;s Python type checker, ty, has reached version 1.0, showcasing significant performance improvements. It is now recommended for production use and has been adopted by OpenAI, resulting in a median 24x speedup and 73% reduction in peak memory usage. Additionally, ty offers built-in support for Django with the django-types package.
-
-rss · Simon Willison · Dec 1, 21:53
-
-**「Python Type Checking Evolution」** Python type checking has evolved significantly with the introduction of Astral&\#x27;s Python type checker, ty, which has reached version 1.0. This version marks a significant milestone as it offers notable performance improvements and has been adopted by OpenAI. ty is known for its speed and efficiency, with OpenAI reporting a median 24x speedup and a 73% reduction in peak memory usage after migrating to ty. Additionally, ty comes with built-in support for Django, enhancing its practical utility in real-world applications.
-
-**「Impact」** The adoption of ty by OpenAI and its performance enhancements will likely lead to more efficient Python development, especially in large-scale projects, by reducing memory usage and increasing speed.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://astral.sh/blog/ty-1.0">ty 1 . 0 : an extremely fast Python type checker and language server</a></li>
-<li><a href="https://github.com/astral-sh/ty">GitHub - astral -sh/ ty : An extremely fast Python type checker and...</a></li>
-<li><a href="https://castbox.fm/episode/506:-ty:-Astral&#x27;s-New-Type-Checker-%28Formerly-Red-Knot%29-id2315-id809832327">#506: ty : Astral &#x27; s New Type Checker (Formerly Red-Knot)</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Python`, `#Type Checking`, `#OpenAI`, `#Django`
-
----
-
-<a id="item-ai-frontier-3"></a>
-### [Google DeepMind Releases Open Model CellGemma for Drug Response Prediction](https://x.com/GoogleDeepMind/status/2127810443485851867) ⭐️ 8.0/10
-
-Google DeepMind has released an open model called CellGemma, based on Gemma 4, which is designed to predict human cell responses to drugs. This model aims to assist in the virtual screening of drug candidates before experimental research begins.
+Google DeepMind has released an open model called CellGemma, based on Gemma 4, which is designed to predict human cell reactions to drugs. This model enables virtual screening of thousands of candidate therapies before conducting experiments, potentially impacting drug discovery and AI research.
 
 telegram · zaihuapd · Dec 2, 01:19
 
-**「Background on CellGemma and Gemma 4」** CellGemma, an open model released by Google DeepMind, is designed to predict human cell responses to drugs, aiming to assist in the virtual screening of drug candidates. This model is based on Gemma 4, which is a family of open models purpose-built for advanced reasoning and agentic workflows. Gemma 4 is known for its frontier-level capability, drawing from the same research, data pipelines, and safety work behind Gemini. It is a significant development in the field of AI-assisted drug discovery, as it provides a new tool for virtual screening before conducting experiments. Gemma 4 models include E2B, E4B, 12B, 26B A4B, and 31B, each with specific capabilities, context windows, VRAM, and QAT checkpoints.
+**「Background on CellGemma and Gemma 4」** CellGemma is an open model released by Google DeepMind, built upon the foundation of Gemma 4. Gemma 4 is a family of open models designed for advanced reasoning and agentic workflows. It represents the fourth generation of Google DeepMind&\#x27;s open models, leveraging the same research, data pipelines, and safety work as Gemini. Gemma 4 models are known for their multimodal capabilities and are built to be downloadable, inspectable, fine-tunable, and deployable on various terms.
 
-**「Impact」** The introduction of CellGemma could significantly impact the field of AI-assisted drug discovery by providing a new tool for virtual screening, potentially speeding up the drug development process.
+**「Impact on Drug Discovery and AI Research」** The release of CellGemma by Google DeepMind has the potential to significantly impact drug discovery and AI research. By providing a model that can predict human cell reactions to drugs, researchers can conduct virtual screenings of candidate therapies before conducting experiments, potentially speeding up the drug discovery process. This tool, built on the advanced Gemma 4 model, represents a step forward in the application of AI in biology and medicine.
+
+**「Community Discussion」** Community discussions highlight concerns about the feasibility of such a high-level token prediction approach and the potential of AI in this field. Some users express skepticism, while others are optimistic about the progress AI has made in mathematics and its potential application in biology.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://deepmind.google/models/gemma/gemma-4/">Gemma 4 — Google DeepMind</a></li>
 <li><a href="https://gemma.ai/models/gemma-4/">Gemma 4 model overview - Gemma Docs</a></li>
 <li><a href="https://gemma4.com/">Gemma 4 — Google DeepMind</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma : Predicting cell responses to help accelerate cancer...</a></li>
+<li><a href="https://huggingface.co/google/cellgemma-e4b">google/ cellgemma -e4b · Hugging Face</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI in Drug Discovery`, `#Google DeepMind`, `#Machine Learning`, `#Cellular Response Prediction`, `#Drug Development`
+**Tags**: `#AI Research`, `#Drug Discovery`, `#Machine Learning`, `#DeepMind`, `#CellGemma`
 
 ---
 
-<a id="item-ai-frontier-4"></a>
-### [Michael Levin&\#x27;s Platonic Space Hypothesis Explains Emergent Behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/) ⭐️ 7.0/10
+<a id="item-ai-frontier-2"></a>
+### [Chinese Academy of Sciences Achieves Highest Rate Laser Communication Experiment](https://www.ithome.com/1/035/627.htm) ⭐️ 8.0/10
 
-Michael Levin&\#x27;s &\#x27;Platonic Space Hypothesis&\#x27; is proposed as a new framework to explain emergent behavior, aiming to bridge the gap between the physical world and emergent phenomena. The hypothesis has sparked community interest and engagement, indicating its potential relevance to AI research.
+The Chinese Academy of Sciences has completed the highest rate laser communication experiment in China, achieving a downstream speed of 1 Tbps. The experiment, conducted at the Chinese Remote Sensing Satellite Ground Station in Miyun, achieved stable zero-error communication for hours under strong atmospheric turbulence, with a transmission efficiency of over 95%.
 
-hackernews · ivell · Dec 1, 18:05 · [Discussion](https://news.ycombinator.com/item?id=50718594)
+telegram · zaihuapd · Dec 2, 10:40
 
-**「Understanding Michael Levin&\#x27;s Platonic Space Hypothesis」** Michael Levin&\#x27;s &\#x27;Platonic Space Hypothesis&\#x27; posits the existence of a structured, non-physical space of patterns that influences the development of life and mind. This hypothesis intertwines biology, computer science, and philosophy, exploring how living systems pursue goals and solve problems. Levin&\#x27;s concept of &\#x27;Platonic Space&\#x27; is a realm of patterns and possibilities that he believes shape embodied life and mind. This framework challenges the traditional materialistic view by suggesting that there is a causally efficacious, non-physical space that plays a role in the emergence of complex phenomena.
+**「Background on Laser Communication Technology」** Laser communication technology is a form of wireless communication that uses light to transmit information. It has been a key technology in satellite communication and is expected to play a crucial role in the development of 6G networks. The technology allows for high-speed data transmission over long distances, which is essential for applications such as remote sensing and satellite networking. The advancements in laser communication technology, such as the achievement of 1 Tbps downstream speed, represent significant progress in the field, contributing to the enhancement of AI infrastructure and AI-powered products.
 
-**「Impact on AI Research」** The &\#x27;Platonic Space Hypothesis&\#x27; by Michael Levin could potentially influence AI research by providing a new framework for understanding emergent behavior. This hypothesis, which suggests that abstract structures exist independently of the physical world, may lead to novel approaches in machine learning and cognitive modeling, potentially enhancing the ability of AI systems to mimic complex human behaviors.
-
-**「Community Discussion」** Community discussions highlight varied opinions on Levin&\#x27;s hypothesis. Some find the concept of Platonic spaces insightful, while others质疑 its necessity or its potential to lead to mysticism. There is a general consensus that the hypothesis offers a unique perspective on complex systems and their emergent properties, though its applicability and implications remain subjects of debate.
+**「Impact」** This achievement provides a Tbps-level high-speed communication technology solution for remote sensing satellites and 6G satellite networks, potentially enhancing the capabilities of AI infrastructure and AI-powered products.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://thoughtforms.life/symposium-on-the-platonic-space/">Forms of life, forms of mind | Dr. Michael Levin | Symposium ...</a></li>
-<li><a href="https://www.openhorizons.org/8203platonic-space-and-the-power-of-possibility-michael-levin-and-an-whitehead.html">Platonic Space and the Power of Possibility: Michael Levin ...</a></li>
-<li><a href="https://medium.com/@AIchats/michael-levins-platonic-biology-fcadcb67c3bf">Michael Levin’s Platonic Biology. A critical review of ...</a></li>
-<li><a href="https://arxiv.org/html/2510.17833">Brain–Language Model Alignment: Insights into the Platonic ...</a></li>
-<li><a href="https://arxiv.org/html/2510.17833v1">Brain–Language Model Alignment:Insights into the Platonic ...</a></li>
-<li><a href="https://openreview.net/forum?id=k57mkhxyLA">Brain–Language Model Alignment: Insights into the Platonic...</a></li>
+<li><a href="https://rf.eefocus.com/article/id-339718">6 G 网 络 从连接万物到感知万物的技术演进路径与核心变革 - RF技术社区</a></li>
+<li><a href="https://www.ithome.com/1/035/627.htm">面向 6 G 卫 星 网 络 ，我国完成 Tbps...</a></li>
+<li><a href="https://blog.csdn.net/qq_74383080/article/details/147570135">量子 网 络 ：构建未来通信的超高速“高速公路”-CSDN博客</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Research`, `#Emergent Behavior`, `#Artificial Intelligence`, `#Philosophy of AI`, `#Machine Learning`
+**Tags**: `#AI Infrastructure`, `#Laser Communication`, `#Technology Advancement`, `#High-Speed Communication`, `#6G Technology`
 
 ---
 
-<a id="item-ai-frontier-5"></a>
+<a id="item-ai-frontier-3"></a>
 ### [ATProto&\#x27;s Private Data Protocol Enters Beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live) ⭐️ 7.0/10
 
-ATProto&\#x27;s private data protocol has entered beta, marking a significant step forward in data privacy and AI infrastructure. The protocol is designed to enhance data privacy and has generated considerable community interest, with potential for innovative applications in AI-powered products.
+ATProto&\#x27;s private data protocol has entered beta, generating community interest and potential for future developments in AI research and infrastructure. The protocol aims to enhance data privacy and is currently being explored for various applications.
 
 hackernews · pfraze · Dec 1, 19:07 · [Discussion](https://news.ycombinator.com/item?id=50719485)
 
-**「Introduction to ATProto」** ATProto is a decentralized protocol designed for large-scale social web applications. It eliminates the need to crawl or store user data, providing a unified data stream that simplifies application development and reduces operational costs. The protocol introduces permanent decentralized identifiers \(DIDs\) for user accounts, enhancing privacy and security. The recent public beta launch of ATProto&\#x27;s Spaces marks a significant step forward in implementing private, permissioned data alongside public posts, expanding the potential for innovative applications on the social web.
+**「Background on ATProto&\#x27;s Private Data Protocol」** ATProto is a decentralized protocol designed for large-scale social web applications. It eliminates the need to crawl or store user data, providing a unified data stream that simplifies the development of applications and services. The protocol introduces permanent decentralized identifiers \(DIDs\) for user accounts, enhancing privacy and security. The recent public beta launch of ATProto&\#x27;s Spaces marks a significant step towards implementing private, permissioned data alongside public posts, expanding the potential for innovative applications and services.
 
-**「Community Discussion」** The community is excited about the potential of ATProto, with discussions ranging from the protocol&\#x27;s potential impact to ideas for projects that can be built on top of it. One user mentioned the possibility of supporting private repos on tangled.org to further enhance the protocol&\#x27;s adoption.
+**「Impact on AI Research and Infrastructure」** The beta launch of ATProto&\#x27;s private data protocol is expected to significantly impact AI research and infrastructure by providing a new layer of data privacy and permissioned access. This could enable the development of more secure and private AI applications, fostering innovation in areas that require high data protection standards.
+
+**「Community Discussion」** Community members are expressing excitement about the potential of ATProto. One user suggests that the protocol could unlock new applications and inter-operative applications, while another user proposes the integration of private repositories to further its adoption. There is also a discussion on the use of encrypted box functions for enhanced security.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/AT_Protocol">AT Protocol - Wikipedia</a></li>
 <li><a href="https://atproto.com/guides/overview">Protocol Overview - AT Protocol</a></li>
 <li><a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">The Spaces Public Beta is Now Live - AT Protocol</a></li>
+<li><a href="https://reviuws.com/blog/atproto-private-data-permissioned-cloud-substrate">ATProto’s Private Turn Could Make It More Than a Social Protocol</a></li>
+<li><a href="https://explainx.ai/blog/atproto-spaces-public-beta-permissioned-data-bluesky-december-2026">Bluesky AT Protocol Spaces: Private Groups Explained ...</a></li>
+<li><a href="https://atproto.com/blog/atproto-spaces-alpha">The Atproto Spaces Alpha is Live - AT Protocol</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Infrastructure`, `#Data Privacy`, `#Protocol Development`, `#Community Engagement`, `#AI-Powered Products`
+**Tags**: `#AI Research`, `#AI Infrastructure`, `#Data Privacy`, `#Protocol Development`, `#Community Interest`
 
 ---
 
-<a id="item-ai-frontier-6"></a>
-### [CellGemma: Predicting cell responses to accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) ⭐️ 7.0/10
+<a id="item-ai-frontier-4"></a>
+### [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) ⭐️ 7.0/10
 
-Google DeepMind&\#x27;s CellGemma model predicts cell responses to accelerate cancer research, showcasing high technical novelty and potential impact. The model demonstrates significant advancements in the field, although it does not represent a groundbreaking breakthrough.
+The article explores the advantages of code-driven AI illustrations over traditional image models, with insights from users and industry experts.
 
-hackernews · carlesonielfa · Dec 1, 17:06 · [Discussion](https://news.ycombinator.com/item?id=50717614)
+hackernews · gmays · Dec 2, 01:56 · [Discussion](https://news.ycombinator.com/item?id=50724017)
 
-**「Background on CellGemma Model」** CellGemma is a next-generation open foundation model developed by Google DeepMind. This model is designed to predict cellular responses to candidate treatments, which is a crucial step in the drug discovery process. By simulating how human cells react to medicines and other biological perturbations, CellGemma aims to streamline the research process and reduce the time required for physical trial and error. This approach has the potential to significantly accelerate cancer research and contribute to the development of new treatments.
+**Tags**: `#AI Illustrations`, `#AI in Design`, `#AI Research`, `#User Experience`
 
-**「Impact」** The CellGemma model has the potential to significantly accelerate cancer research by enabling more efficient prediction of cell responses, which could lead to the development of new cures and treatments.
+---
 
-**「Community Discussion」** Community discussions highlight the model&\#x27;s potential impact, with comments noting its ability to find new cures and conduct research at an industrial scale. There is also a debate on the necessity and order of tackling different aspects of biological modeling, as well as a comparison of Google&\#x27;s focus on societal benefiting areas with other AI research organizations.
+<a id="item-ai-frontier-5"></a>
+### [Amazon Ergo: A Fast, Cost-Effective Open-Weights Model](https://www.aboutamazon.com/amazon-ergo) ⭐️ 7.0/10
+
+Amazon has released its first open-weights model, Ergo, showcasing strong performance benchmarks and fast inference capabilities. Ergo is designed to be cost-effective and is available on Amazon Bedrock, with pricing at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens.
+
+hackernews · mtw14 · Dec 1, 17:52 · [Discussion](https://news.ycombinator.com/item?id=50718402)
+
+**「Background on Amazon Ergo」** Amazon Ergo is an open-weights model designed for agentic coding and professional work, capable of handling complex, long-running tasks. It is a mixture-of-experts transformer with a total of 1.1 trillion parameters, with 55 billion active for each token. This model is built to excel in enterprise agent and software development work, offering both speed and cost-effectiveness. Amazon Ergo is integrated with Amazon Bedrock, providing enterprise security and privacy protections, including zero data retention and zero operator access, ensuring that prompts and outputs are not stored or used for training.
+
+**「Impact on Developers and Users」** The release of Amazon Ergo offers developers and users a cost-effective and fast open-weights model, which could significantly reduce the barrier to entry for AI applications. Its performance benchmarks surpassing GLM 5.3 and its ability to process over 400 output tokens per second on Amazon Bedrock could lead to more efficient and accessible AI solutions.
+
+**「Community Discussion」** Community discussions highlight concerns about the open-weights nature of Ergo, with some users pointing out that the license disallows modifying weights to disable certain functionalities. Others commend the model&\#x27;s performance, noting its speed and cost-effectiveness, especially when compared to other models like GLM 5.3.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma : Predicting cell responses to help accelerate cancer ...</a></li>
-<li><a href="https://www.youtube.com/watch?v=OMJP67YRNXc">CellGemma : Simulating how cells respond to drugs - YouTube</a></li>
-<li><a href="https://deepmind.google/research/">Research — Google DeepMind</a></li>
+<li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">Amazon Ergo-1.0 - Amazon Bedrock - docs.aws.amazon.com</a></li>
+<li><a href="https://aws.amazon.com/products/ergo/">Open-Weight LLM - Amazon Ergo - AWS</a></li>
+<li><a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo: A fast, cost-effective open-weights ...</a></li>
+<li><a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo: A fast, cost-effective open-weights ...</a></li>
+<li><a href="https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/">Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most ...</a></li>
+<li><a href="https://www.news9live.com/technology/artificial-intelligence/amazon-ergo-ai-model-1-trillion-parameters-benchmarks-pricing-3029670">Amazon Ergo: Meet the massive open-weight AI model taking on ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI in Medicine`, `#Cancer Research`, `#DeepMind`, `#Machine Learning`
+**Tags**: `#Amazon`, `#AI Model`, `#Open-Weights`, `#Performance Benchmark`, `#AI Infrastructure`
 
 ---
 
-<a id="item-ai-frontier-7"></a>
-### [AT Protocol: Spaces Public Beta Launches](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/) ⭐️ 7.0/10
+## IT &amp; Open Source
 
-The Spaces Public Beta of the AT Protocol, utilized by Bluesky, has been launched. This new feature introduces a model for private and selectively shared data, enhancing the open social internet. Users can now host private data within their Personal Data Servers \(PDS\), which can be accessed by members of specific &\#x27;spaces&\#x27;. This development is significant for building applications that allow data sharing with selected groups rather than the entire public internet.
+<a id="item-it-opensource-1"></a>
+### [亚马逊发布首个开放权重模型 Ergo](https://www.solidot.org/story?sid=86048) ⭐️ 8.0/10
 
-rss · Simon Willison · Dec 1, 20:48
+亚马逊发布了其首个开放权重模型Ergo，该模型拥有1.1万亿个参数，专为长时程智能体任务设计。Ergo针对亚马逊自研芯片及其AI系统进行了深度优化，能够在Trainium3芯片和AWS AI服务Amazon Bedrock上运行时，每秒输出超过400个token，并提供一个加速模式，输出token数可达每秒2000个甚至2200个。
 
-**「Background on AT Protocol」** The AT Protocol, utilized by Bluesky, is an open protocol standard and network that has gained attention due to the rising popularity of Bluesky. It has become a focus for independent developers and investors. Developers have primarily targeted Bluesky&\#x27;s API subset, which provides access to pre-existing content and offers a faster development process. The AT Protocol is designed as a data network where posts, likes, follows, profiles, and other data are represented as JSON. It allows for the composition and extension of records with shared schemas, ensuring that everything is interlinked and accessible through URLs.
+rss · Solidot · Dec 2, 07:13
 
-**「Impact」** The introduction of Spaces in the AT Protocol provides developers with a new platform to create applications that facilitate private and selective data sharing. This could lead to more secure and controlled data exchanges within communities and networks.
+**「Background on Amazon&\#x27;s Open-Weighted Model Ergo」** Amazon&\#x27;s release of Ergo, its first open-weighted model, marks a significant advancement in the AI field. Ergo is designed for long-term agent tasks and boasts 1.1 trillion parameters. It is optimized for Amazon&\#x27;s proprietary chips and AI systems, particularly the Trainium3 chip and AWS AI service Amazon Bedrock. The model&\#x27;s performance is enhanced by its ability to output over 400 tokens per second, with a turbo mode that can increase this to up to 2200 tokens per second. This makes Ergo a competitive model in terms of both intelligence and cost-effectiveness, as it offers a low cost per task compared to other models in its intelligence tier.
+
+**「Impact」** Ergo模型的发布为开发者提供了强大的工具，特别是在需要处理长时程智能体任务的情况下。它的性能和与现有AI模型如Claude和GPT的互补性，为开发者提供了更多的选择和灵活性。
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/AT_Protocol">AT Protocol - Wikipedia</a></li>
-<li><a href="https://dev.to/p3ngu1nzz/automating-bluesky-for-ai-agents-at-protocol-bot-44k1">Automating Bluesky for AI Agents — AT Protocol Bot</a></li>
-<li><a href="https://atproto.com/">AT PROTOCOL</a></li>
+<li><a href="https://aws.amazon.com/products/ergo/">Open-Weight LLM - Amazon Ergo - AWS</a></li>
+<li><a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo : A fast, cost-effective open-weights model</a></li>
+<li><a href="https://artificialanalysis.ai/models/amazon-ergo">Amazon Ergo - Intelligence, Performance &amp; Price... | Artificial Analysis</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AT Protocol`, `#Bluesky`, `#AI Infrastructure`, `#AI-Powered Products`, `#Data Privacy`
+**Tags**: `#AI`, `#Amazon`, `#Open Source`, `#Model Optimization`, `#AI Ecosystem`
 
 ---
 
-<a id="item-ai-frontier-8"></a>
-### [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247958000&amp;idx=1&amp;sn=6e4f5c669ad8fafcecec7d918e6ae9d5) ⭐️ 7.0/10
+<a id="item-it-opensource-2"></a>
+### [Indoor Environments Contain Microplastics and Nanoplastics](https://www.solidot.org/story?sid=86045) ⭐️ 7.0/10
 
-Major cloud provider releases a new open-source large model, signaling important advancements in AI research and infrastructure.
+A study conducted in the Netherlands reveals the presence of microplastics and nanoplastics in indoor dust samples from 105 households, indicating a significant health and environmental concern. The study found that the common plastic component PET is present in 99.5% of dust samples, with an average of 35 micrograms of microplastic particles settling per square meter of dust per day.
 
-rss · 量子位 · Dec 2, 02:45
+rss · Solidot · Dec 1, 14:45
 
-**Tags**: `#AI Research`, `#Cloud Computing`, `#Large Language Models`, `#Open Source`
+**「Background on Microplastics and Nanoplastics in Indoor Environments」** Microplastics and nanoplastics are small plastic particles that have become a significant environmental concern due to their widespread presence in various environments, including indoor settings. These particles can originate from a variety of sources, such as the breakdown of larger plastic items, the release from consumer products, and even through outdoor air pollution. The impact of microplastics and nanoplastics on human health and the environment is a subject of ongoing research, with studies exploring their potential toxicity, behavior within the environment, and the health risks they may pose to humans. Understanding the sources and consequences of microplastic and nanoplastic contamination is crucial for developing effective strategies to mitigate their impact.
 
----
+**「Impact on Public Health and Environment」** The presence of microplastics and nanoplastics in indoor dust samples indicates a significant health concern for individuals living in these households. The high concentration of these particles, especially in common household items, suggests potential long-term health risks. Additionally, the environmental impact of these plastics in indoor settings raises questions about the broader implications for ecosystems and the environment.
 
-<a id="item-ai-frontier-9"></a>
-### [报名从速｜来MEET2027！听AI前沿实践者交出“判断”](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247957804&amp;idx=4&amp;sn=3a5d621f5e11f9e6709c7add4f372563) ⭐️ 7.0/10
-
-MEET2027智能未来大会聚焦AI前沿实践，探讨AI在真实场景中的应用。
-
-rss · 量子位 · Dec 1, 08:59
-
-**Tags**: `#AI Conference`, `#AI Applications`, `#AI Integration`, `#Practical AI`, `#AI Industry`
-
----
-
-<a id="item-ai-frontier-10"></a>
-### [STEVO-Bench模型在NeurIPS&\#x27;26中取得总分第一](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247957804&amp;idx=3&amp;sn=8eb97f3d50c3511a26c14a8c3b73156c) ⭐️ 7.0/10
-
-视频世界模型STEVO-Bench在NeurIPS&\#x27;26评测中取得总分第一，展示了其在处理视频遮挡方面的改进能力。该模型由Applied Intuition团队开发，名为ReMind，能够在画面被遮挡后恢复并继续视频中的变化过程。
-
-rss · 量子位 · Dec 1, 08:59
-
-**「World Models and Video World Models」** World models in artificial intelligence are systems that simulate dynamics such as physics, object interactions, and causality. They differ from systems that merely classify or generate outputs. Modern versions of world models are used in applications like robots, autonomous driving, and interactive video generation. Video world models specifically focus on understanding and generating video content, incorporating elements of physics, object interactions, and causality. These models are crucial for tasks like video processing, where understanding the continuity and evolution of scenes despite occlusions is essential.
-
-**「Impact on AI Research and Development」** The development of STEVO-Bench, a video world model capable of handling occlusions during video processing, has significant implications for AI research and development. This advancement allows for more realistic and reliable video analysis, which can enhance the capabilities of AI-powered products, particularly in areas such as large language models and AI infrastructure.
-
-**「Community Discussion」** 目前没有社区讨论可用。
+**「Community Discussion」** No community comments available.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/World_model_%28artificial_intelligence%29">World model (artificial intelligence) - Wikipedia</a></li>
-<li><a href="https://arxiv.org/abs/2506.05284">[2506.05284] Video World Models with Long-term Spatial Memory GitHub - ByteDance-Seed/VideoWorld: [CVPR 2025] VideoWorld is ... [2601.07823] Robotic Video World Models: A Survey of ... Video World Models with Long-term Spatial Memory World model (artificial intelligence) - Wikipedia What Are World Models? Definition, History &amp; Examples Predicting the World via Video Representation: A ...</a></li>
-<li><a href="https://github.com/ByteDance-Seed/VideoWorld">GitHub - ByteDance-Seed/VideoWorld: [CVPR 2025] VideoWorld is ...</a></li>
-<li><a href="https://arxiv.org/pdf/2511.08585">Simulating the Visual World with Artificial Intelligence: A ...</a></li>
-<li><a href="https://www.computerworld.com/article/4106563/after-llms-and-agents-the-next-ai-frontier-video-language-models.html">After LLMs and agents, the next AI frontier: video language ...</a></li>
-<li><a href="https://arxiv.org/html/2601.07823v2">Robotic Video World Models: A Survey of Applications ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7920297/">Impact of Microplastics and Nanoplastics on Human Health</a></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0378427425027158">Impact of microplastics and nanoplastics on human health ...</a></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0300908426001434">The impact of microplastics and nanoplastics on human health ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7920297/">Impact of Microplastics and Nanoplastics on Human Health - PMC</a></li>
+<li><a href="https://www.researchgate.net/publication/356127228_Environmental_impacts_of_microplastics_and_nanoplastics">(PDF) Environmental impacts of microplastics and nanoplastics</a></li>
+<li><a href="https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.768297/full">Frontiers | Environmental Impacts of Microplastics and ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Research`, `#Video World Models`, `#NeurIPS`, `#AI Infrastructure`, `#Large Language Models`
+**Tags**: `#Environmental Health`, `#Microplastics`, `#Indoor Air Quality`, `#Public Health`, `#Plastic Pollution`
 
 ---
