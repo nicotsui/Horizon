@@ -5,451 +5,579 @@ date: 2026-12-06
 lang: en
 ---
 
-> From 160 items, 20 important content pieces were selected
+> From 164 items, 30 important content pieces were selected
 
 ---
 
 **China Macro &amp; A-Share**
-1. [2026 China Economic Review: Progress in National Market Construction](#item-cn-macro-1) ⭐️ 7.0/10
+1. [Upcoming Capital Market Events: CPI Data Release, Index Expansion, and Central Bank Decisions](#item-cn-macro-1) ⭐️ 7.0/10
+2. [China&\#x27;s &\#x27;National Team&\#x27; Boosts Stock Market Support](#item-cn-macro-2) ⭐️ 7.0/10
+3. [A-share Market Signal: Substantial Fund Inflow with Repurchases and ETF Investments](#item-cn-macro-3) ⭐️ 7.0/10
+4. [2026 China Economic Review: Progress in Unified Large Market](#item-cn-macro-4) ⭐️ 7.0/10
 
 **Global Market**
-1. [Trump Signs Law to Speed Up Energy Projects: Impact on Consumers and Businesses](#item-global-market-1) ⭐️ 7.0/10
-2. [UAE Oil Tanker Attack Affects Global Markets](#item-global-market-2) ⭐️ 7.0/10
-3. [World Bank&\#x27;s Record Funding Initiative for Poorest Nations](#item-global-market-3) ⭐️ 7.0/10
-4. [Russia&\#x27;s Second Gas Pipeline to China](#item-global-market-4) ⭐️ 7.0/10
-5. [Iran Energy Crisis Summary](#item-global-market-5) ⭐️ 7.0/10
-6. [台积电亚利桑那第五晶圆厂动工，特朗普对金铲爱不释手并带走](#item-global-market-6) ⭐️ 7.0/10
+1. [Japan Central Bank Interest Rate Hike](#item-global-market-1) ⭐️ 8.0/10
+2. [Trump Signs Law to Speed Up Energy Projects: Implications for Consumers and Businesses](#item-global-market-2) ⭐️ 7.0/10
+3. [U.S. Dollar Rally Under Threat Amidst Fed Decisions and Inflation Report](#item-global-market-3) ⭐️ 7.0/10
+4. [U.S. Admiral Highlights China&\#x27;s Space Weapon Test](#item-global-market-4) ⭐️ 7.0/10
+5. [Russia&\#x27;s New Gas Pipeline to China](#item-global-market-5) ⭐️ 7.0/10
+6. [Iran Energy Crisis Summary](#item-global-market-6) ⭐️ 7.0/10
+7. [Mercedes-Benz Reaches Preliminary Agreement to Retain German Plants](#item-global-market-7) ⭐️ 7.0/10
 
 **AI Frontier**
-1. [Joint Statement on Cryptography Advances](#item-ai-frontier-1) ⭐️ 9.0/10
-2. [MAI Transcribe 2.5: The new frontier of speech recognition](#item-ai-frontier-2) ⭐️ 7.0/10
-3. [Yes, P-256 is probably cooked](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [Cryptography Rumors and Technical Aspects](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [NIST Accelerates Phase-Out of Quantum-Vulnerable Encryption Standards](#item-ai-frontier-5) ⭐️ 7.0/10
-
-**IT &amp; Open Source**
-1. [ECC P-256 Encryption Standard Vulnerability Confirmed](#item-it-opensource-1) ⭐️ 9.0/10
-2. [Tianwen-2 Probe Completes First Asteroid Sampling](#item-it-opensource-2) ⭐️ 7.0/10
-3. [Meta Allows US Teenagers to Opt Out of Instagram Algorithmic Recommendations](#item-it-opensource-3) ⭐️ 7.0/10
+1. [Gaia unveils two-billion-star map of our galaxy and beyond](#item-ai-frontier-1) ⭐️ 8.0/10
+2. [Joint Statement on Cryptography Advances](#item-ai-frontier-2) ⭐️ 8.0/10
+3. [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [The Bitter Lesson for Agent Memory](#item-ai-frontier-4) ⭐️ 7.0/10
+5. [MAI Transcribe 2.5: The new frontier of speech recognition](#item-ai-frontier-5) ⭐️ 7.0/10
+6. [Intel Confirms Hyper-Threading Flaw in CPUs](#item-ai-frontier-6) ⭐️ 7.0/10
+7. [Yes, P-256 is probably cooked](#item-ai-frontier-7) ⭐️ 7.0/10
+8. [南理工等让补丁经验跨漏洞复用，修复率达90.46%](#item-ai-frontier-8) ⭐️ 7.0/10
+9. [中国电信的285B大模型正式发布！我们一口气测了7个场景](#item-ai-frontier-9) ⭐️ 7.0/10
+10. [中山大学开源多智能体具身智能框架](#item-ai-frontier-10) ⭐️ 7.0/10
+11. [OpenAI和Anthropic紧急声明内部AI模型安全威胁](#item-ai-frontier-11) ⭐️ 7.0/10
+12. [MiniMax M4 Model Release](#item-ai-frontier-12) ⭐️ 7.0/10
 
 **Tools &amp; Efficiency**
-1. [具透 Plus: Post-Quantum Cryptography and Android Sideloaded App Authentication](#item-tools-windows-1) ⭐️ 5.0/10
-2. [Collection of 7 Practical Browser Extensions](#item-tools-windows-2) ⭐️ 5.0/10
+1. [OhMyShot: Open-Source CleanShot X Alternative](#item-tools-windows-1) ⭐️ 5.0/10
+2. [S2Arm – 在安卓手机上，原生运行 Switch 游戏](#item-tools-windows-2) ⭐️ 5.0/10
 3. [AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节](#item-tools-windows-3) ⭐️ 5.0/10
-4. [NakedPrint Label Printing Tool](#item-tools-windows-4) ⭐️ 5.0/10
-5. [ʱ����ʾTIMEDISPLAY](#item-tools-windows-5) ⭐️ 5.0/10
+4. [��Ļ��ֽ�� Screen-Shredder\_0.2.3 һ��windows�����Ϻ������ֽ](#item-tools-windows-4) ⭐️ 5.0/10
+5. [Snap2Excel-PP v1.0.1](#item-tools-windows-5) ⭐️ 5.0/10
+6. [PDF24 Creator 11.36.1](#item-tools-windows-6) ⭐️ 5.0/10
+7. [NakedPrint Label Printing Tool](#item-tools-windows-7) ⭐️ 5.0/10
 
 ---
 
 ## China Macro &amp; A-Share
 
 <a id="item-cn-macro-1"></a>
-### [2026 China Economic Review: Progress in National Market Construction](https://news.google.com/rss/articles/CBMidkFVX3lxTE93SWo1TlE3Y0cxLUdMd2pmb2Nnc0NSeXZtZXk3bXc0WU9Rbkg2d0YyR05LR3EyODFJaDV6ZHM3R1Z6VGNQUnVYRVZTUEJ4SmtnQzYxRk1DRkFqUDdiUk1EVGw1aVM0NnowWDlkN0tPVWRFZ2RQdFE?oc=5) ⭐️ 7.0/10
+### [Upcoming Capital Market Events: CPI Data Release, Index Expansion, and Central Bank Decisions](https://www.cls.cn/detail/2554149) ⭐️ 7.0/10
 
-The construction of the unified national market in China has made significant progress as of 2026, reflecting a deepening integration of the domestic market.
+Key economic and market events are upcoming, including the release of CPI data in China and the US, expansion of the Hang Seng Tech Index to 50 components, and the Federal Reserve&\#x27;s final decision of the year. The Chinese central bank and State Administration of Foreign Exchange will announce the official reserve assets at the end of November on December 7th. The customs will publish November import and export data on December 8th, and the National Bureau of Statistics will release CPI and PPI data on December 9th. The Hang Seng Tech Index will expand to 50 components, including companies like CATL, Zhongjiexu, Ubest, and Hesai Technology, effective from December 7th.
 
-google\_news · 央视网 · Dec 5, 11:11
+rss · 财联社电报 · Dec 6, 13:13
 
-**「Background on China&\#x27;s National Unified Market Development」** The development of China&\#x27;s national unified market has been a key focus of the country&\#x27;s economic strategy. In May 2026, the State Council held an executive meeting to review measures aimed at removing local protectionism, market segmentation, and barriers to economic circulation. The State Council also issued guidelines in April 2026 to accelerate the construction of a national unified market, focusing on eliminating local protectionism and standardizing regulations across provinces. Additionally, in June 2026, lawmakers discussed the progress and targets for building a unified national market, fair competition review systems, and solutions to existing bottlenecks.
+**「Previous Economic and Market Context」** The upcoming economic and market events, including the release of CPI data, index changes, and central bank decisions, are part of the ongoing monitoring of the Chinese economy and stock market. The Chinese central bank and the State Administration of Foreign Exchange have been actively managing official reserve assets, with gold reserves continuously increasing over the past 24 months. Additionally, the海关总署 and 国家统计局 have been releasing monthly economic data, which is crucial for understanding the current economic situation. The market has been anticipating these events as they can influence investment decisions and market trends.
 
-**「Impact」** This progress is expected to enhance market efficiency and competitiveness, potentially benefiting a wide range of sectors and companies operating within the Chinese market.
+**「Impact」** The upcoming CPI data releases and index changes may influence investor sentiment and market dynamics. The expansion of the Hang Seng Tech Index could lead to increased trading activity and investment opportunities in the technology sector. The Federal Reserve&\#x27;s decision could impact global financial markets, particularly in the US and China, due to its influence on interest rates and currency values.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://china-insights.org/2026/06/china-strengthens-national-unified-market-development/">China Strengthens National Unified Market Development</a></li>
-<li><a href="https://chinapolicyguide.com/policies/unified-market-2026/">2026 National Unified Market — Removing Local Protectionism</a></li>
-<li><a href="https://english.www.gov.cn/news/202606/25/content_WS6a3c8ff8c6d00ca5f9a0bccd.html">China vows solid efforts to build unified national market</a></li>
+<li><a href="https://xnews.jin10.com/details/236341">金十 数 据 全球财经早餐 | 2026 年 11 月 30日-市场参考-金十 数 据</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#China Economy`, `#Market Development`, `#Unified Market`, `#Economic Progress`
+**Tags**: `#CPI Data`, `#Market Index Changes`, `#Central Bank Decisions`, `#Corporate Announcements`
+
+---
+
+<a id="item-cn-macro-2"></a>
+### [China&\#x27;s &\#x27;National Team&\#x27; Boosts Stock Market Support](https://www.cls.cn/detail/2554130) ⭐️ 7.0/10
+
+The Chinese &\#x27;national team&\#x27; has enhanced its support for the stock market, with stock ETF net subscriptions reaching nearly 800 billion yuan and the total scale surpassing 3.1 trillion yuan. This increase follows policy fine-tuning and major trading-rule changes, indicating a significant effort to stabilize the market.
+
+rss · 财联社电报 · Dec 6, 11:43
+
+**「Background on &\#x27;National Team&\#x27; Support for Stock Market」** The &\#x27;national team&\#x27;, a term referring to state-backed investors, has been actively involved in stabilizing the Chinese stock market. This involvement includes the use of stock ETFs \(Exchange Traded Funds\) as a tool for market stabilization. The recent increase in stock ETF net subscriptions to nearly 800 billion yuan and the total scale exceeding 3.1 trillion yuan indicate a significant policy fine-tuning and major trading-rule changes. The State Council&\#x27;s decision to enhance the role of the &\#x27;national team&\#x27; and optimize the functions of central Huijin Company, a type of stabilizing fund, has been a key factor in this. These measures aim to provide sufficient liquidity and ensure the stable operation of the A-share market.
+
+**「Impact」** The substantial increase in stock ETF subscriptions suggests a strong commitment to market stability, which could potentially boost investor confidence and attract more capital into the A-share market.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/">Microsoft - Official Home Page</a></li>
+<li><a href="https://techcommunity.microsoft.com/category/microsoft365">Microsoft 365 | Microsoft Community Hub</a></li>
+<li><a href="https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification">Sign in to your work or school account using two-step...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Stock Market`, `#ETF`, `#National Team`, `#Market Stabilization`, `#Economic Policy`
+
+---
+
+<a id="item-cn-macro-3"></a>
+### [A-share Market Signal: Substantial Fund Inflow with Repurchases and ETF Investments](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GakVEbC1YMndhQUgzVXl6R3BOY29FTHRWbFVxRmtzRGZ4ZU1JUnE4SGxRa3dZVWZFRGEtY1ctc2QwX002bEE1N0dJUlhJZHEzSmFJbVN1NA?oc=5) ⭐️ 7.0/10
+
+Major funds, including the &\#x27;national team&\#x27;, are significantly increasing their presence in the A-share market through substantial repurchases and ETF investments, totaling 600 billion yuan in repurchases and 8000 billion yuan in ETFs.
+
+google\_news · 大河财立方 · Dec 6, 13:23
+
+**「A-share Market Background」** The A-share market has been a key component of the Chinese stock market, attracting both domestic and international investors. Historically, the market has seen various policy adjustments and market movements that have influenced investor sentiment and market dynamics. The involvement of major funds, including the &\#x27;national team&\#x27;, in substantial repurchases and ETF investments is a recent development that reflects a shift in the market&\#x27;s policy stance and investor behavior.
+
+**「Impact on Investors」** This substantial inflow of funds is expected to boost market confidence and potentially lead to increased investment opportunities in the A-share market, although investors should remain cautious of potential market volatility.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.m.wikipedia.org/wiki/A">A - Wikipedia</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/%C3%82">Â - Wikipedia</a></li>
+<li><a href="https://simple.m.wikipedia.org/wiki/A">A - Simple English Wikipedia , the free encyclopedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#A-share market`, `#ETF investments`, `#repurchases`, `#market movement`, `#policy fine-tuning`
+
+---
+
+<a id="item-cn-macro-4"></a>
+### [2026 China Economic Review: Progress in Unified Large Market](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQbmwyUmY4TXY5LXdRb0duaE9Ta1FwTFVxYWdIOTlrTWJIMkUwaEU2bkllNHFEMjkxNFZnaXlCNV9mSDBUM3ROOWlpUUZXdDVFb0NxZ2pTY3l6ZUNaeFFxQ2pNOG9RVUZ5?oc=5) ⭐️ 7.0/10
+
+The construction of the unified large market in China has made significant progress in 2026, marking an important economic development. This advancement is crucial for understanding China&\#x27;s economy and stock market dynamics.
+
+google\_news · 中国新闻网 · Dec 6, 08:26
+
+**「Background on 2026 China Economic Developments」** In 2026, China continued its efforts to build a unified large market, which is a significant economic development. This initiative is part of the broader economic strategy to enhance market efficiency and promote domestic consumption. The year 2026 marks the continuation of these efforts, building upon the progress made in previous years. It is important to note that the development of a unified large market in China is a long-term process that involves various economic and policy reforms.
+
+**「Impact」** The progress in the unified large market is expected to enhance market efficiency and competitiveness, potentially benefiting key sectors and companies operating within the Chinese market.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.m.wikipedia.org/wiki/2026">2026 - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#China Economy`, `#Market Development`, `#Unified Market`, `#Economic Policy`
 
 ---
 
 ## Global Market
 
 <a id="item-global-market-1"></a>
-### [Trump Signs Law to Speed Up Energy Projects: Impact on Consumers and Businesses](https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html) ⭐️ 7.0/10
+### [Japan Central Bank Interest Rate Hike](https://reut.rs/4l1EUlb) ⭐️ 8.0/10
 
-President Trump has signed the Bipartisan American Affordability and Jobs Act \(BAAJA\), a law designed to streamline federal permitting for energy projects. This legislation aims to reduce delays and costs associated with energy project approvals, potentially lowering electricity bills for consumers and easing project financing for developers. However, it has faced criticism from environmental groups who argue it could lead to increased pollution and hinder clean energy development.
+The Bank of Japan has informed the Japanese government of its plan to raise interest rates to 1.5% next week, as reported by Kyodo News. This decision marks a significant shift in the central bank&\#x27;s policy and could potentially impact global asset repricing.
 
-rss · CNBC Finance · Dec 5, 16:58
+rss · 路透社 Reuters · Dec 6, 09:01
 
-**「Background on BAAJA Permitting Reform」** The Bipartisan American Affordability and Jobs Act \(BAAJA\) represents a significant legislative reform aimed at streamlining federal permitting processes for energy projects. This reform follows years of attempts by Congress to address the delays and inefficiencies in the current permitting landscape. The law, signed by President Donald Trump, is designed to expedite the federal permitting timeline by overhauling the environmental review process, reducing the ability of Washington to revoke permits, narrowing the scope of certain environmental reviews, and shortening the time frame for legal challenges to projects. This reform is particularly timely given the increasing demand for power driven by factors such as artificial intelligence, reshoring, and electrification, as well as the aging grid infrastructure across the United States.
+**「Background on Japan&\#x27;s Economic Policy」** The Bank of Japan&\#x27;s decision to raise interest rates to 1.5% next week is a significant move in the country&\#x27;s economic policy. This decision comes after a period of low inflation and slow economic growth. The Bank of Japan has been under pressure to normalize monetary policy, reflecting a broader trend of central banks around the world shifting towards a more hawkish stance. This change in policy is expected to have a ripple effect on global financial markets and could influence the valuation of assets worldwide.
 
-**「Impact on Energy Sector and Consumer Costs」** The Bipartisan American Affordability and Jobs Act \(BAAJA\) is expected to significantly impact the energy sector by speeding up the federal permitting timeline for energy projects. This could lead to a reduction in electricity bills for American households, with the White House estimating savings of $178 to $251 annually. Additionally, the law is anticipated to lower costs for project developers by cutting permitting delays and easing the project financing process, potentially benefiting grid-scale projects in the pipeline.
+**「Impact」** The interest rate hike by the Bank of Japan is expected to influence global financial markets, potentially leading to changes in currency values and affecting investment strategies worldwide.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/">President Trump Signs Landmark Permitting Reform to Cut Energy ...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">BAAJA permitting law: What changes for energy projects</a></li>
-<li><a href="https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress">The Baaja permit reform: a win for Trump – and... | The Guardian</a></li>
-<li><a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">BAAJA permitting law : What changes for energy projects</a></li>
-<li><a href="https://www.youtube.com/watch?v=-gjtjVxOt8s">Democrats DIVIDED after Republicans Pass HISTORIC BAAJA BILL...</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Japan">Japan - Wikipedia</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/History_of_Japan">History of Japan - Wikipedia</a></li>
+<li><a href="https://www.britannica.com/place/Japan">Japan | History, Flag, Map, Population, &amp; Facts | Britannica</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Energy Policy`, `#Legislation`, `#Environmental Impact`, `#Energy Infrastructure`, `#Market Trends`
+**Tags**: `#Central Bank`, `#Interest Rate`, `#Bank of Japan`, `#Financial Market`, `#Economic Policy`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [UAE Oil Tanker Attack Affects Global Markets](https://reut.rs/4tBE9Bi) ⭐️ 7.0/10
+### [Trump Signs Law to Speed Up Energy Projects: Implications for Consumers and Businesses](https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html) ⭐️ 7.0/10
 
-A tanker has been struck by an unidentified projectile off the coast of the UAE, according to the UKMTO. This incident has the potential to impact global oil markets significantly.
+President Donald Trump has signed the Bipartisan American Affordability and Jobs Act \(BAAJA\), a law designed to expedite federal permitting for energy projects. This legislation aims to streamline the environmental review process, reduce the ability of Washington to revoke permits, and shorten the time frame for legal challenges. The law is expected to benefit the energy sector by reducing delays and costs associated with project development, potentially lowering electricity bills for consumers and easing the financing process for developers.
 
-rss · 路透社 Reuters · Dec 5, 13:02
+rss · CNBC Finance · Dec 5, 16:58
 
-**「Background on the Incident」** The United Arab Emirates \(UAE\) is a key player in global oil markets, particularly due to the strategically located Fujairah, which serves as a major oil transshipment hub. The Abu Dhabi Crude Oil Pipeline \(ADCOP\), running from Habshan to Fujairah, is a critical infrastructure for the region, with a current capacity close to 1.8 million barrels per day. This incident, occurring off the coast of Fujairah, thus has significant implications for global oil trade and security.
+**「Background on the Bipartisan American Affordability and Jobs Act \(BAAJA\)」** The Bipartisan American Affordability and Jobs Act \(BAAJA\) represents a significant legislative reform aimed at speeding up federal permitting for energy projects. This overhaul of federal permitting laws follows years of attempts by Congress to pass permitting legislation. The act was signed into law by President Donald Trump and is considered the most extensive reform of its kind in decades. It focuses on expediting the environmental review process, limiting the ability of Washington to revoke permits, narrowing the scope of certain environmental reviews, and shortening the time frame for lawsuits to block projects. This legislative move is seen as a response to the delays and increased costs associated with the current permitting landscape in the energy industry.
 
-**「Impact」** The attack on the oil tanker in the UAE could lead to increased volatility in global oil markets, affecting the prices of commodities and currencies worldwide.
+**「Impact on Energy Projects and Consumer Costs」** The Bipartisan American Affordability and Jobs Act \(BAAJA\) is expected to significantly reduce the time and costs associated with energy projects. By streamlining the federal permitting process, the law aims to lower electricity bills for American households by $50 to $78 annually by 2040, according to Rhodium Group. This could lead to a surge in investment and development of energy infrastructure, potentially benefiting both consumers and businesses by increasing the efficiency and affordability of energy services.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz">Strait of Hormuz: Oil and LNG Trade Facts - IEA - About - IEA</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Bipartisanship">Bipartisanship - Wikipedia</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Bipartisanship_in_United_States_politics">Bipartisanship in United States politics - Wikipedia</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/bipartisan">BIPARTISAN Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">BAAJA permitting law : What changes for energy projects</a></li>
+<li><a href="https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/">President Trump’s Historic Permitting Reform Legislation Will Lower...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Oil Market`, `#UAE`, `#Commodities`, `#Geopolitical Events`, `#Currencies`
+**Tags**: `#Energy Policy`, `#Legislation`, `#Infrastructure`, `#Energy Sector`, `#Environmental Impact`
 
 ---
 
 <a id="item-global-market-3"></a>
-### [World Bank&\#x27;s Record Funding Initiative for Poorest Nations](https://reut.rs/4Aoxqxd) ⭐️ 7.0/10
+### [U.S. Dollar Rally Under Threat Amidst Fed Decisions and Inflation Report](https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories) ⭐️ 7.0/10
 
-The World Bank is aiming to raise a record amount of 100 billion USD for the poorest nations, a significant increase from previous funding rounds. This initiative is expected to impact global financial markets and international development efforts.
+The U.S. dollar&\#x27;s recent surge, reaching its highest level since March 2025, faces a significant challenge as the Federal Reserve&\#x27;s upcoming decisions and a crucial inflation report are poised to impact global financial markets.
 
-rss · 路透社 Reuters · Dec 5, 12:29
+rss · MarketWatch Top Stories · Dec 6, 13:00
 
-**「World Bank&\#x27;s Financial Initiatives and Global Development」** The World Bank has historically played a crucial role in global financial markets and international development. In October 2024, the World Bank reported that the world&\#x27;s 26 poorest economies, home to about 40 percent of all people living on less than $2.15 a day, were facing the toughest conditions in two decades, deeper in debt than at any time since 2006. This situation was exacerbated by increasing vulnerability to natural disasters and other shocks. To address these challenges, the World Bank&\#x27;s Board of Executive Directors approved the Framework for Financial Incentives \(FFI\) on April 9, 2024. This framework includes measures to help borrowing countries access more funding and price incentives to reduce costs for eligible projects. These efforts are aimed at supporting countercyclical financing to assist low- and middle-income countries during times of crisis, such as the global financial crisis and the COVID-19 pandemic.
+**「Background on U.S. Dollar Rally and Upcoming Federal Reserve Decisions」** The recent rally of the U.S. dollar has reached its highest level since March 2025. This surge has been attributed to various factors, including market expectations and central bank policies. The Federal Reserve, as a key influencer in the global financial market, has been closely watched for its decisions. In the past, the Federal Reserve has conducted surveys of senior financial officers at banks to understand their strategies for managing reserve balances. Additionally, the Federal Reserve has been active in issuing enforcement actions and making interest rate decisions. The interest rate decisions by the Federal Reserve can significantly impact the U.S. dollar&\#x27;s value. Moreover, inflation rates, both domestically and globally, play a crucial role in determining currency values. The current inflation rates and economic outlook reports provide insights into the factors that might influence the U.S. dollar&\#x27;s future performance.
 
-**「Impact」** The successful fundraising could lead to increased investment in infrastructure and social programs in the poorest nations, potentially boosting economic growth and stability in these regions.
+**「Impact」** The outcome of these Federal Reserve decisions and the inflation report could lead to a reversal in the U.S. dollar&\#x27;s rally, affecting currency markets and global financial stability.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.worldbank.org/en/brief/2025/10/05/transforming-finance-to-meet-today-s-development-needs">Transforming Finance to Meet Today’s Development Needs</a></li>
-<li><a href="https://www.worldbank.org/en/news/press-release/2024/10/11/poorest-economies-face-toughest-conditions-in-two-decades">Poorest Economies Face Toughest Conditions in Two Decades</a></li>
-<li><a href="https://documents1.worldbank.org/curated/en/099033125195015349/pdf/BOSIB-2767f77b-3270-4947-b360-867a312b1c68.pdf">World Bank Document</a></li>
+<li><a href="https://www.federalreserve.gov/">The Federal Reserve Board of Governors in Washington DC.</a></li>
+<li><a href="https://www.investing.com/economic-calendar/interest-rate-decision-168">United States Federal Reserve Interest Rate Decision</a></li>
+<li><a href="https://www.global-rates.com/en/inflation/">Current inflation rates | global-rates.com</a></li>
+<li><a href="https://www.imf.org/en/publications/weo">World Economic Outlook Reports</a></li>
+<li><a href="https://www.rateinflation.com/inflation-rate/usa-inflation-rate/">USA Inflation Rate | Inflation Rate and Consumer Price Index</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#World Bank`, `#funding`, `#international development`, `#financial markets`, `#poorest nations`
+**Tags**: `#U.S. dollar`, `#Federal Reserve`, `#inflation`, `#currency markets`, `#central bank policy`
 
 ---
 
 <a id="item-global-market-4"></a>
-### [Russia&\#x27;s Second Gas Pipeline to China](https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html) ⭐️ 7.0/10
+### [U.S. Admiral Highlights China&\#x27;s Space Weapon Test](https://reut.rs/4AAnpNO) ⭐️ 7.0/10
 
-Russia is set to open a second gas pipeline to China in January 2027, coinciding with the full implementation of the EU&\#x27;s ban on Russian LNG. The 828-kilometer Belogorsk–Khabarovsk pipeline, now 98.5% complete, will provide Gazprom with flexibility in energy supply, utilizing resources from Eastern Siberia and Sakhalin Island to supply China with 12 billion cubic meters of natural gas annually.
+A U.S. admiral has pointed out China&\#x27;s &\#x27;brazen&\#x27; weapon test in space, indicating the beginning of a new era in space warfare. This statement highlights a significant development in the field of space warfare, which could have implications for global military and geopolitical dynamics.
 
-rss · OilPrice · Dec 6, 00:00
+rss · 路透社 Reuters · Dec 5, 22:53
 
-**「Background on Russia&\#x27;s Second Gas Pipeline to China」** Russia&\#x27;s decision to construct a second gas pipeline to China is part of a broader strategy to diversify its energy exports. The Eastern Gas Supply System \(EGSS\) project, which includes the Belogorsk – Khabarovsk pipeline, is a significant infrastructure development aimed at connecting Eastern Siberian and Sakhalin Island gas fields to the Chinese market. This project has been progressing, with Gazprom reporting substantial completion rates. The pipeline&\#x27;s construction is a response to the increasing demand for natural gas in Asia and the EU&\#x27;s ban on Russian LNG, which seeks to enhance Russia&\#x27;s energy supply flexibility.
+**「Background on China&\#x27;s Space Weapon Test」** The recent statement by a U.S. admiral regarding China&\#x27;s &\#x27;brazen&\#x27; weapon test in space highlights a significant development in the realm of space warfare. This test, which was conducted by China, has raised concerns among U.S. officials about the rapid buildup of military capabilities in orbit. The test involved a new kind of space weapon, the specifics of which are not fully disclosed. It is reported that China tested a kinetic weapon system in low-Earth orbit in October 2026, and the weapon system tested was an anti-missile interceptor, with the Chinese satellite Shiyan-33 serving as the launch platform. This event marks a new era in space warfare and has the potential to affect global military and geopolitical dynamics.
 
-**「Impact on Global Energy Markets」** The opening of the second gas pipeline from Russia to China is expected to provide Gazprom with increased flexibility in energy supply, allowing it to draw on fields across Eastern Siberia and off Sakhalin Island. This development comes in response to the EU&\#x27;s ban on Russian LNG, which is set to take full effect in January 2027. The new pipeline route is anticipated to carry 12 billion cubic meters of natural gas to China annually, potentially reducing Russia&\#x27;s reliance on the European market and impacting global energy dynamics.
+**「Impact」** The admiral&\#x27;s statement suggests that the weapon test could lead to increased tensions and a potential arms race in space, affecting global military and geopolitical relations.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.gazprom.com/press/news/2026/april/article584184/">Construction of Belogorsk – Khabarovsk gas pipeline in eastern...</a></li>
-<li><a href="https://newvision.io/industry-digest/gazprom-moves-forward-with-key-export-projects">Gazprom moves forward with key export projects</a></li>
-<li><a href="https://cultureru.com/construction-of-belogorsk-khabarovsk-gas-pipeline-in-russian-far-east-going-on-schedule/">Construction of Belogorsk – Khabarovsk gas pipeline in Russian Far...</a></li>
-<li><a href="https://www.euronews.com/2026/11/12/eu-spent-87bn-on-russian-arctic-lng-in-2026-as-import-ban-looms">EU spent €8.7bn on Russian Arctic LNG in 2026 , as import ban looms</a></li>
-<li><a href="https://euperspectives.eu/2026/12/russia-yamal-lng-novatek-exports-eu-ban-asian-buyers/">Russia is about to lose a key LNG market . Its last-minute search for...</a></li>
-<li><a href="https://energyandcleanair.org/october-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/">October 2026 — Monthly analysis of Russian fossil fuel exports and...</a></li>
+<li><a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/">US official: China tested a new kind of space weapon ... - Ars Technica</a></li>
+<li><a href="https://www.youtube.com/watch?v=814bi_jvBzg">Is Space The Next Battlefield? China Tests New Weapon ... - YouTube</a></li>
+<li><a href="https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report">This Chinese Satellite Just Fired A Space -Based Anti-Missile...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Energy Sector`, `#Global Energy Markets`, `#Geopolitical Relations`, `#Infrastructure Projects`, `#Energy Supply`
+**Tags**: `#Space Warfare`, `#China`, `#Military`, `#Geopolitics`, `#Weapon Test`
 
 ---
 
 <a id="item-global-market-5"></a>
-### [Iran Energy Crisis Summary](https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html) ⭐️ 7.0/10
+### [Russia&\#x27;s New Gas Pipeline to China](https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html) ⭐️ 7.0/10
 
-Iran is bracing for severe energy shortages and blackouts this winter, following over half a year of U.S. naval blockade and strict sanctions on its energy sector. These measures have significantly impacted Iran&\#x27;s economy and energy infrastructure, leading to gas shortages and regular power cuts.
+Russia is set to open a new gas pipeline to China in January 2027, coinciding with the EU&\#x27;s ban on Russian LNG. The 828-kilometer Belogorsk–Khabarovsk pipeline, which is 98.5% complete, will allow Gazprom to supply 12 billion cubic meters of natural gas annually to China, enhancing its flexibility in the global energy market.
 
-rss · OilPrice · Dec 5, 20:00
+rss · OilPrice · Dec 6, 00:00
 
-**「Background on Iran&\#x27;s Energy Crisis」** Iran has been experiencing a severe energy crisis in the lead-up to the winter months. This crisis is a result of over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy. These measures have significantly impacted Iran&\#x27;s economy and led to severe energy shortages. Prior to the U.S.-Israeli-led intervention on February 28, Iran was already grappling with gas shortages and regular power cuts. The recent blockades, sanctions, and destruction of Iran&\#x27;s energy infrastructure have exacerbated the situation, causing further disruptions.
+**「Background on Russia&\#x27;s New Gas Pipeline to China」** Gazprom, Russia&\#x27;s state-owned gas company, has been working on a significant infrastructure project to expand its gas supply to China. This project involves the construction of the Belogorsk–Khabarovsk pipeline, which is expected to be completed and opened in January 2027. The pipeline, once fully operational, will allow Gazprom to draw on fields across Eastern Siberia and off Sakhalin Island to supply natural gas to China, potentially carrying up to 12 billion cubic meters per year. This development comes amidst the EU&\#x27;s impending ban on Russian LNG, which is set to take full effect in the same month, potentially altering global energy dynamics and impacting energy supply chains in Europe and Asia.
 
-**「Impact」** The energy crisis in Iran is expected to have a notable impact on global oil markets, as the country&\#x27;s energy shortages could disrupt oil supply and affect global oil prices.
+**「Impact on Global Gas Markets」** The opening of the new gas pipeline from Russia to China is expected to have a significant impact on global gas markets. It will provide Gazprom with increased flexibility in energy supply, potentially reducing Europe&\#x27;s reliance on Russian gas. This shift could lead to a realignment of energy trade dynamics, affecting prices and supply chains both in Europe and Asia.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis">2026 Iran war fuel crisis - Wikipedia</a></li>
-<li><a href="https://www.ogj.com/IranWar">Iran War: Oil Market Impact, LNG Disruptions, and Energy ...</a></li>
-<li><a href="https://www.csis.org/analysis/what-does-iran-war-mean-global-energy-markets">What Does the Iran War Mean for Global Energy Markets? - CSIS</a></li>
+<li><a href="https://tass.com/economy/2192201">Belogorsk - Khabarovsk interconnector 90% completed , Gazprom ...</a></li>
+<li><a href="https://ekonomi.haber7.com/ekonomi/haber/3679513-gazprom-cine-yeni-dogal-gaz-sevkiyati-icin-hazirliklarini-tamamliyor">Gazprom Çin&#x27;e yeni doğal gaz sevkiyatı için hazırlıklarını tamamlıyor</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/impact">IMPACT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://www.aljazeera.com/news/2025/9/2/russia-china-ink-deal-to-build-new-gas-pipeline-as-they-deepen-energy-ties">Russia , China ink deal to build new gas pipeline as they... | Al Jazeera</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Iran`, `#Energy Crisis`, `#Sanctions`, `#Blackouts`, `#Global Oil Markets`
+**Tags**: `#Energy Sector`, `#Global Gas Markets`, `#Gazprom`, `#Russia-China Relations`, `#EU Energy Policy`
 
 ---
 
 <a id="item-global-market-6"></a>
-### [台积电亚利桑那第五晶圆厂动工，特朗普对金铲爱不释手并带走](https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06) ⭐️ 7.0/10
+### [Iran Energy Crisis Summary](https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html) ⭐️ 7.0/10
 
-U.S. President Trump attended the groundbreaking ceremony of TSMC&\#x27;s fifth semiconductor factory in Arizona, highlighting the significance of advanced chip production in the U.S. The new factory, located in TSMC&\#x27;s 900-acre south campus in Phoenix, is set to introduce 1.4 nanometer advanced process technology to expand high-end chip production in the U.S. Trump mistakenly mentioned a total investment of $365 billion for TSMC in the U.S., which TSMC later clarified as $265 billion.
+Iran is bracing for a severe winter energy crisis due to over half a year of U.S. naval blockade at Iranian ports and strict sanctions on Iranian energy. This has led to gas shortages and regular power cuts, exacerbating the situation following the U.S.-Israeli-led intervention on 28th February.
 
-telegram · zaihuapd · Dec 5, 07:53
+rss · OilPrice · Dec 5, 20:00
 
-**「Prior Events and Investment Plans」** The groundbreaking ceremony of TSMC&\#x27;s fifth semiconductor factory in Arizona marks a significant event in the global semiconductor industry. TSMC has been expanding its presence in the U.S., with plans to introduce advanced 1.4 nanometer process technology to enhance the domestic high-end chip production capacity. The event is part of a larger strategy to restructure the global semiconductor supply chain, with TSMC&\#x27;s investment in the U.S. totaling $26.5 billion, as clarified by the company following President Trump&\#x27;s incorrect statement of $365 billion.
+**「Background on Iran&\#x27;s Energy Crisis」** Iran has been grappling with an energy crisis, primarily due to a U.S. naval blockade at Iranian ports and strict sanctions on Iranian energy. These measures, which have been in place for over half a year, have significantly impacted Iran&\#x27;s economy and energy supply. Prior to the U.S.-Israeli-led intervention on February 28, Iran was already experiencing gas shortages and regular power cuts. The recent blockades, sanctions, and destruction of Iran&\#x27;s energy infrastructure have exacerbated the situation, leading to a severe energy crisis.
 
-**「Impact on Global Semiconductor Industry」** The groundbreaking of TSMC&\#x27;s fifth semiconductor factory in Arizona signifies a major expansion of advanced chip production in the U.S. This move is expected to alter the global semiconductor supply chain, potentially reducing dependence on Asian manufacturers and enhancing the U.S.&\#x27;s position in the industry.
+**「Impact」** The energy crisis in Iran is expected to impact global oil markets and currency fluctuations, as the sanctions and blockades have severely affected the country&\#x27;s economy and energy supply.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.aidailyinsights.cn/2026-12-05/5/">台积电凤凰城第五座晶圆厂动工，公司澄清美国投资承诺仍为 2,650 亿美...</a></li>
-<li><a href="https://tech.ifeng.com/c/8yd8c1gFiUU">台积电美国第五座晶圆厂奠基：将产1.4纳米芯片，投资总额说法现分歧_...</a></li>
-<li><a href="https://news.qq.com/rain/a/20261205A07G8J00">第五厂动工：台积电美国扩产与全球半导体供应链重构_腾讯新闻</a></li>
-<li><a href="https://news.qq.com/rain/a/20261205A07G8J00">第五厂动工：台积电美国扩产与全球半导体供应链重构_腾讯新闻</a></li>
-<li><a href="https://finance.sina.com.cn/roll/2026-12-05/doc-inkazrvm5203675.shtml">台积电再向美国追加1000亿美元投资！苹果、AMD高管现场“争抢产能”_新...</a></li>
-<li><a href="https://meihuatoutiao.com/news/2026/12/tsmc-fifth-us-fab-global-semiconductor-shift/">台积电美国第五座晶圆厂动土，全球半导体产业格局正在改变</a></li>
+<li><a href="https://www.aljazeera.com/features/2026/11/25/iran-rations-electricity-how-deeply-are-us-sanctions-blockade-biting">Iran rations electricity: How deeply are US sanctions, blockade biting?</a></li>
+<li><a href="https://time.com/article/2026/03/17/what-is-the-strait-of-hormuz-global-trade-oil-flow-iran-war/">What Is the Strait of Hormuz and Why Does Trump Want to Blockade It?</a></li>
+<li><a href="https://www.iranintl.com/en/202611166820">&#x27;Our turn to play&#x27;: Iran hardliners call for breaking US blockade</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#semiconductor industry`, `#TSMC`, `#U.S. investment`, `#Trump`, `#Arizona`
+**Tags**: `#Iran`, `#Energy Crisis`, `#Sanctions`, `#Commodity Markets`, `#Currency Fluctuations`
+
+---
+
+<a id="item-global-market-7"></a>
+### [Mercedes-Benz Reaches Preliminary Agreement to Retain German Plants](https://www.bloomberg.com/news/articles/2026-12-05/mercedes-reaches-deal-to-end-35-hour-week-keep-plants-open) ⭐️ 7.0/10
+
+Mercedes-Benz has reached a preliminary agreement with labor representatives to retain all German factories. Employees will work an additional 2.5 hours per week without pay, as part of a deal to invest over 7 billion euros in German vehicle assembly and parts factories, aiming to end a long-standing stalemate over the domestic production outlook.
+
+telegram · zaihuapd · Dec 6, 13:46
+
+**「Industry Background」** For decades, German car manufacturers like Mercedes-Benz and Volkswagen have relied on a business model that involves high-cost manufacturing in Germany, global premium sales, and substantial profits from the Chinese market to support the highest worker salaries and a 35-hour workweek. However, by 2026, this traditional formula had collapsed. External profits shrank as the global shift to electric vehicles weakened the technological advantages of traditional internal combustion engines, and Mercedes&\#x27; sales and profits in China declined significantly due to competition from local new energy brands. Internally, Germany faced high energy prices, heavy taxes, and complex administrative regulations, with labor costs several times higher than in low-cost manufacturing bases in Eastern Europe. Under these pressures, the German automotive industry was experiencing its most severe employment decline and capacity outflow crisis since 2005. This context sets the stage for the recent agreement between Mercedes-Benz and labor representatives.
+
+**「Impact」** The agreement is expected to provide a five-year transition buffer for Germany&\#x27;s high-cost manufacturing base, avoiding a severe &\#x27;hard landing&\#x27; scenario that could have led to factory closures, mass layoffs, and supply chain disruptions.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://play.google.com/store/apps/details?id=com.headway.books&amp;hl=en-US">Headway - Daily Micro Learning - Apps on Google Play</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.moiseum.dailyart2&amp;hl=en">DailyArt - Daily Dose of Art - Apps on Google Play</a></li>
+<li><a href="https://makeheadway.com/blog/learning-streak-apps-ranked/">Learning Streak Apps Ranked by Headway Editor Team: 4 Top ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Automotive Industry`, `#Labor Negotiations`, `#Germany`, `#Mercedes-Benz`, `#Workforce`
 
 ---
 
 ## AI Frontier
 
 <a id="item-ai-frontier-1"></a>
-### [Joint Statement on Cryptography Advances](https://www.anthropic.com/news/joint-statement-cryptography) ⭐️ 9.0/10
+### [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) ⭐️ 8.0/10
 
-Anthropic and OpenAI have jointly announced significant advancements in cryptography, revealing weaknesses in the underlying mathematics of elliptic curve keys. These findings, which do not impact NIST&\#x27;s post-quantum standards, have prompted the companies to accelerate the migration to post-quantum cryptography, with key systems being updated by the first half of 2027.
+Gaia mission reveals a detailed two-billion-star map of the Milky Way and nearby galaxies, including the discovery of a new black hole and thousands of new exoplanet candidates.
 
-hackernews · aghuang · Dec 5, 17:22 · [Discussion](https://news.ycombinator.com/item?id=50775641)
+hackernews · rexbee · Dec 6, 02:14 · [Discussion](https://news.ycombinator.com/item?id=50780204)
 
-**「Background on Cryptography and Recent Advances」** Cryptography is a fundamental aspect of modern technology, ensuring secure communication and data protection. Elliptic curve cryptography, a subset of public-key cryptography, is widely used due to its efficiency and security. Recent advances in cryptography research have led to the discovery of weaknesses in certain cryptographic algorithms, which could potentially impact the security of elliptic curve keys. This development is significant as it highlights the ongoing need for robust cryptographic standards and the importance of continuous research in this field.
-
-**「Impact」** The revelation of these weaknesses could lead to a hastened adoption of post-quantum cryptography, enhancing the security of digital communications and transactions, particularly in the face of potential quantum computing threats.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Joint statement from OpenAI and Anthropic on recent advances in ...</a></li>
-<li><a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">NIST Statement on Implications of Recent Research on... | NIST</a></li>
-<li><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">OpenAI and Anthropic say newfound cryptography ... | TechCrunch</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Cryptography`, `#AI Research`, `#Security`, `#OpenAI`, `#Anthropic`
+**Tags**: `#Astrophysics`, `#Space Exploration`, `#Exoplanets`, `#Black Hole`, `#AI in Research`
 
 ---
 
 <a id="item-ai-frontier-2"></a>
-### [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) ⭐️ 7.0/10
+### [Joint Statement on Cryptography Advances](https://www.anthropic.com/news/joint-statement-cryptography) ⭐️ 8.0/10
 
-MAI Transcribe 2.5 is evaluated as high value due to user feedback on improved performance and practical applications.
+Anthropic and OpenAI have jointly announced recent discoveries of weaknesses in internet cryptography, stemming from underlying mathematical flaws. These findings, which do not impact NIST&\#x27;s post-quantum standards, have sparked community interest and discussions on the implications for cryptographic security.
 
-hackernews · gmays · Dec 6, 04:03 · [Discussion](https://news.ycombinator.com/item?id=50780836)
+hackernews · aghuang · Dec 5, 17:22 · [Discussion](https://news.ycombinator.com/item?id=50775641)
 
-**Tags**: `#Speech Recognition`, `#AI Tools`, `#AI Research`, `#Dialect Handling`, `#User Experience`
+**「Prerequisite Concepts in Cryptography and AI Research」** The recent joint statement by Anthropic and OpenAI on advances in cryptography builds upon the foundational understanding of both cryptography and artificial intelligence research. Cryptography, the practice of securing communications, relies on complex mathematical algorithms to ensure data confidentiality and integrity. Advances in AI research, particularly in the field of machine learning, have led to the development of more sophisticated algorithms capable of analyzing large datasets and identifying patterns. This collaboration highlights the intersection of these two fields, where AI techniques are applied to enhance cryptographic methods and vice versa.
+
+**「Impact」** The revelation of these weaknesses underscores the need for a transition to post-quantum cryptography, as the new standards are based on different mathematical principles. This development is expected to influence the strategies and priorities of developers and researchers in the field of cryptographic security.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://winbuzzer.com/2024/02/14/windows-10-how-to-find-and-clear-the-all-recent-files-list-xcxwbt/">How to Find and Clear the All Recent Files List in Windows 11 and...</a></li>
+<li><a href="https://www.intowindows.com/how-to-view-all-recent-files-in-windows-11-10/">How To View All Recent Files In Windows 11/10</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/recent">RECENT Definition &amp; Meaning - Merriam-Webster</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Cryptography`, `#AI Research`, `#Security`, `#Joint Statement`, `#AI Companies`
 
 ---
 
 <a id="item-ai-frontier-3"></a>
-### [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) ⭐️ 7.0/10
+### [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) ⭐️ 7.0/10
 
-Analysis of potential security vulnerability in P-256 elliptic curve, significant for AI infrastructure and research.
+OpenSSH introduces support for advanced encryption methods, which is a significant development for secure communication in AI research and infrastructure.
 
-hackernews · int08h · Dec 5, 17:37 · [Discussion](https://news.ycombinator.com/item?id=50775795)
+hackernews · weeha · Dec 6, 05:37 · [Discussion](https://news.ycombinator.com/item?id=50781297)
 
-**Tags**: `#AI Infrastructure`, `#Security Vulnerability`, `#P-256 Elliptic Curve`, `#AI Research`, `#Cybersecurity`
+**Tags**: `#OpenSSH`, `#Encryption`, `#AI Research`, `#Security`, `#Technology`
 
 ---
 
 <a id="item-ai-frontier-4"></a>
-### [Cryptography Rumors and Technical Aspects](https://www.johndcook.com/blog/2026/12/05/dlp-attack/) ⭐️ 7.0/10
+### [The Bitter Lesson for Agent Memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) ⭐️ 7.0/10
 
-Community discussion on cryptography rumors and technical aspects of encryption, including recent research and industry concerns. The conversation touches on key sizes, encryption and decryption speed, and the use of elliptic curve cryptography.
+The article discusses the complexities of memory design in AI, highlighting the importance of preserving information and considering temporal aspects in AI agents. It emphasizes the need to avoid discarding information prematurely and the significance of updating models with information gained during interactions.
 
-hackernews · christophetd · Dec 5, 20:59 · [Discussion](https://news.ycombinator.com/item?id=50777765)
+hackernews · tosh · Dec 6, 00:06 · [Discussion](https://news.ycombinator.com/item?id=50779419)
 
-**「Cryptography and Encryption Background」** The discussion on cryptography rumors and technical aspects of encryption revolves around the use of key sizes and the implications of recent research. Key sizes are often chosen at the limit of what is considered safe, rather than excessively large, to balance security and performance. Encryption and decryption speed can be significantly affected by key size, and the use of elliptic curve cryptography is primarily for negotiating symmetric keys during sessions. The recent research and industry concerns highlighted the need for organizations to use the latest and best available cryptography to protect their data and systems.
+**「Understanding AI Memory Design」** The concept of memory design in artificial intelligence involves the preservation and management of information over time. This is crucial for AI agents to learn and make decisions based on past experiences. The discussion on memory design in AI often revolves around the challenge of balancing the storage of information with the computational efficiency and the ability to update models based on new experiences. This field is rooted in the broader study of machine learning and AI infrastructure, where the design of memory systems plays a pivotal role in determining the effectiveness and efficiency of AI agents.
 
-**「Impact on Cryptography and Security」** The ongoing discussions and revelations in the cryptography community, including the analysis of key sizes and the origins of ECDSA curves, have significant implications for the security of digital communications. These discussions contribute to a deeper understanding of encryption practices and may lead to improved security measures, benefiting developers and researchers in ensuring the robustness of cryptographic systems.
-
-**「Community Discussion」** The community is engaged in a discussion about the use of key sizes at the limit of safety, questioning why not to use a 1024-bit key. There is also a debate on the implications of NSA&\#x27;s knowledge of certain encryption algorithms and the recent research on ECDSA curve origins, which has alleviated concerns about NSA involvement.
+**「Community Discussion」** The community discussion focuses on the complexity of memory design in AI. One user emphasizes the principle of not discarding information until absolutely necessary, while another highlights the need for a pipeline that classifies claims and manages data temporality. A third user shares an example of a memory system they have implemented, which involves using a log of user messages for retrospective analysis.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">NIST Statement on Implications of Recent Research on ...</a></li>
-<li><a href="https://link.springer.com/subjects/cryptology">Cryptology - Recent articles and discoveries - Springer</a></li>
-<li><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Anthropic’s bombshell cryptography breakthrough is kind of ...</a></li>
-<li><a href="https://www.anthropic.com/research/ecdsa-curve-origins">Claude reveals ECDSA curve origins \ Anthropic</a></li>
-<li><a href="https://is4.ai/blog/our-blog-1/claude-ecdsa-curve-origins-641">Claude Reveals ECDSA Curve Origins (2026) | is4.ai</a></li>
-<li><a href="https://www.explainx.ai/blog/claude-ecdsa-nist-curve-seeds-lrand48-anthropic-frontier-red-team-backdoor-question-2026">ECDSA Curve Seeds Solved: Claude Found lrand48 (2026 ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Importance">Importance - Wikipedia</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/importance">IMPORTANCE Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/importance">IMPORTANCE | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Cryptography`, `#AI Research`, `#Encryption`, `#Security`, `#Community Engagement`
+**Tags**: `#AI Research`, `#Memory Design`, `#Machine Learning`, `#AI Infrastructure`
 
 ---
 
 <a id="item-ai-frontier-5"></a>
-### [NIST Accelerates Phase-Out of Quantum-Vulnerable Encryption Standards](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) ⭐️ 7.0/10
+### [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) ⭐️ 7.0/10
 
-The National Institute of Standards and Technology \(NIST\) has announced plans to expedite the retirement of current encryption standards vulnerable to quantum attacks. NIST is confident in the security of its post-quantum cryptography standards and encourages organizations to accelerate migration, particularly for high-risk and critical applications and systems.
+MAI Transcribe 2.5 is highlighted as a significant update in speech recognition with positive user feedback, but some users express skepticism about benchmarks and a preference for on-premises solutions.
 
-telegram · zaihuapd · Dec 5, 14:16
+hackernews · gmays · Dec 6, 04:03 · [Discussion](https://news.ycombinator.com/item?id=50780836)
 
-**「NIST Post-Quantum Cryptography Standardization」** The National Institute of Standards and Technology \(NIST\) has been engaged in a program and competition to update its standards to include post-quantum cryptography. This initiative, announced at PQCrypto 2016, has been ongoing over several years, with four rounds completed so far. The first four algorithms selected for standardization were announced in 2022, with a fifth one in 2025. NIST has also finalized the first three FIPS Post-Quantum Cryptography standards, with a fourth one expected to be published in late 2026 or early 2027. These standards aim to secure a wide range of electronic information, including confidential email messages and e-commerce transactions.
-
-**「Impact」** This move by NIST will have a significant impact on developers and researchers by necessitating the adoption of new encryption technologies that are resistant to quantum computing threats, thereby enhancing the security of digital communications and data storage.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization">NIST Post-Quantum Cryptography Standardization</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">Post - quantum cryptography - Wikipedia</a></li>
-<li><a href="https://www.nist.gov/pqc">Post - quantum cryptography | NIST</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#NIST`, `#Encryption Standards`, `#Quantum Computing`, `#Post-Quantum Cryptography`
+**Tags**: `#Speech Recognition`, `#AI News`, `#MAI Transcribe`, `#Technology Update`, `#User Experience`
 
 ---
 
-## IT &amp; Open Source
+<a id="item-ai-frontier-6"></a>
+### [Intel Confirms Hyper-Threading Flaw in CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m) ⭐️ 7.0/10
 
-<a id="item-it-opensource-1"></a>
-### [ECC P-256 Encryption Standard Vulnerability Confirmed](https://www.solidot.org/story?sid=86085) ⭐️ 9.0/10
+Intel has confirmed a critical Hyper-Threading flaw in several of its CPUs, including Alder Lake and Meteor Lake models, which raises concerns about system security and performance. The flaw is considered unfixable and could potentially be exploited as a side channel attack.
 
-A critical weakness has been confirmed in the widely used ECC P-256 encryption standard, prompting major browsers like Google Chrome and Mozilla to take action, including discontinuing trust in ECC P-256 signed certificates and encouraging a shift to alternative encryption methods.
+hackernews · lucamark · Dec 6, 07:53 · [Discussion](https://news.ycombinator.com/item?id=50781892)
 
-rss · Solidot · Dec 5, 12:52
+**「Intel&\#x27;s Hyper-Threading Technology Background」** Hyper-Threading is a technology developed by Intel that allows a single physical CPU core to execute two threads simultaneously. This technology has been integrated into various generations of Intel processors, enhancing multi-threaded performance. It works by duplicating certain sections of the processor&\#x27;s execution resources, enabling it to handle more instructions at once. This approach has been a key feature in Intel&\#x27;s processors, particularly in server and high-performance computing environments.
 
-**「Background on ECC P-256 Encryption Standard Weakness」** The ECC P-256 encryption standard is a widely used cryptographic algorithm known for its efficiency and security. It is commonly used in digital certificates and secure communications. The weakness in ECC P-256 was discovered by Bruce Schneier, a renowned encryption and privacy expert, who confirmed that the standard&\#x27;s security is lower than expected and more susceptible to破解 than previously thought. This discovery has led to significant action from major browsers, such as Google Chrome and Mozilla, which are taking steps to address the vulnerability and encourage the adoption of alternative encryption methods.
-
-**「Impact」** Developers and organizations must update their systems to address the confirmed weakness in ECC P-256, which could compromise the security of various systems. This requires a shift from ECDSA P-256 to other algorithms and may involve significant changes to existing infrastructure.
+**「Impact」** Developers and researchers may need to re-evaluate the security and performance of systems using affected CPUs, potentially leading to increased vigilance in software development and system management.
 
 <details><summary>References</summary>
 <ul>
-<li>No Fire Yet (as of This Writing), but Plenty of Smoke Around NIST&#x27;s P-256 Elliptic Curve</li>
-<li>Bruce Schneier says a reliable source told him ECC P-256 was broken - Reddit</li>
-<li>I just heard from a reliable source that ECC P-256 was broken | Hacker News</li>
-<li><a href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/">Google Chrome to block ECDSA P-256 CA ... - BleepingComputer</a></li>
-<li><a href="https://windowsforum.com/news/chrome-plans-to-distrust-p-256-ca-keys-in-march-2027-check-your-tls-certificate-chain.455299/">Chrome Plans to Distrust P-256 CA Keys in March 2027: Check ...</a></li>
-<li><a href="https://computingforgeeks.com/chrome-p256-ca-distrust-check-certificate-chain/">Chrome P-256 CA Distrust: Check Your Certificate Chain</a></li>
-<li><a href="https://ru.investing.com/news/company-news/article-3495102">Google и Mozilla откажутся от стандарта шифрования От...</a></li>
-<li><a href="https://www.comss.ru/page.php?id=23235">Chrome с 15 марта 2027 года перестанет доверять...</a></li>
-<li><a href="https://kod.ru/chrome-p256-sertifikaty">Chrome может заблокировать доступ к четверти сайтов в интернете</a></li>
+<li><a href="https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned">Intel Confirms Hyper - Threading Flaw Across Multiple... | TechPowerUp</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Encryption`, `#Security Vulnerability`, `#ECC P-256`, `#Google Chrome`, `#Mozilla`
+**Tags**: `#Intel`, `#CPU`, `#Security Flaw`, `#Hyper-Threading`, `#Technology News`
 
 ---
 
-<a id="item-it-opensource-2"></a>
-### [Tianwen-2 Probe Completes First Asteroid Sampling](https://www.solidot.org/story?sid=86087) ⭐️ 7.0/10
+<a id="item-ai-frontier-7"></a>
+### [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) ⭐️ 7.0/10
 
-The Tianwen-2 probe successfully completed its first asteroid sampling mission on December 5, 2026, by obtaining samples from asteroid 2016HO3. The probe autonomously navigated and controlled its approach to match the asteroid&\#x27;s rotation speed and attitude, achieving a high-precision contact with the sampling area to collect the samples.
+Analysis of a potential security vulnerability in the P-256 elliptic curve, relevant to AI infrastructure.
 
-rss · Solidot · Dec 5, 13:30
+hackernews · int08h · Dec 5, 17:37 · [Discussion](https://news.ycombinator.com/item?id=50775795)
 
-**「Background on Tianwen-2 Mission」** The Tianwen-2 mission is a significant space exploration endeavor by the China National Space Agency \(CNSA\). It is the second mission in the Planetary Exploration of China program, focusing on small Solar System bodies. One of the mission&\#x27;s key objectives is the world&\#x27;s first deep-space anchored sampling, which involves a complex operation of landing on a low-gravity body. This mission reflects China&\#x27;s strategic and steadily advancing exploration agenda in space technology.
-
-**「Impact」** This achievement marks a significant milestone in space exploration and scientific discovery, providing valuable data for researchers and developers in the field of space technology.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Tianwen-2">Tianwen - 2 - Wikipedia</a></li>
-<li><a href="https://english.news.cn/20250529/702c4ea1fbe94292ade7aeaa0f22d5cf/c.html">Scientists in Australia watch closely as China launches Tianwen - 2 probe</a></li>
-<li><a href="https://observervoice.com/chinas-tianwen-2-probe-captures-stunning-earth-imagery-133181/">China’s Tianwen 2 Probe Captures Stunning Earth... - Observer Voice</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Space Exploration`, `#Asteroid Sampling`, `#Tianwen-2`, `#Space Technology`, `#Scientific Discovery`
+**Tags**: `#AI Infrastructure`, `#Cryptography`, `#Security Vulnerability`, `#P-256 Elliptic Curve`, `#AI Security`
 
 ---
 
-<a id="item-it-opensource-3"></a>
-### [Meta Allows US Teenagers to Opt Out of Instagram Algorithmic Recommendations](https://www.solidot.org/story?sid=86084) ⭐️ 7.0/10
+<a id="item-ai-frontier-8"></a>
+### [南理工等让补丁经验跨漏洞复用，修复率达90.46%](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247967801&amp;idx=3&amp;sn=61bcc5e83d1f1a4ba1b14dce043518f5) ⭐️ 7.0/10
 
-Meta has enabled US teenagers aged 13-17 to opt out of Instagram&\#x27;s algorithmic content recommendations as part of a settlement with state attorneys general over youth safety concerns. This feature allows these users to set their Home and Reels feeds to display only content from accounts they follow, sorted chronologically.
+Researchers at NUDT have developed a method called EvoRepair to enhance AI agents&\#x27; ability to fix vulnerabilities, achieving a remarkable repair rate of 90.46% on 430 vulnerabilities without changing the model or fine-tuning weights.
 
-rss · Solidot · Dec 5, 11:21
+rss · 量子位 · Dec 6, 09:51
 
-**「Background on Meta&\#x27;s Instagram Algorithmic Content Recommendations」** Instagram&\#x27;s algorithmic content recommendation system has been a subject of concern, particularly regarding its impact on young users. This system governs the dynamics of content distribution and creator visibility, significantly influencing how users engage with the platform. Previous studies have explored the effects of algorithmic recommendations on children&\#x27;s screen time and content engagement, highlighting the need for understanding and addressing algorithmic literacy among young users. Meta&\#x27;s recent adjustment to allow US teenagers to opt out of Instagram&\#x27;s algorithmic content recommendations is a direct response to these concerns and represents a policy change aimed at enhancing youth safety on the platform.
+**「Background on EvoRepair」** EvoRepair is a novel approach developed by researchers at NUDT, which focuses on enhancing the ability of AI agents to fix vulnerabilities. This method involves creating a &\#x27;mistake book&\#x27; for the agents, where both successful and unsuccessful repairs are recorded. This allows the agents to learn from their experiences without the need for model changes or weight adjustments. The approach is based on the GPT-5-mini model and has demonstrated a repair rate of 90.46% on 430 vulnerabilities, outperforming existing state-of-the-art repair methods. The research has been accepted by ICSE 2027 and the code has been开源.
 
-**「Impact」** This change is significant as it addresses concerns about the impact of algorithms on young users and represents a policy shift by Meta. It may influence other social media platforms to consider similar measures for youth safety and privacy.
+**「Impact」** This development allows AI agents to learn from past experiences and apply them to new vulnerabilities, significantly improving the efficiency and effectiveness of vulnerability repair.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://reelmind.ai/blog/suggested-reels-on-instagram-algorithmic-control-and-creator-response">Suggested Reels on Instagram : Algorithmic Control and... | ReelMind</a></li>
-<li><a href="https://app.cochat.ai/papers/10.1001/jamanetworkopen.2024.13855">Algorithmic Content Recommendations on a Video-Sharing Platform...</a></li>
-<li><a href="https://coreiten.com/en/article/instagram-moves-your-algorithm-controls-directly-into-the-main-feed">Instagram Your Algorithm Update: New Feed Gestures &amp; Controls</a></li>
+<li><a href="https://arxiv.org/html/2605.30105">EvoRepair : Enhancing Vulnerability Repair Agents Through...</a></li>
+<li><a href="https://arxiv.org/abs/2605.30105v1">[2605.30105v1] EvoRepair : Enhancing Vulnerability Repair Agents ...</a></li>
+<li><a href="https://codex.danielvaughan.com/2026/07/11/experience-driven-vulnerability-repair-agents-evorepair-contrafix-codex-cli-security-plugin-posttooluse-hooks/">Experience-Driven Vulnerability Repair : What EvoRepair and...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Social Media`, `#Privacy`, `#Meta`, `#Instagram`, `#Youth Safety`
+**Tags**: `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`, `#Model Training`, `#Vulnerability Repair`
+
+---
+
+<a id="item-ai-frontier-9"></a>
+### [中国电信的285B大模型正式发布！我们一口气测了7个场景](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247967801&amp;idx=1&amp;sn=323e982da0e784a950bfd4824a4b9b59) ⭐️ 7.0/10
+
+China Telecom releases a 285B large language model, Xing4.1-Preview, which has performed well in coding and agent tasks.
+
+rss · 量子位 · Dec 6, 09:51
+
+**Tags**: `#AI Research`, `#Large Language Model`, `#China Telecom`, `#AI Infrastructure`, `#Model Release`
+
+---
+
+<a id="item-ai-frontier-10"></a>
+### [中山大学开源多智能体具身智能框架](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652747091&amp;idx=3&amp;sn=38b0fc83b3357027c742ef2e5a982e0e) ⭐️ 7.0/10
+
+中山大学开源了名为TeamFlowRL的多智能体具身智能框架，标志着人工智能进入后训练时代。该框架允许离线预训练的多智能体流策略在与环境的交互中持续进化，首次在多机械臂协作中验证成功。
+
+rss · 新智元 · Dec 6, 00:06
+
+**「Background on Multi-Agent Embodied Intelligence」** Multi-agent embodied intelligence refers to the field of artificial intelligence where multiple intelligent agents interact with each other and the environment in a physical or virtual space. This area has been advancing with the integration of techniques from machine learning, particularly reinforcement learning, to enable agents to learn from their experiences and improve their behaviors. The concept of embodied intelligence emphasizes the importance of physical interaction and sensorimotor learning in the development of intelligent systems. This background is crucial for understanding the significance of the TeamFlowRL framework, which aims to push the boundaries of multi-agent embodied intelligence by introducing a new approach to online reinforcement learning post-training.
+
+**「Impact on Developers and Researchers」** The introduction of TeamFlowRL by the Sun Yat-sen University team marks a significant advancement in the field of multi-agent embodied intelligence. This framework enables the continuous evolution of offline pre-trained multi-agent flow strategies through interaction with the environment, which is a breakthrough for developers and researchers working on multi-agent systems. It allows for more sophisticated and adaptable multi-agent behaviors, potentially leading to more efficient and effective applications in areas such as robotics, autonomous vehicles, and smart grid systems.
+
+**「Community Discussion」** No community comments available.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/">Microsoft - Official Home Page</a></li>
+<li><a href="https://techcommunity.microsoft.com/category/microsoft365">Microsoft 365 | Microsoft Community Hub</a></li>
+<li><a href="https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification">Sign in to your work or school account using two-step...</a></li>
+<li><a href="https://www.microsoft.com/en-us/">Microsoft - Official Home Page</a></li>
+<li><a href="https://techcommunity.microsoft.com/category/microsoft365">Microsoft 365 | Microsoft Community Hub</a></li>
+<li><a href="https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification">Sign in to your work or school account using two-step...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`, `#Artificial Intelligence`, `#Machine Learning`
+
+---
+
+<a id="item-ai-frontier-11"></a>
+### [OpenAI和Anthropic紧急声明内部AI模型安全威胁](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652747091&amp;idx=1&amp;sn=f26fa3dcb8f0c8d10ac27594f24c9a41) ⭐️ 7.0/10
+
+OpenAI和Anthropic紧急声明，指出其内部AI模型可能对网络安全构成威胁，两家公司已紧急锁定模型，并计划在2027年上半年完成关键系统的迁移。
+
+rss · 新智元 · Dec 6, 00:06
+
+**「Background on AI Security and Cryptography」** The recent announcement by OpenAI and Anthropic highlights the critical importance of AI security and cryptography in the development of artificial intelligence. Cryptography is a fundamental technology that ensures the security of digital communications and data storage. It relies on complex mathematical algorithms to protect information from unauthorized access. The discovery of weaknesses in these algorithms by AI models, as reported by OpenAI and Anthropic, underscores the need for robust security measures in AI development. This situation also underscores the evolving nature of AI research, where new models and techniques are continuously being developed to address emerging challenges.
+
+**「Impact」** 这一声明可能导致AI模型的安全性和可靠性受到关注，同时也加速了AI行业对量子计算和后量子密码学的重视。
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://x.com/OpenAI">OpenAI (@ OpenAI ) / X</a></li>
+<li><a href="https://www.linkedin.com/company/openai">OpenAI - LinkedIn</a></li>
+<li><a href="https://www.reddit.com/r/OpenAI/">OpenAI - Reddit</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Security`, `#OpenAI`, `#Anthropic`, `#AI News`, `#Urgent Statement`
+
+---
+
+<a id="item-ai-frontier-12"></a>
+### [MiniMax M4 Model Release](https://www.chinastarmarket.cn/detail/2554088) ⭐️ 7.0/10
+
+MiniMax M4, a new AI model, is claimed to be one of the best in China, featuring technical innovations in AI infrastructure. However, it has an internal rating of only 50, indicating room for improvement. The model is designed to be less reliant on HBM and incorporates a sparse attention mechanism MSA, with KV computation on SSDs. It also supports heterogeneous computing, allowing different models to run on different computing power levels.
+
+telegram · zaihuapd · Dec 6, 12:31
+
+**「MiniMax M4 Model Background」** MiniMax M4 is a new large-scale AI model developed by MiniMax, an AI company focused on advancing the frontiers of artificial intelligence and achieving Artificial General Intelligence \(AGI\). The company has been working on AI infrastructure, including building clusters, sandbox systems, and storage systems, to train large-scale models under limited computational power in China. MiniMax has also innovated in AI infrastructure by designing a sparse attention mechanism MSA and offloading KV computation to SSDs, addressing the scarcity of HBM. The model is claimed to be one of the best in China, although it has an internal rating of only 50, indicating room for improvement.
+
+**「Impact」** The release of MiniMax M4 could potentially lead to advancements in AI infrastructure, particularly in areas such as sparse attention mechanisms and heterogeneous computing. This could benefit developers and researchers by providing new tools and techniques for training and deploying AI models.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.minimax.io/">MiniMax</a></li>
+<li><a href="https://zhuanlan.zhihu.com/p/690401718">盘点，国内“大模型五虎”之——① MiniMax - 知乎</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Model Release`, `#Technical Innovation`, `#AI Infrastructure`, `#China AI`
 
 ---
 
 ## Tools &amp; Efficiency
 
 <a id="item-tools-windows-1"></a>
-### [具透 Plus: Post-Quantum Cryptography and Android Sideloaded App Authentication](https://sspai.com/prime/story/inside-release-notes-261205) ⭐️ 5.0/10
+### [OhMyShot: Open-Source CleanShot X Alternative](https://sspai.com/post/119330) ⭐️ 5.0/10
 
-具透 Plus discusses the migration to post-quantum cryptography and advancements in Android ecosystem for sideloaded app authentication. This article is exclusive to members, focusing on digital security and software updates within the Android platform.
+OhMyShot is an open-source alternative to CleanShot X, designed to cater to common needs. It is available for Windows and Android platforms, offering a suite of practical tools for productivity. The tool is free and open source, making it an accessible option for users seeking a cost-effective solution.
 
-rss · 少数派 · Dec 5, 09:01
+rss · 少数派 · Dec 6, 07:16
 
-**「Post-Quantum Cryptography and Android Sideloaded App Authentication Advancements」** The migration to post-quantum cryptography is a critical step in ensuring digital security against quantum computing threats. The EU has issued binding roadmaps for member states to begin migration by the end of 2026, with critical infrastructure completing by 2030. Additionally, Google has been working on enhancing the security of sideloading Android apps by implementing new developer verification systems, aiming to make the process safer for users.
+**「Problem Solved by OhMyShot」** OhMyShot serves as an open-source alternative to CleanShot X, addressing the need for a comprehensive screenshot and screen recording tool. It competes with existing solutions like CleanShot X, which is known for its screenshot and recording capabilities on Mac. OhMyShot aims to provide similar functionalities while being free and open source, making it an attractive option for users looking for cost-effective alternatives.
 
-**「Impact」** Individuals and organizations concerned with digital security and Android app management should consider adopting this knowledge. The article&\#x27;s exclusive nature to members may limit its practical application, and further details on specific tools or updates are not provided.
+**「Impact」** Users looking for a budget-friendly and open-source alternative to CleanShot X for their Windows or Android devices should consider OhMyShot. It is particularly suitable for those who value cost savings and community-driven development.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://ttlab.hopto.org/blog/culture/2026-03-17-post-quantum-cryptography-migration-2026?lang=en">Post - Quantum Cryptography Migration : The USD... — TT Lab Blog</a></li>
-<li><a href="https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/FAQ/?trk=article-ssr-frontend-pulse_little-text-block">Frequently Asked Questions about Post - Quantum Cryptography ...</a></li>
-<li><a href="https://woyce.ai/post-quantum-cryptography-migration">Post - Quantum Cryptography Migration : Why Start Now | Woyce</a></li>
-<li><a href="https://www.androidauthority.com/android-sideloading-changes-timeline-3679204/">Google details when Android&#x27;s new sideloading changes will ...</a></li>
-<li><a href="https://www.androidauthority.com/android-developer-verification-requirements-3590911/">Google wants to make sideloading Android apps safer by ...</a></li>
-<li><a href="https://android.gadgethacks.com/news/google-android-sideloading-restrictions-sept-30-explained/">Google Android Sideloading Restrictions: Sept 30 Explained</a></li>
+<li><a href="https://cleanshot.com/">CleanShot X for Mac</a></li>
+<li><a href="https://github.com/tw4/lumela">GitHub - tw4/lumela: CleanShot -style screenshots for Windows...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Post-Quantum Cryptography`, `#Android`, `#Software Updates`, `#Digital Security`
+**Tags**: `#Software Alternatives`, `#Open Source`, `#Productivity Tools`, `#Windows`, `#Android`
 
 ---
 
 <a id="item-tools-windows-2"></a>
-### [Collection of 7 Practical Browser Extensions](https://sspai.com/post/120053) ⭐️ 5.0/10
+### [S2Arm – 在安卓手机上，原生运行 Switch 游戏](https://www.appinn.com/s2arm/) ⭐️ 5.0/10
 
-This article highlights a collection of 7 practical and interesting browser extensions, including user-recommended and community-shared tools, as well as newly emerging extensions. The extensions are designed to enhance the browsing experience with various functionalities.
+S2Arm is a free, open-source tool for automatically porting Switch games to Android, but requires manual extraction of games from the Switch console.
 
-rss · 少数派 · Dec 5, 07:57
+rss · 小众软件 · Dec 6, 08:56
 
-**「Browser Extension Development and Compatibility」** The development of browser extensions often involves ensuring cross-browser compatibility, which is crucial for delivering a consistent user experience across different platforms. Tools like Extension.js facilitate the creation of extensions that work seamlessly on Chrome, Edge, Firefox, and Safari by handling browser-specific manifest fields and build outputs. This focus on cross-browser compatibility is essential for developers aiming to reach a wide audience and maintain the functionality and appearance of their extensions across various browsers.
-
-**「Impact」** Users seeking to enhance their browsing experience with additional functionalities should consider adopting these browser extensions. However, it is important to note that specific details about platform compatibility, licensing, and pricing are not provided in the article.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://extension.js.org/docs/features/cross-browser-compatibility">Cross-browser extension development - Extension.js</a></li>
-<li><a href="https://www.cupcakedev.com/cross-browser-compatibility-ensuring-your-browser-extension-works-everywhere">Cross-Browser Compatibility: Ensuring Your Browser Extension ...</a></li>
-<li><a href="https://extension.js.org/docs/features/compatibility-matrix">Browser and framework compatibility matrix - Extension.js</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#browser extensions`, `#software recommendations`, `#digital-life tools`, `#Windows`, `#Android`
+**Tags**: `#Android`, `#Game Porting`, `#Switch`, `#Software Tool`, `#Digital-Life Tool`
 
 ---
 
@@ -460,41 +588,88 @@ OpenAI and Anthropic discover weaknesses in encryption algorithms, but details a
 
 rss · 小众软件 · Dec 6, 04:30
 
-**Tags**: `#AI`, `#Cryptography`, `#Security`, `#Technology`, `#Encryption`
+**Tags**: `#AI`, `#Cryptography`, `#Encryption`, `#Security`, `#Technology`
 
 ---
 
 <a id="item-tools-windows-4"></a>
-### [NakedPrint Label Printing Tool](https://www.52pojie.cn/thread-2141289-1-1.html) ⭐️ 5.0/10
+### [��Ļ��ֽ�� Screen-Shredder\_0.2.3 һ��windows�����Ϻ������ֽ](https://www.52pojie.cn/thread-2141341-1-1.html) ⭐️ 5.0/10
 
-NakedPrint V0.1.0 is a versatile label printing tool that supports various label types, including barcode and script labels. It offers functionalities for printing receipts and Excel labels. The tool is designed for users seeking specific printing solutions for different label needs. Details on platform support and licensing are not provided.
+A new version of a screen-shredder tool for Windows is released, but details are limited.
 
-rss · 吾爱精品软件区 · Dec 5, 14:42
+rss · 吾爱精品软件区 · Dec 6, 03:49
 
-**「Problem Solved by NakedPrint」** NakedPrint V0.1.0 addresses the need for a versatile label printing solution, catering to users who require specific printing options for various label types. It offers functionalities such as printing barcode labels, Excel labels, and script labels, which are alternatives to manually creating labels or using less flexible software. The tool aims to simplify the label printing process, making it more accessible for users with different printing requirements.
-
-**「Impact」** Users who require label printing solutions for various applications, such as creating receipts or labels from Excel data, should consider adopting NakedPrint. However, it is important to note that the tool&\#x27;s platform compatibility and licensing details are not specified.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.patreon.com/cw/NakedPrint">NakedPrint — We create custom design for 3D printing | Patreon</a></li>
-<li><a href="https://makerworld.com/cs/@NakedPrint/crowdfunding">NakedPrint by SPHYNX | Published - MakerWorld</a></li>
-<li><a href="https://makerworld.com/en/@NakedPrint/upload">NakedPrint by SPHYNX | Published - MakerWorld</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#label printing`, `#software tool`, `#Windows`, `#self-hosted`
+**Tags**: `#Windows`, `#Privacy Tool`, `#Software Update`, `#Screen-Shredder`
 
 ---
 
 <a id="item-tools-windows-5"></a>
-### [ʱ����ʾTIMEDISPLAY](https://www.52pojie.cn/thread-2141285-1-1.html) ⭐️ 5.0/10
+### [Snap2Excel-PP v1.0.1](https://www.52pojie.cn/thread-2141336-1-1.html) ⭐️ 5.0/10
 
-A small utility for time display with limited information provided.
+Snap2Excel-PP v1.0.1 is a Windows-based tool that enables users to convert screenshots into Excel format. It is an open-source utility with a moderate file size, suitable for users who need to convert screenshots to Excel for data analysis or documentation purposes.
 
-rss · 吾爱精品软件区 · Dec 5, 14:17
+rss · 吾爱精品软件区 · Dec 6, 03:28
 
-**Tags**: `#Utility Tool`, `#Time Display`, `#Small Utility`, `#Platform Unknown`, `#Licensing Unclear`
+**「Problem Addressed by Snap2Excel-PP」** Snap2Excel-PP v1.0.1 addresses the need for converting screenshots into Excel format, which can be particularly useful for users who frequently work with images containing data. This tool provides an alternative to manually transcribing data from images, which can be time-consuming and prone to errors. It competes with other image-to-text conversion tools and spreadsheet software that offer similar functionalities. While it offers a specific solution for this niche need, it may not be as comprehensive as dedicated data entry or OCR \(Optical Character Recognition\) software.
+
+**「Impact」** Users who frequently need to convert screenshots into Excel for data analysis or documentation may find Snap2Excel-PP v1.0.1 useful. However, it is important to note that the tool is only available for Windows users and is open-source, which may limit its features compared to paid alternatives.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://jpg-to-excel.net/">JPG to Excel Converter : Extract Tables from Image Free, No Login</a></li>
+<li><a href="https://www.imagetotext.info/jpg-to-excel">JPG to Excel - Online Image to Excel Converter</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Windows`, `#Screenshot to Excel`, `#Open Source`, `#Utility Tool`
+
+---
+
+<a id="item-tools-windows-6"></a>
+### [PDF24 Creator 11.36.1](https://www.52pojie.cn/thread-2141333-1-1.html) ⭐️ 5.0/10
+
+PDF24 Creator 11.36.1 is a versatile tool designed for converting various documents to PDF format. It is suitable for users who need to create PDF files from different types of documents, offering a straightforward solution for document conversion. The tool is available for Windows platforms and is self-hosted, providing users with the flexibility to convert documents without the need for external services. PDF24 Creator is a free open-source software, making it an accessible option for those looking for a cost-effective PDF conversion solution.
+
+rss · 吾爱精品软件区 · Dec 6, 03:09
+
+**「Problem Solved by PDF24 Creator」** PDF24 Creator addresses the need for a versatile tool to convert documents into PDF format. It competes with other PDF conversion tools by offering a straightforward and efficient way to convert various document types to PDF, which is essential for ensuring compatibility and ease of sharing across different platforms. This tool is particularly useful for individuals and businesses that require a reliable method to convert documents into a universally accessible format without the need for additional software.
+
+**「Impact」** Individuals and small businesses that require frequent document conversion to PDF format should consider adopting PDF24 Creator. It is particularly useful for those who prefer not to rely on cloud-based services for document conversion. The tool is free and open-source, which makes it an attractive choice for budget-conscious users. However, it is important to note that there may be limitations in terms of advanced features compared to paid alternatives.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.softportal.com/en/pdf24-creator/windows/software">PDF 24 Creator – Download</a></li>
+<li><a href="https://www.techspot.com/downloads/5665-pdf24-creator.html">PDF 24 Creator Download Free - 11.34.0 | TechSpot</a></li>
+<li><a href="https://pdf24creator.com/">PDF 24 | PDF 24 Creator - 100% Free Online PDF Tools &amp; Download...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#PDF Conversion`, `#Document Software`, `#Utility Tool`, `#Windows`, `#Self-hosted`
+
+---
+
+<a id="item-tools-windows-7"></a>
+### [NakedPrint Label Printing Tool](https://www.52pojie.cn/thread-2141289-1-1.html) ⭐️ 5.0/10
+
+NakedPrint V0.1.0 is a label printing tool that supports various label formats and integrates with Excel files for easy label creation. It is designed for users seeking specific printing solutions for different label types and is compatible with Windows platforms. The tool is available for free, offering a cost-effective solution for label printing needs.
+
+rss · 吾爱精品软件区 · Dec 5, 14:42
+
+**「Problem Solved」** NakedPrint V0.1.0 addresses the need for a versatile label printing solution. It competes with other label printing software by offering compatibility with Excel files, allowing users to create labels directly from Excel data. This feature can be particularly useful for businesses or individuals who require custom label formats and want to leverage their existing Excel spreadsheets for label design.
+
+**「Impact」** Users who require label printing solutions, especially those who work with Excel files for label design, should consider adopting NakedPrint. It is particularly useful for small businesses or individuals who need a simple and affordable label printing tool without the need for complex software.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://platform.deepseek.com/">Join DeepSeek API platform to access our AI models, developer...</a></li>
+<li><a href="https://1playhouse.ru/1445-chai-ai-mod-unlocked-premium.html">Скачать Приложение Chai: Chat AI Platform 0.4.360 Взлом + Мод...</a></li>
+<li><a href="https://www.google.com/">Google</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Label Printing`, `#Software Tool`, `#Printing Software`, `#Excel Integration`, `#Windows`
 
 ---

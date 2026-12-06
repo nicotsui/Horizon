@@ -5,450 +5,589 @@ date: 2026-12-06
 lang: zh
 ---
 
-> 从 160 条内容中筛选出 20 条重要资讯。
+> 从 164 条内容中筛选出 30 条重要资讯。
 
 ---
 
 **A 股与宏观**
-1. [2026 年中国经济回顾：全国统一大市场建设进展](#item-cn-macro-1) ⭐️ 7.0/10
+1. [下周资本市场重要事件提醒](#item-cn-macro-1) ⭐️ 7.0/10
+2. [国家队入市护盘增强，ETF 净申购近 8000 亿](#item-cn-macro-2) ⭐️ 7.0/10
+3. [A 股市场资金大幅流入](#item-cn-macro-3) ⭐️ 7.0/10
+4. [2026 年中国经济回望：全国统一大市场建设进展](#item-cn-macro-4) ⭐️ 7.0/10
 
 **全球市场**
-1. [特朗普签署法案加速能源项目审批，对消费者和企业的意义](#item-global-market-1) ⭐️ 7.0/10
-2. [阿联酋富查伊拉附近油轮遭袭影响全球油市](#item-global-market-2) ⭐️ 7.0/10
-3. [世界银行筹集资金支持贫困国家发展](#item-global-market-3) ⭐️ 7.0/10
-4. [俄罗斯接近开通第二条天然气管道至中国，欧洲关闭市场](#item-global-market-4) ⭐️ 7.0/10
-5. [伊朗面临冬季断电和天然气短缺的挑战](#item-global-market-5) ⭐️ 7.0/10
-6. [台积电亚利桑那第五晶圆厂动工，特朗普对金铲爱不释手并带走](#item-global-market-6) ⭐️ 7.0/10
+1. [日本央行计划下周上调利率至 1.5%](#item-global-market-1) ⭐️ 8.0/10
+2. [特朗普签署法案加速能源项目审批，对消费者和企业的意义](#item-global-market-2) ⭐️ 7.0/10
+3. [美元涨势面临重大考验，美联储决策和关键通胀报告即将到来](#item-global-market-3) ⭐️ 7.0/10
+4. [美国海军上将称中国太空武器测试揭开太空战新篇章](#item-global-market-4) ⭐️ 7.0/10
+5. [俄罗斯接近第二条天然气管道通往中国，欧洲关闭市场](#item-global-market-5) ⭐️ 7.0/10
+6. [伊朗面临冬季断电和天然气短缺](#item-global-market-6) ⭐️ 7.0/10
+7. [梅赛德斯-奔驰与劳方达成初步协议](#item-global-market-7) ⭐️ 7.0/10
 
 **AI 前沿**
-1. [Anthropic 与 OpenAI 联合声明：加密学最新进展](#item-ai-frontier-1) ⭐️ 9.0/10
-2. [MAI Transcribe 2.5: The new frontier of speech recognition](#item-ai-frontier-2) ⭐️ 7.0/10
-3. [Yes, P-256 is probably cooked](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [密码学传闻变得更加具体](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [NIST 加速淘汰易受量子攻击的加密标准](#item-ai-frontier-5) ⭐️ 7.0/10
-
-**IT 与开源**
-1. [ECC P-256 加密标准确认存在弱点](#item-it-opensource-1) ⭐️ 9.0/10
-2. [天问二号完成首次小行星采样](#item-it-opensource-2) ⭐️ 7.0/10
-3. [Meta 允许美国青少年退出 Instagram 算法推荐信息流](#item-it-opensource-3) ⭐️ 7.0/10
+1. [Gaia unveils two-billion-star map of our galaxy and beyond](#item-ai-frontier-1) ⭐️ 8.0/10
+2. [Anthropic 和 OpenAI 联合声明：近期加密学进展](#item-ai-frontier-2) ⭐️ 8.0/10
+3. [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [AI 代理记忆设计的复杂性与教训](#item-ai-frontier-4) ⭐️ 7.0/10
+5. [MAI Transcribe 2.5: The new frontier of speech recognition](#item-ai-frontier-5) ⭐️ 7.0/10
+6. [英特尔确认多款 CPU 存在 Hyper-Threading 漏洞](#item-ai-frontier-6) ⭐️ 7.0/10
+7. [Yes, P-256 is probably cooked](#item-ai-frontier-7) ⭐️ 7.0/10
+8. [南理工等让补丁经验跨漏洞复用，修复率达 90.46%](#item-ai-frontier-8) ⭐️ 7.0/10
+9. [中国电信的 285B 大模型正式发布！我们一口气测了 7 个场景](#item-ai-frontier-9) ⭐️ 7.0/10
+10. [中山大学开源多智能体具身智能，迈入「后训练时代」](#item-ai-frontier-10) ⭐️ 7.0/10
+11. [OpenAI 和 Anthropic 紧急声明内部 AI 模型或威胁全网安全](#item-ai-frontier-11) ⭐️ 7.0/10
+12. [MiniMax M4：中国领先模型内部评分中等](#item-ai-frontier-12) ⭐️ 7.0/10
 
 **效率工具**
-1. [具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](#item-tools-windows-1) ⭐️ 5.0/10
-2. [浏览器扩展合集推荐](#item-tools-windows-2) ⭐️ 5.0/10
+1. [OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求](#item-tools-windows-1) ⭐️ 5.0/10
+2. [S2Arm – 在安卓手机上，原生运行 Switch 游戏](#item-tools-windows-2) ⭐️ 5.0/10
 3. [AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节](#item-tools-windows-3) ⭐️ 5.0/10
-4. [NakedPrint V0.1.0 全能标签打印工具](#item-tools-windows-4) ⭐️ 5.0/10
-5. [ʱ����ʾTIMEDISPLAY](#item-tools-windows-5) ⭐️ 5.0/10
+4. [��Ļ��ֽ�� Screen-Shredder\_0.2.3 һ��windows�����Ϻ������ֽ](#item-tools-windows-4) ⭐️ 5.0/10
+5. [Snap2Excel-PP v1.0.1](#item-tools-windows-5) ⭐️ 5.0/10
+6. [PDF24 Creator 11.36.1](#item-tools-windows-6) ⭐️ 5.0/10
+7. [NakedPrint V0.1.0 全能标签打印工具](#item-tools-windows-7) ⭐️ 5.0/10
 
 ---
 
 ## A 股与宏观
 
 <a id="item-cn-macro-1"></a>
-### [2026 年中国经济回顾：全国统一大市场建设进展](https://news.google.com/rss/articles/CBMidkFVX3lxTE93SWo1TlE3Y0cxLUdMd2pmb2Nnc0NSeXZtZXk3bXc0WU9Rbkg2d0YyR05LR3EyODFJaDV6ZHM3R1Z6VGNQUnVYRVZTUEJ4SmtnQzYxRk1DRkFqUDdiUk1EVGw1aVM0NnowWDlkN0tPVWRFZ2RQdFE?oc=5) ⭐️ 7.0/10
+### [下周资本市场重要事件提醒](https://www.cls.cn/detail/2554149) ⭐️ 7.0/10
 
-2026 年，中国全国统一大市场建设取得显著进展，标志着中国经济发展的新阶段。这一进展将直接影响所有市场参与者，包括消费者、企业和投资者。
+下周资本市场将迎来中美 11 月 CPI 数据发布、恒生科技指数扩容至 50 只成分股、美联储年内最后一次利率决议等重大事件。中国央行与国家外汇管理局将于 12 月 7 日公布 11 月末官方储备资产，海关总署和统计局将分别于 12 月 8 日和 12 月 9 日公布进出口数据和 CPI、PPI 数据。
 
-google\_news · 央视网 · 12月5日 11:11
+rss · 财联社电报 · 12月6日 13:13
 
-**「背景信息」** 自 2026 年以来，中国政府一直在推进全国统一大市场的建设。5 月 23 日，国务院总理李强主持召开了执行会议，审查了与中国全国统一市场发展相关的措施。当局强调了消除地方保护主义、市场分割和经济循环障碍的必要性。4 月 15 日，国务院发布了加速建设“全国统一市场”的指导方针，旨在消除地方保护主义，标准化各省的法规，并确保外国投资企业在中国境内无论何处运营都面临一致的规则。6 月 25 日，在会议期间，立法者提出了涵盖建立统一市场进展和目标、公平竞争审查系统改进以及解决现有瓶颈等关键问题的疑问。
+**「资本市场大事背景」** 近期，中国和美国将分别发布 11 月的 CPI 数据，这将对市场产生重要影响。此外，恒生科技指数成份股将扩容至 50 只，沪深 300 指数等指数样本股也将进行更换。美联储年内最后一次决议来袭，市场普遍预计将加息 25 个基点。这些事件将对资本市场产生显著影响，投资者需密切关注。
 
-**「影响分析」** 全国统一大市场的建设将促进资源配置效率的提升，为投资者带来更多机会。同时，企业需要适应新的市场环境，关注政策变化，以抓住发展机遇。
+**「市场影响」** 这些事件将对投资者决策产生重要影响。例如，美联储的利率决议可能对全球金融市场产生显著影响，而 CPI 和 PPI 数据则可能影响市场对通货膨胀和经济增长的预期。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://china-insights.org/2026/06/china-strengthens-national-unified-market-development/">China Strengthens National Unified Market Development</a></li>
-<li><a href="https://chinapolicyguide.com/policies/unified-market-2026/">2026 National Unified Market — Removing Local Protectionism</a></li>
-<li><a href="https://english.www.gov.cn/news/202606/25/content_WS6a3c8ff8c6d00ca5f9a0bccd.html">China vows solid efforts to build unified national market</a></li>
+<li><a href="https://xnews.jin10.com/details/236341">金十 数 据 全球财经早餐 | 2026 年 11 月 30日-市场参考-金十 数 据</a></li>
+<li><a href="https://www.moomoo.com/">This page is unavailable</a></li>
+<li><a href="https://www.google.com/">Google</a></li>
+<li><a href="https://www.moomoo.com/">This page is unavailable</a></li>
+<li><a href="https://www.google.com/">Google</a></li>
+<li><a href="https://manus.im/">Manus: Hands On AI</a></li>
+<li><a href="https://www.cls.cn/detail/2147607">时隔九个月 今晚 美 联 储 将重启降息</a></li>
+<li><a href="https://www.ingstart.com/blog/45393.html">美 联 储 暂停降息信号释放： 2026 ... - ingstart-全球公司成立与合规</a></li>
+<li><a href="https://www.google.com/">Google</a></li>
 
 </ul>
 </details>
 
-**标签**: `#China Economy`, `#Market Development`, `#Unified Market`, `#Economic Progress`
+**标签**: `#CPI Data`, `#Market Index Changes`, `#Central Bank Decisions`, `#Corporate Announcements`
+
+---
+
+<a id="item-cn-macro-2"></a>
+### [国家队入市护盘增强，ETF 净申购近 8000 亿](https://www.cls.cn/detail/2554130) ⭐️ 7.0/10
+
+自 10 月初以来，A 股市场波动中，股票型 ETF 净申购近 8000 亿元，总规模增长至 3.1 万亿元，显示国家队入市护盘力度增强。
+
+rss · 财联社电报 · 12月6日 11:43
+
+**「背景信息」** 近年来，中国 A 股市场经历了多次波动，为了稳定市场，中国政府设立了‘国家队’来干预市场。‘国家队’主要通过中央汇金公司等机构，以平准基金的形式入市，以稳定市场情绪和价格。此前，‘国家队’已经采取了一系列措施，包括增加 ETF 净申购和提供流动性保障，以支持市场的稳定运行。
+
+**「市场影响」** 国家队入市护盘的增强为 A 股市场稳定运行提供了坚实资金保障，对投资者而言，这可能意味着市场波动性降低，投资风险减少。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/">Microsoft - Official Home Page</a></li>
+<li><a href="https://techcommunity.microsoft.com/category/microsoft365">Microsoft 365 | Microsoft Community Hub</a></li>
+<li><a href="https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification">Sign in to your work or school account using two-step...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Stock Market`, `#ETF`, `#National Team`, `#Market Stabilization`, `#Economic Policy`
+
+---
+
+<a id="item-cn-macro-3"></a>
+### [A 股市场资金大幅流入](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GakVEbC1YMndhQUgzVXl6R3BOY29FTHRWbFVxRmtzRGZ4ZU1JUnE4SGxRa3dZVWZFRGEtY1ctc2QwX002bEE1N0dJUlhJZHEzSmFJbVN1NA?oc=5) ⭐️ 7.0/10
+
+A 股市场迎来重大资金流入，包括‘国家队’在内的资金正以更大力度入市，涉及 600 亿元回购增持和 8000 亿元 ETF 投资，显示出明显的政策调整和市场信号。
+
+google\_news · 大河财立方 · 12月6日 13:23
+
+**「背景信息」** 在 A 股市场，过去一段时间内，市场整体表现较为稳定，但存在一定的波动。在此背景下，政策层面对于市场的调控和引导作用愈发重要。近期，政府及相关部门出台了一系列政策，旨在稳定市场预期，促进市场健康发展。这些政策包括但不限于对金融机构的监管加强、对市场违规行为的打击以及鼓励长期资金入市等。在此背景下，‘国家队’等主要资金开始加大入市力度，通过回购增持和 ETF 投资等方式，以稳定市场情绪，促进市场稳定。
+
+**「影响分析」** 这一资金流入将对市场产生积极影响，尤其是对相关行业和公司，可能带来股价上涨和市场活跃度的提升。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.m.wikipedia.org/wiki/A">A - Wikipedia</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/%C3%82">Â - Wikipedia</a></li>
+<li><a href="https://simple.m.wikipedia.org/wiki/A">A - Simple English Wikipedia , the free encyclopedia</a></li>
+
+</ul>
+</details>
+
+**标签**: `#A-share market`, `#ETF investments`, `#repurchases`, `#market movement`, `#policy fine-tuning`
+
+---
+
+<a id="item-cn-macro-4"></a>
+### [2026 年中国经济回望：全国统一大市场建设进展](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQbmwyUmY4TXY5LXdRb0duaE9Ta1FwTFVxYWdIOTlrTWJIMkUwaEU2bkllNHFEMjkxNFZnaXlCNV9mSDBUM3ROOWlpUUZXdDVFb0NxZ2pTY3l6ZUNaeFFxQ2pNOG9RVUZ5?oc=5) ⭐️ 7.0/10
+
+2026 年，中国全国统一大市场建设取得显著进展，标志着中国经济发展的新阶段。这一进展将直接影响广大企业和消费者，尤其是那些在统一市场中运营的企业。
+
+google\_news · 中国新闻网 · 12月6日 08:26
+
+**「2026 年背景信息」** 2026 年是公历的一个普通年份，从星期四开始，是公元后的第 2026 年，第三千年的第 26 年，21 世纪的第 21 年，2020 年代的第 7 年。在这一年，中国继续推进全国统一大市场的建设，这是中国经济发展的一个重要方面。这一政策的推进对于理解中国经济发展和股市动态至关重要。
+
+**「影响分析」** 全国统一大市场的建设将促进资源配置效率的提升，有利于降低企业运营成本，增强市场竞争力。对于投资者而言，应关注那些在统一市场中具有竞争优势的企业，并考虑其长期增长潜力。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.m.wikipedia.org/wiki/2026">2026 - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**标签**: `#China Economy`, `#Market Development`, `#Unified Market`, `#Economic Policy`
 
 ---
 
 ## 全球市场
 
 <a id="item-global-market-1"></a>
-### [特朗普签署法案加速能源项目审批，对消费者和企业的意义](https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html) ⭐️ 7.0/10
+### [日本央行计划下周上调利率至 1.5%](https://reut.rs/4l1EUlb) ⭐️ 8.0/10
 
-美国总统特朗普签署了《双边美国负担得起的就业法案》（BAAJA），旨在简化联邦能源项目的审批流程。该法案预计将缩短环境审查时间，减少华盛顿撤销已颁发许可证的能力，并缩短各方起诉以阻止项目的窗口期。这一变化预计将对消费者和企业产生重大影响。
+据共同社报道，日本央行已告知日本政府，计划下周将利率上调至 1.5%。这一举措标志着日本央行政策方向的重大转变，可能对全球资产定价产生影响。
 
-rss · CNBC Finance · 12月5日 16:58
+rss · 路透社 Reuters · 12月6日 09:01
 
-**「背景信息」** 在过去，美国能源项目的审批流程漫长且复杂，导致许多项目延误甚至取消。例如，Rio Tinto 的 Resolution Copper 矿山项目在提交文件 13 年后才获得最终环境审批，SunZia 输电线路的建设耗时近 20 年。为了解决这一问题，美国国会通过了《双边美国可负担性和就业法案》（BAAJA），旨在简化联邦能源项目的审批流程。该法案于 2026 年 12 月 5 日由总统唐纳德·特朗普签署，旨在通过改革环境审查过程来加快联邦审批时间线。这一立法在能源行业引起了广泛的讨论，一方面，它被认为将促进能源和基础设施项目的建设，另一方面，它也遭到了环保组织的批评，认为这将增加污染并锁定化石燃料项目。
+**「背景信息」** 日本央行（BOJ）是日本的中央银行，负责制定和执行货币政策。自第二次世界大战后，日本经济经历了快速的复苏和增长，成为世界上最大的经济体之一。日本央行在货币政策上一直以稳定物价和促进经济增长为目标。在过去的几十年里，日本央行采取了一系列措施来应对低通胀和经济增长放缓的问题。这些措施包括实施量化宽松政策和负利率政策。随着日本经济的逐渐复苏和通胀压力的上升，日本央行开始考虑调整货币政策。
 
-**「影响」** 该法案预计将降低美国普通家庭的年度电费支出，白宫表示，BAAJA 将使平均家庭的电费每年降低 178 到 251 美元。此外，该法案还可能为项目开发商带来更直接的成本节约，因为延误导致的成本超支可能会减少。
+**「影响」** 日本央行上调利率可能对日元产生支撑作用，同时可能对全球股市和债券市场产生压力。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/">President Trump Signs Landmark Permitting Reform to Cut Energy ...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">BAAJA permitting law: What changes for energy projects</a></li>
-<li><a href="https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress">The Baaja permit reform: a win for Trump – and... | The Guardian</a></li>
-<li><a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">BAAJA permitting law : What changes for energy projects</a></li>
-<li><a href="https://www.youtube.com/watch?v=-gjtjVxOt8s">Democrats DIVIDED after Republicans Pass HISTORIC BAAJA BILL...</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Japan">Japan - Wikipedia</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/History_of_Japan">History of Japan - Wikipedia</a></li>
+<li><a href="https://www.britannica.com/place/Japan">Japan | History, Flag, Map, Population, &amp; Facts | Britannica</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Energy Policy`, `#Legislation`, `#Environmental Impact`, `#Energy Infrastructure`, `#Market Trends`
+**标签**: `#Central Bank`, `#Interest Rate`, `#Bank of Japan`, `#Financial Market`, `#Economic Policy`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [阿联酋富查伊拉附近油轮遭袭影响全球油市](https://reut.rs/4tBE9Bi) ⭐️ 7.0/10
+### [特朗普签署法案加速能源项目审批，对消费者和企业的意义](https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html) ⭐️ 7.0/10
 
-一艘油轮在阿联酋富查伊拉附近遭到不明弹丸袭击，这一事件对全球油市产生了影响。
+美国总统特朗普签署了《双边美国负担得起的就业法案》（BAAJA），旨在加快联邦能源项目的审批流程。该法案预计将缩短环境审查时间，减少华盛顿撤销已颁发许可证的能力，并缩短各方起诉以阻止项目的窗口期。这一变化预计将对消费者和企业产生重大影响。
 
-rss · 路透社 Reuters · 12月5日 13:02
+rss · CNBC Finance · 12月5日 16:58
 
-**「背景信息」** 阿联酋富查伊拉是阿布扎比原油管道（ADCOP）的终点，该管道从哈布桑岸上的石油设施延伸 400 公里至富查伊拉，其原始的设计容量为每天 1.5 百万桶，目前的容量接近每天 1.8 百万桶。此外，富查伊拉也是 OMTI 首次成功交付 Biofuel B24 生物燃料的地点，这标志着阿联酋能源转型的一个重要步骤。
+**「背景信息」** 在过去，美国能源项目的审批流程漫长且复杂，导致许多项目延误甚至取消。例如，Rio Tinto 的 Resolution Copper 矿山项目在提交文件 13 年后才获得最终环境审批，SunZia 输电线路的建设耗时三年，但审批过程却长达近二十年，Mountain Valley 管道项目原定于 2018 年底投入运营，但最终推迟到 2024 年 6 月，成本也从 35 亿美元增加到 96 亿美元。这些例子表明，能源行业的审批环境存在过多繁琐程序、不确定的时间表和不断上升的支出。Bipartisan American Affordability and Jobs Act（BAAJA）旨在加快联邦能源项目的审批流程，这是几十年来最全面的联邦审批法律改革。该法案旨在通过改革环境审查过程来加快联邦审批时间线，同时大幅限制华盛顿撤销已颁发许可证的能力，缩小某些环境审查的范围，并缩短各方起诉阻止项目的窗口期。
 
-**「市场影响」** 此次袭击事件可能导致全球油价波动，对依赖石油的各国经济产生连锁反应。
+**「影响」** 该法案预计将降低美国消费者的电费。白宫表示，BAAJA 法案将使美国家庭的年度电费降低 178 至 251 美元。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz">Strait of Hormuz: Oil and LNG Trade Facts - IEA - About - IEA</a></li>
-<li><a href="https://bunkermarket.com/omti-leads-uae-energy-shift-with-first-biofuel-b24-bunkering-in-fujairah/">OMTI Leads UAE Energy Shift With First Biofuel B24 Bunkering In...</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Bipartisanship">Bipartisanship - Wikipedia</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Bipartisanship_in_United_States_politics">Bipartisanship in United States politics - Wikipedia</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/bipartisan">BIPARTISAN Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">BAAJA permitting law : What changes for energy projects</a></li>
+<li><a href="https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/">President Trump’s Historic Permitting Reform Legislation Will Lower...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Oil Market`, `#UAE`, `#Commodities`, `#Geopolitical Events`, `#Currencies`
+**标签**: `#Energy Policy`, `#Legislation`, `#Infrastructure`, `#Energy Sector`, `#Environmental Impact`
 
 ---
 
 <a id="item-global-market-3"></a>
-### [世界银行筹集资金支持贫困国家发展](https://reut.rs/4Aoxqxd) ⭐️ 7.0/10
+### [美元涨势面临重大考验，美联储决策和关键通胀报告即将到来](https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories) ⭐️ 7.0/10
 
-世界银行计划为最贫困国家筹集与创纪录的 1000 亿美元资金规模相当的资金，这一举措将对全球金融市场和国际发展产生重大影响。
+美元近期涨势达到自 2025 年 3 月以来的最高水平，但即将到来的美联储决策和关键通胀报告可能对其构成重大考验，影响全球金融市场。
 
-rss · 路透社 Reuters · 12月5日 12:29
+rss · MarketWatch Top Stories · 12月6日 13:00
 
-**「背景信息」** 世界银行一直在努力满足全球发展需求，为此采取了一系列措施。2024 年 4 月 9 日，世界银行执行董事会批准了《金融激励框架》（FFI），旨在帮助借款国获得更多资金和价格激励措施，以降低合格项目的成本。此外，世界银行还发布了关于最贫困经济体面临的最严峻条件的研究报告，指出这些经济体自 2006 年以来债务水平最深，且越来越容易受到自然灾害和其他冲击的影响。世界银行作为全球最大的发展融资机构，在支持逆周期融资方面发挥了重要作用，帮助低收入和中等收入国家在危机时期，包括全球金融危机和 COVID-19 大流行期间获得支持。
+**「背景信息」** 近期美元的上涨受到即将到来的美联储决策和关键通胀报告的挑战。美联储最近发布了关于银行高级财务官员管理储备余额策略和做法的调查结果，并采取了执法行动。此外，美联储在 2026 年 10 月 28 日的最新利率决定中提高了利率。与此同时，全球各地的通胀率也在持续监测中，美国通胀率的数据对于理解当前市场状况至关重要。
 
-**「影响」** 这一资金筹集活动可能会增加全球对贫困国家发展的关注，从而对相关金融市场和投资产生积极影响。
+**「市场影响」** 美元的涨势可能会因美联储的决策和通胀报告而受到影响，这将对全球金融市场产生具体影响，尤其是对货币市场和利率敏感的领域。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.worldbank.org/en/brief/2025/10/05/transforming-finance-to-meet-today-s-development-needs">Transforming Finance to Meet Today’s Development Needs</a></li>
-<li><a href="https://www.worldbank.org/en/news/press-release/2024/10/11/poorest-economies-face-toughest-conditions-in-two-decades">Poorest Economies Face Toughest Conditions in Two Decades</a></li>
-<li><a href="https://documents1.worldbank.org/curated/en/099033125195015349/pdf/BOSIB-2767f77b-3270-4947-b360-867a312b1c68.pdf">World Bank Document</a></li>
+<li><a href="https://www.federalreserve.gov/">The Federal Reserve Board of Governors in Washington DC.</a></li>
+<li><a href="https://www.investing.com/economic-calendar/interest-rate-decision-168">United States Federal Reserve Interest Rate Decision</a></li>
+<li><a href="https://www.global-rates.com/en/inflation/">Current inflation rates | global-rates.com</a></li>
+<li><a href="https://www.imf.org/en/publications/weo">World Economic Outlook Reports</a></li>
+<li><a href="https://www.rateinflation.com/inflation-rate/usa-inflation-rate/">USA Inflation Rate | Inflation Rate and Consumer Price Index</a></li>
 
 </ul>
 </details>
 
-**标签**: `#World Bank`, `#funding`, `#international development`, `#financial markets`, `#poorest nations`
+**标签**: `#U.S. dollar`, `#Federal Reserve`, `#inflation`, `#currency markets`, `#central bank policy`
 
 ---
 
 <a id="item-global-market-4"></a>
-### [俄罗斯接近开通第二条天然气管道至中国，欧洲关闭市场](https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html) ⭐️ 7.0/10
+### [美国海军上将称中国太空武器测试揭开太空战新篇章](https://reut.rs/4AAnpNO) ⭐️ 7.0/10
 
-俄罗斯预计将于 2027 年 1 月开通第二条天然气管道至中国，以应对欧盟对俄罗斯液化天然气的禁令。据 Gazprom 官员宣布，全长 828 公里的别洛戈尔斯克-哈巴罗夫斯克管道已完成 98.5%，并已两端连接。一旦投入运营，该管道将为 Gazprom 提供从东西伯利亚和萨哈林岛附近油田调取天然气的灵活性，每年向中国输送 120 亿立方米天然气。
+美国海军上将指出，中国近期进行的‘明目张胆’的武器测试标志着太空战新时代的到来。
 
-rss · OilPrice · 12月6日 00:00
+rss · 路透社 Reuters · 12月5日 22:53
 
-**「背景信息」** 俄罗斯天然气工业股份公司（Gazprom）预计将在 2027 年 1 月开通第二条通往中国的天然气管道，这与欧盟对俄罗斯液化天然气（LNG）的全面禁令生效的同一时间。12 月 1 日，Gazprom 官员宣布，全长 828 公里的别洛戈尔斯克-哈巴罗夫斯克管道已完成 98.5%，两端已连接。一旦投入运营，它将使 Gazprom 能够利用东西伯利亚和萨哈林岛附近的油田，为其在亚洲的最大客户供应天然气。新的远东路线最终将每年向中国输送 120 亿立方米的天然气。这一项目是“东方天然气供应系统（EGSS）”干线系统项目的主要设施之一，旨在满足 Gazprom 的出口承诺。
+**「背景信息」** 近期，中国进行了一次引人注目的太空武器测试，这一举动引起了美国官员的广泛关注。据报道，中国测试了一种新型的太空武器系统，这一消息最早在本周被揭露。美国官员对中国人民解放军在轨道上的快速军事建设感到惊讶。此外，据信中国卫星“试验-33”是这次测试的发射平台，这一信息部分基于对轨道卫星图像中可见特征的评估。这次测试引发了五角大楼对太空军事化的新担忧，美国也承认部署了轨道上的太空控制武器。
 
-**「市场影响」** 俄罗斯即将开通第二条天然气管道至中国，这将增加其能源供应的灵活性，并应对欧盟对俄罗斯液化天然气的禁令。此举可能导致亚洲市场天然气供应增加，从而对全球天然气市场产生重大影响。
+**「影响」** 此次太空武器测试可能对全球军事和地缘政治格局产生重大影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.gazprom.com/press/news/2026/april/article584184/">Construction of Belogorsk – Khabarovsk gas pipeline in eastern...</a></li>
-<li><a href="https://newvision.io/industry-digest/gazprom-moves-forward-with-key-export-projects">Gazprom moves forward with key export projects</a></li>
-<li><a href="https://cultureru.com/construction-of-belogorsk-khabarovsk-gas-pipeline-in-russian-far-east-going-on-schedule/">Construction of Belogorsk – Khabarovsk gas pipeline in Russian Far...</a></li>
-<li><a href="https://www.euronews.com/2026/11/12/eu-spent-87bn-on-russian-arctic-lng-in-2026-as-import-ban-looms">EU spent €8.7bn on Russian Arctic LNG in 2026 , as import ban looms</a></li>
-<li><a href="https://euperspectives.eu/2026/12/russia-yamal-lng-novatek-exports-eu-ban-asian-buyers/">Russia is about to lose a key LNG market . Its last-minute search for...</a></li>
-<li><a href="https://energyandcleanair.org/october-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/">October 2026 — Monthly analysis of Russian fossil fuel exports and...</a></li>
+<li><a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/">US official: China tested a new kind of space weapon ... - Ars Technica</a></li>
+<li><a href="https://www.youtube.com/watch?v=814bi_jvBzg">Is Space The Next Battlefield? China Tests New Weapon ... - YouTube</a></li>
+<li><a href="https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report">This Chinese Satellite Just Fired A Space -Based Anti-Missile...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Energy Sector`, `#Global Energy Markets`, `#Geopolitical Relations`, `#Infrastructure Projects`, `#Energy Supply`
+**标签**: `#Space Warfare`, `#China`, `#Military`, `#Geopolitics`, `#Weapon Test`
 
 ---
 
 <a id="item-global-market-5"></a>
-### [伊朗面临冬季断电和天然气短缺的挑战](https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html) ⭐️ 7.0/10
+### [俄罗斯接近第二条天然气管道通往中国，欧洲关闭市场](https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html) ⭐️ 7.0/10
 
-伊朗在冬季来临之前面临严重的能源短缺和断电问题，这是由于美国对伊朗港口的海军封锁和严格的能源制裁所致。这些措施已经对伊朗经济造成重创，并可能对全球石油市场产生影响。
+俄罗斯预计将于 2027 年 1 月开通第二条通往中国的天然气管道，与欧盟全面禁止俄罗斯 LNG 的禁令同期生效，这可能会改变全球能源格局。
 
-rss · OilPrice · 12月5日 20:00
+rss · OilPrice · 12月6日 00:00
 
-**「背景」** 伊朗在冬季来临之前面临严重的能源短缺和停电问题，这主要是由于美国对伊朗港口的海军封锁和严格的能源制裁所致。自 2026 年 2 月 28 日美国和以色列对伊朗的干预以来，伊朗就已经面临天然气短缺和频繁的电力中断。最近的封锁、制裁和对伊朗能源基础设施的破坏使得情况更加严峻。此外，伊朗的燃料供应中断也对全球能源和航空市场产生了重大影响，尤其是在霍尔木兹海峡的紧张局势下。伊朗对波斯湾地区的石油和天然气设施的攻击以及通过霍尔木兹海峡的航运威胁已经导致近停滞的航运，阻碍了石油和液化天然气（LNG）的出口。
+**「背景信息」** 俄罗斯天然气工业股份公司（Gazprom）预计将在 2027 年 1 月开通第二条通往中国的天然气管道，与欧盟全面禁止俄罗斯液化天然气（LNG）的时间相吻合。这一事件标志着能源领域的重大发展，对全球天然气市场和地缘政治动态产生深远影响。该项目的实施涉及 Gazprom 的重大基础设施工程，并有可能影响欧洲和亚洲的能源供应链。
 
-**「影响」** 伊朗的能源危机可能导致全球石油市场供应紧张，进而推高石油价格。
+**「影响」** 俄罗斯预计将在 2027 年 1 月开通第二条通往中国的天然气管道，这与欧盟对俄罗斯 LNG 的全面禁令在同一个月生效。此举将使俄罗斯能够从东西伯利亚和萨哈林岛附近的油田调取天然气，向其最大的亚洲客户供应。新的远东路线最终将每年向中国输送 120 亿立方米的天然气。这将可能改变全球能源动态，对欧洲和亚洲的能源供应链产生重大影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis">2026 Iran war fuel crisis - Wikipedia</a></li>
-<li><a href="https://www.ogj.com/IranWar">Iran War: Oil Market Impact, LNG Disruptions, and Energy ...</a></li>
-<li><a href="https://www.csis.org/analysis/what-does-iran-war-mean-global-energy-markets">What Does the Iran War Mean for Global Energy Markets? - CSIS</a></li>
+<li><a href="https://tass.com/economy/2192201">Belogorsk - Khabarovsk interconnector 90% completed , Gazprom ...</a></li>
+<li><a href="https://ekonomi.haber7.com/ekonomi/haber/3679513-gazprom-cine-yeni-dogal-gaz-sevkiyati-icin-hazirliklarini-tamamliyor">Gazprom Çin&#x27;e yeni doğal gaz sevkiyatı için hazırlıklarını tamamlıyor</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/impact">IMPACT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://www.aljazeera.com/news/2025/9/2/russia-china-ink-deal-to-build-new-gas-pipeline-as-they-deepen-energy-ties">Russia , China ink deal to build new gas pipeline as they... | Al Jazeera</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Iran`, `#Energy Crisis`, `#Sanctions`, `#Blackouts`, `#Global Oil Markets`
+**标签**: `#Energy Sector`, `#Global Gas Markets`, `#Gazprom`, `#Russia-China Relations`, `#EU Energy Policy`
 
 ---
 
 <a id="item-global-market-6"></a>
-### [台积电亚利桑那第五晶圆厂动工，特朗普对金铲爱不释手并带走](https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06) ⭐️ 7.0/10
+### [伊朗面临冬季断电和天然气短缺](https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html) ⭐️ 7.0/10
 
-美国总统特朗普出席台积电在亚利桑那州的第五座晶圆厂动土仪式，强调美国在先进芯片生产中的重要性。新厂计划采用 1.4 纳米先进制程工艺，总投资额为 2650 亿美元。
+伊朗在面临美国海军封锁和严厉制裁的背景下，进入冬季前遭遇严重的能源短缺，导致全国范围内出现断电和天然气短缺。
 
-telegram · zaihuapd · 12月5日 07:53
+rss · OilPrice · 12月5日 20:00
 
-**「背景信息」** 台积电在美国亚利桑那州凤凰城启动了第五座芯片工厂的建设。这是台积电在美国扩张产能的重要一步，旨在满足全球对高端芯片的需求。该工厂计划采用 1.4 纳米等先进制程工艺，预计将在 2027 年下半年开始量产。此外，台积电在美国的总投资额仍维持在 2650 亿美元，尽管美国总统特朗普在致辞中将这一数字误报为 3650 亿美元。
+**「背景信息」** 伊朗在冬季来临之前正面临严重的能源短缺，这是由于美国对伊朗港口的海军封锁和严格的能源制裁所致。自 2026 年 2 月 28 日美国和以色列对伊朗的干预以来，伊朗就已经面临天然气短缺和频繁的电力中断。最近的封锁、制裁和对伊朗能源基础设施的破坏使得情况更加严峻。
 
-**「影响」** 台积电在美国亚利桑那州启动的第五座先进晶圆厂建设，预计将投资总额达到 2650 亿美元，这将推动美国半导体制造业的回流，并对全球芯片供应链产生结构性变化。
+**「影响」** 这一能源危机可能导致伊朗经济进一步受损，并可能对全球石油市场和货币波动产生影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.aidailyinsights.cn/2026-12-05/5/">台积电凤凰城第五座晶圆厂动工，公司澄清美国投资承诺仍为 2,650 亿美...</a></li>
-<li><a href="https://tech.ifeng.com/c/8yd8c1gFiUU">台积电美国第五座晶圆厂奠基：将产1.4纳米芯片，投资总额说法现分歧_...</a></li>
-<li><a href="https://news.qq.com/rain/a/20261205A07G8J00">第五厂动工：台积电美国扩产与全球半导体供应链重构_腾讯新闻</a></li>
-<li><a href="https://meihuatoutiao.com/news/2026/12/tsmc-fifth-us-fab-global-semiconductor-shift/">台积电美国第五座晶圆厂动土，全球半导体产业格局正在改变</a></li>
+<li><a href="https://www.aljazeera.com/features/2026/11/25/iran-rations-electricity-how-deeply-are-us-sanctions-blockade-biting">Iran rations electricity: How deeply are US sanctions, blockade biting?</a></li>
+<li><a href="https://time.com/article/2026/03/17/what-is-the-strait-of-hormuz-global-trade-oil-flow-iran-war/">What Is the Strait of Hormuz and Why Does Trump Want to Blockade It?</a></li>
+<li><a href="https://www.iranintl.com/en/202611166820">&#x27;Our turn to play&#x27;: Iran hardliners call for breaking US blockade</a></li>
 
 </ul>
 </details>
 
-**标签**: `#semiconductor industry`, `#TSMC`, `#U.S. investment`, `#Trump`, `#Arizona`
+**标签**: `#Iran`, `#Energy Crisis`, `#Sanctions`, `#Commodity Markets`, `#Currency Fluctuations`
+
+---
+
+<a id="item-global-market-7"></a>
+### [梅赛德斯-奔驰与劳方达成初步协议](https://www.bloomberg.com/news/articles/2026-12-05/mercedes-reaches-deal-to-end-35-hour-week-keep-plants-open) ⭐️ 7.0/10
+
+梅赛德斯-奔驰与劳方达成初步协议，决定保留德国全部工厂，员工将放弃每周 35 小时工作制，每周额外无偿工作 2.5 小时。梅赛德斯将投资超过 70 亿欧元用于德国整车组装和零部件工厂。
+
+telegram · zaihuapd · 12月6日 13:46
+
+**「行业背景」** 过去数十年间，以奔驰、大众为代表的德国车企长期依赖“德国本土高成本制造、全球溢价销售、中国市场提供巨额利润反哺”的商业模式，得以维持全球最高水准的工人薪资与每周 35 小时工作制。然而进入 2026 年，这一传统公式彻底失灵：外部利润收缩，德国本土长期面临高企的能源价格、沉重的税负与繁琐的行政监管，其单小时人力成本更是达到东欧等低成本制造基地的数倍。在双重挤压下，整个德国汽车工业正经历 2005 年以来最严峻的就业萎缩与产能外流危机。
+
+**「影响」** 该协议有助于缓解德国汽车工业的就业萎缩与产能外流危机，为德国高成本制造基地争取了 5 年的转型缓冲期。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://play.google.com/store/apps/details?id=com.headway.books&amp;hl=en-US">Headway - Daily Micro Learning - Apps on Google Play</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Automotive Industry`, `#Labor Negotiations`, `#Germany`, `#Mercedes-Benz`, `#Workforce`
 
 ---
 
 ## AI 前沿
 
 <a id="item-ai-frontier-1"></a>
-### [Anthropic 与 OpenAI 联合声明：加密学最新进展](https://www.anthropic.com/news/joint-statement-cryptography) ⭐️ 9.0/10
+### [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) ⭐️ 8.0/10
 
-Anthropic 和 OpenAI 联合发布声明，称在测试未发布模型时发现互联网部分加密存在数学弱点，这些弱点一直存在，但不影响 NIST 后量子标准，对公众不构成直接威胁。两家公司已向美国政府报告，并将自身系统迁移到后量子密码的时间提前至 2027 年上半年。
+Gaia mission reveals a detailed two-billion-star map of the Milky Way and nearby galaxies, including the discovery of a new black hole and thousands of new exoplanet candidates.
 
-hackernews · aghuang · 12月5日 17:22 · [社区讨论](https://news.ycombinator.com/item?id=50775641)
+hackernews · rexbee · 12月6日 02:14 · [社区讨论](https://news.ycombinator.com/item?id=50780204)
 
-**「背景信息」** 近年来，随着人工智能技术的快速发展，加密技术在网络安全中扮演着越来越重要的角色。椭圆曲线密码学是现代加密技术的重要组成部分，广泛应用于数字签名、密钥交换等领域。然而，近期 OpenAI 和 Anthropic 的研究人员在进行未发布模型的测试时，分别发现了保护互联网的部分加密存在数学弱点。这些弱点虽然一直存在，但并不影响 NIST 的后量子标准，对公众也不构成迫在眉睫的威胁。
-
-**「影响」** 这一发现促使政府加快向后量子密码的迁移，这对加密学研究和网络安全领域具有重大意义。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Joint statement from OpenAI and Anthropic on recent advances in ...</a></li>
-<li><a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">NIST Statement on Implications of Recent Research on... | NIST</a></li>
-<li><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">OpenAI and Anthropic say newfound cryptography ... | TechCrunch</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Cryptography`, `#AI Research`, `#Security`, `#OpenAI`, `#Anthropic`
+**标签**: `#Astrophysics`, `#Space Exploration`, `#Exoplanets`, `#Black Hole`, `#AI in Research`
 
 ---
 
 <a id="item-ai-frontier-2"></a>
-### [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) ⭐️ 7.0/10
+### [Anthropic 和 OpenAI 联合声明：近期加密学进展](https://www.anthropic.com/news/joint-statement-cryptography) ⭐️ 8.0/10
 
-MAI Transcribe 2.5 is evaluated as high value due to user feedback on improved performance and practical applications.
+Anthropic 和 OpenAI 联合发布声明，指出在测试未发布模型时发现了互联网保护密码学中的弱点。这些弱点存在于基础数学中，但不会影响 NIST 的量子后标准，也不是对公众的即时威胁。他们强烈支持政府加快向量子后密码学的过渡，并强调这些弱点与 Anthropic 最近关于格密码学的研究无关。
 
-hackernews · gmays · 12月6日 04:03 · [社区讨论](https://news.ycombinator.com/item?id=50780836)
+hackernews · aghuang · 12月5日 17:22 · [社区讨论](https://news.ycombinator.com/item?id=50775641)
 
-**标签**: `#Speech Recognition`, `#AI Tools`, `#AI Research`, `#Dialect Handling`, `#User Experience`
+**「背景」** 密码学是确保网络安全的关键领域，近年来，随着人工智能技术的快速发展，AI 公司在密码学研究方面取得了显著进展。OpenAI 和 Anthropic 作为领先的 AI 研究机构，它们在密码学领域的最新发现引起了广泛关注。这些发现涉及密码学的数学基础，虽然这些弱点一直存在，但它们并不影响 NIST 的量子后标准，也不是对公众的即时威胁。这一发现强调了密码学研究的重要性，以及 AI 技术在推动这一领域发展中的作用。
+
+**「影响」** 这一发现对密码学研究者和安全专家产生了直接影响，促使他们重新评估现有的加密标准，并加快向更安全的量子后密码学标准的过渡。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://winbuzzer.com/2024/02/14/windows-10-how-to-find-and-clear-the-all-recent-files-list-xcxwbt/">How to Find and Clear the All Recent Files List in Windows 11 and...</a></li>
+<li><a href="https://www.intowindows.com/how-to-view-all-recent-files-in-windows-11-10/">How To View All Recent Files In Windows 11/10</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/recent">RECENT Definition &amp; Meaning - Merriam-Webster</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Cryptography`, `#AI Research`, `#Security`, `#Joint Statement`, `#AI Companies`
 
 ---
 
 <a id="item-ai-frontier-3"></a>
-### [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) ⭐️ 7.0/10
+### [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) ⭐️ 7.0/10
 
-Analysis of potential security vulnerability in P-256 elliptic curve, significant for AI infrastructure and research.
+OpenSSH introduces support for advanced encryption methods, which is a significant development for secure communication in AI research and infrastructure.
 
-hackernews · int08h · 12月5日 17:37 · [社区讨论](https://news.ycombinator.com/item?id=50775795)
+hackernews · weeha · 12月6日 05:37 · [社区讨论](https://news.ycombinator.com/item?id=50781297)
 
-**标签**: `#AI Infrastructure`, `#Security Vulnerability`, `#P-256 Elliptic Curve`, `#AI Research`, `#Cybersecurity`
+**标签**: `#OpenSSH`, `#Encryption`, `#AI Research`, `#Security`, `#Technology`
 
 ---
 
 <a id="item-ai-frontier-4"></a>
-### [密码学传闻变得更加具体](https://www.johndcook.com/blog/2026/12/05/dlp-attack/) ⭐️ 7.0/10
+### [AI 代理记忆设计的复杂性与教训](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) ⭐️ 7.0/10
 
-社区讨论了密码学传闻和加密技术的技术细节，涉及最近的研究和行业担忧。讨论了为什么我们使用接近安全极限的密钥大小，而不是使用 1024 位密钥，以及加密和解密速度如何依赖于密钥大小。还提到了椭圆曲线在会话中仅用于协商对称密钥一次，以及如果增加密钥大小会显著减慢过程，但这只会减慢启动新会话的包，而不是互联网上发送的每个包。
+本文深入探讨了 AI 代理记忆设计的复杂性，强调了在 AI 代理中保留信息以及考虑时间因素的重要性。文章指出，将记忆视为减少未来不确定性的信息时，记忆设计的复杂性会显现出来。
 
-hackernews · christophetd · 12月5日 20:59 · [社区讨论](https://news.ycombinator.com/item?id=50777765)
+hackernews · tosh · 12月6日 00:06 · [社区讨论](https://news.ycombinator.com/item?id=50779419)
 
-**「背景」** 加密技术是人工智能研究和基础设施的重要组成部分。近年来，随着量子计算的发展，传统的加密方法面临着新的挑战。近期，关于加密技术的讨论主要集中在如何确保数据的安全，特别是在量子计算时代。这些讨论涉及到了最新的加密算法、密钥大小和椭圆曲线等关键技术。此外，社区成员对加密技术的安全性、效率和适用性等方面进行了深入的探讨。
+**「背景」** 在人工智能领域，记忆设计是一个复杂的问题，它涉及到如何有效地保存和利用信息。在 AI 代理中，记忆的目的是为了减少未来的不确定性。这通常通过更新模型对世界的静态表示来实现，包括在交互过程中获取的用户和偏好信息。然而，这种设计在处理信息时存在许多复杂性，尤其是在将记忆视为减少未来不确定性的信息时。这些复杂性包括如何处理信息的时序性和范围，以及如何确保代理能够正确地概括和利用这些信息。
 
-**「影响」** 对于加密研究人员和开发者来说，这一讨论揭示了加密技术中的一些关键问题，如密钥大小和椭圆曲线的使用。这有助于他们更好地理解加密技术的实际应用和潜在风险，从而在设计和实施加密方案时做出更明智的决策。
-
-**「社区讨论」** 社区成员讨论了为什么我们使用接近安全极限的密钥大小，而不是使用 1024 位密钥，以及加密和解密速度如何依赖于密钥大小。还有关于椭圆曲线在会话中仅用于协商对称密钥一次的讨论。此外，还提到了关于 ECDSA 曲线起源的研究，这可能会消除人们对 NSA 在 ECDSA 曲线创建中的可疑行为的担忧。
+**「社区讨论」** 社区讨论中，作者提到文章引起了广泛的关注，许多人认为文章很好地表达了他们早已潜在的感受。讨论中提到，在记忆设计中，当我们将记忆视为减少未来不确定性的信息时，很多复杂性就会显现出来。同时，还有讨论者提出了不要在绝对必要时丢弃信息的原则，并分享了他们在机器学习中的经验。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">NIST Statement on Implications of Recent Research on ...</a></li>
-<li><a href="https://link.springer.com/subjects/cryptology">Cryptology - Recent articles and discoveries - Springer</a></li>
-<li><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Anthropic’s bombshell cryptography breakthrough is kind of ...</a></li>
-<li><a href="https://www.anthropic.com/research/ecdsa-curve-origins">Claude reveals ECDSA curve origins \ Anthropic</a></li>
-<li><a href="https://is4.ai/blog/our-blog-1/claude-ecdsa-curve-origins-641">Claude Reveals ECDSA Curve Origins (2026) | is4.ai</a></li>
-<li><a href="https://www.explainx.ai/blog/claude-ecdsa-nist-curve-seeds-lrand48-anthropic-frontier-red-team-backdoor-question-2026">ECDSA Curve Seeds Solved: Claude Found lrand48 (2026 ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Importance">Importance - Wikipedia</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/importance">IMPORTANCE Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/importance">IMPORTANCE | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Cryptography`, `#AI Research`, `#Encryption`, `#Security`, `#Community Engagement`
+**标签**: `#AI Research`, `#Memory Design`, `#Machine Learning`, `#AI Infrastructure`
 
 ---
 
 <a id="item-ai-frontier-5"></a>
-### [NIST 加速淘汰易受量子攻击的加密标准](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) ⭐️ 7.0/10
+### [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) ⭐️ 7.0/10
 
-美国国家标准与技术研究院（NIST）宣布将加快淘汰易受量子攻击的加密标准，并鼓励机构加快迁移至后量子密码学。NIST 对其制定的后量子密码标准的安全性表示信心，并呼吁优先考虑高风险和关键应用及系统进行迁移。
+MAI Transcribe 2.5 is highlighted as a significant update in speech recognition with positive user feedback, but some users express skepticism about benchmarks and a preference for on-premises solutions.
 
-telegram · zaihuapd · 12月5日 14:16
+hackernews · gmays · 12月6日 04:03 · [社区讨论](https://news.ycombinator.com/item?id=50780836)
 
-**「背景信息」** 美国国家标准与技术研究院（NIST）在 2016 年启动了后量子密码标准化项目，旨在更新其标准以包括后量子密码学。该项目已经进行了四轮，并在 2022 年宣布了前四个标准化的算法。2024 年，NIST 最终确定了前三项 FIPS 后量子密码学标准。2025 年，又有一项基于 FALCON 的标准处于草案审查阶段，预计将在 2026 年底或 2027 年初发布。这些标准的发布是为了应对量子计算对传统加密标准的潜在威胁。
-
-**「影响」** 这一举措将促使加密技术向更安全的方向发展，为开发者、研究人员和用户提供更安全的通信和数据保护。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/NIST_Post-Quantum_Cryptography_Standardization">NIST Post-Quantum Cryptography Standardization</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">Post - quantum cryptography - Wikipedia</a></li>
-<li><a href="https://www.nist.gov/pqc">Post - quantum cryptography | NIST</a></li>
-
-</ul>
-</details>
-
-**标签**: `#NIST`, `#Encryption Standards`, `#Quantum Computing`, `#Post-Quantum Cryptography`
+**标签**: `#Speech Recognition`, `#AI News`, `#MAI Transcribe`, `#Technology Update`, `#User Experience`
 
 ---
 
-## IT 与开源
+<a id="item-ai-frontier-6"></a>
+### [英特尔确认多款 CPU 存在 Hyper-Threading 漏洞](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m) ⭐️ 7.0/10
 
-<a id="item-it-opensource-1"></a>
-### [ECC P-256 加密标准确认存在弱点](https://www.solidot.org/story?sid=86085) ⭐️ 9.0/10
+英特尔确认了多款 CPU 中存在 Hyper-Threading 漏洞，这引发了关于系统安全和性能的担忧。
 
-知名加密技术和隐私专家 Bruce Schneier 确认，椭圆曲线加密标准 ECC P-256 存在重大弱点，导致其安全性低于预期。作为回应，Google Chrome 和 Mozilla 已宣布采取措施，包括不再信任使用 ECC P-256 签名的证书，并鼓励采用替代加密方法。
+hackernews · lucamark · 12月6日 07:53 · [社区讨论](https://news.ycombinator.com/item?id=50781892)
 
-rss · Solidot · 12月5日 12:52
+**「背景信息」** 英特尔（Intel）是一家总部位于加利福尼亚州圣克拉拉的美国跨国科技公司，负责设计、制造和销售计算机组件，如中央处理器（CPU）和相关产品。英特尔处理器列表涵盖了从 1971 年的 4 位 4004 处理器到目前的高端产品。英特尔的多线程技术，即每个 CPU 核心提供两个虚拟线程的 Hyper-Threading 技术，近年来一直是业界讨论的焦点，因为英特尔减少了对此技术的依赖。
 
-**「背景信息」** 椭圆曲线加密标准（ECC）P-256 是一种广泛使用的加密算法，被广泛应用于网络安全领域。然而，近期有可靠来源确认，ECC P-256 存在严重弱点，其安全性低于预期，更容易被破解。这一发现引起了广泛关注，并促使主要浏览器如 Google Chrome 和 Mozilla 采取措施应对这一安全问题。
-
-**「影响」** 这一弱点可能导致依赖 ECC P-256 的系统面临安全风险，迫使开发者重新评估和更换加密算法，以确保数据安全。
+**「影响」** 这一漏洞可能导致系统安全受到威胁，同时也可能对性能产生影响，从而对开发者和研究人员的工作带来挑战。
 
 <details><summary>参考链接</summary>
 <ul>
-<li>No Fire Yet (as of This Writing), but Plenty of Smoke Around NIST&#x27;s P-256 Elliptic Curve</li>
-<li>Bruce Schneier says a reliable source told him ECC P-256 was broken - Reddit</li>
-<li>I just heard from a reliable source that ECC P-256 was broken | Hacker News</li>
-<li><a href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/">Google Chrome to block ECDSA P-256 CA ... - BleepingComputer</a></li>
-<li><a href="https://windowsforum.com/news/chrome-plans-to-distrust-p-256-ca-keys-in-march-2027-check-your-tls-certificate-chain.455299/">Chrome Plans to Distrust P-256 CA Keys in March 2027: Check ...</a></li>
-<li><a href="https://computingforgeeks.com/chrome-p256-ca-distrust-check-certificate-chain/">Chrome P-256 CA Distrust: Check Your Certificate Chain</a></li>
-<li><a href="https://ru.investing.com/news/company-news/article-3495102">Google и Mozilla откажутся от стандарта шифрования От...</a></li>
-<li><a href="https://www.comss.ru/page.php?id=23235">Chrome с 15 марта 2027 года перестанет доверять...</a></li>
-<li><a href="https://kod.ru/chrome-p256-sertifikaty">Chrome может заблокировать доступ к четверти сайтов в интернете</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intel">Intel - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/List_of_Intel_processors">List of Intel processors - Wikipedia</a></li>
+<li><a href="https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned">Intel Confirms Hyper - Threading Flaw Across Multiple... | TechPowerUp</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Encryption`, `#Security Vulnerability`, `#ECC P-256`, `#Google Chrome`, `#Mozilla`
+**标签**: `#Intel`, `#CPU`, `#Security Flaw`, `#Hyper-Threading`, `#Technology News`
 
 ---
 
-<a id="item-it-opensource-2"></a>
-### [天问二号完成首次小行星采样](https://www.solidot.org/story?sid=86087) ⭐️ 7.0/10
+<a id="item-ai-frontier-7"></a>
+### [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) ⭐️ 7.0/10
 
-天问二号探测器于 2026 年 12 月 5 日成功完成了对小行星 2016HO3 的首次采样任务。这是中国航天史上的一次重要里程碑，标志着我国在深空探测领域取得了新的突破。
+Analysis of a potential security vulnerability in the P-256 elliptic curve, relevant to AI infrastructure.
 
-rss · Solidot · 12月5日 13:30
+hackernews · int08h · 12月5日 17:37 · [社区讨论](https://news.ycombinator.com/item?id=50775795)
 
-**「背景信息」** 天问二号探测器是中国国家航天局（CNSA）行星探测计划的一部分，专注于对小行星和彗星的研究。该探测器于 2025 年 5 月 29 日发射，并在 2026 年 7 月 1 日与小行星 2016HO3 交会。天问二号的任务之一是在低重力天体上实现安全的着陆并进行采样，这是世界上首次深空锚定采样尝试。这一复杂的操作包括在低重力天体上安全着陆。天问二号的成功发射和任务执行，标志着中国在深空探测领域的重要进展。
-
-**「影响」** 此次采样任务的成功，对于推动我国深空探测技术的发展具有重要意义，有助于科学家们更好地了解小行星的组成和演化过程，为未来的深空探测任务提供宝贵的数据支持。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Tianwen-2">Tianwen - 2 - Wikipedia</a></li>
-<li><a href="https://english.news.cn/20250529/702c4ea1fbe94292ade7aeaa0f22d5cf/c.html">Scientists in Australia watch closely as China launches Tianwen - 2 probe</a></li>
-<li><a href="https://observervoice.com/chinas-tianwen-2-probe-captures-stunning-earth-imagery-133181/">China’s Tianwen 2 Probe Captures Stunning Earth... - Observer Voice</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Space Exploration`, `#Asteroid Sampling`, `#Tianwen-2`, `#Space Technology`, `#Scientific Discovery`
+**标签**: `#AI Infrastructure`, `#Cryptography`, `#Security Vulnerability`, `#P-256 Elliptic Curve`, `#AI Security`
 
 ---
 
-<a id="item-it-opensource-3"></a>
-### [Meta 允许美国青少年退出 Instagram 算法推荐信息流](https://www.solidot.org/story?sid=86084) ⭐️ 7.0/10
+<a id="item-ai-frontier-8"></a>
+### [南理工等让补丁经验跨漏洞复用，修复率达 90.46%](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247967801&amp;idx=3&amp;sn=61bcc5e83d1f1a4ba1b14dce043518f5) ⭐️ 7.0/10
 
-Meta 作为与美国各州总检察长的青少年安全协议的一部分，允许美国 13-17 岁的 Instagram 用户选择退出算法推荐内容，将信息流设置为仅显示关注账号发布的内容。此功能目前仅限于青少年用户，且 Meta 同意对青少年用户实施多项其他调整，包括夜间停用时段和屏幕使用时间限制。
+南京理工大学、南京大学和慕尼黑工业大学的研究团队开发了一种名为 EvoRepair 的方法，通过让 AI 代理复用补丁经验来修复漏洞，实现了 90.46%的修复率。该方法不更换模型，也不微调权重，基于 GPT-5-mini 模型在 430 个漏洞上进行测试。
 
-rss · Solidot · 12月5日 11:21
+rss · 量子位 · 12月6日 09:51
 
-**「背景信息」** Instagram 的推荐算法在 2025 年对内容分发和创作者可见性产生了深远的影响。这些算法控制了 Suggested Reels 的动态，对视频分享平台上的内容推荐有着重要的控制作用。此外，对儿童在瑞士的算法素养进行了定性研究，探讨了儿童在在线视频平台上的算法推荐理解。Instagram 最近对其算法控制工具进行了更新，将自定义工具直接放置在主信息流中，并引入了基于手势的原型设计，使用户能够实时控制其内容推荐。
+**「背景」** 在人工智能领域，漏洞修复是一个重要的研究方向。传统的漏洞修复方法通常依赖于更换更强的模型、提供更多工具、增加上下文长度或多次尝试。然而，这些方法往往关注的是如何修复当前漏洞，而忽略了将经验从一次修复带到下一次修复的重要性。南京理工大学、南京大学和慕尼黑工业大学的研究团队提出了一种名为 EvoRepair 的新方法，通过为 AI 代理配备一本会自动更新的“错题本”，记录成功的修复案例和失败的案例，从而提高漏洞修复的效率。
 
-**「影响」** 这一举措对开发者或组织的影响是，它可能促使其他社交媒体平台重新考虑其算法推荐政策，以更好地保护青少年用户，并可能推动社交媒体行业在用户隐私和数据管理方面采取更严格的措施。
+**「影响」** 这一研究为 AI 代理在漏洞修复方面的能力提供了显著提升，有助于提高 AI 在网络安全领域的应用效率。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://reelmind.ai/blog/suggested-reels-on-instagram-algorithmic-control-and-creator-response">Suggested Reels on Instagram : Algorithmic Control and... | ReelMind</a></li>
-<li><a href="https://app.cochat.ai/papers/10.1001/jamanetworkopen.2024.13855">Algorithmic Content Recommendations on a Video-Sharing Platform...</a></li>
-<li><a href="https://coreiten.com/en/article/instagram-moves-your-algorithm-controls-directly-into-the-main-feed">Instagram Your Algorithm Update: New Feed Gestures &amp; Controls</a></li>
+<li><a href="https://arxiv.org/html/2605.30105">EvoRepair : Enhancing Vulnerability Repair Agents Through...</a></li>
+<li><a href="https://arxiv.org/abs/2605.30105v1">[2605.30105v1] EvoRepair : Enhancing Vulnerability Repair Agents ...</a></li>
+<li><a href="https://codex.danielvaughan.com/2026/07/11/experience-driven-vulnerability-repair-agents-evorepair-contrafix-codex-cli-security-plugin-posttooluse-hooks/">Experience-Driven Vulnerability Repair : What EvoRepair and...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Social Media`, `#Privacy`, `#Meta`, `#Instagram`, `#Youth Safety`
+**标签**: `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`, `#Model Training`, `#Vulnerability Repair`
+
+---
+
+<a id="item-ai-frontier-9"></a>
+### [中国电信的 285B 大模型正式发布！我们一口气测了 7 个场景](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247967801&amp;idx=1&amp;sn=323e982da0e784a950bfd4824a4b9b59) ⭐️ 7.0/10
+
+China Telecom releases a 285B large language model, Xing4.1-Preview, which has performed well in coding and agent tasks.
+
+rss · 量子位 · 12月6日 09:51
+
+**标签**: `#AI Research`, `#Large Language Model`, `#China Telecom`, `#AI Infrastructure`, `#Model Release`
+
+---
+
+<a id="item-ai-frontier-10"></a>
+### [中山大学开源多智能体具身智能，迈入「后训练时代」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652747091&amp;idx=3&amp;sn=38b0fc83b3357027c742ef2e5a982e0e) ⭐️ 7.0/10
+
+中山大学团队开源了名为 TeamFlowRL 的多智能体具身智能框架，这是全球首个面向多智能体生成式策略的在线强化学习后训练框架。该框架允许离线预训练的多智能体流策略在与环境的交互中持续进化，首次在多机械臂协作中验证成功，标志着人工智能进入后训练时代。
+
+rss · 新智元 · 12月6日 00:06
+
+**「背景信息」** 具身智能是一种人工智能技术，它使机器能够通过与环境交互来学习。在多智能体具身智能领域，多个智能体需要协同工作以完成复杂任务。然而，传统的训练方法在处理多智能体协同时存在一些挑战，例如策略的表达能力和在线强化学习的应用。为了解决这些问题，中山大学的研究团队开发了一种名为 TeamFlowRL 的新框架，这是世界上第一个面向多智能体生成式策略的在线强化学习后训练框架。
+
+**「影响」** 这项工作为多智能体具身智能领域带来了突破，使得离线预训练的多智能体流策略能够在与环境的交互中持续进化，从而提高了智能体的适应性和学习能力。
+
+**「社区讨论」** 目前没有可用的社区讨论。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/">Microsoft - Official Home Page</a></li>
+<li><a href="https://techcommunity.microsoft.com/category/microsoft365">Microsoft 365 | Microsoft Community Hub</a></li>
+<li><a href="https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification">Sign in to your work or school account using two-step...</a></li>
+<li><a href="https://www.microsoft.com/en-us/">Microsoft - Official Home Page</a></li>
+<li><a href="https://techcommunity.microsoft.com/category/microsoft365">Microsoft 365 | Microsoft Community Hub</a></li>
+<li><a href="https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification">Sign in to your work or school account using two-step...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`, `#Artificial Intelligence`, `#Machine Learning`
+
+---
+
+<a id="item-ai-frontier-11"></a>
+### [OpenAI 和 Anthropic 紧急声明内部 AI 模型或威胁全网安全](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652747091&amp;idx=1&amp;sn=f26fa3dcb8f0c8d10ac27594f24c9a41) ⭐️ 7.0/10
+
+OpenAI 和 Anthropic 紧急声明，称其内部 AI 模型可能存在安全漏洞，威胁全网安全。两家公司已紧急锁定模型，并计划在 2027 年上半年完成关键系统的迁移。
+
+rss · 新智元 · 12月6日 00:06
+
+**「背景信息」** 密码学是保障网络安全的重要技术，它依赖于复杂的数学算法。近年来，随着人工智能技术的发展，AI 模型在密码学领域的应用越来越广泛。OpenAI 和 Anthropic 作为 AI 领域的领军企业，在测试尚未发布的 AI 模型时，发现了密码学技术中存在的弱点。这一发现引起了业界的广泛关注，因为如果这些弱点被利用，可能会对网络安全造成严重威胁。
+
+**「影响」** 这一声明可能会促使全球范围内的 AI 公司重新审视其内部 AI 模型的安全性，并加速相关安全措施的部署。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://x.com/OpenAI">OpenAI (@ OpenAI ) / X</a></li>
+<li><a href="https://www.linkedin.com/company/openai">OpenAI - LinkedIn</a></li>
+<li><a href="https://www.reddit.com/r/OpenAI/">OpenAI - Reddit</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Security`, `#OpenAI`, `#Anthropic`, `#AI News`, `#Urgent Statement`
+
+---
+
+<a id="item-ai-frontier-12"></a>
+### [MiniMax M4：中国领先模型内部评分中等](https://www.chinastarmarket.cn/detail/2554088) ⭐️ 7.0/10
+
+MiniMax M4 被称为中国国内领先的模型之一，尽管其内部评分仅为 50 分。该模型在 AI 基础设施方面进行了技术创新，包括稀疏注意力机制 MSA 和将 KV 计算放在 SSD 上的设计，以及支持异构算力。
+
+telegram · zaihuapd · 12月6日 12:31
+
+**「背景信息」** MiniMax 是一家致力于人工智能前沿探索和实现通用人工智能（AGI）的公司。他们开发了一系列专有的基础模型，涵盖文本和多模态能力。MiniMax 的产品包括音频和音乐生成，以及 API 开放平台等。此外，MiniMax 还推出了 Glow，这是一款基于他们自主研发的多模态、千亿参数的 MoE 大模型的 AI 对话助手。Glow 在上线四个月内就收获了近 500 万用户，主要提供虚拟社交体验，满足用户在信息获取、情感交流和娱乐休闲等方面的需求。
+
+**「影响」** MiniMax M4 的发布可能推动了中国在 AI 基础设施和模型创新方面的进步，为开发者提供了新的技术选择。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.minimax.io/">MiniMax</a></li>
+<li><a href="https://www.minimax.io/audio">MiniMax Audio&amp;Music</a></li>
+<li><a href="https://zhuanlan.zhihu.com/p/690401718">盘点，国内“大模型五虎”之——① MiniMax - 知乎</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Model Release`, `#Technical Innovation`, `#AI Infrastructure`, `#China AI`
 
 ---
 
 ## 效率工具
 
 <a id="item-tools-windows-1"></a>
-### [具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205) ⭐️ 5.0/10
+### [OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求](https://sspai.com/post/119330) ⭐️ 5.0/10
 
-具透 Plus 提供了向后量子密码学的迁移方案，旨在提升 Android 生态系统中侧载应用的认证安全性。该工具适用于 Android 平台，目前为会员专享内容，涉及软件更新和数字安全领域。
+OhMyShot 是一款开源的 CleanShot X 替代品，旨在满足用户常见的截图和屏幕录制需求。它适用于 Windows 和 Android 平台，提供免费和开源的版本，适合那些寻求替代 CleanShot X 的用户。
 
-rss · 少数派 · 12月5日 09:01
+rss · 少数派 · 12月6日 07:16
 
-**「背景」** 本文探讨了向后量子密码学的迁移以及 Android 生态系统中侧载应用身份验证的进步。向后量子密码学的迁移是为了应对量子计算对现有加密算法的威胁，欧盟在 2025 年 6 月发布了针对所有成员国的强制迁移路线图，要求在 2026 年底开始迁移，关键基础设施在 2030 年前完成。同时，Google 也在提升 Android 设备上侧载应用的安全性，通过新的开发者验证系统来确保应用的来源可靠。这些变化旨在提高数字安全性，并适应不断发展的技术环境。
+**「背景」** OhMyShot 是一个开源的 CleanShot X 替代品，旨在满足用户常见的截图和屏幕录制需求。与 CleanShot X 相比，OhMyShot 提供了类似的功能，如截图、屏幕录制、标注和上传等。CleanShot X 是一款在 Mac 平台上广受欢迎的截图和屏幕录制应用，它集成了注释工具、云上传、滚动捕获等多种功能，受到超过 25 万用户的信赖。在 Android 平台上，CleanShot 也提供了隐私保护功能，可以隐藏照片中的隐藏 EXIF 元数据。OhMyShot 的出现为 Windows 和 Android 用户提供了一个免费且开源的选择，以满足他们在截图和屏幕录制方面的需求。
 
-**「影响」** 对于关注数字安全和 Android 应用认证的开发者和企业来说，具透 Plus 的迁移方案是一个重要的工具。然而，由于其为会员专享，可能存在一定的访问门槛。
+**「影响」** OhMyShot 适合那些需要简单、高效截图和屏幕录制工具的个人用户和开发者。由于它是开源的，对于寻求免费或低成本解决方案的用户来说是一个不错的选择。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://ttlab.hopto.org/blog/culture/2026-03-17-post-quantum-cryptography-migration-2026?lang=en">Post - Quantum Cryptography Migration : The USD... — TT Lab Blog</a></li>
-<li><a href="https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/FAQ/?trk=article-ssr-frontend-pulse_little-text-block">Frequently Asked Questions about Post - Quantum Cryptography ...</a></li>
-<li><a href="https://woyce.ai/post-quantum-cryptography-migration">Post - Quantum Cryptography Migration : Why Start Now | Woyce</a></li>
-<li><a href="https://www.androidauthority.com/android-sideloading-changes-timeline-3679204/">Google details when Android&#x27;s new sideloading changes will ...</a></li>
-<li><a href="https://www.androidauthority.com/android-developer-verification-requirements-3590911/">Google wants to make sideloading Android apps safer by ...</a></li>
-<li><a href="https://android.gadgethacks.com/news/google-android-sideloading-restrictions-sept-30-explained/">Google Android Sideloading Restrictions: Sept 30 Explained</a></li>
+<li><a href="https://cleanshot.com/">CleanShot X for Mac</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.technet.cleanshot&amp;hl=en">CleanShot - Apps on Google Play</a></li>
+<li><a href="https://github.com/tw4/lumela">GitHub - tw4/lumela: CleanShot -style screenshots for Windows...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Post-Quantum Cryptography`, `#Android`, `#Software Updates`, `#Digital Security`
+**标签**: `#Software Alternatives`, `#Open Source`, `#Productivity Tools`, `#Windows`, `#Android`
 
 ---
 
 <a id="item-tools-windows-2"></a>
-### [浏览器扩展合集推荐](https://sspai.com/post/120053) ⭐️ 5.0/10
+### [S2Arm – 在安卓手机上，原生运行 Switch 游戏](https://www.appinn.com/s2arm/) ⭐️ 5.0/10
 
-我们为您推荐了 7 款实用且有趣的浏览器扩展，包括用户自荐和社区分享的小工具，以及近期新出现的扩展。这些扩展适用于 Windows 和 Android 平台，旨在为用户提供便利和乐趣。
+S2Arm is a free, open-source tool for automatically porting Switch games to Android, but requires manual extraction of games from the Switch console.
 
-rss · 少数派 · 12月5日 07:57
+rss · 小众软件 · 12月6日 08:56
 
-**「背景」** 随着互联网的不断发展，浏览器扩展已成为许多用户提升浏览体验的重要工具。这些扩展通常具有跨浏览器的兼容性，这意味着开发者可以创建一个扩展，使其在 Chrome、Edge、Firefox 和 Safari 等多个浏览器上运行。这种跨平台兼容性对于确保用户能够在一个统一、安全且引人入胜的用户体验中访问这些工具至关重要。
-
-**「影响」** 对于寻求提升浏览器使用体验的用户来说，这些扩展是一个不错的选择。它们适用于 Windows 和 Android 用户，但具体的功能和兼容性信息需要进一步了解。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://extension.js.org/docs/features/cross-browser-compatibility">Cross-browser extension development - Extension.js</a></li>
-<li><a href="https://www.cupcakedev.com/cross-browser-compatibility-ensuring-your-browser-extension-works-everywhere">Cross-Browser Compatibility: Ensuring Your Browser Extension ...</a></li>
-<li><a href="https://extension.js.org/docs/features/compatibility-matrix">Browser and framework compatibility matrix - Extension.js</a></li>
-
-</ul>
-</details>
-
-**标签**: `#browser extensions`, `#software recommendations`, `#digital-life tools`, `#Windows`, `#Android`
+**标签**: `#Android`, `#Game Porting`, `#Switch`, `#Software Tool`, `#Digital-Life Tool`
 
 ---
 
@@ -459,41 +598,89 @@ OpenAI and Anthropic discover weaknesses in encryption algorithms, but details a
 
 rss · 小众软件 · 12月6日 04:30
 
-**标签**: `#AI`, `#Cryptography`, `#Security`, `#Technology`, `#Encryption`
+**标签**: `#AI`, `#Cryptography`, `#Encryption`, `#Security`, `#Technology`
 
 ---
 
 <a id="item-tools-windows-4"></a>
-### [NakedPrint V0.1.0 全能标签打印工具](https://www.52pojie.cn/thread-2141289-1-1.html) ⭐️ 5.0/10
+### [��Ļ��ֽ�� Screen-Shredder\_0.2.3 һ��windows�����Ϻ������ֽ](https://www.52pojie.cn/thread-2141341-1-1.html) ⭐️ 5.0/10
 
-NakedPrint V0.1.0 是一款全能标签打印工具，支持多种标签类型，包括条形码标签、二维码标签等。该工具适用于需要打印不同类型标签的用户，但具体平台支持和许可信息未提供。
+A new version of a screen-shredder tool for Windows is released, but details are limited.
 
-rss · 吾爱精品软件区 · 12月5日 14:42
+rss · 吾爱精品软件区 · 12月6日 03:49
 
-**「背景」** NakedPrint V0.1.0 是一款用于标签打印的工具，支持多种标签类型，但未提供关于平台支持和许可的详细信息。该工具可能对寻找特定打印解决方案的用户有用，但信息有限，缺乏关于平台兼容性和许可的详细信息。
-
-**「影响」** 对于需要打印各种标签的用户，尤其是那些寻求灵活打印解决方案的用户，NakedPrint V0.1.0 可能是一个不错的选择。然而，由于缺乏关于平台兼容性和许可的详细信息，用户在考虑使用前可能需要进一步确认。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.patreon.com/cw/NakedPrint">NakedPrint — We create custom design for 3D printing | Patreon</a></li>
-<li><a href="https://makerworld.com/cs/@NakedPrint/crowdfunding">NakedPrint by SPHYNX | Published - MakerWorld</a></li>
-<li><a href="https://makerworld.com/en/@NakedPrint/upload">NakedPrint by SPHYNX | Published - MakerWorld</a></li>
-
-</ul>
-</details>
-
-**标签**: `#label printing`, `#software tool`, `#Windows`, `#self-hosted`
+**标签**: `#Windows`, `#Privacy Tool`, `#Software Update`, `#Screen-Shredder`
 
 ---
 
 <a id="item-tools-windows-5"></a>
-### [ʱ����ʾTIMEDISPLAY](https://www.52pojie.cn/thread-2141285-1-1.html) ⭐️ 5.0/10
+### [Snap2Excel-PP v1.0.1](https://www.52pojie.cn/thread-2141336-1-1.html) ⭐️ 5.0/10
 
-A small utility for time display with limited information provided.
+Snap2Excel-PP v1.0.1 是一款适用于 Windows 平台的工具，它可以将屏幕截图转换为 Excel 格式。该工具具有适中的文件大小，并采用开源 Apache License 2.0 许可。它适用于需要将截图数据转换为 Excel 格式的用户，特别适合于数据分析和报告制作。
 
-rss · 吾爱精品软件区 · 12月5日 14:17
+rss · 吾爱精品软件区 · 12月6日 03:28
 
-**标签**: `#Utility Tool`, `#Time Display`, `#Small Utility`, `#Platform Unknown`, `#Licensing Unclear`
+**「背景」** Snap2Excel-PP v1.0.1 是一款专门针对 Windows 平台的工具，它可以将屏幕截图转换为 Excel 格式。该工具具有适中的文件大小，并且采用开源许可。它提供了一种特定的功能，可能对某些用户有用，但缺乏关于其实际用途的详细信息，并且似乎没有提供突破性的特性。该工具的平台可用性仅限于 Windows，这可能不足以满足更广泛的用户群体。
+
+**「影响」** Snap2Excel-PP v1.0.1 适合需要快速将截图转换为 Excel 格式进行数据处理的用户。由于它是开源的，对于预算有限或希望自由使用软件的用户来说是一个不错的选择。然而，由于它仅支持 Windows 平台，可能无法满足所有用户的需求。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/A_Bend_in_the_River">A Bend in the River - Wikipedia</a></li>
+<li><a href="https://jpg-to-excel.net/">JPG to Excel Converter : Extract Tables from Image Free, No Login</a></li>
+<li><a href="https://www.imagetotext.info/jpg-to-excel">JPG to Excel - Online Image to Excel Converter</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Windows`, `#Screenshot to Excel`, `#Open Source`, `#Utility Tool`
+
+---
+
+<a id="item-tools-windows-6"></a>
+### [PDF24 Creator 11.36.1](https://www.52pojie.cn/thread-2141333-1-1.html) ⭐️ 5.0/10
+
+PDF24 Creator 11.36.1 是一款用于将文档转换为 PDF 的工具，适用于 Windows 平台。它可以将各种类型的文档转换为 PDF 格式，便于打印和分享。该工具为免费开源软件，适用于需要将文档转换为 PDF 格式的用户。
+
+rss · 吾爱精品软件区 · 12月6日 03:09
+
+**「背景」** PDF24 Creator 是一款广泛使用的工具，它允许用户将各种文档格式转换为 PDF 文件。该工具以其易用性和多功能性而闻名，能够处理多种图形图像格式（如 PNG、JPEG、BMP、PCX、TIFF、PSD）并将其转换为 PDF。此外，PDF24 Creator 还提供了一种虚拟打印机功能，使用户能够轻松地将文档打印为 PDF 格式。尽管该工具提供了许多有用的功能，但它似乎没有引入突破性的新特性或重大更新，这些更新可能会使它优于其他 PDF 转换工具。
+
+**「影响」** 适合需要将文档转换为 PDF 格式的个人用户和企业使用。对于寻求免费且易于使用的 PDF 转换工具的用户来说，PDF24 Creator 是一个不错的选择。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.softportal.com/en/pdf24-creator/windows/software">PDF 24 Creator – Download</a></li>
+<li><a href="https://www.techspot.com/downloads/5665-pdf24-creator.html">PDF 24 Creator Download Free - 11.34.0 | TechSpot</a></li>
+<li><a href="https://pdf24creator.com/">PDF 24 | PDF 24 Creator - 100% Free Online PDF Tools &amp; Download...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#PDF Conversion`, `#Document Software`, `#Utility Tool`, `#Windows`, `#Self-hosted`
+
+---
+
+<a id="item-tools-windows-7"></a>
+### [NakedPrint V0.1.0 全能标签打印工具](https://www.52pojie.cn/thread-2141289-1-1.html) ⭐️ 5.0/10
+
+NakedPrint V0.1.0 是一款全新的标签打印工具，支持多种标签格式，并能与 Excel 文件兼容，适用于各种标签打印需求。
+
+rss · 吾爱精品软件区 · 12月5日 14:42
+
+**「背景」** NakedPrint V0.1.0 是一款新的标签打印工具，提供多种标签格式，并支持与 Excel 文件兼容。这款工具旨在解决用户在寻找特定打印解决方案时的需求，但关于其平台兼容性和许可详情的信息并不明确。
+
+**「影响」** 对于需要高效打印标签的用户来说，NakedPrint V0.1.0 是一个不错的选择。然而，由于信息有限，目前尚不清楚其平台兼容性和许可详情。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://platform.deepseek.com/">Join DeepSeek API platform to access our AI models, developer...</a></li>
+<li><a href="https://1playhouse.ru/1445-chai-ai-mod-unlocked-premium.html">Скачать Приложение Chai: Chat AI Platform 0.4.360 Взлом + Мод...</a></li>
+<li><a href="https://www.google.com/">Google</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Label Printing`, `#Software Tool`, `#Printing Software`, `#Excel Integration`, `#Windows`
 
 ---
