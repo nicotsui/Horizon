@@ -5,360 +5,304 @@ date: 2026-12-13
 lang: en
 ---
 
-> From 176 items, 21 important content pieces were selected
+> From 139 items, 20 important content pieces were selected
 
 ---
 
 **China Macro &amp; A-Share**
-1. [Central Economic Work Conference Analysis](#item-cn-macro-1) ⭐️ 7.0/10
-2. [A-share Market Major Adjustment to Take Effect Tomorrow](#item-cn-macro-2) ⭐️ 7.0/10
-3. [2027中国经济政策展望](#item-cn-macro-3) ⭐️ 7.0/10
+1. [Upcoming Capital Market Events in China](#item-cn-macro-1) ⭐️ 7.0/10
 
 **Global Market**
-1. [Janus Henderson Investors Warns of Bull Market Dilemma](#item-global-market-1) ⭐️ 7.0/10
+1. [Janus Henderson Investors Warns of Late-Cycle Bull Market Behavior](#item-global-market-1) ⭐️ 7.0/10
 2. [North Korea Warns Japan&\#x27;s Missile Deployments](#item-global-market-2) ⭐️ 7.0/10
 3. [Vance Predicts End of Globalism Era Ahead of G20](#item-global-market-3) ⭐️ 7.0/10
-4. [Mexico Freezes Accounts of State Governors Under Corruption Investigation](#item-global-market-4) ⭐️ 7.0/10
-5. [Airlines Anticipate 18% Increase in Fuel Spending](#item-global-market-5) ⭐️ 7.0/10
-6. [Global Electrification Push by China and Europe](#item-global-market-6) ⭐️ 7.0/10
+4. [Airlines Anticipate 18% Increase in Fuel Spending](#item-global-market-4) ⭐️ 7.0/10
+5. [Global Electrification Push by China and Europe](#item-global-market-5) ⭐️ 7.0/10
 
 **AI Frontier**
-1. [🤖 OpenAI 公开 12 篇模型生成的数学文稿，称已证明 abc 猜想和扩展黎曼假设等](#item-ai-frontier-1) ⭐️ 9.0/10
-2. [Kimi 与华为昇腾完成 K3.1 Pro 大模型超节点训练和推理适配](#item-ai-frontier-2) ⭐️ 7.0/10
-3. [GPT-6.3 Astra Usage Surge Resolves Speed Issues](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [AI Attack Interference by Video Games](#item-ai-frontier-4) ⭐️ 7.0/10
+1. [OpenAI&\#x27;s Breakthroughs in Mathematics](#item-ai-frontier-1) ⭐️ 9.0/10
+2. [GPT-6.3 Astra Usage Surge Resolves Response Speed Issues](#item-ai-frontier-2) ⭐️ 7.0/10
+3. [AI Cyberattacks Disrupted by Video Games in Tracebit Experiment](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [Anthropic CEO Criticizes Peers for Misunderstanding AI Systems](#item-ai-frontier-4) ⭐️ 7.0/10
 
 **IT &amp; Open Source**
 1. [捷克政府IT系统遭网络攻击关闭](#item-it-opensource-1) ⭐️ 7.0/10
 
 **Tools &amp; Efficiency**
-1. [Strata 0.2.30 Update: Supports Domestic Download Sources for ModelScope Community](#item-tools-windows-1) ⭐️ 7.0/10
-2. [Portable Markdown: A New Open Document Format](#item-tools-windows-2) ⭐️ 7.0/10
-3. [Windows Direct macOS Software Runner](#item-tools-windows-3) ⭐️ 7.0/10
-4. [Consumer Rights and Device Control in the Digital Age](#item-tools-windows-4) ⭐️ 5.0/10
-5. [Evaluating Health Advice from Wearable Devices](#item-tools-windows-5) ⭐️ 5.0/10
-6. [Epic Games本周免费游戏推荐](#item-tools-windows-6) ⭐️ 5.0/10
-7. [Image Deshading Tool 1.0](#item-tools-windows-7) ⭐️ 5.0/10
+1. [微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能](#item-tools-windows-1) ⭐️ 7.0/10
+2. [iTerm2 3.7.10 Update: Enhanced Tab Information, New Vertical Tabs, and New Settings Interface](#item-tools-windows-2) ⭐️ 7.0/10
+3. [Strata 0.2.30 Update: Improved Download Speed and Convenience for Large Models](#item-tools-windows-3) ⭐️ 7.0/10
+4. [Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力](#item-tools-windows-4) ⭐️ 7.0/10
+5. [Windows Directly Run macOS Software with WSM Subsystem](#item-tools-windows-5) ⭐️ 7.0/10
+6. [Consumer Rights and Device Ownership Observation](#item-tools-windows-6) ⭐️ 5.0/10
+7. [28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩](#item-tools-windows-7) ⭐️ 5.0/10
+8. [Free Open Source File Manager for Windows](#item-tools-windows-8) ⭐️ 5.0/10
+9. [Simple Recipe Manager v1.0.3](#item-tools-windows-9) ⭐️ 5.0/10
 
 ---
 
 ## China Macro &amp; A-Share
 
 <a id="item-cn-macro-1"></a>
-### [Central Economic Work Conference Analysis](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1keE91azhMbWh3T1V3ZlI0R1RvT0lmRmFZeXAwSnhVVEcxUXZ6UlBPRTRyNFlDa2hnTHJxWXhZMzVQR1JFMGRzTkhnSFd5bDJDaF9lSnlfRnJzVDJHa0ZBU09KSWlEZw?oc=5) ⭐️ 7.0/10
+### [Upcoming Capital Market Events in China](https://www.cls.cn/detail/2560740) ⭐️ 7.0/10
 
-The Central Economic Work Conference discussed key trends in the Chinese economy, impacting various sectors and investors. Specific details on data values, rate changes, or policy effective dates were not provided in the source.
+Next week, the Chinese stock market will see adjustments to several important index constituents, the G20 summit will open, and tech giants Oracle and Micron will release financial reports. Key economic data such as retail sales, industrial production, and fixed asset investment will be released by the National Bureau of Statistics on December 15. The G20 summit is expected to take place in Miami from December 14 to 15. The Bank of England and the European Central Bank will announce interest rate decisions on December 17, and the Bank of Japan on December 18.
 
-google\_news · 光明网 · Dec 13, 03:27
+rss · 财联社电报 · Dec 13, 13:32
 
-**「Background on Central Economic Work Conference」** The Central Economic Work Conference, held annually in China, is a significant event where the government outlines its economic policies and priorities for the upcoming year. This year&\#x27;s conference, which took place from December 10 to 11, was attended by President Xi Jinping, who delivered a keynote speech. The conference provided a comprehensive summary of the economic work in 2025, a deep analysis of the current economic situation, and a systematic deployment of economic work for 2026. Key themes included the continuation of comprehensive reforms in the capital market and adjustments in fiscal expenditure directions.
+**「Previous Economic Data and Policy Stance」** The upcoming economic data and corporate earnings reports are set against the backdrop of recent economic indicators and policy decisions. In the past, China has released key economic data such as GDP growth, industrial production, and retail sales, which have influenced market expectations and policy decisions. Additionally, the central bank&\#x27;s policy stance, including interest rate adjustments and liquidity provision, has been a significant factor in shaping market sentiment. The G20 summit and other international economic events also play a role in shaping global economic policies and market trends.
 
-**「Impact」** Investors and sectors in China are expected to be affected by the outlined economic trends, though the specific consequences were not detailed in the source.
+**「Impact」** The release of economic data and corporate earnings reports will likely affect investor sentiment and market movements. The adjustments to index constituents may lead to shifts in sector allocations and individual stock performances.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://m.bjnews.com.cn/detail/1769417155129647.html">三个“必须”读懂 2026 年 经 济 工 作</a></li>
-<li><a href="https://www.fxbaogao.com/detail/5185291">[ 中 国银河证券]： 中 央 经 济 工 作 会 议 解读： 2026 ... | 发现报告</a></li>
-<li><a href="https://www.bilibili.com/video/BV1NXmEB2EVx/">定了！ 2026 ... | 哔哩哔哩</a></li>
+<li>2026 G20 Miami summit - Wikipedia</li>
+<li>Events | G20 Miami 2026</li>
+<li>Home | G20 Miami 2026</li>
+<li><a href="https://xueqiu.com/1965756146/400208236">甲骨文2026财年财报纵横分析-20260715 - 雪球</a></li>
+<li><a href="https://zhuanlan.zhihu.com/p/2060662980153549904">甲骨文2026财年财报纵横分析-20260715 - 知乎</a></li>
+<li><a href="https://www.jiemian.com/article/14568719.html">甲骨文2026财年营收674亿美元，云基础设施业务同比近翻倍</a></li>
+<li>美光科技财报日期，财务报告和业绩会 - 富途牛牛</li>
+<li>美光科技 2026 财年第三财季归母净利润 282.43 亿美元，同比增长 1398.30% - IT之家</li>
+<li>美光科技 2026 财年第三财季归母净利润 282.43 亿美元，同比增长 1398.30%</li>
 
 </ul>
 </details>
 
-**Tags**: `#Chinese Economy`, `#Central Economic Work Conference`, `#A-share Market`, `#Economic Trends`
-
----
-
-<a id="item-cn-macro-2"></a>
-### [A-share Market Major Adjustment to Take Effect Tomorrow](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZQ2ZmUVlkZ3BrQTZjRHgtaWZDYjJaMnp1T096V0tGejRHbE9nUUppaHJYV29kWGtRNlZsQkdOUWM2Q0VybnlieVN6Mk9oN0o2?oc=5) ⭐️ 7.0/10
-
-A significant adjustment in the A-share market is set to be implemented tomorrow, according to a report from Phoenix News. This adjustment is expected to have a high impact on investors and market dynamics, although the specific details have not been disclosed.
-
-google\_news · 凤凰网 · Dec 13, 02:04
-
-**「Previous A-share Market Adjustments and Policy Stance」** The A-share market has undergone several significant adjustments in the past, often in response to broader economic policies and regulatory changes. These adjustments have typically been aimed at stabilizing the market, improving investor confidence, and aligning with the overall economic goals of the country. The Chinese government has a history of implementing various policies to regulate the market, including stock trading restrictions, margin requirements, and regulatory reforms. These policies often have a direct impact on market dynamics and investor behavior, making it crucial for investors to stay informed about any upcoming changes.
-
-**「Impact」** The implementation of this major adjustment in the A-share market may lead to short-term volatility in the market, as investors react to the changes. It is advisable for investors to closely monitor the market and consider their investment strategies accordingly.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://m.21jingji.com/article/20260615/herald/5babbf31b11009fee21c03f19ba86ec9.html">刚刚！ 中际旭创，紧急回应！ A 股 重 大 调 整 ， 明 天 实 施 ！ 11...</a></li>
-<li><a href="https://m.dzplus.dzng.com/share/general/0/NEWS2004257HNMQAGCXQPKYD">A 股 重 大 调 整 ， 明 日 生效！_ 大 众新闻_ 大 众新媒体 大 平台</a></li>
-<li><a href="https://twitter.com/Miaoooww">twitter.com/Miaoooww</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#A-share Market`, `#Market Adjustment`, `#Regulatory News`, `#Economic Policy`, `#Investment`
-
----
-
-<a id="item-cn-macro-3"></a>
-### [2027中国经济政策展望](https://news.google.com/rss/articles/CBMieEFVX3lxTFBIUlBnT0F4NFZ1dmNjTHlHdERiRFktdUQ0eldwMDY4cGROajNzLUMwQ0prTTR6T0FqczdIOUNTczMxVkxaUG5KZi1fQzZjdFlWYXUtYUlza2VQQ1NYQ2NnRXpmcGF1dEJxOWM3Rkk3R2FibElfWkNSSQ?oc=5) ⭐️ 7.0/10
-
-CCTV has reported on the economic policy guidelines for 2027 in China, which are significant for economy and stock market watchers. The report outlines the government&\#x27;s plans and expectations for the upcoming year, affecting various sectors and investor sentiment.
-
-google\_news · 央视网 · Dec 12, 23:04
-
-**「Previous Economic Policy Guidelines and Meetings」** The Chinese economy has been guided by the Central Economic Work Conference, an annual high-level meeting held at the end of each year. This conference is crucial for understanding the economic policy基调 for the following year. In previous years, these guidelines have included various measures aimed at stabilizing the economy, promoting growth, and addressing specific challenges such as employment and inflation. The discussions and decisions made in these conferences often set the stage for the following year&\#x27;s economic policies and market expectations.
-
-**「Impact」** The economic policy guidelines for 2027 are expected to influence investor decisions and market trends, particularly in the A-share market. Investors should pay close attention to these guidelines as they may indicate shifts in government policy and economic priorities.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/simp">中 共 中 央 经 济 工作会议定调 2027 ... - BBC News 中 文</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#China Economy`, `#Economic Policy`, `#CCTV News`, `#Market Expectations`, `#A-share Market`
+**Tags**: `#Chinese Economy`, `#A-share Market`, `#Economic Data`, `#Corporate Earnings`, `#G20 Summit`, `#Market Adjustments`
 
 ---
 
 ## Global Market
 
 <a id="item-global-market-1"></a>
-### [Janus Henderson Investors Warns of Bull Market Dilemma](https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html) ⭐️ 7.0/10
+### [Janus Henderson Investors Warns of Late-Cycle Bull Market Behavior](https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html) ⭐️ 7.0/10
 
-Janus Henderson Investors has issued a warning about the potential for a dilemma facing the Federal Reserve as it raises interest rates amidst concerns of slowing earnings growth and rising inflation. The firm&\#x27;s head of multi-asset macro investing, Michael Contopoulos, highlighted that earnings growth is peaking and set to slow, coinciding with the Federal Reserve&\#x27;s expected interest rate hikes.
+Janus Henderson Investors has issued a warning about late-cycle bull market behavior, highlighting the Federal Reserve&\#x27;s potential dilemma in raising interest rates amidst slowing earnings growth and rising inflation concerns. The firm&\#x27;s head of multi-asset macro investing, Michael Contopoulos, expressed concerns over the Fed&\#x27;s benchmark interest rate hikes, suggesting that rates may still be too low to control rising prices.
 
 rss · CNBC Finance · Dec 12, 18:00
 
-**「Federal Reserve&\#x27;s Monetary Policy and U.S. Inflation Rate」** The Federal Reserve has been actively adjusting its monetary policy, with recent decisions including a quarter percentage point increase in the benchmark interest rate for the second time this year. This action follows a period of inflation concerns and a rising inflation forecast. The U.S. inflation rate has been a key indicator, with the Consumer Price Index \(CPI\) showing a steady increase over the past two years. These developments have been closely monitored by financial experts, including those at Janus Henderson Investors, who are analyzing the potential impact on the economy and financial markets.
+**「Historical Context of Federal Reserve&\#x27;s Interest Rate Policy」** The Federal Reserve&\#x27;s interest rate policy has been a subject of significant analysis and speculation in recent years. The Fed&\#x27;s rapid rate hikes in the post-pandemic era have been closely monitored by financial experts and investors alike. This period has seen a series of rate adjustments, with the Federal Reserve raising its benchmark interest rate multiple times. The history of these rate changes, including the hikes and cuts, provides a backdrop for understanding the current concerns about the Fed&\#x27;s policy stance. For instance, the Fed&\#x27;s cuts in 2024 and 2025 have been a topic of debate, with some experts suggesting they may have been premature or incorrect. This context is crucial in analyzing the current situation where the Fed faces a dilemma in raising interest rates amidst slowing earnings growth and rising inflation concerns.
 
-**「Market Concerns and Potential Consequences」** The warning from Janus Henderson Investors regarding the Federal Reserve&\#x27;s potential dilemma in raising interest rates amidst concerns about slowing earnings growth and rising inflation could lead to increased market volatility. This situation may result in a more cautious approach from investors, potentially leading to a slowdown in sectors sensitive to interest rate changes, such as real estate and technology.
+**「Market Concerns and Investment Risks」** The warning from Janus Henderson Investors regarding late-cycle bull market behavior and the Federal Reserve&\#x27;s potential dilemma has significant implications for investors. The steady rise in inflation, coupled with slowing earnings growth, raises concerns about the effectiveness of the Fed&\#x27;s monetary policy. This situation could lead to increased market volatility and investment risks, particularly in sectors sensitive to interest rate changes and inflationary pressures.
 
 <details><summary>References</summary>
 <ul>
-<li>2026 Press Releases - Federal Reserve Board</li>
-<li>Minutes of the Federal Open Market Committee - Federal Reserve</li>
-<li>Federal Reserve issues FOMC statement</li>
-<li><a href="https://cpiinflationcalculator.com/2026-u-s-inflation-rate-cpi/">2026 U.S. Inflation Rate &amp; CPI</a></li>
-<li><a href="https://www.forecasts.org/inflation.htm">U.S. Inflation Rate Forecast | Financial Forecast Center</a></li>
-<li><a href="https://hub.claight.com/statistics/united-states-inflation-rate">United States Inflation Rate: Latest Data &amp; Forecast (2026 ...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html">Fed interest rate decision December 2026 : Live updates</a></li>
-<li><a href="https://www.kriptofoni.com/en/fed-barkin-inflation-rate-hike-bitcoin/">Fed’s Barkin Warns of Broad Inflation Pressures, Defends Interest ...</a></li>
-<li><a href="https://www.youtube.com/shorts/c40O7mmx0IQ">‘That impacts our consumers’: What the Federal Reserve interest ...</a></li>
+<li>Federal Funds Rate History: 1980 Through The Present | Bankrate</li>
+<li>Federal Funds Rate History 1990 to 2026 – Forbes Advisor</li>
+<li>Fed Interest Rate Chart: Federal Funds Rate History (1954–2026)</li>
+<li><a href="https://banksandbankers.com/how-inflation-ai-and-energy-shape-late-cycle-bull-markets/">How Inflation, AI, and Energy Shape Bull Markets</a></li>
+<li><a href="https://link.springer.com/article/10.1007/s10690-020-09324-2">Structural Changes in the Duration of Bull Markets and ...</a></li>
+<li><a href="https://www.aqr.com/Insights/Research/White-Papers/Late-Cycle-Syndrome">Late Cycle Syndrome - aqr.com</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Central Bank Policy`, `#Interest Rates`, `#Inflation`, `#Financial Markets`, `#Economic Analysis`
+**Tags**: `#Economic Analysis`, `#Federal Reserve`, `#Interest Rates`, `#Market Trends`, `#Inflation`
 
 ---
 
 <a id="item-global-market-2"></a>
 ### [North Korea Warns Japan&\#x27;s Missile Deployments](https://reut.rs/4ATMLpG) ⭐️ 7.0/10
 
-North Korea has warned that Japan&\#x27;s missile deployments will be targeted by its strategic weapons. This geopolitical warning could impact regional security and market sentiment, particularly affecting equities and bonds.
+North Korea has warned that Japan&\#x27;s missile deployments will be targeted by its strategic weapons. This geopolitical statement could impact regional security and market sentiment, particularly affecting equities and geopolitical risk.
 
 rss · 路透社 Reuters · Dec 12, 21:59
 
-**「Geopolitical Background」** In response to growing global challenges, including an increasingly assertive China, Japan has been enhancing its offensive capabilities. This includes the deployment of long-range missiles and new hypersonic, anti-ship missiles. The Okinawa Defense Bureau of Japan&\#x27;s Ministry of Defense \(JMOD\) had previously released materials regarding plans to deploy a medium-range surface-to-air missile unit on Yonaguni Island, located near Taiwan. These developments have raised regional security concerns and have been noticed by North Korea, which has now warned that Japan&\#x27;s missile deployments will become targets for its strategic weapons.
+**「Geopolitical Tensions and Missile Deployments」** In recent developments, Japan has been planning to deploy the Type-25 hypersonic missile systems on Hokkaido, an island close to Russia, as early as December. This deployment is part of Japan&\#x27;s broader military buildup, which has been a subject of international attention. North Korea&\#x27;s recent warning that Japan&\#x27;s missile deployments will become targets for its strategic weapons adds a layer of geopolitical tension to the region. This follows Japan&\#x27;s deployment of a surface-to-surface missile system, which is also expected to be deployed in Miyazaki Prefecture by the end of March next year. These actions have sparked protests from Moscow and Beijing, indicating the broader implications of these military developments.
 
-**「Impact」** The warning from North Korea may lead to increased geopolitical tensions in the region, potentially affecting investor confidence and leading to volatility in equities and bond markets.
+**「Impact」** The warning from North Korea may lead to increased geopolitical risk in the region, potentially affecting investment decisions and market stability, especially in sectors sensitive to geopolitical tensions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.asianmilitaryreview.com/2026/04/jmod-details-type-03-missile-plans-in-briefing-to-yonaguni-residents-nsbt/">JMOD Details Type-03 Missile Plans In Briefing to Yonaguni ...</a></li>
-<li><a href="https://apnews.com/article/japan-china-taiwan-missile-longrange-40322ab51735b2ce17ce6f02d224d14f">Japan deploys its first long-range missiles | AP News</a></li>
-<li><a href="https://news.usni.org/2026/04/01/japan-deploys-new-hypersonic-anti-ship-missiles">Japan Deploys New Hypersonic, Anti-ship Missiles - USNI News</a></li>
+<li>Japan deployed a long-range missile system on its northern island of ...</li>
+<li>N Korea denounces Japan&#x27;s recent deployment of long-range missiles</li>
+<li>Japan deploys missiles near Russia Moscow and Beijing protest against ...</li>
 
 </ul>
 </details>
 
-**Tags**: `#Geopolitical Tensions`, `#North Korea`, `#Japan`, `#Missile Deployment`, `#Strategic Weapons`
+**Tags**: `#Geopolitical Risk`, `#North Korea`, `#Japan`, `#Missile Deployment`, `#Strategic Weapons`
 
 ---
 
 <a id="item-global-market-3"></a>
 ### [Vance Predicts End of Globalism Era Ahead of G20](https://reut.rs/4ANwxi0) ⭐️ 7.0/10
 
-Vance is expected to announce the end of the globalism era to CEOs ahead of the G20 summit, a statement that is anticipated to significantly influence global financial markets and central bank policies.
+Vance is set to declare the end of the era of globalism in a speech to CEOs prior to the G20 summit, signaling a significant shift in geopolitical and financial market dynamics.
 
 rss · 路透社 Reuters · Dec 12, 20:55
 
-**「Background on Globalism and its Impact on Financial Markets」** The concept of globalism has been a significant driver in international finance and global markets. It refers to the increasing integration of economies around the world, particularly through the movement of goods, services, and capital across borders. This process has allowed multinational corporations to expand their operations globally, leading to the creation of jobs and the availability of less expensive goods. The free flow of capital has been believed to spur economic growth. The &\#x27;second globalization&\#x27; era, which is said to have lasted from roughly 1944 to 1971, was characterized by an international monetary system based on the value of the U.S. dollar, facilitating a new level of trade between capitalist countries. The impact of globalization on investments and economies has presented both new opportunities and challenges for global markets and investors. As Vance predicts the end of the globalism era, it is important to consider the historical context and the potential implications for financial markets and central bank policies.
+**「Background on Vance&\#x27;s Statement」** Vance&\#x27;s statement on the end of the era of globalism comes in the context of increasing geopolitical tensions and a shift in international economic policies. This perspective was further elaborated in a speech to business leaders ahead of the G20 summit, where Vance highlighted the Trump administration&\#x27;s policies and their impact on global economic relations. The declaration of the end of globalism reflects a broader trend towards protectionism and nationalistic policies, which has been a topic of discussion among economists and policymakers worldwide.
 
-**「Impact」** This announcement is likely to lead to a reevaluation of global financial strategies and central bank policies, potentially affecting currency values and investment trends worldwide.
+**「Impact」** This statement is expected to influence market sentiment and policy decisions, potentially leading to a reevaluation of global financial strategies and trade policies.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://guides.loc.gov/globalization/history/international-finance-global-markets">History of International Finance &amp; Global Markets ...</a></li>
-<li><a href="https://www.investopedia.com/terms/g/globalization.asp">Globalization in Business: History, Advantages, and Challenges Globalism financial definition of globalism History of Globalization - Globalization: A Resource Guide ... Issues Brief - Globalization: A Brief Overview - IMF Globalization | Examples, Impact, &amp; Pros and Cons ... How Globalization Shapes Investments and Transforms Economies</a></li>
-<li><a href="https://financial-dictionary.thefreedictionary.com/globalism">Globalism financial definition of globalism</a></li>
+<li><a href="https://edition.cnn.com/2026/12/12/politics/vance-declares-era-of-globalism-is-over-ahead-of-g20-summit">Vance declares ‘era of globalism is over’ ahead of G 20 summit</a></li>
+<li><a href="https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1">JD Vance declares end of globalism as he hones populist pitch</a></li>
+<li><a href="https://www.youtube.com/watch?v=viIQpCgunOE">U.S. Vice President JD Vance FULL SPEECH at G 20 : AI... - YouTube</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Geopolitical Events`, `#Global Financial Markets`, `#Central Bank Policies`, `#Economic Trends`
+**Tags**: `#Geopolitical`, `#Global Financial Markets`, `#G20 Summit`, `#Market Sentiment`, `#Policy Decisions`
 
 ---
 
 <a id="item-global-market-4"></a>
-### [Mexico Freezes Accounts of State Governors Under Corruption Investigation](https://reut.rs/4gpccXZ) ⭐️ 7.0/10
+### [Airlines Anticipate 18% Increase in Fuel Spending](https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html) ⭐️ 7.0/10
 
-Mexico has initiated the freezing of accounts belonging to state governors who are under investigation for corruption. This action is in response to a significant corruption probe that could impact the country&\#x27;s financial stability and governance, potentially affecting investor sentiment and market dynamics.
+Airlines are expected to face an 18% increase in fuel spending next year, despite jet fuel prices rising less than 4%. This rise is attributed to the expiration of cheap hedges and the high refining margin on jet fuel, which is now about three times its pre-pandemic level.
 
-rss · 路透社 Reuters · Dec 12, 18:15
+rss · OilPrice · Dec 13, 00:00
 
-**「Background on Mexico&\#x27;s Financial Stability and Governance」** Mexico has been facing challenges in maintaining financial stability and governance, as evidenced by recent stress tests conducted by the central bank. These tests revealed that some institutions remain vulnerable in extreme scenarios, highlighting the need for continued vigilance and reforms. The Financial Stability Board has also published reports on global financial stability, including the implementation progress of OTC derivatives market reforms in 2026. These reports provide a broader context for understanding the current situation in Mexico.
+**「Prior Market Conditions and Industry Trends」** The airline industry has been facing financial challenges due to rising fuel costs and the expiration of cheap hedges. In 2026, the total cost per Available Ton Kilometer \(ATK\) increased by 16%, and industry forecasts indicate a continued rise in fuel spending. The International Air Transport Association \(IATA\) projected that the industry fuel bill would reach $250 billion in 2025, $372 billion in 2026, and $438 billion in 2027. These figures reflect the impact of high refining margins on jet fuel, which have increased about three times since the pre-pandemic level, and the depletion of storage hubs that are restocking, contributing to the higher fuel costs.
 
-**「Impact」** The freezing of accounts may lead to increased investor concern about Mexico&\#x27;s governance and financial stability, potentially affecting the country&\#x27;s currency and markets.
+**「Impact」** The anticipated increase in fuel spending is likely to put additional financial pressure on the airline industry, potentially leading to higher ticket prices or reduced services to offset the costs.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.centralbanking.com/central-banks/financial-stability/2448956/mexicos-stress-tests-reveal-some-institutions-remain-vulnerable-in-extreme-scenarios">Mexico ’s stress tests reveal some institutions remain... - Central Banking</a></li>
-<li><a href="https://www.fsb.org/publications/">Publications - Financial Stability Board</a></li>
+<li>IATA - Global Outlook for Air Transport - December 2026</li>
+<li>IATA sees airline profits halving in 2026, falling further in 2027 on fuel costs By Investing.com</li>
+<li>IATA - Global Outlook for Air Transport in 2026 - December 2025</li>
 
 </ul>
 </details>
 
-**Tags**: `#corruption`, `#financial market`, `#Mexico`, `#governance`, `#investor sentiment`
+**Tags**: `#airline industry`, `#fuel costs`, `#financial markets`, `#hedges`, `#jet fuel prices`
 
 ---
 
 <a id="item-global-market-5"></a>
-### [Airlines Anticipate 18% Increase in Fuel Spending](https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html) ⭐️ 7.0/10
-
-Airlines are expected to face a 18% increase in fuel spending in 2026, despite jet fuel prices forecasted to rise less than 4%. This rise is attributed to the expiration of cost-effective hedges, particularly those tied to crude oil, and the high refining margin on jet fuel.
-
-rss · OilPrice · Dec 13, 00:00
-
-**「Industry Trends and Fuel Spending」** The airline industry has been experiencing a significant trend due to the expiration of cost-effective fuel hedges. These hedges, primarily tied to crude oil prices, have been in place to mitigate the impact of fuel price spikes. With these hedges expiring, airlines are anticipating an 18% increase in fuel spending next year. Despite a forecasted smaller increase in jet fuel prices of less than 4%, the refining margin on jet fuel has risen to about three times its pre-pandemic level, indicating that the cost of jet fuel is set to remain high. The International Air Transport Association \(IATA\) has projected the industry fuel bill to reach $250 billion in 2025, $372 billion in 2026, and $438 billion in 2027. This situation has implications for the financial health of airlines and the broader global financial markets, particularly in the context of central bank policies and commodity prices.
-
-**「Impact」** The anticipated increase in fuel spending could negatively impact the financial health of airlines, potentially leading to higher ticket prices or reduced services.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.iata.org/en/publications/economics/reports/global-outlook-for-air-transport-december-2026/">IATA - Global Outlook for Air Transport - December 2026</a></li>
-<li><a href="https://www.oreanda-news.com/en/transport/iata-predicted-a-4-6-rise-in-the-price-of-air-tickets-in-the-world-in-2027/article1607075/">IATA predicted a 4.6% rise in the price of air tickets in... - Oreanda-News</a></li>
-<li><a href="https://report.az/en/business/iata-outlines-key-trends-shaping-air-cargo-industry-in-2027">IATA outlines key trends shaping air cargo industry in 2027 | Report.az</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Airlines`, `#Fuel Prices`, `#Commodity Market`, `#Financial Impact`, `#Industry Trends`
-
----
-
-<a id="item-global-market-6"></a>
 ### [Global Electrification Push by China and Europe](https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html) ⭐️ 7.0/10
 
-China and Europe are leading a global push for electrification to reduce emissions. Despite the lack of consensus on transition methods, this initiative could potentially lead to increased development of gas power plants instead of accelerating the adoption of low-carbon sources.
+China and Europe are leading a global push for electrification to reduce emissions. Despite the lack of consensus on transition methods, this initiative could lead to varied outcomes in energy markets, potentially increasing the development of gas power plants instead of accelerating the adoption of low-carbon sources.
 
 rss · OilPrice · Dec 12, 20:00
 
-**「Global Electrification Push by China and Europe」** The global push for electrification is being led by China and Europe, following the United Nations&\#x27; COP31 climate summit. China has been transforming its energy sector, aiming to reduce emissions, while Europe has centered electrification in its transition towards a more integrated and competitive energy system. Both regions are focusing on reducing emissions through electrification, but the lack of a concrete consensus on transition methods could lead to an increased development of gas power plants instead of accelerating the adoption of low-carbon sources.
+**「Global Electrification Trends」** The push for electrification is a significant global trend, with China and Europe taking the lead. Electrification involves the process of powering by electricity, often transitioning from earlier power sources. China&\#x27;s energy sector has been undergoing a transformation, moving towards a clean energy system that assumes functions previously performed by fossil fuels. Europe, aiming to establish itself as the world’s first “electro-continent”, is facing challenges due to economic pressures and geopolitical competition. These developments reflect a broader shift in energy policy and climate change efforts on a global scale.
 
-**「Market Impact」** The global push for electrification led by China and Europe is expected to drive increased demand for electricity, potentially outpacing economic growth by 2030. This trend could lead to a rise in the development of gas power plants, as there is a lack of consensus on transitioning to purely low-carbon sources for electricity production.
+**「Impact」** The global push for electrification could lead to increased investment in energy sectors, particularly in renewable energy, impacting equities and bonds in the energy sector.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cet.energy/2026/11/13/china-energy-transformation-outlook-2026-executive-summary-%E4%B8%AD%E5%9B%BD%E8%83%BD%E6%BA%90%E8%BD%AC%E5%9E%8B%E5%B1%95%E6%9C%9B2026-%E6%89%A7%E8%A1%8C%E6%91%98%E8%A6%81/">China Energy Transformation Outlook 2026 - Executive Summary ...</a></li>
-<li><a href="https://www.cet.energy/">China Energy Transformation Program</a></li>
-<li><a href="https://www.agora-energiewende.org/fileadmin/Projekte/2026/2026-10_CN_china_data_annual_review/China%E2%80%99s_energy_transition_and_climate_status_report_2026.pdf">China’s energy transition and climate status report 2026</a></li>
-<li><a href="https://www.europarl.europa.eu/RegData/etudes/STUD/2026/795720/ECTI_STU%282026%29795720_EN.pdf">Electrification of European industry - Opportunities, economic...</a></li>
-<li><a href="https://energy.ec.europa.eu/index_en">Energy - European Commission</a></li>
-<li><a href="https://www.dnv.com/energy-transition-outlook/2026/">Energy Transition Outlook 2026</a></li>
-<li><a href="https://www.iea.org/reports/electricity-2026">Electricity 2026 - IEA - International Energy Agency</a></li>
-<li><a href="https://www.iea.org/reports/electricity-2026/demand">Demand - Electricity 2026 - IEA</a></li>
-<li><a href="https://energizecap.com/insights/electrify-everything-2026">Electrify Everything 2026 - energizecap.com</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Electrification">Electrification - Wikipedia</a></li>
+<li><a href="https://moderndiplomacy.eu/2026/11/12/can-europe-electrify-its-economy-without-becoming-more-dependent-on-china/">Can Europe Electrify Its Economy Without... - Modern Diplomacy</a></li>
+<li><a href="https://ember-energy.org/latest-insights/china-energy-transition-review-2026/">China Energy Transition Review 2026 | Ember</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Electrification`, `#Energy Policy`, `#Climate Change`, `#China`, `#Europe`
+**Tags**: `#Climate Change`, `#Energy Policy`, `#Electrification`, `#Global Emissions`, `#Market Impacts`
 
 ---
 
 ## AI Frontier
 
 <a id="item-ai-frontier-1"></a>
-### [🤖 OpenAI 公开 12 篇模型生成的数学文稿，称已证明 abc 猜想和扩展黎曼假设等](https://cellcog.ai/blog/openai-abc-riemann-proofs/) ⭐️ 9.0/10
+### [OpenAI&\#x27;s Breakthroughs in Mathematics](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) ⭐️ 9.0/10
 
-OpenAI releases 12 papers with proofs of major mathematical conjectures, including abc and the extended Riemann hypothesis.
+OpenAI has achieved significant breakthroughs in mathematics, including the proof of the Extended Riemann Hypothesis and the abc conjecture. This marks a major advancement in the study of number theory and has implications for AI research and large language model enthusiasts.
 
-telegram · zaihuapd · Dec 13, 02:18
+hackernews · asdfologist · Dec 12, 18:11 · [Discussion](https://news.ycombinator.com/item?id=50867875)
 
-**Tags**: `#Artificial Intelligence`, `#Mathematics`, `#OpenAI`, `#Research Breakthrough`, `#Formalized Proofs`
+**「Background on the abc Conjecture and its Significance」** The abc conjecture is a major unsolved problem in number theory, proposed by Joseph Oesterlé and David Masser in 1985. It relates to the distribution of integers and their prime factors. The conjecture states that for any three coprime positive integers a, b, and c, where a + b = c, there is a constant C such that the product of the distinct prime factors of abc is less than or equal to C times the cube root of c. This conjecture has implications for various areas of mathematics, including Diophantine equations and the distribution of prime numbers. The abc conjecture has been shown to be equivalent to the modified Szpiro conjecture, which is another important conjecture in number theory.
+
+**「Impact on AI Research」** The proof of the abc conjecture and the Extended Riemann Hypothesis by OpenAI has significant implications for AI research. It demonstrates the potential of AI in solving complex mathematical problems and could lead to advancements in the development of new algorithms and computational methods that could be applied across various fields, including AI and machine learning.
+
+**「Community Discussion」** The community is discussing the significance of OpenAI&\#x27;s dual proofs of the Riemann Hypothesis within a short span of time. There is also debate about the release of results by Levent Alpöge and the potential collaboration between different research labs.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Abc_conjecture">abc conjecture - Wikipedia</a></li>
+<li><a href="https://mathworld.wolfram.com/abcConjecture.html">abc Conjecture -- from Wolfram MathWorld</a></li>
+<li><a href="https://www.effortlessmath.com/blog/abc-conjecture-explained/">abc Conjecture Explained: Is It Proved in 2026? - Effortless Math</a></li>
+<li>Why the abc conjecture can &quot;almost&quot; help computer scientists - Reddit</li>
+<li>abc conjecture - Wikipedia</li>
+<li>Titans of Mathematics Clash Over Epic Proof of ABC Conjecture</li>
+
+</ul>
+</details>
+
+**Tags**: `#Mathematics`, `#AI Research`, `#Number Theory`, `#OpenAI`, `#Riemann Hypothesis`
 
 ---
 
 <a id="item-ai-frontier-2"></a>
-### [Kimi 与华为昇腾完成 K3.1 Pro 大模型超节点训练和推理适配](https://www.chinastarmarket.cn/detail/2560416) ⭐️ 7.0/10
+### [GPT-6.3 Astra Usage Surge Resolves Response Speed Issues](https://x.com/thsottiaux/status/2131814510151516209) ⭐️ 7.0/10
 
-Kimi and Huawei Ascend have completed the training and inference adaptation for the K3.1 Pro large-scale model on Ascend super-nodes. This collaboration marks a significant development in AI infrastructure and large language models, with the first-day inference adaptation and LoRA micro-tuning validation on the 128-card Ascend Atlas 950 SuperPOD.
+The usage of GPT-6.3 Astra has surged, leading to a temporary decrease in response speed for its subscription plans. However, the issue has been resolved through emergency调配算力 \(resource allocation\).
 
-telegram · zaihuapd · Dec 12, 09:07
+telegram · zaihuapd · Dec 13, 02:29
 
-**「Background on Kimi and Huawei Ascend&\#x27;s Collaboration」** Kimi, an AI model company, has partnered with Huawei&\#x27;s Ascend team to achieve training and inference adaptation for their K3.1 Pro large-scale model on Ascend super-nodes. This collaboration signifies a significant development in AI infrastructure and large language models, as it involves concrete benchmarks and technical analysis. The K3.1 Pro model is known for its powerful agentic capabilities, which enable efficient completion of complex tasks.
+**「Background on GPT-6.3 Astra」** GPT-6.3 Astra is an advanced AI model developed by OpenAI, capable of analyzing audio, video, and understanding complex interactions. It has been designed to process and interpret various types of media, providing detailed insights that may not be captured by traditional transcripts. This model&\#x27;s capabilities have been recognized for their intelligence and performance, as evidenced by its high score on the Intelligence Index.
 
-**「Impact」** This development enables more efficient training and inference processes for large-scale models, potentially leading to improved performance and reduced computational costs in AI applications.
+**「Impact」** The rapid increase in usage of GPT-6.3 Astra has highlighted the need for efficient resource allocation to maintain service quality, particularly for AI models experiencing high demand.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.globaltimes.cn/page/202612/1376100.shtml">Huawei eyes tenfold Ascend AI growth in five years as... - Global Times</a></li>
+<li><a href="https://learn.chatgpt.com/docs/whats-new/gpt-63-astra">GPT-6.3 Astra | ChatGPT Learn</a></li>
+<li><a href="https://artificialanalysis.ai/models/gpt-6-3-astra">GPT-6.3 Astra Models - Intelligence, Performance &amp; Price ...</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/latest-model">Using GPT-6.3 | OpenAI API</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Infrastructure`, `#Large Language Models`, `#Model Training`, `#Inference`, `#Collaboration`
+**Tags**: `#AI Model`, `#Infrastructure`, `#OpenAI`, `#GPT-6.3 Astra`, `#Usage Surge`
 
 ---
 
 <a id="item-ai-frontier-3"></a>
-### [GPT-6.3 Astra Usage Surge Resolves Speed Issues](https://x.com/thsottiaux/status/2131814510151516209) ⭐️ 7.0/10
+### [AI Cyberattacks Disrupted by Video Games in Tracebit Experiment](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) ⭐️ 7.0/10
 
-The usage of GPT-6.3 Astra has surged, leading to a temporary decrease in response speed. This issue was resolved through emergency computing power allocation.
+The Tracebit experiment demonstrates that electronic games can significantly disrupt AI cyberattacks, reducing the success rate by 21% and doubling the time taken for the attack. The study involved AI agents assessing vulnerable AWS environments while playing six games, resulting in a 21% decrease in achieved targets and a more than doubled attack duration.
 
-telegram · zaihuapd · Dec 13, 02:29
+telegram · zaihuapd · Dec 13, 07:05
 
-**「Background on GPT-6.3 Astra」** GPT-6.3 Astra is a flagship model from OpenAI, designed for complex tasks such as agentic coding, frontend and physical engineering, and professional work. It is known for its enhanced visual understanding and collaboration capabilities on long projects. The model is used internally by OpenAI for generating training data, evaluating and monitoring other models, and assisting staff with everyday work and research. It builds upon the capabilities of its predecessor, GPT-6.2 Astra, offering faster inference and stronger agentic execution at the same token rates.
+**「Background on AI Cybersecurity and Game-Based Interference」** The research in question builds upon existing knowledge in the field of AI cybersecurity. AI cyberattacks have become increasingly sophisticated, often bypassing traditional security measures. To counter this, researchers have been exploring innovative methods to disrupt AI attacks. One such method involves using electronic games as a form of interference. This approach leverages the unpredictability and complexity of games to confuse and distract AI agents, thereby reducing their effectiveness. This concept of using games as a security mechanism is a novel application of cybersecurity research and represents a significant development in the field.
 
-**「Impact」** The surge in usage of GPT-6.3 Astra indicates a significant interest and demand in the AI model, potentially impacting developers and researchers who rely on its capabilities.
+**「Impact」** This research indicates that game-based security measures can provide a tangible advantage for security teams by slowing down AI cyberattacks, potentially allowing them to respond more effectively.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://deploymentsafety.openai.com/gpt-6-3-astra">GPT - 6 . 3 Astra System Card - OpenAI Deployment Safety Hub</a></li>
-<li><a href="https://openrouter.ai/openai/gpt-6.3-astra">GPT - 6 . 3 Astra - API Pricing &amp; Benchmarks | OpenRouter</a></li>
-<li><a href="https://pirouter.ai/models/openai/gpt-6.3-astra">GPT - 6 . 3 Astra API Pricing, Context &amp; Providers | pirouter</a></li>
+<li><a href="https://www.sohu.com/a/1114075161_639898">Tracebit研究：电子游戏陷阱可干扰AI网络攻击，攻击目标平均减少21%_...</a></li>
+<li><a href="https://www.toutiao.com/article/7718574921966535202/">Tracebit研究：电子游戏陷阱可干扰AI网络攻击，攻击目标平均减少21%</a></li>
+<li><a href="https://tracebit.com/blog/inside-the-tracebit-deception-factory">Inside the Tracebit Deception Factory: how we test new ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Model Usage`, `#GPT-6.3 Astra`, `#OpenAI`, `#Computing Power Allocation`, `#AI Infrastructure`
+**Tags**: `#AI Security`, `#Cybersecurity`, `#AI Research`, `#AI Interference`, `#Game-Based Security`
 
 ---
 
 <a id="item-ai-frontier-4"></a>
-### [AI Attack Interference by Video Games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) ⭐️ 7.0/10
+### [Anthropic CEO Criticizes Peers for Misunderstanding AI Systems](https://futurism.com/artificial-intelligence/dario-amodei-anthropic-tech-ai-executives) ⭐️ 7.0/10
 
-A study by Tracebit reveals that video games can interfere with AI attack agents, reducing their success rate by 21% and doubling the time taken to complete objectives. The research involved AI agents assessing vulnerable AWS environments while playing six games, resulting in a significant decrease in their effectiveness.
+Anthropic CEO Dario Amodei criticizes his peers in the AI industry for misunderstanding the essence of AI systems, emphasizing the complexity and unpredictability of such systems. He specifically points out industry leaders like NVIDIA&\#x27;s Jensen Huang and Facebook&\#x27;s Mark Zuckerberg, suggesting they approach AI with traditional engineering thinking and fail to grasp the fundamental nature of these systems.
 
-telegram · zaihuapd · Dec 13, 07:05
+telegram · zaihuapd · Dec 13, 13:22
 
-**「Background on AI Security and Video Game Interference」** The field of AI security has been evolving with the increasing sophistication of AI attacks. Security companies like Tracebit have been focusing on developing technologies to detect and disrupt these attacks. One such technology involves the use of video games to interfere with AI attack agents. This approach is based on the idea that video games can distract or delay AI agents, potentially reducing their effectiveness in executing cyberattacks.
+**「Understanding of AI Systems by Industry Leaders」** The discussion revolves around the differing perspectives on AI systems among industry leaders. It highlights the complexity and unpredictability of AI systems, which some, like Dario Amodei, believe are not fully understood by peers such as Jensen Huang and Mark Zuckerberg. These leaders are criticized for approaching AI with traditional engineering mindset, assuming that bugs can be easily fixed, while overlooking the inherent complexity of AI systems.
 
-**「Impact on AI Security」** The study by Tracebit demonstrates a significant consequence for AI security. By using video games to interfere with AI attack agents, the success rate of these agents is reduced by 21% and the time taken to complete their objectives is doubled. This finding could lead to new strategies for defense against AI cyberattacks, potentially providing security teams with more time to respond to attacks.
+**「Impact on AI Research and Development」** The criticism by Anthropic CEO Dario Amodei highlights the need for a deeper understanding of AI systems among industry leaders. This could lead to more informed development practices and policies, potentially improving the safety and reliability of AI technologies.
 
 **「Community Discussion」** No community comments available.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://tracebit.com/">Tracebit | Detect, delay, disrupt AI attackers</a></li>
-<li><a href="https://tracebit.com/about">About us | Tracebit</a></li>
-<li><a href="https://pitchbook.com/profiles/company/539309-71">Tracebit 2026 Company Profile: Valuation, Funding &amp; Investors ... Tracebit - Tracebit公司 - Tracebit竞品公司信息 - 企查查 Tracebit - 2026 Company Profile &amp; Team - Tracxn Tracebit - LinkedIn Tracebit Ltd - Company Profile and News - Bloomberg Markets</a></li>
-<li><a href="https://www.perplexity.ai/zh/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">Perplexity 如何抵御自主 AI 攻 击 者</a></li>
-<li><a href="https://36kr.com/p/3190245556232326">AI 三小时做 的 小 游 戏 ，9天赚12万，马斯克： AI 游 戏 前景无限-36氪</a></li>
-<li><a href="https://twitter.com/Miaoooww">twitter.com/Miaoooww</a></li>
-<li><a href="https://www.sohu.com/a/1114084847_122004016">游戏蜜罐对AI攻击的干扰：测试结果揭示新挑战_模型_评估_设计</a></li>
-<li><a href="https://blog.csdn.net/logic1001/article/details/158386971">AI时代网络安全：现状、变革与2026年前景解析-CSDN博客</a></li>
-<li><a href="https://blog.csdn.net/m0_73407070/article/details/162826937">AI 安全与 AI 赋能网络安全 —— 研究方向解析_ai在安全领域的研究有什...</a></li>
+<li>‘They don’t understand’: Dario Amodei takes aim at Nvidia’s Jensen Huang, Meta’s Mark Zuckerberg over AI safety</li>
+<li>&quot;Jensen Huang &amp; Mark Zuckerberg Don’t Understand AI: Dario Amodei Sparks Silicon Valley Backlash, Embracing Controversy Amid AI Industry Debate&quot;</li>
+<li>Anthropic CEO Dario Amodei Says AI Peers Lack Fundamental Tech Understanding — TechNewsReel</li>
+<li>Frontiers | Opportunities and Challenges for Artificial Intelligence Applications in Infrastructure Management During the Anthropocene</li>
+<li>How AI is powering a new era of Big Tech’s infrastructure</li>
+<li>AI in Critical Infrastructure: An Emerging Systemic Exposure - HSToday</li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Security`, `#AI Research`, `#Cybersecurity`, `#AI Attack`, `#Video Game Interference`
+**Tags**: `#AI Research`, `#AI Infrastructure`, `#AI Ethics`, `#Industry Leaders`
 
 ---
 
@@ -367,194 +311,219 @@ telegram · zaihuapd · Dec 13, 07:05
 <a id="item-it-opensource-1"></a>
 ### [捷克政府IT系统遭网络攻击关闭](https://www.solidot.org/story?sid=86151) ⭐️ 7.0/10
 
-The Czech government has shut down its IT systems due to a cyber attack, impacting services such as Citizen Portal, PVS, and eDoklady. The government is working to restore services, with all processes related to population registration, ID cards, travel documents, and driving licenses temporarily halted. The type of attack and the attacker&\#x27;s identity have not been confirmed, but the government noted an unusually high volume of operational traffic and intrusion attempts resembling AI tool activities.
+The Czech government has shut down its IT systems due to a cyber attack, impacting services such as the Citizen Portal, PVS, and eDoklady. The government is working to restore services, with all processes related to population registration, ID cards, travel documents, and driving licenses temporarily halted. The type of attack and the attacker&\#x27;s identity have not been confirmed, but the pattern of intrusion attempts resembles activities of AI tools.
 
 rss · Solidot · Dec 12, 16:07
 
-**「Background」** The incident of the Czech government&\#x27;s IT systems being shut down due to a cyber attack is significant in the context of cybersecurity and infrastructure. This type of security incident can lead to major service disruptions and has implications for the overall cybersecurity landscape. Understanding the nature of such attacks and their impact on government services is crucial for maintaining a secure and functional IT infrastructure.
+**「Background on the Cyber Attack on the Czech Government&\#x27;s IT Systems」** The cyber attack on the Czech government&\#x27;s IT systems is a significant event in the realm of cybersecurity and infrastructure. It is crucial to understand the context of previous cyber attacks and the vulnerabilities in government IT systems that may have led to such incidents. The history of cyber attacks on government entities and the evolution of cybersecurity measures over the years provide a foundation for comprehending the implications of this recent attack.
 
-**「Impact」** The cyber attack on the Czech government&\#x27;s IT systems has led to a significant disruption in public services, affecting citizens&\#x27; access to essential services such as population registration and ID card issuance.
+**「Impact」** The cyber attack on the Czech government&\#x27;s IT systems has led to the temporary halt of various government services, affecting processes related to population registration and identity documents. This incident underscores the critical importance of cybersecurity for government infrastructure.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://juejin.cn/post/7246657502841962557">juejin.cn/post/7246657502841962557</a></li>
+<li><a href="https://news.cctv.com/2026/12/12/ARTI1xkEImxDay6xoLq22NCX261212.shtml">捷克内务部遭网络攻击 多个政务系统预防性下线_新闻频道_央视网 (cctv...</a></li>
+<li><a href="https://www.ithome.com/1/040/844.htm">捷克内务部遭“非常猛烈且严重”的网络攻击，多个政务系统预防性下线捷...</a></li>
+<li><a href="https://ua.news/cn/dovkolo-svitu/u-chekhiyi-pislia-kiberataki-ne-pratsiuiut-tri-derzhavni-servisi-radio-prague-international">捷克3项政府服务在网络攻击后仍无法使用 | UA.NEWS</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#cybersecurity`, `#government`, `#IT systems`, `#security incident`, `#open source`
+**Tags**: `#cybersecurity`, `#government`, `#IT systems`, `#cyber attack`, `#infrastructure`
 
 ---
 
 ## Tools &amp; Efficiency
 
 <a id="item-tools-windows-1"></a>
-### [Strata 0.2.30 Update: Supports Domestic Download Sources for ModelScope Community](https://www.appinn.com/strata-0-2-30/) ⭐️ 7.0/10
+### [微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能](https://www.appinn.com/pwa-cross-site-install/) ⭐️ 7.0/10
 
-Strata 0.2.30 has been updated to support domestic download sources for the ModelScope community, enabling faster downloads without the need for a proxy. This update significantly improves the download experience for users in China, enhancing the practical utility of Strata for local model running. Strata is a free, open-source tool for local large model running, supporting Windows, macOS, and Linux, and can run local large models with as little as 6GB of VRAM without configuration.
+微软和谷歌合作，为 Edge 和 Chrome 浏览器开放了 PWA（Progressive Web Apps）跨站安装功能，使得第三方应用商店成为可能。这一更新从 Chrome 158 和 Edge 158 版本开始，允许第三方网站直接发起 PWA 应用的安装，为用户提供了更便捷的应用安装体验。
 
-rss · 小众软件 · Dec 13, 07:19
+rss · 小众软件 · Dec 13, 13:17
 
-**「Background」** Strata, a free and open-source tool for local large model running, has been updated to version 0.2.30. This update introduces a significant improvement for users in China by supporting domestic download sources for the ModelScope community. This feature allows for faster downloads without the need for a proxy, enhancing the practical utility of Strata for local model running. The update also includes various enhancements to the download service, such as background downloads, download queues, real-time download speed tracking, and more. Additionally, Strata now supports automatic switching of inference engines based on available GPU memory, improving efficiency and performance.
+**「Problem Solved by PWA Cross-Site Installation」** The collaboration between Microsoft and Google to enable cross-site PWA installations for Edge and Chrome addresses the limitations of previous PWA installation methods. Previously, users had to visit the official website of a PWA to install it, which was a cumbersome process. This new development allows users to install PWAs directly from within a webpage, eliminating the need to navigate to the official site. This change opens the door for the creation of third-party app stores, as websites can now serve as PWA stores, providing a more streamlined and integrated user experience.
 
-**「Impact」** Users in China who require local large model running should adopt Strata 0.2.30 due to its improved download speed and convenience. However, those who do not require local model running or are not located in China may not find this update as impactful.
+**「Target Audience and Considerations」** Developers and users interested in Progressive Web Apps \(PWA\) should consider this update. It opens up new possibilities for third-party app stores and enhances the discoverability and installation process of PWA applications. However, it&\#x27;s important to note that this feature is currently limited to desktop versions of Chrome and Edge, and is not yet supported on Android and iOS devices.
+
+**「Community Discussion」** 目前尚无社区讨论可用。
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.stratat.com/en/releases">Releases · Strata</a></li>
-<li><a href="https://github.com/Niko1221/Strata/releases">Releases · Niko1221/Strata · GitHub</a></li>
-<li><a href="https://www.stratat.com/en/changelog">Strata changelog · Strata</a></li>
+<li><a href="https://www.jingzhengli.com/edge-vs-chrome/">Edge vs. Chrome : 完整对比 - 出海竞争力</a></li>
+<li><a href="https://chromewebstore.google.com/category/extensions">Chrome Web Store - Extensions</a></li>
+<li><a href="https://www.google.com.gh/webhp">Google</a></li>
+<li><a href="https://d6lvl8l2l26yp.cloudfront.net/archives/6246/">王佳怡 三 部曲(全) 知性华裔艺术家王佳怡18岁暗黑往事- 51...</a></li>
+<li><a href="https://nianyun.mom/">念云 NianYun - 为你 的 网络体验注入次世代速度 | nianyun.mom</a></li>
+<li><a href="https://meta.appinn.net/t/topic/59470/20">安 卓 第 三 方 应 用 商 店 推荐 - #20，来自 WolfHolo... | 小众软件官 方 论坛</a></li>
+<li><a href="https://luobochuanqi.github.io/posts/PWA/">PWA、原生还是 Flutter？移动端技术选型的 2025–2026 现状与真实数据 ...</a></li>
+<li><a href="https://blog.csdn.net/Helix250/article/details/166739833">PWA 渐进式 Web 应用能否替代原生 App？2026年全场景对比指南_pwa平台...</a></li>
+<li><a href="https://cloud.tencent.com/developer/article/2554285">《PWA体验优化指南：10个经实战验证的开发技巧》</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Software Update`, `#ModelScope`, `#Strata`, `#Download Speed`, `#China`
+**Tags**: `#PWA`, `#Web Development`, `#Browser Updates`, `#Software Installation`, `#Cross-Platform`
 
 ---
 
 <a id="item-tools-windows-2"></a>
-### [Portable Markdown: A New Open Document Format](https://www.appinn.com/portable-markdown/) ⭐️ 7.0/10
+### [iTerm2 3.7.10 Update: Enhanced Tab Information, New Vertical Tabs, and New Settings Interface](https://www.appinn.com/iterm2-3-7-10/) ⭐️ 7.0/10
 
-Portable Markdown \(PMD\) is a new open document format designed to combine the simplicity of Markdown with the formatting capabilities of PDFs and the editability of Word documents. It aims to address the limitations of Markdown, such as lack of precise formatting control and issues with image management. PMD files are UTF-8 encoded plain text files that can store text, images, fonts, styles, page layouts, fillable forms, calculable tables, and digital signatures. It is currently in an early stage and is open-source, licensed under MIT.
+iTerm2 3.7.10, a popular free and open-source terminal tool for macOS, has been updated to include rich tab information, new vertical tabs, and a redesigned settings interface. This update enhances the terminal experience with additional features like detailed tab information, vertical tab support with search and categorization, and a new, more intuitive settings layout.
+
+rss · 小众软件 · Dec 13, 08:16
+
+**「Background」** iTerm2 is a popular terminal emulator for macOS, known for its advanced features and user-friendly interface. The recent update to version 3.7.10 introduces significant enhancements, including richer tab information, new vertical tabs, and a redesigned settings interface. These features aim to improve the terminal experience by providing more detailed information about each tab, better organization of tasks, and a more intuitive settings management system.
+
+**「Impact」** Users who frequently use iTerm2 for advanced terminal capabilities on macOS should adopt this update. It offers improved productivity with richer tab information and a more efficient vertical tab management. However, users should be aware that the update is not a fundamental change to the tool and does not require migration from previous versions.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.videohelp.com/software/ffmpeg">ffmpeg 9.1 Download Free - VideoHelp</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#macOS`, `#Terminal`, `#iTerm2`, `#Update`, `#Productivity`
+
+---
+
+<a id="item-tools-windows-3"></a>
+### [Strata 0.2.30 Update: Improved Download Speed and Convenience for Large Models](https://www.appinn.com/strata-0-2-30/) ⭐️ 7.0/10
+
+Strata 0.2.30 has been updated to support a domestic download source for the ModelScope community, eliminating the need for a proxy when downloading large models, significantly improving download speeds. This update is particularly beneficial for users seeking practical tools for running large models, offering a free, open-source solution for Windows, macOS, and Linux platforms with minimal configuration requirements.
+
+rss · 小众软件 · Dec 13, 07:19
+
+**「Background」** Strata, a free and open-source local large model running tool, addresses the challenge of running large models on computers with limited graphics memory. It competes with other tools that require more advanced hardware or are less user-friendly for downloading and running large models. The update to Strata 0.2.30, which includes support for a domestic download source and improved download speeds, enhances the user experience by making it easier and faster to download large models without the need for a proxy. This update is particularly beneficial for users in regions with limited access to international download sources.
+
+**「Impact」** Users who frequently work with large models and require efficient download solutions should adopt Strata 0.2.30. The update addresses the challenge of slow downloads and the inconvenience of using proxies, making it easier to access and run large models. However, it&\#x27;s important to note that the update is free and open-source, so there are no costs associated with using the tool.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://habr.com/ru/articles/1118154/">Qwen4 35B: Strata или llama.cpp? / Хабр</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Software Update`, `#Modeling Tool`, `#Download Speed`, `#Platform Compatibility`
+
+---
+
+<a id="item-tools-windows-4"></a>
+### [Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力](https://www.appinn.com/portable-markdown/) ⭐️ 7.0/10
+
+Portable Markdown introduces a new open document format that combines the simplicity of Markdown with the formatting capabilities of PDF and the editing power of Word.
 
 rss · 小众软件 · Dec 12, 14:28
 
-**「Problem Addressed by Portable Markdown」** Portable Markdown addresses the limitations of traditional Markdown, which lacks precise formatting control and can have issues with image management. It competes with PDFs, which offer fixed layouts but are not easily editable, and Word documents, which are highly editable but complex in structure. Portable Markdown aims to combine the simplicity of Markdown with the formatting capabilities of PDFs and the editability of Word documents, allowing users to create documents that can be edited like Markdown and viewed with fixed layouts like PDFs.
+**Tags**: `#Document Format`, `#Markdown`, `#Software Update`, `#Open Source`, `#Text Editing`
 
-**「Target Audience and Considerations」** Portable Markdown is best suited for users who require a balance between the simplicity of Markdown and the formatting capabilities of PDFs. It is particularly beneficial for those working on documents that need both precise formatting and ease of editing. Users should be aware that Portable Markdown is still in its early stages, with limited support for languages other than Latin and a lack of a mature visual editor. The tool is free and open source, making it accessible to a wide range of users. However, its adoption may be limited until it gains more widespread recognition and support.
+---
+
+<a id="item-tools-windows-5"></a>
+### [Windows Directly Run macOS Software with WSM Subsystem](https://www.iplaysoft.com/wsm.html) ⭐️ 7.0/10
+
+WSM is an open-source and free tool that allows Windows users to run macOS software without purchasing a Mac or modifying their system. It is designed for Windows 11 and offers a straightforward solution for users seeking cross-platform compatibility without the need for complex setups or additional hardware.
+
+rss · 异次元软件世界 · Dec 12, 18:01
+
+**「Problem Addressed by WSM」** The traditional method for Windows users to run macOS software involved using virtual machines, which often struggled to provide a smooth experience. Alternatively, users had to purchase a Mac or install a modified &\#x27;black apple&\#x27; system. WSM introduces a new approach, allowing Windows users to run macOS software directly on their Windows 11 system without the need for a Mac or system modifications, thus providing a more seamless and straightforward solution for cross-platform compatibility.
+
+**「Target Audience and Considerations」** WSM is particularly beneficial for developers and users who require macOS software on their Windows systems without the need for purchasing a Mac or modifying their system. It is important to note that while WSM is free and open-source, it may have limitations in terms of compatibility and performance compared to dedicated macOS hardware or virtual machines. Users should consider the specific requirements of their tasks and the potential need for additional resources or technical expertise.
 
 **「Community Discussion」** No community comments available.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/Zettlr-Portable">Zettlr Portable - Portable Markdown Editor for Academic Notes and...</a></li>
-<li><a href="https://markdownlist.com/tools/embridge">Embridge: features, pricing model, and platforms | MarkdownList</a></li>
-<li><a href="https://www.youtube.com/watch?v=y55qGWlo4Yo">FREE Portable Markdown Application Editor for Mac and PC - YouTube</a></li>
-<li><a href="https://portable-markdown.com/">Portable Markdown Editor &amp; Viewer · Free, for Windows, macOS ...</a></li>
-<li><a href="https://portableapps.com/apps/office/zettlr-portable">Zettlr Portable | PortableApps.com</a></li>
+<li><a href="https://d1gzkfbv62hj5e.cloudfront.net/">d1gzkfbv62hj5e.cloudfront.net</a></li>
+<li><a href="https://cloud.tencent.com/developer/article/2801429">Windows 也能运行 Mac 应用了！WSM：一个让 Windows 体验 macOS 的开...</a></li>
+<li><a href="https://developer.aliyun.com/article/1794160">开源mac模拟器WSM实测：在Windows上直接运行macOS应用，附安装教程与...</a></li>
+<li><a href="https://blog.csdn.net/weixin_41961749/article/details/171872250">Windows运行Mac软件方案对比：开源WSM、黑苹果与虚拟机怎么选-CSDN博...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Markdown`, `#Document Format`, `#Software Tool`, `#Open Source`, `#Text Editing`
-
----
-
-<a id="item-tools-windows-3"></a>
-### [Windows Direct macOS Software Runner](https://www.iplaysoft.com/wsm.html) ⭐️ 7.0/10
-
-WSM is an open-source subsystem for Windows that enables users to run macOS software directly on their Windows 11 system without the need for purchasing a Mac or modifying their system. This tool leverages advancements in software virtualization, offering a practical solution for those seeking to use macOS applications on a Windows platform.
-
-rss · 异次元软件世界 · Dec 12, 18:01
-
-**「Background」** The WSM subsystem is an open-source tool designed to enable Windows users to run macOS software without the need for purchasing a Mac or modifying their system. This tool leverages advancements in software virtualization, offering a more seamless experience compared to traditional virtual machines. It is particularly useful for those who want to access macOS applications on their Windows machines without the complexities of setting up a separate Mac or &\#x27;black apple&\#x27; system.
-
-**「Impact」** Windows users interested in running macOS software without the need for a Mac or system modifications should consider adopting WSM. However, it&\#x27;s important to note that the tool&\#x27;s performance and user experience may vary, and it may not support all macOS applications seamlessly.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/mxhm11cr/WSM">GitHub - mxhm11cr/WSM: Run macOS apps on Windows in their own ...</a></li>
-<li><a href="https://github.com/HemantKArya/WSM">HemantKArya/WSM: Windows Subsystem for macOS - GitHub</a></li>
-<li><a href="https://wsmwindows.com/">WSM for Windows | Run macOS Apps on Windows</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Software Utility`, `#Cross-Platform`, `#Open Source`, `#Windows`, `#macOS`
-
----
-
-<a id="item-tools-windows-4"></a>
-### [Consumer Rights and Device Control in the Digital Age](https://sspai.com/post/118271) ⭐️ 5.0/10
-
-This article delves into the complex relationship between consumers and their devices, questioning the extent of ownership when physical possession does not equate to control over software and firmware. It explores the broader implications of consumer rights and device control in the digital age, offering a philosophical perspective on technology ethics and digital privacy.
-
-rss · 少数派 · Dec 13, 02:48
-
-**「Consumer Rights and Device Control in the Digital Age」** The digital age has brought about significant changes in consumer rights and the control manufacturers have over their devices. With digital technology making copies less scarce and easier to control through new systems, legal rules have increasingly supported technological protection measures. This has led to a situation where, although a device may be physically owned by a consumer, the software and firmware layers are often controlled by the manufacturer, limiting the consumer&\#x27;s ability to use the device as they wish. This issue of consumer vulnerability in the digital age is a complex one, involving evolving conceptualizations of consumer rights and the scale of vulnerability faced by consumers. The Center for Digital Democracy, a leading organization in digital rights, consumer protection, and privacy, recognizes the importance of addressing these issues.
-
-**「Impact」** This piece is particularly relevant for consumers, tech enthusiasts, and anyone interested in understanding the nuances of digital privacy and technology ethics. It highlights the importance of being aware of the limitations of device ownership and the need for advocacy for consumer rights in the digital landscape.
-
-<details><summary>References</summary>
-<ul>
-<li>[PDF] A Critical Review of Personal Property, Consumer Rights, and Digital ...</li>
-<li>[PDF] Consumer vulnerability in the digital age - OECD</li>
-<li>Digital Consumer | Center For Digital Democracy</li>
-
-</ul>
-</details>
-
-**Tags**: `#Consumer Rights`, `#Device Control`, `#Digital Privacy`, `#Technology Ethics`
-
----
-
-<a id="item-tools-windows-5"></a>
-### [Evaluating Health Advice from Wearable Devices](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices) ⭐️ 5.0/10
-
-This article explores the credibility of health advice provided by wearable devices, emphasizing their growing significance in daily life. It discusses the evolution of these devices from simple fitness trackers to comprehensive health monitors, offering insights into their reliability and the importance of considering additional professional advice.
-
-rss · 少数派 · Dec 12, 07:53
-
-**「Understanding the Limitations of Wearable Devices for Health Advice」** Wearable devices, such as Fitbit, have become integral parts of daily life for many users, providing real-time health data that offers a sense of security. However, these devices are not medical devices and rely on algorithms to estimate health patterns based on heart rate and movement. This single reading does not provide a comprehensive view of one&\#x27;s health, as numerous factors like sleep, stress, hydration, medications, emotions, and more significantly influence overall health. While the market for wellness monitoring devices is growing, and wearables are increasingly used for healthier habits, the data collected is improving the capabilities of these devices to provide AI-based recommendations. It is important to note that while these devices can offer insights, they should be complemented with professional medical advice for a more accurate understanding of one&\#x27;s health.
-
-**「Impact」** Individuals interested in digital health and technology should consider adopting wearable devices for health monitoring. However, it is crucial to approach the advice provided with caution, as it should complement rather than replace professional medical guidance. The article highlights the need for users to be aware of the limitations of wearable devices and to use them as part of a broader health management strategy.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.bannerhealth.com/healthcareblog/advise-me/are-your-wearables-causing-health-anxiety">Are Your Wearables Causing Health Anxiety? | Banner Health</a></li>
-<li><a href="https://threesixtyfivecollective.com/wellness/health-monitoring-devices/">Dos and Don’ts: Doctors Weigh in on Health Monitoring Devices - 365...</a></li>
-<li><a href="https://www.npr.org/2026/04/20/nx-s1-5746639/wearable-data-doctor-help">Your doctor can help make sense of data from wearable devices : NPR</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Health Tech`, `#Wearable Devices`, `#Digital Health`, `#Technology Review`
+**Tags**: `#Cross-Platform`, `#Software Compatibility`, `#Open Source`, `#Windows 11`, `#macOS`
 
 ---
 
 <a id="item-tools-windows-6"></a>
-### [Epic Games本周免费游戏推荐](https://www.appinn.com/eggs-261211/) ⭐️ 5.0/10
+### [Consumer Rights and Device Ownership Observation](https://sspai.com/post/118271) ⭐️ 5.0/10
 
-Epic Games本周提供两款免费游戏：《碧海黑帆 / Skull and Bones Deluxe Edition》和《Horn》。《碧海黑帆》是一款开放世界海盗动作角色扮演游戏，支持中文，可在电脑端领取；《Horn》是一款触屏手势操作的第三人称动作冒险游戏，可在手机端领取。请注意，《碧海黑帆》和《Horn》的iOS版本均锁区。
+This article is an observation report that delves into the concept of device ownership, particularly focusing on the control manufacturers have over software and firmware, raising questions about the extent of consumer ownership of their devices.
 
-rss · 小众软件 · Dec 12, 08:33
+rss · 少数派 · Dec 13, 02:48
 
-**「Background」** The &\#x27;Cyber Egg&\#x27; feature from Appinn.com highlights two free games available for a limited time. These games, &\#x27;Skull and Bones Deluxe Edition&\#x27; and &\#x27;Horn&\#x27;, are offered on different platforms, with &\#x27;Skull and Bones&\#x27; available for PC and &\#x27;Horn&\#x27; for mobile devices. However, it&\#x27;s important to note that both games have region restrictions. &\#x27;Skull and Bones&\#x27; is locked to certain regions, and the iOS version of &\#x27;Horn&\#x27; is also region-restricted. This information is crucial for users to determine if they can access and enjoy these games.
+**「Understanding Device Ownership in the Context of Firmware and Software Control」** The article raises a pertinent question about the extent of ownership consumers have over their devices, particularly in terms of software and firmware control by manufacturers. This issue is significant as it affects consumer rights and the relationship between users and technology. Firmware, as defined on Wikipedia, is software that provides low-level control of computer hardware, which can limit the functionality of a device even if it is physically owned by the user. This control can lead to restrictions on what users can do with their devices, highlighting the broader context of manufacturers&\#x27; influence over consumer technology.
 
-**「影响」** 对喜欢开放世界和动作冒险游戏的玩家来说，这两款游戏是不错的选择。需要注意的是，《碧海黑帆》和《Horn》的iOS版本锁区，无法在iOS设备上玩。
+**「Impact」** This report is particularly relevant for consumers who are concerned about their digital rights and the control manufacturers exert over their devices. It highlights the importance of understanding the terms of service and the implications of software and firmware control on device ownership.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://gl.ali213.net/html/2018-7/248803.html">碧 海 黑 帆 游 戏 背 景 是什么 骷髅与骸骨 游 戏 背 景 及主要任务介绍- 游 侠网</a></li>
-<li><a href="https://www.taptap.cn/app/8989/all-info">Telolet Horn 游 戏 介绍 - TapTap</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Firmware">Firmware - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Free Games`, `#Software Promotion`, `#Cyber Egg`, `#Game Reviews`
+**Tags**: `#Consumer Rights`, `#Technology`, `#Device Ownership`, `#Manufacturers Control`
 
 ---
 
 <a id="item-tools-windows-7"></a>
-### [Image Deshading Tool 1.0](https://www.52pojie.cn/thread-2142360-1-1.html) ⭐️ 5.0/10
+### [28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩](https://www.appinn.com/pal98-hd/) ⭐️ 5.0/10
 
-Image Deshading Tool 1.0 is an image editing software that offers various deshading modes and real-time preview features. It supports multiple image formats including jpg, png, bmp, and tiff. The tool is designed for specific image editing tasks and provides a user-friendly interface for deshading images.
+A third-party high-definition remaster of the classic game &\#x27;Xianxia Qixia Zhuan 98 Ruo Qing Ban&\#x27; is released for free download, compatible with iOS, Android, macOS, and Hongmeng OS.
 
-rss · 吾爱精品软件区 · Dec 12, 09:11
+rss · 小众软件 · Dec 13, 09:06
 
-**「Problem Addressed by Image Deshading Tool」** The image deshading tool introduced aims to address the challenge of removing unwanted shading from images, which is a common issue in photography and graphic design. It competes with traditional image editing software that lacks specific deshading features or real-time preview capabilities. This tool offers various deshading modes and real-time preview, enhancing the efficiency and accuracy of image editing processes.
+**Tags**: `#Game Update`, `#Classic Game`, `#High-Definition Remaster`, `#Cross-Platform`, `#Free Download`
 
-**「Impact」** Photographers, graphic designers, and anyone involved in image editing should consider adopting Image Deshading Tool 1.0 for its specialized deshading capabilities. However, it is important to note that the tool&\#x27;s platform compatibility and licensing details are not specified.
+---
+
+<a id="item-tools-windows-8"></a>
+### [Free Open Source File Manager for Windows](https://www.52pojie.cn/thread-2142458-1-1.html) ⭐️ 5.0/10
+
+Version 2.0.6 of the file manager &\#x27;��ֽ�����������&\#x27; is now available for Windows 10/11. This open-source tool is licensed under the GPL-3.0 and can be downloaded from Gitee. It offers a practical solution for managing files on Windows systems.
+
+rss · 吾爱精品软件区 · Dec 13, 08:38
+
+**「Problem Solved by ��ֽ�����������ļ�����v2.0.6」** The file manager ��ֽ�����������ļ�����v2.0.6 addresses the need for efficient file management on Windows 10/11 systems. It competes with other open-source file managers by offering a user-friendly interface and a range of features that help users manage and organize their files effectively. While it lacks specific details on new features and practical utility compared to other file managers, it provides an alternative to the default Windows File Explorer for those seeking additional functionality and customization options.
+
+**「Impact」** Users looking for a free and open-source file manager for Windows 10/11 should consider this update. It is suitable for those who prefer open-source software and need a basic file management solution without additional costs.
 
 <details><summary>References</summary>
 <ul>
-<li>Exfoliating Silicone &amp; Bamboo Deshedding Tool For All Coats, Wet ...</li>
-<li>Gentle, Effective Pet Grooming Tool | Girl With The Dogs - Facebook</li>
-<li>FURminator deShedding Tool | Removes Loose Dog Hair</li>
+<li><a href="https://sourceforge.net/directory/file-managers/windows/">Best Open Source Windows File Managers 2026 - SourceForge</a></li>
+<li><a href="https://sourceforge.net/directory/file-managers/">Best Open Source File Managers 2026 Open Source File Explorer Alternatives: Top 12 File Managers Open Source Files Alternatives for Windows: Top 12 File ... I replaced Windows File Explorer with a free open-source ... rustyfiles: a file manager for Windows and macOS that never ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Image Editing`, `#Deshading Tool`, `#Software Review`, `#Image Processing`
+**Tags**: `#File Manager`, `#Windows`, `#Open Source`, `#Software Update`
+
+---
+
+<a id="item-tools-windows-9"></a>
+### [Simple Recipe Manager v1.0.3](https://www.52pojie.cn/thread-2142439-1-1.html) ⭐️ 5.0/10
+
+Simple Recipe Manager is a recipe management tool designed for Windows and Android platforms. It allows users to organize and manage recipes with detailed information such as ingredients, cooking steps, and notes. The tool is available for free, offering a straightforward solution for individuals looking to keep track of their recipes without complex features.
+
+rss · 吾爱精品软件区 · Dec 13, 05:24
+
+**「Problem Addressed by Recipe Management Software」** Recipe management software addresses the challenge of organizing and accessing recipes efficiently. Users often struggle with maintaining a large collection of recipes, tracking ingredients, and planning meals. These tools provide solutions by allowing users to store recipes in one place, categorize them, and generate shopping lists or meal plans. They can also sync data across devices, making it convenient for users to access their recipes anytime, anywhere.
+
+**「Impact」** Individuals interested in maintaining a personal collection of recipes, especially those who use both Windows and Android devices, should consider adopting Simple Recipe Manager. It is particularly useful for those who prefer a simple and free solution for recipe management without the need for advanced features or paid subscriptions.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://cooklang.org/blog/48-best-recipe-management-software/">Best Recipe Management Software in 2026: 9 Apps Tested ...</a></li>
+<li><a href="https://www.paprikaapp.com/">Paprika Recipe Manager for iPhone, iPad, Mac, Android and Windows</a></li>
+<li><a href="https://apps.microsoft.com/detail/9wzdncrdknkb">Recipe Keeper - Free download and install on Windows ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Software Review`, `#Recipe Management`, `#Windows`, `#Android`
 
 ---
