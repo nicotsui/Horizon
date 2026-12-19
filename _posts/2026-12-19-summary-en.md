@@ -5,459 +5,718 @@ date: 2026-12-19
 lang: en
 ---
 
-> From 310 items, 38 important content pieces were selected
+> From 269 items, 40 important content pieces were selected
 
 ---
 
 **China Macro &amp; A-Share**
-1. [Central Bank Authorizes Bank of China Macau Branch as RMB Clearing Bank for Portuguese-speaking Countries](#item-cn-macro-1) ⭐️ 7.0/10
-2. [Central Economic Work Conference Analysis: Sustaining Import and Export Growth in China](#item-cn-macro-2) ⭐️ 7.0/10
-3. [Global Central Banks Raise Interest Rates](#item-cn-macro-3) ⭐️ 7.0/10
+1. [China Announces Support for World Artificial Intelligence Cooperation Organization](#item-cn-macro-1) ⭐️ 7.0/10
+2. [Wang Yi Addresses World Artificial Intelligence Cooperation Organization Council Meeting](#item-cn-macro-2) ⭐️ 7.0/10
+3. [Central Economic Work Conference Analysis: Innovation and Pragmatic Efforts for Long-Term Development](#item-cn-macro-3) ⭐️ 7.0/10
+4. [2027 Focus on Expanding Domestic Demand and Prioritizing Employment in China](#item-cn-macro-4) ⭐️ 7.0/10
+5. [Chinese Economy Focuses on Production and Consumption Tax Reform](#item-cn-macro-5) ⭐️ 7.0/10
 
 **Global Market**
-1. [The Fed&\#x27;s Interest Rate Signaling Overhaul](#item-global-market-1) ⭐️ 7.0/10
-2. [Nvidia Board&\#x27;s Consultation with US National Security Officials](#item-global-market-2) ⭐️ 7.0/10
-3. [US Imposes Sanctions on Iran&\#x27;s Petroleum and Petrochemical Trade](#item-global-market-3) ⭐️ 7.0/10
-4. [US Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case](#item-global-market-4) ⭐️ 7.0/10
-5. [EU and UK to Delay Electric Vehicle Trade Deal by Two Years](#item-global-market-5) ⭐️ 7.0/10
-6. [Russia&\#x27;s Fuel Subsidies Reach Record High](#item-global-market-6) ⭐️ 7.0/10
-7. [Malaysia&\#x27;s Exports Surge in November](#item-global-market-7) ⭐️ 7.0/10
+1. [The Fed&\#x27;s Rethinking of Interest Rate Projections](#item-global-market-1) ⭐️ 7.0/10
+2. [New York Fed President Discusses AI-Driven Inflation and Higher Interest Rates](#item-global-market-2) ⭐️ 7.0/10
+3. [US Senate to Investigate Trump&\#x27;s Role in Iran War](#item-global-market-3) ⭐️ 7.0/10
+4. [Nvidia Board&\#x27;s Consultation with US National Security Officials](#item-global-market-4) ⭐️ 7.0/10
+5. [Trump Threatens Military Withdrawal from South Korea](#item-global-market-5) ⭐️ 7.0/10
+6. [US Imposes Sanctions on Iran&\#x27;s Petroleum and Petrochemical Products Trade](#item-global-market-6) ⭐️ 7.0/10
+7. [US Aviation Telecom Outage Leads to Significant Oversight Changes](#item-global-market-7) ⭐️ 7.0/10
+8. [Yemen Houthi Rebels Attack Saudi Energy Facilities](#item-global-market-8) ⭐️ 7.0/10
+9. [Power Cuts in Russian-Controlled Regions](#item-global-market-9) ⭐️ 7.0/10
+10. [Brazil Data Center Industry at Risk of Losing 15B in Investments](#item-global-market-10) ⭐️ 7.0/10
+11. [US Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case](#item-global-market-11) ⭐️ 7.0/10
+12. [EU and UK to Delay Electric Vehicle Trade Deal by Two Years](#item-global-market-12) ⭐️ 7.0/10
+13. [Microsoft Accelerates Post-Quantum Encryption Overhaul](#item-global-market-13) ⭐️ 7.0/10
+14. [Nvidia&\#x27;s Turbulent 2026 in Review](#item-global-market-14) ⭐️ 7.0/10
+15. [Central Bank Downgrades Economic Outlook](#item-global-market-15) ⭐️ 7.0/10
+16. [China&\#x27;s Inroads into Central Asian Arms Market Challenge Russia&\#x27;s Dominance](#item-global-market-16) ⭐️ 7.0/10
+17. [Iran&\#x27;s Escalation Pushes Oil Prices Higher](#item-global-market-17) ⭐️ 7.0/10
 
 **AI Frontier**
-1. [Google Introduces Gemini Helium](#item-ai-frontier-1) ⭐️ 8.0/10
-2. [OpenAI Model Achieves 97% Peak Performance in 28 Hours](#item-ai-frontier-2) ⭐️ 8.0/10
-3. [Anthrropic&\#x27;s Expansion of AI Research Safeguards](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano \(95B\)](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [Muse Glimmer 1.5 Model Update](#item-ai-frontier-5) ⭐️ 7.0/10
-6. [OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video](#item-ai-frontier-6) ⭐️ 7.0/10
-7. [Gemma 4 Performance Boost with LiteRT Accelerators](#item-ai-frontier-7) ⭐️ 7.0/10
-8. [OpenAI Releases GPT-Live 1.2 with ChatGPT Video Support](#item-ai-frontier-8) ⭐️ 7.0/10
-9. [Anthropic 开源 Rust 风格语言 Rattle](#item-ai-frontier-9) ⭐️ 7.0/10
-10. [Anthropic Announces Shielding of Claude&\#x27;s Large Model Pre-training Research for Next-Generation Models](#item-ai-frontier-10) ⭐️ 7.0/10
-11. [Tencent WorkBuddy Integrates Alibaba Qwen4-Max Model](#item-ai-frontier-11) ⭐️ 7.0/10
+1. [OpenAI Model Achieves 97% Peak Performance in 28 Hours](#item-ai-frontier-1) ⭐️ 8.0/10
+2. [Muse Glimmer 1.5 AI Model Release](#item-ai-frontier-2) ⭐️ 7.0/10
+3. [Introduction of Gemini Helium Model](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [Gitlab.com now supports post-quantum SSH keys](#item-ai-frontier-4) ⭐️ 7.0/10
+5. [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano \(95B\)](#item-ai-frontier-5) ⭐️ 7.0/10
+6. [Gemma 4 Performance Boost with LiteRT Accelerators](#item-ai-frontier-6) ⭐️ 7.0/10
+7. [Expanding our safeguards on AI research](#item-ai-frontier-7) ⭐️ 7.0/10
+8. [OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video](#item-ai-frontier-8) ⭐️ 7.0/10
+9. [Anthropic&\#x27;s Rattle Language](#item-ai-frontier-9) ⭐️ 7.0/10
+10. [Anthropic 开源 Rust 风格语言 Rattle](#item-ai-frontier-10) ⭐️ 7.0/10
+11. [Anthropic Announces Changes in Claude Model Pre-training Research](#item-ai-frontier-11) ⭐️ 7.0/10
 
 **IT &amp; Open Source**
 1. [思科 CVSS 10.0 防火墙高危漏洞正被利用](#item-it-opensource-1) ⭐️ 9.0/10
-2. [Anthropic Invests $100 Million in AI-Generated Biological Hypotheses](#item-it-opensource-2) ⭐️ 8.0/10
-3. [Linux Mint 27 Released](#item-it-opensource-3) ⭐️ 7.0/10
-4. [Windows 11 KB5135566 Update Issue](#item-it-opensource-4) ⭐️ 7.0/10
-5. [California Police Breaks $200M NVIDIA Chip Theft Case](#item-it-opensource-5) ⭐️ 7.0/10
+2. [Linux Mint 27 Released](#item-it-opensource-2) ⭐️ 7.0/10
 
 **Tools &amp; Efficiency**
-1. [Immich v4: Open Source, High-Performance Self-Hosted Photo Album](#item-tools-windows-1) ⭐️ 7.0/10
+1. [Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星](#item-tools-windows-1) ⭐️ 8.0/10
 2. [VMware Workstation Pro 26H2](#item-tools-windows-2) ⭐️ 7.0/10
-3. [FastCopy 5.12.1 File Copying Tool](#item-tools-windows-3) ⭐️ 7.0/10
-4. [Calibre v9.21.0](#item-tools-windows-4) ⭐️ 7.0/10
-5. [具透 Plus: Curated List of Hardware and Peripherals](#item-tools-windows-5) ⭐️ 5.0/10
-6. [本周赛博领鸡蛋：《沙石镇时光》《The Dark Meadow》](#item-tools-windows-6) ⭐️ 5.0/10
-7. [NiuDrop File Manager](#item-tools-windows-7) ⭐️ 5.0/10
-8. [Frostline 0.1.1](#item-tools-windows-8) ⭐️ 5.0/10
-9. [LPanel Server Management Tool](#item-tools-windows-9) ⭐️ 5.0/10
-10. [Software Recommendation: ΢��-8.0.80\(3204\)-Google-Play](#item-tools-windows-10) ⭐️ 5.0/10
-11. [PaneFerry v0.1.4: Enhanced Alt+Tab for Windows 11](#item-tools-windows-11) ⭐️ 5.0/10
-12. [Rainmeter v5.0](#item-tools-windows-12) ⭐️ 5.0/10
+3. [Annual Application Roundup by the Editorial Team](#item-tools-windows-3) ⭐️ 5.0/10
+4. [中国古代寺庙认神指南](#item-tools-windows-4) ⭐️ 5.0/10
+5. [RS-START: C++ to Rust Modification Discussion](#item-tools-windows-5) ⭐️ 5.0/10
 
 ---
 
 ## China Macro &amp; A-Share
 
 <a id="item-cn-macro-1"></a>
-### [Central Bank Authorizes Bank of China Macau Branch as RMB Clearing Bank for Portuguese-speaking Countries](https://www.cls.cn/detail/2566805) ⭐️ 7.0/10
+### [China Announces Support for World Artificial Intelligence Cooperation Organization](https://www.cls.cn/detail/2566869) ⭐️ 7.0/10
 
-The People&\#x27;s Bank of China has authorized the Bank of China Macau Branch to serve as the RMB clearing bank for Portuguese-speaking countries. This decision aims to facilitate trade and investment between China and these nations, enhancing the role of Macau as a service platform for trade and cooperation.
+China&\#x27;s Foreign Minister Wang Yi announced comprehensive support measures for the World Artificial Intelligence Cooperation Organization, including policy support, funding, and training opportunities. These measures aim to assist member countries in developing artificial intelligence strategies, deploying large models, building high-quality datasets, and addressing AI-related security risks.
 
-rss · 财联社电报 · Dec 19, 07:01
+rss · 财联社电报 · Dec 19, 13:08
 
-**「Background on the Decision to Authorize the Bank of China Macau Branch as the RMB Clearing Bank for Portuguese-speaking Countries」** The People&\#x27;s Bank of China&\#x27;s decision to authorize the Bank of China Macau Branch as the RMB clearing bank for Portuguese-speaking countries is part of a broader strategy to enhance trade and investment facilitation between China and these nations. This move is in line with the ongoing efforts to support Macau in its role as a service platform for trade and cooperation between China and Portuguese-speaking countries. The decision reflects the central bank&\#x27;s commitment to promoting financial integration and economic cooperation in the region.
+**「Background on World Artificial Intelligence Cooperation Organization」** The World Artificial Intelligence Cooperation Organization \(WAICO\) is an international organization focused on artificial intelligence \(AI\) established in July 2026. Proposed by China, it is headquartered in Shanghai and aims to counterbalance Western influence in global AI governance. WAICO was established with the goal of coordinating global AI governance outside of existing Western-led institutions, and it has 29 founding states, none of which are from the US or EU. This organization represents a significant shift in the global AI landscape, with China taking a leading role in shaping AI policies and initiatives.
 
-**「Impact」** This move is expected to boost trade and investment flows between China and Portuguese-speaking countries, potentially benefiting sectors such as finance and commerce. Investors in these sectors may see increased opportunities for growth and investment.
+**「Impact」** The announcement could lead to increased investment and development in the AI sector, benefiting companies and investors focused on artificial intelligence technologies. It may also encourage international collaboration and standardization in AI policies and practices.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cls.cn/detail/2566805">央行决定授权中国银行澳门分行担任葡语国家人民币清算行</a></li>
-<li><a href="https://news.qq.com/rain/a/20261219A0BHIA00">央行：授权中国银行澳门分行担任葡语国家人民币清算行</a></li>
-<li><a href="https://www.yicai.com/brief/103497982.html">央行授权中国银行澳门分行担任葡语国家人民币清算行</a></li>
+<li><a href="https://en.wikipedia.org/wiki/World_Artificial_Intelligence_Cooperation_Organization">World Artificial Intelligence Cooperation Organization</a></li>
+<li><a href="https://grokipedia.com/page/World_Artificial_Intelligence_Cooperation_Organization">World Artificial Intelligence Cooperation Organization</a></li>
+<li><a href="https://observatory.cooperate.social/ai/explainers/waico">The World Artificial Intelligence Cooperation Organization ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Central Bank Policy`, `#Trade and Investment`, `#Regulatory Announcement`, `#RMB Clearing`, `#Banking`
+**Tags**: `#Chinese Government`, `#Artificial Intelligence`, `#Policy Announcement`, `#Economic Development`, `#Technology`
 
 ---
 
 <a id="item-cn-macro-2"></a>
-### [Central Economic Work Conference Analysis: Sustaining Import and Export Growth in China](https://news.google.com/rss/articles/CBMid0FVX3lxTE9jZE1ZS2xnOHVUb096clJFQUhGZkN4VXNwNnRUS3hzM2owRDhpUUpYTVJkR3VnbVhBQ1M2MHp2dzFWeVhxR1BvUldhWklUcXdneko2ZDNuRmZkZmZhX25DM0dSTjZYTzZRNVZXQW9xb2lBQWM5WUxv?oc=5) ⭐️ 7.0/10
+### [Wang Yi Addresses World Artificial Intelligence Cooperation Organization Council Meeting](https://www.cls.cn/detail/2566854) ⭐️ 7.0/10
 
-The central economic work conference highlighted the importance of sustaining import and export growth in China. The conference outlined strategies and policies to ensure continued growth in these sectors, which are crucial for the overall economic health of the country.
+Chinese Foreign Minister Wang Yi emphasized global cooperation in AI development at the World Artificial Intelligence Cooperation Organization&\#x27;s council meeting, marking the launch of the organization&\#x27;s operational phase. This announcement is significant for readers tracking China&\#x27;s economy and stock market, as it represents a major policy shift in the AI field.
 
-google\_news · 新华网 · Dec 19, 06:27
+rss · 财联社电报 · Dec 19, 11:08
 
-**「Background on Central Economic Work Conference」** The Central Economic Work Conference is a significant annual event in China, where economic policies and directions for the upcoming year are discussed and announced. The conference provides insights into the government&\#x27;s economic priorities and strategies, which are crucial for understanding the Chinese economy and market trends. In 2025, the conference focused on summarizing the economic work of the year, analyzing the current economic situation, and deploying economic work for 2026. This year&\#x27;s conference is particularly important as it outlines the policy orientation for 2026 and the measures China plans to take to sustain economic development.
+**「World Artificial Intelligence Cooperation Organization Background」** The World Artificial Intelligence Cooperation Organization \(WAICO\) is an international organization focused on artificial intelligence \(AI\) established in July 2026. Proposed by China, it aims to counterbalance Western influence in AI governance and is headquartered in Shanghai, targeting the Global South. WAICO is seen as a rival to the US-led Pax Silica initiative, which focuses on global supply chains for rare-earth elements, semiconductors, and AI governance.
 
-**「Impact」** Investors in sectors related to import and export will be closely monitoring the implementation of these strategies, as they could significantly impact the profitability and growth prospects of companies in these industries.
+**「Impact」** The launch of the World Artificial Intelligence Cooperation Organization signifies a potential boost for AI-related sectors, as it aims to foster international collaboration and address global governance challenges in AI. Investors in AI companies may see increased opportunities for growth and cooperation, but should also be cautious about the risks associated with rapid technological advancements and global competition.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://news.ifeng.com/c/8p6jpckLS8c">news.ifeng.com/c/8p6jpckLS8c</a></li>
-<li><a href="https://c.m.163.com/news/a/KGHIGLHN05568W0A.html">5个必须、8项任务， 中 央 重要 会 议 细化明 年 经 济 工 作 ！ 最新看点来了</a></li>
-<li><a href="https://www.fxbaogao.com/detail/5185291">[ 中 国银河证券]： 中 央 经 济 工 作 会 议 解读： 2026 ... | 发现报告</a></li>
+<li><a href="https://en.wikipedia.org/wiki/World_Artificial_Intelligence_Cooperation_Organization">World Artificial Intelligence Cooperation Organization</a></li>
+<li><a href="https://grokipedia.com/page/World_Artificial_Intelligence_Cooperation_Organization">World Artificial Intelligence Cooperation Organization</a></li>
+<li><a href="https://factrail.ai/organizations/world-artificial-intelligence-cooperation-organization">World Artificial Intelligence Cooperation Organization</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Chinese Economy`, `#Central Economic Work Conference`, `#Import and Export Growth`, `#Economic Policy`
+**Tags**: `#Artificial Intelligence`, `#Global Cooperation`, `#Policy Shift`, `#China&\#x27;s Economy`, `#Stock Market`
 
 ---
 
 <a id="item-cn-macro-3"></a>
-### [Global Central Banks Raise Interest Rates](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaldxNlF5emRWeHFwbzd4ZE50UDYxZXVqeVNYQkUyZHRsZHItbkFQMDdWTWVPMFlvbzc2bzQ0NHZsM3poOWY0TEwydmp5cjVOZE1faGhnRWtxTVdMdmxzXy1SSFFGSFljdnpwX19jQUhzLVdVcjR2Q2JySGhqZ3Zua3lSZXQwdERDbkZZSg?oc=5) ⭐️ 7.0/10
+### [Central Economic Work Conference Analysis: Innovation and Pragmatic Efforts for Long-Term Development](https://news.google.com/rss/articles/CBMidkFVX3lxTFBaYU0xV05uOWVVTGk1N3AyTTFnZkpYQzhqRTYyclM2cFAwNVNkc0Z6WG4yRXpDYTVzVl8wQmZia0daM1BVTTBNT3FxcU5UMnlJQlZRRXZQdGx5U3kyS0lYbktPZnlhY0U2amFrUTFNV0oxZUVuWnc?oc=5) ⭐️ 7.0/10
 
-Central banks globally are increasing interest rates, reflecting a coordinated yet diverse approach to monetary policy. This trend is significant for understanding the Chinese economy and stock market dynamics.
+The Central Economic Work Conference emphasized innovation and pragmatic efforts for long-term development in China&\#x27;s economy. Key decisions and policies were announced, aiming to boost economic growth and stability.
 
-google\_news · Sohu · Dec 19, 01:26
+google\_news · 新华网 · Dec 19, 11:47
 
-**「Global Central Bank Actions and Monetary Policy Trends」** In recent weeks, central banks globally have been increasing interest rates, reflecting a coordinated yet diverse approach to monetary policy. The European Central Bank is anticipated to raise its key rate to 2.75% due to energy market pressures, while the Bank of England held its rates at 4% but signaled further increases. The Bank of Japan has also lifted interest rates, aiming to normalize them without hindering economic recovery. These actions are significant for understanding the broader economic context, including the Chinese economy and stock market.
+**「Background on Central Economic Work Conference」** The Central Economic Work Conference, held annually, is a significant event in China&\#x27;s economic calendar. It serves as a platform for the Chinese government to review the previous year&\#x27;s economic performance, analyze the current economic situation, and outline the key economic policies and goals for the upcoming year. The conference is attended by top leaders and officials, making it a crucial source for understanding the government&\#x27;s economic stance and policy directions. This year&\#x27;s conference, in particular, focused on innovation and pragmatic efforts for long-term development, reflecting the government&\#x27;s commitment to sustainable economic growth.
 
-**「Impact」** Investors should be aware that the varied approaches to interest rate hikes by different central banks may lead to unpredictable market movements, necessitating a cautious investment strategy.
+**「Impact」** Investors in the A-share market should pay close attention to the new policies and initiatives announced at the conference, as they may lead to shifts in market dynamics and sector performance.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html">Stock market news for Dec. 17, 2026</a></li>
-<li><a href="https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates">Bank of England holds interest rates at 4%, but hints... | The Guardian</a></li>
-<li><a href="https://www.bbc.com/news/articles/c5y4jj91yrlyo">Japan: BOJ lifts interest rate again, ending the year with most hikes...</a></li>
+<li><a href="https://m.bjnews.com.cn/detail/1769417155129647.html">三个“必须”读懂 2026 年 经 济 工 作</a></li>
+<li><a href="https://xinwen.bjd.com.cn/content/s693fe6dde4b06b6f7a7f810a.html">国际社 会 聚焦 中 央 经 济 工 作 会 议 ： 中 国 经 济 展现惊人韧性</a></li>
+<li><a href="https://www.21jingji.com/article/20251212/herald/164b30c5b56468009d8c8c00440e3dc6.html">21jingji.com/article/20251212/herald/164b30c5b56468009d8c8c00440...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Central Bank Operations`, `#Monetary Policy`, `#Interest Rates`, `#Global Economic Policy`, `#China&\#x27;s Economy`
+**Tags**: `#Chinese Economy`, `#Central Economic Work Conference`, `#Economic Policy`, `#Stock Market`
+
+---
+
+<a id="item-cn-macro-4"></a>
+### [2027 Focus on Expanding Domestic Demand and Prioritizing Employment in China](https://news.google.com/rss/articles/CBMiYEFVX3lxTE82LWgxZTI3ZXRmS0lSWmVVSnUwZ1pEZXl6LUpjY2ItZ2JWOUJNVGt6WUtyR0JWSU9uTUl3LW1YS014cUFBMVpxTzZ3c0ItXzdJT1NFNDRVRTRqT2ttZmdhaw?oc=5) ⭐️ 7.0/10
+
+The Chinese government is set to prioritize expanding domestic demand and employment in 2027, reflecting a significant policy shift. This move aims to bolster the domestic economy and job creation, potentially impacting various sectors and the stock market.
+
+google\_news · 财新周刊 · Dec 19, 10:07
+
+**「Background on China&\#x27;s Economic Policy Shift」** The policy shift towards focusing on expanding domestic demand and prioritizing employment in China for 2027 is a significant change in the country&\#x27;s economic strategy. This shift is likely influenced by the outcomes of the Central Economic Work Conference held in December 2026, where key economic directions for the following year were discussed and decided upon. The meeting focused on maintaining economic stability and fostering sustainable development, reflecting a shift from previous policies that emphasized export-led growth to a more balanced approach that includes domestic consumption and employment as key drivers of economic growth.
+
+**「Impact」** Investors should pay close attention to sectors that benefit from increased domestic spending and job creation, such as consumer goods and infrastructure. This policy shift may lead to a shift in market dynamics, favoring companies with strong domestic market presence.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.gov.cn/zhengce/202612/content_7088369.htm">勠力同心、奋发进取 牢牢把握发展主动权——从中央经济工作会议看2027年...</a></li>
+<li><a href="https://www.gov.cn/zhengce/202612/content_7088116.htm">推动经济持续向新向优向好发展——从中央政治局会议看2027年经济工作奋...</a></li>
+<li><a href="https://finance.sina.com.cn/stock/2026-12-11/doc-inkctemu6067760.shtml">中央经济工作会议定调2027：十大要点 20位专家深度解读</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese economy`, `#A-share market`, `#policy shift`, `#domestic demand`, `#employment`
+
+---
+
+<a id="item-cn-macro-5"></a>
+### [Chinese Economy Focuses on Production and Consumption Tax Reform](https://news.google.com/rss/articles/CBMikgFBVV95cUxObHM1ZEU4NWk3WVctcW9Dd09aYkxyLWZ2TVBHUDdiS1hmMzlNUDVsWmhidU8zY3BqTk9lcnVRcWloaXo5R1d3MTN4b29KTFpaUlB4RTJoTXprX1EyNU1qVnpaaC1xajhPaER0emlKLUFDeTlnNWRCdlUxZzllRGNWQkVnN3ZtVXlRWHptYldlVjFBdw?oc=5) ⭐️ 7.0/10
+
+China is reforming its consumption tax system to boost domestic demand, a significant policy adjustment expected to have a high impact on the domestic market and economy. This move deviates from the previous focus on production and aims to stimulate consumer spending.
+
+google\_news · 朝鮮日報中文版 · Dec 19, 07:10
+
+**「Background on China&\#x27;s Consumption Tax Reform」** The consumption tax reform in China is a significant policy adjustment that is expected to have a high impact on the domestic market and economy. This reform, which is one of the most important reforms in China in the past 30 years, aims to transform the country from a production-oriented society to a consumption-oriented one. It is a landmark event that may have long-lasting effects extending up to 50 years. The reform focuses on establishing a digital tax system, improving direct and indirect tax systems, perfecting local tax systems, standardizing tax support policies, and enhancing tax collection and administration systems. It is crucial to consider the impact of this reform to optimize the central-local fiscal relationship while improving the local tax system.
+
+**「Impact」** The reform in the consumption tax system is likely to increase consumer spending, benefiting sectors such as retail and consumer goods. Investors should monitor the implementation details and potential changes in consumer behavior.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://user.guancha.cn/main/content?id=1791284">消 费 税 改 革 ， 影 响 未来50年的大事_风闻</a></li>
+<li><a href="http://ipft.ruc.edu.cn/yjcg/sdpl/7647205622cb4bffa0ee0f394c1ec857.htm">财 税 研究所</a></li>
+<li><a href="https://www.jjckb.cn/20261214/3c3ebac4bcea4c16bb43d4a652dfcb30/c.html">jjckb.cn/20261214/3c3ebac4bcea4c16bb43d4a652dfcb30/c.html</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese economy`, `#consumption tax reform`, `#domestic demand`, `#policy adjustment`
 
 ---
 
 ## Global Market
 
 <a id="item-global-market-1"></a>
-### [The Fed&\#x27;s Interest Rate Signaling Overhaul](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html) ⭐️ 7.0/10
+### [The Fed&\#x27;s Rethinking of Interest Rate Projections](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html) ⭐️ 7.0/10
 
-The Federal Reserve is contemplating significant changes to its interest rate signaling method, the &\#x27;dot plot,&\#x27; which could have a substantial impact on financial markets. Under new Fed Chairman Kevin Warsh, the projections face an uncertain future, with discussions ranging from subtle tweaks to moderate remakes to even abolishing the dot plot. This reevaluation of the Fed&\#x27;s communication strategy is set to begin reporting findings at Federal Open Market Committee meetings starting in January 2027.
+The Federal Reserve is contemplating significant changes to its &\#x27;dot plot&\#x27; interest rate projections, which could alter market interpretations of central bank policy. Under new Chairman Kevin Warsh, the projections are facing uncertainty, with some officials advocating for potential tweaks, moderate remakes, or even abolition. This shift in communication strategy could lead to increased reliance on policymakers&\#x27; public speeches and news conferences.
 
 rss · CNBC Finance · Dec 18, 17:11
 
-**「Background on the Federal Reserve&\#x27;s Dot Plot and Communication Strategy」** The Federal Reserve&\#x27;s &\#x27;dot plot&\#x27; has been a key tool for investors and analysts to gauge the central bank&\#x27;s interest rate expectations. Introduced by former Chairman Ben Bernanke in 2012, the dot plot provides a grid of individual officials&\#x27; expectations for the future path of rates. This tool has been a part of the broader Summary of Economic Projections \(SEP\), which includes outlooks for GDP, inflation, and unemployment. However, under new Chairman Kevin Warsh, there is a reevaluation of the dot plot and its potential replacement, as Warsh advocates for a broader rethinking of how the Fed communicates with the public. This shift in communication strategy could have significant implications for financial markets and the effectiveness of the Fed&\#x27;s policy decisions.
+**「Background on the Federal Reserve&\#x27;s Dot Plot」** The Federal Reserve&\#x27;s &\#x27;dot plot&\#x27; has been a key tool for investors and analysts to gauge the central bank&\#x27;s interest rate expectations. Introduced by former Chairman Ben Bernanke in 2012, the dot plot is a grid that displays individual officials&\#x27; expectations for the future path of rates. This tool has been a part of the broader Summary of Economic Projections \(SEP\), which includes outlooks for GDP, inflation, and unemployment. The SEP has been in place since 2007, aimed at enhancing Fed transparency. However, under new Chairman Kevin Warsh, there is a reevaluation of the dot plot&\#x27;s effectiveness and its potential impact on policy flexibility. This reevaluation is part of a broader review of the Fed&\#x27;s communication strategy, with discussions on whether to tweak, overhaul, or even abolish the dot plot.
 
-**「Impact on Financial Markets」** The potential overhaul of the Federal Reserve&\#x27;s &\#x27;dot plot&\#x27; could lead to increased uncertainty in financial markets. As the dot plot is a key guide for interest rate expectations, its removal could result in greater reliance on policymakers&\#x27; public speeches and news conferences, potentially causing market volatility and uncertainty.
+**「Impact on Market Interpretation」** The potential overhaul of the Federal Reserve&\#x27;s &\#x27;dot plot&\#x27; interest rate projections could lead to increased uncertainty in market interpretation of central bank policy. This is because the dot plot is a key tool for investors and analysts to gauge the Fed&\#x27;s future rate path. Without it, markets may place greater emphasis on policymakers&\#x27; public speeches, potentially leading to more volatility and uncertainty in financial markets.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://www.simianx.ai/stories/fed-dot-plot-history-every-projection-since-2012">Fed Dot Plot History: Every Projection vs Reality Since 2012</a></li>
-<li><a href="https://econvitals.org/tools/fed-dot-plot/">Fed Dot Plot — Tools — Econvitals</a></li>
-<li><a href="https://www.britannica.com/money/what-is-the-fed-dot-plot">Fed Dot Plot | Interpreting the FOMC’s Summary of Economic ... Fed Dot Plot (FOMC) Latest and History | Median Rate Path and ... The Fed - September 17, 2025: FOMC Projections materials ... The Fed - Anchored to the Dot Plot: Central Bank Projections ... FOMC Summary of Economic Projections for the Fed Funds Rate ...</a></li>
-<li><a href="https://www.babypips.com/forexpedia/fed-dot-plot">Fed Dot Plot Definition | Forexpedia™ by Babypips.com</a></li>
-<li><a href="https://www.youtube.com/watch?v=WgW3K-VUiX0">Something Is About To RESET The Entire Stock Market … - YouTube</a></li>
-<li><a href="https://timothysykes.com/blog/fed-dot-plot/">Fed Dot Plot : What It Means for Traders in 2025</a></li>
-<li><a href="https://www.bloomberg.com/news/videos/2026-12-10/fed-hikes-as-warsh-signals-communication-changes-video">Watch Fed Hikes as Warsh Signals Communication Changes</a></li>
-<li><a href="https://squawknews.com/news/1037916-warsh-commits-to-more-noise-less-signal">Warsh commits to more noise, less signal - SquawkNews</a></li>
-<li><a href="https://post-marriage.com/three-words-from-kevin-warsh-have-wall-street-wondering-how-far-the-fed-will-go-with-rate-hikes/">Three words from Kevin Warsh have Wall Street wondering how far...</a></li>
+<li><a href="https://www.britannica.com/money/what-is-the-fed-dot-plot">Fed Dot Plot | Interpreting the FOMC’s Summary of Economic ... The Fed - September 17, 2025: FOMC Projections materials ... The Fed - Anchored to the Dot Plot: Central Bank Projections ... FOMC Summary of Economic Projections for the Fed Funds Rate ... Fed Dot Plot (FOMC) Latest and History | Median Rate Path and ...</a></li>
+<li><a href="https://www.americancentury.com/insights/connecting-the-dots-fed-dot-plot-interest-rates/">Fed Dot Plot Guide: What It May Mean for Rates in 2026</a></li>
+<li><a href="https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot">December 2026 Fed Dot Plot Implications for Bonds ... - Bondsavvy</a></li>
+<li><a href="https://www.federalreserve.gov/econres/feds/anchored-to-the-dot-plot-central-bank-projections-and-interest-rate-expectations.htm">The Fed - Anchored to the Dot Plot: Central Bank Projections ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Federal Reserve`, `#Interest Rates`, `#Central Bank Policy`, `#Financial Markets`, `#Communication Strategy`
+**Tags**: `#Federal Reserve`, `#Interest Rates`, `#Central Bank Policy`, `#Market Analysis`, `#Economic Communication`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [Nvidia Board&\#x27;s Consultation with US National Security Officials](https://reut.rs/4jNGuGj) ⭐️ 7.0/10
+### [New York Fed President Discusses AI-Driven Inflation and Higher Interest Rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) ⭐️ 7.0/10
 
-Nvidia&\#x27;s board sought consultation with US national security officials prior to the return of CEO Huang, a pivotal figure in the global financial markets.
+New York Fed President John Williams has indicated that AI-driven demand in the economy is likely to push up prices and necessitate higher interest rates. This stance contrasts with the White House&\#x27;s belief that supply shocks should allow the Fed to ease monetary policy. Williams expects inflation to cool in the coming years due to more restrictive Fed policies and the waning impact of supply shocks.
 
-rss · 路透社 Reuters · Dec 19, 02:55
+rss · CNBC Finance · Dec 18, 19:54
 
-**「Background on Nvidia&\#x27;s Board Consultation with US National Security Officials」** Nvidia, a leading technology company, has been under scrutiny following reports of CEO Jensen Huang&\#x27;s involvement in sexual relationships with foreign nationals, including Alice Huang, who is believed to be a Chinese spy by US intelligence officials. Huang resigned briefly after acknowledging his infidelity but was later reinstated as President and CEO. Prior to his return, the Nvidia board conducted a thorough consultation with US government officials to ensure that his return did not pose any national security risks. This situation highlights the complex interplay between corporate governance and national security in the technology sector.
+**「Background on John Williams and the Federal Reserve&\#x27;s Role」** John C. Williams, the President of the Federal Reserve Bank of New York, has been a key figure in the Federal Reserve&\#x27;s monetary policy decisions. Since his appointment in 2018, Williams has served as the vice chair and a permanent voting member of the Federal Open Market Committee \(FOMC\), playing a crucial role in setting the federal funds rate. His background as an economist has equipped him with the expertise to analyze economic trends and inflationary pressures. The Federal Reserve, as the central banking system of the United States, is responsible for formulating monetary policy to achieve stable prices and maximum employment. Williams&\#x27; comments on AI-driven inflation and the potential need for higher interest rates reflect the ongoing debate within the central bank on how to address these new economic challenges.
 
-**「Impact」** This action could have significant implications for the technology sector, potentially affecting equities, bonds, commodities, and currencies.
+**「Market Expectations Shifted」** The comments by New York Fed President John Williams on AI-driven inflation and the potential need for higher interest rates have shifted market expectations. His views on the persistent demand shock from AI-related investments and spending have led to an increased probability of another interest rate hike in January, as indicated by the CME Group&\#x27;s FedWatch tool.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports">Nvidia ’s Jensen Huang ‘admits to more affairs with foreign nationals</a></li>
-<li><a href="https://economictimes.indiatimes.com/news/international/world-news/nvidia-board-reinstates-jensen-huang-as-president-and-ceo-read-the-full-statement/articleshow/136106514.cms">Nvidia board reinstates Jensen Huang as President and CEO: Read...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">Howard Lutnick testimony live updates: Nvidia chip exports</a></li>
+<li><a href="https://en.wikipedia.org/wiki/John_C._Williams_%28economist%29">John C. Williams (economist) - Wikipedia</a></li>
+<li><a href="https://www.newyorkfed.org/research/economists/williams">John Williams - FEDERAL RESERVE BANK of NEW YORK</a></li>
+<li><a href="https://www.newyorkfed.org/aboutthefed/orgchart/williams">Office of the President - Federal Reserve Bank of New York</a></li>
+<li><a href="https://homesiber.com/article/ai-boom-and-interest-rates-will-ai-lower-inflation-and-interest-rates">AI Boom and Interest Rates : Will AI Lower Inflation and Interest ...</a></li>
+<li><a href="https://www.linkedin.com/posts/brenda-vingiello-cfa-a934a12_inflation-interestrates-ai-activity-7201988301329686529-qbId">Brenda Vingiello, CFA on LinkedIn: # inflation # interestrates # ai ...</a></li>
+<li><a href="https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html">Kevin Warsh faces a tougher Fed inflation test than Greenspan...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Technology`, `#Corporate Governance`, `#National Security`, `#Equities`, `#Commodities`
+**Tags**: `#Inflation`, `#Interest Rates`, `#AI in Economy`, `#Central Bank Policy`, `#Market Expectations`
 
 ---
 
 <a id="item-global-market-3"></a>
-### [US Imposes Sanctions on Iran&\#x27;s Petroleum and Petrochemical Trade](https://reut.rs/4D8pkdV) ⭐️ 7.0/10
+### [US Senate to Investigate Trump&\#x27;s Role in Iran War](https://reut.rs/3XPx8RN) ⭐️ 7.0/10
 
-The United States has imposed new sanctions on Iran, specifically targeting the trade of petroleum and petrochemical products. This action is expected to have a significant impact on global markets, particularly for commodities and currencies closely tied to Iran&\#x27;s oil sector.
+The US Senate is set to investigate how former President Trump led the United States into war with Iran, as announced by a senior lawmaker. This development could have significant implications for global financial markets.
 
-rss · 路透社 Reuters · Dec 19, 00:31
+rss · 路透社 Reuters · Dec 19, 11:27
 
-**「Background on US Sanctions Against Iran」** The United States has a history of imposing sanctions on Iran, with the earliest known sanctions dating back to 1995 when the US banned aviation companies from selling aircraft and repair parts to Iranian airlines. These sanctions have evolved over the years, with recent reports indicating that the US has sanctioned four Indian firms for importing petroleum and petrochemical products from Iran, knowingly engaging in transactions that violate US sanctions against the country. This history of sanctions reflects the ongoing geopolitical tensions between the US and Iran, particularly in the areas of trade and energy.
+**「Background on the US Senate Investigation into Trump&\#x27;s Role in the Iran War」** The US Senate is set to investigate the circumstances surrounding former President Trump&\#x27;s decision to lead the United States into war with Iran. This investigation will examine the origins of the war, the role of advisors, and the failure to consult with key NATO allies. The probe is expected to scrutinize the decision-making process and its implications for US foreign policy. This comes amidst ongoing tensions in the region and could have significant geopolitical implications.
 
-**「Impact」** The sanctions are likely to lead to a decrease in Iran&\#x27;s oil exports, affecting global oil supply and potentially driving up oil prices. This could also have a ripple effect on the value of the Iranian rial and other currencies tied to the oil market.
+**「Impact」** The investigation could lead to increased market volatility and uncertainty, as investors react to the potential political and geopolitical consequences of the probe.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/United_States_sanctions_against_Iran">United States sanctions against Iran - Wikipedia</a></li>
-<li><a href="https://www.livemint.com/news/india/us-sanctions-4-indian-firms-under-operation-economic-outcast-who-are-they-why-are-they-targeted-11787651392071.html">US sanctions 4 Indian firms under Operation Economic Outcast: Who...</a></li>
-<li><a href="https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXcDhydURoRVBqdnAxRE9YY3ppZ0FQAQ?hl=en-IN&amp;gl=IN&amp;ceid=IN:en">See the latest updates, context and perspectives about this story.</a></li>
+<li><a href="https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/">US Senate will probe how Trump took US to war in Iran, senior ...</a></li>
+<li><a href="https://www.yahoo.com/news/politics/articles/exclusive-us-senate-probe-trump-110330187.html?fr=sycsrp_catchall">Exclusive-US Senate will probe how Trump took US to war in ...</a></li>
+<li><a href="https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms">US Senate Iran war inquiry: US Senate will probe how Trump ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#sanctions`, `#Iran`, `#petroleum`, `#commodities`, `#currency`
+**Tags**: `#US Senate`, `#Trump`, `#Iran`, `#Investigation`, `#Geopolitical Events`
 
 ---
 
 <a id="item-global-market-4"></a>
-### [US Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case](https://reut.rs/3YDb4tK) ⭐️ 7.0/10
+### [Nvidia Board&\#x27;s Consultation with US National Security Officials](https://reut.rs/4jNGuGj) ⭐️ 7.0/10
 
-The US labor board has overturned a ban on mandatory anti-union meetings in a case involving UPS. This decision affects labor relations and may impact the operations of UPS, a major company, potentially altering labor policies and market dynamics.
+Nvidia&\#x27;s board sought consultation with US national security officials ahead of the return of Huang, a key figure in the company. This move, which precedes Huang&\#x27;s return, has significant implications for global financial markets, especially in the context of international relations and technology policy.
 
-rss · 路透社 Reuters · Dec 18, 21:35
+rss · 路透社 Reuters · Dec 19, 02:55
 
-**「Background on United States Labor Law」** The United States labor law has a rich history, with significant developments shaping the labor landscape. After the abolition of slavery, labor laws in the United States continued to evolve. The labor movement has played a crucial role in raising the nation&\#x27;s standard of living and contributing to economic and political democracy. The history of labor law includes milestones such as the establishment of Labor Day and the fight for shorter work weeks, reflecting the ongoing struggle for workers&\#x27; rights and better working conditions. These historical contexts provide a foundation for understanding the recent decision by the US labor board to overturn a ban on mandatory anti-union meetings in a case involving UPS.
+**「Background on Nvidia Board&\#x27;s Consultation with US National Security Officials」** Nvidia&\#x27;s board has a history of establishing committees to oversee national security policies and export control compliance. This includes the creation of the National Security and Export Control Oversight Committee, which was announced on November 17, 2026. This committee is responsible for board-level oversight of the company&\#x27;s national security policies, export control compliance, and global trade risk management. The recent consultation with US national security officials prior to the return of Jensen Huang, a key figure in the company, is in line with this ongoing commitment to national security and compliance.
 
-**「Impact on Labor Policies and Market Dynamics」** The overturning of the ban on mandatory anti-union meetings by the US labor board is expected to have a significant impact on labor policies and market dynamics. This decision could lead to increased pressure on companies to hold such meetings, potentially affecting unionization efforts and labor relations across various industries.
+**「Impact」** The consultation between Nvidia&\#x27;s board and US national security officials is likely to influence international technology policies and market dynamics, potentially affecting the valuation and investment trends in the technology sector.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/United_States_labor_law">United States labor law - Wikipedia</a></li>
-<li><a href="https://www.dol.gov/general/laborday/history">History of Labor Day | U . S . Department of Labor</a></li>
-<li><a href="https://www.history.com/articles/five-day-work-week-labor-movement">The 5-Day Work Week: How We Got Here | HISTORY</a></li>
-<li><a href="https://www.reuters.com/business/world-at-work/us-labor-board-overturns-ban-mandatory-anti-union-meetings-ups-case-2026-12-18/">US labor board overturns ban on mandatory anti-union meetings ...</a></li>
-<li><a href="https://news.bloomberglaw.com/daily-labor-report/ups-illegally-terminated-union-dissident-labor-board-rules">UPS Illegally Terminated Union Dissident, Labor Board Rules US labor board overturns ban on mandatory anti-union meetings ... Board Decisions - National Labor Relations Board NATIONAL LABOR RELATIONS BOARD V. UPS SUPPLY CHAIN SOLUTIONS ... NLRB Regions 20 and 32 Win Injunction Requiring UPS Supply ... NOT FOR PUBLICATION FILED</a></li>
-<li><a href="https://www.newsbreak.com/reuters-555486/5078434441526-us-labor-board-overturns-ban-on-mandatory-anti-union-meetings-in-ups-case">US labor board overturns ban on mandatory anti-union meetings ...</a></li>
+<li><a href="https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/">Nvidia board consulted US national security officials before ...</a></li>
+<li><a href="https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee">NVIDIA Board of Directors Establishes National Security and ...</a></li>
+<li><a href="https://www.thehindu.com/sci-tech/technology/nvidia-board-consulted-us-national-security-officials-before-jensen-huangs-return/article71833963.ece">Nvidia board consulted U.S. national security officials ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Labor Relations`, `#UPS`, `#US Labor Board`, `#Union Meetings`, `#Market Dynamics`
+**Tags**: `#Technology`, `#Global Markets`, `#Nvidia`, `#US National Security`, `#Board Decisions`
 
 ---
 
 <a id="item-global-market-5"></a>
-### [EU and UK to Delay Electric Vehicle Trade Deal by Two Years](https://reut.rs/4jTfEer) ⭐️ 7.0/10
+### [Trump Threatens Military Withdrawal from South Korea](https://reut.rs/49y9D28) ⭐️ 7.0/10
 
-The European Union \(EU\) and the United Kingdom \(UK\) are expected to agree on a two-year delay to the post-Brexit electric vehicle \(EV\) trade deal to avoid tariffs. This decision comes as a deviation from expectations and aims to prevent potential trade barriers in the EV sector.
+U.S. President Trump has threatened to withdraw troops from South Korea unless Seoul agrees to pay more for their presence. This action could escalate geopolitical tensions in the region and potentially impact global financial markets.
 
-rss · 路透社 Reuters · Dec 18, 21:19
+rss · 路透社 Reuters · Dec 19, 01:04
 
-**「Background on EU-UK Electric Vehicle Trade Deal」** Following the UK&\#x27;s withdrawal from the EU, a Trade and Cooperation Agreement \(TCA\) was signed, which includes transitional product-specific rules for electric batteries and electric vehicles. This agreement has been in effect since May 1, 2021. In December 2023, the UK and EU agreed to extend trade rules on electric vehicles until the end of 2026 to avoid tariffs and keep costs down for manufacturers and consumers. The UK is the EU&\#x27;s largest market for new vehicle exports and the biggest export market for EU-made battery-electric vehicles.
+**「Historical Context」** The geopolitical tensions between the United States and South Korea have been a point of concern for global financial markets. In the past, events such as the surprise imposition and reversal of martial law in South Korea by President Yoon Suk Yeol in 2024 and the economic implications of political instability have led to market fluctuations. These historical events highlight the sensitivity of the region to geopolitical developments, which can have significant impacts on global financial markets.
 
-**「Impact」** The delay in the EV trade deal is likely to have a significant impact on the automotive industry, potentially easing supply chain disruptions and reducing costs for EV manufacturers in both the EU and the UK.
+**「Impact」** The threat of military withdrawal could lead to increased uncertainty in the region, affecting investor sentiment and potentially causing volatility in global financial markets, particularly in Asia.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/757643/EPRS_ATA%282024%29757643_EN.pdf">EU – UK rules of origin for electric vehicles and batteries</a></li>
+<li><a href="https://www.afr.com/world/asia/how-south-korea-s-whirlwind-stint-of-martial-law-jolted-markets-20241204-p5kvpy">South Korea martial law: President Yoon Suk Yeol shock ...</a></li>
+<li><a href="https://thediplomat.com/2024/12/the-economic-costs-of-delaying-the-impeachment-of-south-korean-president-yoon/">The Economic Costs of Delaying the Impeachment of South ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Geopolitical Tensions`, `#Military Withdrawal`, `#Global Economy`, `#Central Banks`, `#Currencies`
+
+---
+
+<a id="item-global-market-6"></a>
+### [US Imposes Sanctions on Iran&\#x27;s Petroleum and Petrochemical Products Trade](https://reut.rs/4D8pkdV) ⭐️ 7.0/10
+
+The United States has imposed new sanctions on Iran, specifically targeting the trade of petroleum and petrochemical products. This action is expected to impact global oil markets and geopolitical relations.
+
+rss · 路透社 Reuters · Dec 19, 00:31
+
+**「Background on US Sanctions on Iran&\#x27;s Petroleum and Petrochemical Products Trade」** The United States has a history of imposing sanctions on Iran, particularly in relation to its petroleum and petrochemical products trade. These sanctions are part of a broader strategy to address concerns over Iran&\#x27;s nuclear program and its regional influence. Previous sanctions have targeted entities involved in the trade of Iranian crude oil, petroleum products, and petrochemical products, including terminal operators, port agents, shippers, brokers, and service providers. The latest round of sanctions, as reported by the State Department, is part of Operation Economic Outcast, a whole-of-government campaign aimed at severing economic support for activities deemed harmful to international security and stability.
+
+**「Impact」** The sanctions are likely to lead to a decrease in Iran&\#x27;s oil exports, potentially causing a rise in global oil prices and increasing geopolitical tensions in the region.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/">Sanctioning Iran’s Trade in Petroleum Products and ...</a></li>
+<li><a href="https://www.state.gov/releases/office-of-the-spokesman/2025/10/sanctioning-entities-trading-in-iranian-petroleum-and-petrochemicals/">Sanctioning Entities Trading in Iranian Petroleum and ...</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target">New US sanctions on Iran’s oil trade: What are they, whom do ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Sanctions`, `#Iran`, `#Oil Markets`, `#Geopolitical`, `#Commodities`
+
+---
+
+<a id="item-global-market-7"></a>
+### [US Aviation Telecom Outage Leads to Significant Oversight Changes](https://reut.rs/4u57hB6) ⭐️ 7.0/10
+
+The United States government is implementing significant oversight changes in the aviation sector following a telecom outage in the aviation industry. This regulatory adjustment comes in response to the recent disruption and is expected to have a substantial impact on the aviation industry and potentially other related sectors.
+
+rss · 路透社 Reuters · Dec 18, 23:43
+
+**「Background on Aviation Telecom Outage and Regulatory Changes」** The recent aviation telecom outage in the United States, which led to a nearly five-hour nationwide ground stop, has prompted significant oversight changes. This outage, similar to the 2023 FAA system outage, resulted in extensive flight cancellations and disruptions across the aviation industry. The Federal Aviation Administration \(FAA\) issued a nationwide ground stop on November 13, 2026, when a communications failure in Chicago was found to be affecting multiple control centers across the National Airspace System. This event highlights the critical need for robust telecommunications infrastructure in the aviation sector and the importance of timely regulatory adjustments to ensure safety and efficiency. For more information, refer to the following sources: \[2026 FAA nationwide ground stop - Wikipedia\]\(https://en.wikipedia.org/wiki/2026\_FAA\_nationwide\_ground\_stop\), \[U.S. making &\#x27;significant oversight changes&\#x27; after aviation telecom outage - CNBC\]\(https://www.cnbc.com/2026/12/18/us-making-significant-oversight-changes-after-aviation-telecom-outage.html\), and \[US Making &\#x27;Significant Oversight Changes&\#x27; After Aviation Telecom Outage - GV Wire\]\(https://gvwire.com/2026/12/18/us-making-significant-oversight-changes-after-aviation-telecom-outage/\).
+
+**「Impact」** The introduction of these significant oversight changes is likely to lead to increased safety standards and operational efficiencies in the aviation industry, potentially affecting airlines, airports, and telecommunications providers.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/2026_FAA_nationwide_ground_stop">2026 FAA nationwide ground stop - Wikipedia</a></li>
+<li><a href="https://www.cnbc.com/2026/12/18/us-making-significant-oversight-changes-after-aviation-telecom-outage.html">U.S. making &#x27;significant oversight changes&#x27; after aviation ...</a></li>
+<li><a href="https://gvwire.com/2026/12/18/us-making-significant-oversight-changes-after-aviation-telecom-outage/">US Making &#x27;Significant Oversight Changes&#x27; After Aviation ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#aviation`, `#regulatory change`, `#telecommunications`, `#US government`, `#aviation industry`
+
+---
+
+<a id="item-global-market-8"></a>
+### [Yemen Houthi Rebels Attack Saudi Energy Facilities](https://reut.rs/4DseSOP) ⭐️ 7.0/10
+
+Yemen&\#x27;s Houthi rebels have claimed responsibility for attacks on energy facilities across Saudi Arabia, potentially impacting global energy markets and geopolitical relations.
+
+rss · 路透社 Reuters · Dec 18, 23:27
+
+**「Background on Yemen&\#x27;s Houthi Rebels and Conflict with Saudi Arabia」** The Houthi rebels, officially known as Ansar Allah or Ansarullah, are a Zaydi revivalist and Shia Islamist political and paramilitary organization that emerged in Yemen in the 1990s. They are predominantly made up of Zaydis and are backed by Iran. The Houthis have been involved in a long-standing conflict with the Yemeni government, which escalated in 2014 when they took control of parts of the country, including the capital, Sanaa. This conflict has since involved Saudi Arabia, which leads a coalition of countries fighting against the Houthis. The Houthis have been accused of launching attacks on Saudi Arabian territory, including energy facilities, which has led to tensions in the region and concerns about the stability of global energy markets.
+
+**「Impact」** The attacks could lead to supply disruptions in the global oil market, affecting prices and potentially triggering a broader geopolitical response.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Houthis">Houthis - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Houthi_takeover_of_Yemen">Houthi takeover of Yemen - Wikipedia Houthi insurgency in Yemen | Yemeni history | Britannica A simple guide to the Yemen conflict - Al Jazeera Two Decades of Transformation: The Houthis’ Emergence from ...</a></li>
+<li><a href="https://www.britannica.com/topic/Houthi-movement">Houthi movement (Ansar Allah) | Yemen, Religion, History ... Top Stories The Houthis - Middle East Institute Houthi takeover of Yemen - Wikipedia Houthi insurgency in Yemen | Yemeni history | Britannica A simple guide to the Yemen conflict - Al Jazeera Two Decades of Transformation: The Houthis’ Emergence from ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Geopolitical Event`, `#Energy Market`, `#Saudi Arabia`, `#Yemen Houthis`, `#Military Conflict`
+
+---
+
+<a id="item-global-market-9"></a>
+### [Power Cuts in Russian-Controlled Regions](https://reut.rs/4knleY2) ⭐️ 7.0/10
+
+Officials report widespread power cuts in Crimea, Kherson, and Zaporizhzhia, regions controlled by Russia. The outages are attributed to energy shortages and could impact local economies and global markets.
+
+rss · 路透社 Reuters · Dec 18, 23:11
+
+**「Background on Power Cuts in Russian-Controlled Regions」** The regions of Crimea, Kherson, and Zaporizhzhia have been experiencing power cuts, a situation that has been reported by officials. This follows a series of strikes by Ukraine, which have disrupted fuel supplies and power infrastructure in the occupied areas of Crimea. The impact of these power cuts could be significant, affecting both the local economies and potentially global markets, especially in terms of energy supply and geopolitical tensions. Previous reports have indicated that the situation in these regions has been volatile, with disruptions to energy supplies and infrastructure being a recurring issue.
+
+**「Impact」** The power cuts in these regions may disrupt supply chains and affect energy markets, potentially leading to increased energy prices globally.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://theins.press/en/economics/295517">Crimea unplugged: The Russian-occupied peninsula’s businesses ...</a></li>
+<li><a href="https://www.kyivpost.com/post/81728">Ukraine Strikes Disrupt Fuel and Power in Occupied Crimea</a></li>
+<li><a href="https://antigua.news/2026/12/19/crimea-kherson-zaporizhzhia-power-outage-december-2026">Power cuts hit Crimea and Russian-held areas of southern ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Geopolitical Events`, `#Energy Crisis`, `#Russia`, `#Ukraine`, `#Market Implications`
+
+---
+
+<a id="item-global-market-10"></a>
+### [Brazil Data Center Industry at Risk of Losing 15B in Investments](https://reut.rs/3Yf1ayn) ⭐️ 7.0/10
+
+Brazil&\#x27;s data center industry is facing a potential loss of 15 billion in investments due to delayed tax incentives. This development affects the industry&\#x27;s growth and could have broader economic implications for the country.
+
+rss · 路透社 Reuters · Dec 18, 22:39
+
+**「Brazil&\#x27;s Data Center Industry Growth and Market Outlook」** Brazil&\#x27;s data center industry has been experiencing significant growth, with the country counting 535 data centers as interest in new projects continues to rise. A survey conducted in September 2026 indicated that 83.8% of respondents rated the outlook for data center investment in 2026 as high or very high, up from 76% in the 2025 survey. Additionally, the Brazil Data Center Market is estimated to grow from 2.20 thousand megawatts in 2026 to 9.43 thousand megawatts by 2032, driven by factors such as an export-oriented AI compute campus at Pecém and the enacted Redata tax regime. This growth trajectory highlights the industry&\#x27;s potential and the impact of policies like tax incentives on investment decisions.
+
+**「Impact」** The delay in tax incentives is likely to lead to a significant reduction in investments in Brazil&\#x27;s data center industry, potentially slowing down its growth and affecting the country&\#x27;s digital infrastructure development.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://valorinternational.globo.com/business/news/2026/12/15/brazil-counts-535-data-centers-as-interest-in-new-projects-grows.ghtml">Brazil counts 535 data centers as interest in new projects grows</a></li>
+<li><a href="https://www.mordorintelligence.com/industry-reports/brazil-data-center-market">Brazil Data Center Market Size &amp; Share Outlook to 2032</a></li>
+<li><a href="https://southandes.com/content/uploads/imap-brazil-data-center-sector-report-march-2025.pdf">Data Centers Sector Report - southandes.com</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Brazil`, `#Investment`, `#Tax Incentives`, `#Data Centers`, `#Economic Impact`
+
+---
+
+<a id="item-global-market-11"></a>
+### [US Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case](https://reut.rs/3YDb4tK) ⭐️ 7.0/10
+
+The US labor board has overturned a ban on mandatory anti-union meetings in a case involving UPS. This decision affects UPS and potentially other companies with similar policies.
+
+rss · 路透社 Reuters · Dec 18, 21:35
+
+**「Background on the National Labor Relations Board and Labor Relations in the United States」** The National Labor Relations Board \(NLRB\) is an independent federal agency responsible for enforcing U.S. labor laws related to collective bargaining and unfair labor practices. Established under the National Labor Relations Act of 1935, the NLRB oversees elections for labor union representation and investigates unfair labor practices. The labor history of the United States is marked by significant developments, including the creation of the Women in Industry group during the Great Depression, which aimed to develop standards for women working in war-related industries. The NLRB has a long history of enforcing the National Labor Relations Act, ensuring employees&\#x27; rights to collective bargaining.
+
+**「Impact」** The reversal of the ban may lead to increased labor tensions and could impact UPS&\#x27;s labor relations, potentially affecting its operations and financial performance.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/National_Labor_Relations_Board">National Labor Relations Board - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Labor_history_of_the_United_States">Labor history of the United States - Wikipedia</a></li>
+<li><a href="https://www.nlrb.gov/about-nlrb/who-we-are/our-history">About NLRB - Our History | National Labor Relations Board</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Labor Relations`, `#Corporate Policy`, `#Union`, `#UPS`
+
+---
+
+<a id="item-global-market-12"></a>
+### [EU and UK to Delay Electric Vehicle Trade Deal by Two Years](https://reut.rs/4jTfEer) ⭐️ 7.0/10
+
+The European Union \(EU\) and the United Kingdom \(UK\) are anticipated to agree on a two-year postponement of the electric vehicle \(EV\) trade deal following Brexit. This decision aims to prevent the imposition of tariffs on EVs, which could impact the automotive industry and global trade.
+
+rss · 路透社 Reuters · Dec 18, 21:19
+
+**「Background on EU-UK Electric Vehicle Trade Deal」** The EU and the UK have been key automotive trading partners, especially in the electric vehicle \(EV\) sector. Following the UK&\#x27;s exit from the EU, the two parties concluded a Trade and Cooperation Agreement. This agreement included commitments to increase the EU and UK content in the EVs and EV batteries they trade, aiming to avoid tariffs. The extension of trade rules on electric vehicles until the end of 2026 was announced to keep costs down for manufacturers and consumers. This decision reflects the ongoing efforts to maintain a stable trade relationship between the EU and the UK in the automotive industry.
+
+**「Impact」** The delay in the EV trade deal is expected to have a concrete impact on the automotive industry, potentially avoiding significant financial burdens due to tariffs. This could also influence global trade dynamics, particularly in the EV sector.
+
+<details><summary>References</summary>
+<ul>
 <li><a href="https://www.gov.uk/government/news/tariffs-on-electric-vehicles-avoided-as-uk-and-eu-extend-trade-rules">Tariffs on electric vehicles avoided as UK and EU extend ...</a></li>
+<li><a href="https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/757643/EPRS_ATA%282024%29757643_EN.pdf">EU – UK rules of origin for electric vehicles and batteries</a></li>
 <li><a href="https://www.acea.auto/fact/fact-sheet-eu-uk-vehicle-trade-2/">Fact sheet: EU-UK vehicle trade - ACEA - European Automobile ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#EU-UK Trade`, `#Electric Vehicles`, `#Brexit`, `#Automotive Industry`, `#Global Trade`
+**Tags**: `#EU-UK Trade`, `#Electric Vehicles`, `#Brexit`, `#Global Trade`, `#Automotive Industry`
 
 ---
 
-<a id="item-global-market-6"></a>
-### [Russia&\#x27;s Fuel Subsidies Reach Record High](https://reut.rs/4knOM7O) ⭐️ 7.0/10
+<a id="item-global-market-13"></a>
+### [Microsoft Accelerates Post-Quantum Encryption Overhaul](https://reut.rs/4AuEHL2) ⭐️ 7.0/10
 
-Russia&\#x27;s fuel subsidies are expected to reach a yearly record high, potentially forcing the government to cut payments. This development, driven by the distorted oil and fuel markets and the record-high international diesel and gasoline prices due to the Iran war, may impact the government&\#x27;s financial stability and potentially influence global markets.
+Microsoft has expedited its post-quantum encryption transformation in response to the NSA&\#x27;s warning about AI threats. This action is significant for global financial markets, especially concerning central banks and technology companies.
 
-rss · 路透社 Reuters · Dec 18, 14:07
+rss · 路透社 Reuters · Dec 18, 20:31
 
-**「Background on Russia&\#x27;s Fuel Subsidies」** Russia has implemented a damper mechanism since 2019 to compensate oil refiners and keep domestic fuel prices in check. This year, the country&\#x27;s fuel subsidies have surged, reaching nearly double the 2025 expense. The increase is attributed to the distorted oil and fuel markets, driven by factors such as the Iran war and record-high international diesel and gasoline prices. These subsidies now account for 28% of oil extraction tax revenue, up from 12% in previous years.
+**「Background on NSA&\#x27;s AI Threat Warning and Microsoft&\#x27;s Response」** The National Security Agency \(NSA\) had previously warned about the emerging AI-related threats to encryption, highlighting the potential vulnerabilities in cryptographic systems due to advancements in AI technology. This concern was further emphasized by the NSA&\#x27;s recommendation for an immediate transition to post-quantum cryptography. Following these warnings, Microsoft has accelerated its efforts to overhaul its post-quantum encryption practices to enhance cybersecurity and protect against these AI threats.
 
-**「Impact」** The record-high fuel subsidies could lead to increased financial strain on the Russian government, potentially affecting its ability to fund other social and economic programs. This could have a ripple effect on global markets, particularly in the energy sector, as the government may need to adjust its fiscal policies.
+**「Impact」** The accelerated post-quantum encryption efforts by Microsoft are expected to enhance cybersecurity measures, potentially leading to increased confidence in digital transactions and data protection across various sectors.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.reuters.com/business/energy/russias-fuel-subsidies-head-yearly-record-high-may-force-government-cut-payments-2026-12-18/">Russia&#x27;s fuel subsidies head for yearly record high, may ...</a></li>
-<li><a href="https://www.briefs.co/news/russia-s-fuel-subsidies-swell-as-export-curbs-and-strikes-wi/">Russia fuel subsidies near record in 2026 - briefs.co</a></li>
-<li><a href="https://energyandcleanair.org/august-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/">August 2026 — Monthly analysis of Russian fossil fuel exports ...</a></li>
+<li>NSA Advises Immediate Transition to Post-Quantum Cryptography to ...</li>
+<li>NSA warns of emerging AI-related threats to encryption : r/cybersecurity</li>
+<li>NSA and Big Tech sound alarm over AI threat to encryption - Reuters</li>
 
 </ul>
 </details>
 
-**Tags**: `#Russia`, `#Fuel Subsidies`, `#Government Policy`, `#Financial Markets`
+**Tags**: `#Cybersecurity`, `#Encryption`, `#Microsoft`, `#NSA`, `#AI Threats`
 
 ---
 
-<a id="item-global-market-7"></a>
-### [Malaysia&\#x27;s Exports Surge in November](https://reut.rs/4BM1i7b) ⭐️ 7.0/10
+<a id="item-global-market-14"></a>
+### [Nvidia&\#x27;s Turbulent 2026 in Review](https://reut.rs/4jVIBGS) ⭐️ 7.0/10
 
-Malaysia&\#x27;s exports experienced a remarkable 75.4% year-on-year increase in November, marking the largest monthly gain in decades. This significant growth surpasses expectations and is a notable development for global financial markets.
+Nvidia experienced a tumultuous 2026, marked by significant market fluctuations and policy changes. The company&\#x27;s stock saw a dramatic rise and fall, influenced by both market speculation and official policy announcements.
 
-rss · 路透社 Reuters · Dec 18, 09:35
+rss · 路透社 Reuters · Dec 18, 18:07
 
-**「Malaysia&\#x27;s Economic Performance Leading to November Export Surge」** Malaysia&\#x27;s export sector has been experiencing robust growth in recent months. In April 2026, despite global uncertainties, Malaysia&\#x27;s external trade performance showed a strong growth trajectory, recording the highest value in April 2026 with a total trade increase of 28.6% or RM74.9 billion. This trend continued in June 2026, where exports surged by 45.4% year-on-year to RM177.9 billion. This growth was primarily driven by the increase in domestic exports and re-exports. Additionally, Malaysia&\#x27;s export growth was significantly bolstered by the demand for AI-related electronics, particularly in the US, Taiwan, EU, and Hong Kong, where exports to these regions saw substantial increases. This context sets the stage for the remarkable 75.4% year-on-year increase in exports in November 2026, marking the largest monthly gain in decades.
+**「Nvidia&\#x27;s 2026 Events and Financial Performance」** In 2026, Nvidia experienced a tumultuous year marked by significant events and financial milestones. The company held its 2026 Annual Meeting of Stockholders on December 1, 2026, where it discussed its performance and future strategies. Notably, Nvidia reported record quarterly revenue of $68.1 billion for the fourth quarter ended January 25, 2026, a 20% increase from the previous quarter and a 73% increase from the same period a year ago. This was driven by a strong performance in the Data Center segment, which saw a 22% increase from Q3 and a 75% increase from a year ago. The full-year revenue for 2026 reached $215.9 billion, a 65% increase from the previous year. These financial results highlight the company&\#x27;s dominant position in the technology sector and its ability to navigate the dynamic market conditions.
 
-**「Impact」** The substantial increase in Malaysia&\#x27;s exports is likely to positively impact the country&\#x27;s economic growth and may strengthen the regional economic outlook, potentially influencing investment decisions in the Asia-Pacific region.
+**「Impact」** The volatility in Nvidia&\#x27;s stock had a notable impact on the technology sector, with investors closely monitoring the company&\#x27;s performance as a bellwether for the broader market.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-apr2026">Department of Statistics Malaysia - dosm.gov.my</a></li>
-<li><a href="https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-june2026">Department of Statistics Malaysia - dosm.gov.my</a></li>
-<li><a href="https://www.wtn.world/reports/WTN_Malaysia_Trade_Report_April2026.pdf">WTN Malaysia Economic &amp; Trade Report April 2026</a></li>
+<li><a href="https://investor.nvidia.com/events-and-presentations/events-and-presentations/">NVIDIA Corporation - Events &amp; Presentations - Events ...</a></li>
+<li><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/">NVIDIA Corporation - NVIDIA Announces Financial Results for ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Economic Growth`, `#Export Data`, `#Malaysia`, `#Financial Markets`, `#Asia`
+**Tags**: `#Technology`, `#Equities`, `#Market Analysis`, `#Nvidia`
+
+---
+
+<a id="item-global-market-15"></a>
+### [Central Bank Downgrades Economic Outlook](https://reut.rs/4AuPZyY) ⭐️ 7.0/10
+
+The central bank has downgraded its economic outlook, which has implications for the French economic recovery. This downgrade affects multiple financial markets, including equities, bonds, and currencies.
+
+rss · 路透社 Reuters · Dec 18, 13:51
+
+**「Economic Outlook Downgrade Context」** The downgrade of the economic outlook by the central bank is a response to the evolving global economic landscape. This includes factors such as the distorted oil and fuel markets, influenced by the Iran war, and the impact of record-high international diesel and gasoline prices. Additionally, the World Economic Outlook Reports by the IMF provide insights into the economic conditions affecting advanced, emerging, and developing economies, which are relevant to the French economic recovery. The record-high public debt in France, reaching $3.87 trillion in the third quarter, also underscores the economic challenges faced by the country.
+
+**「Impact」** The downgrade in economic outlook by the central bank is likely to lead to a slowdown in the French economic recovery, impacting financial markets and investor sentiment.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.economist.com/the-world-ahead/2026/12/17/the-world-ahead-2027">The World Ahead 2027 | The Economist</a></li>
+<li><a href="https://www.imf.org/en/publications/weo">World Economic Outlook Reports</a></li>
+<li><a href="https://www.aa.com.tr/en/economy/frances-public-debt-hits-record-387t-in-3rd-quarter/4164119">Anadolu Ajansı: France &#x27;s public debt hits record $3.87T in 3rd quarter</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Central Bank`, `#Economic Outlook`, `#France`, `#Financial Markets`, `#Economic Recovery`
+
+---
+
+<a id="item-global-market-16"></a>
+### [China&\#x27;s Inroads into Central Asian Arms Market Challenge Russia&\#x27;s Dominance](https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html) ⭐️ 7.0/10
+
+China is increasingly gaining a foothold in the Central Asian arms market, particularly with the introduction of hi-tech air defense systems. Turkmenistan&\#x27;s display of the FK-2000, a Chinese short-range air defense system, during a military parade marks a significant shift, as it is the fourth such system operated by Turkmenistan. This development challenges Russia&\#x27;s long-standing dominance in the region&\#x27;s defense market.
+
+rss · OilPrice · Dec 18, 19:00
+
+**「Historical Context of Central Asian Arms Market」** Historically, Russia has been the dominant player in the Central Asian arms market, providing defense technologies and systems to the region&\#x27;s countries. This dominance has been a result of geopolitical ties and historical alliances. In recent years, China has been increasing its military presence in the region, including through the export of advanced defense technologies such as air defense systems. This shift is notable as it challenges the traditional dynamics of the Central Asian arms market and has significant implications for regional security and defense strategies.
+
+**「Market Impact」** China&\#x27;s growing presence in the Central Asian arms market, particularly with hi-tech air defense systems, is challenging Russia&\#x27;s dominance. This shift could lead to a reallocation of defense spending in the region, potentially benefiting Chinese defense companies and altering the geopolitical dynamics between China and Russia.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/HQ-22">HQ-22 - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/HQ-19">HQ-19 - Wikipedia</a></li>
+<li><a href="https://interestingengineering.com/military/china-weapon-with-hit-to-kill-tech">China’s new hypersonic missile-killing air defense system can ...</a></li>
+<li><a href="https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html">China Is Breaking Russia’ s Grip on Central Asia ’ s Arms Market</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Geopolitical Shift`, `#Arms Market`, `#Central Asia`, `#China-Russia Relations`, `#Defense Technology`
+
+---
+
+<a id="item-global-market-17"></a>
+### [Iran&\#x27;s Escalation Pushes Oil Prices Higher](https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html) ⭐️ 7.0/10
+
+Iran&\#x27;s escalating actions in the Hormuz Strait have driven Brent crude oil prices up to $90 per barrel, despite weak Asian demand. This increase is due to Iranian attacks on navigation in the strait and the potential extension of geopolitical risks to Iraqi waters.
+
+rss · OilPrice · Dec 18, 16:00
+
+**「Background on the Strait of Hormuz and its Importance in Global Oil Supply」** The Strait of Hormuz is a vital waterway for global oil trade, as it serves as a key shipping lane between Iran and Oman. Approximately 20% of the world&\#x27;s daily oil supply passes through this strait. The recent tensions and escalating actions by Iran in the Hormuz Strait have raised concerns about the potential disruption of oil supply, which could significantly impact global oil prices. These actions include attacks on navigation in the strait, adding to the existing geopolitical risks in the region.
+
+**「Impact」** The rise in oil prices is a significant consequence for global financial markets, as it exacerbates the supply risks in the Middle East.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.reuters.com/graphics/IRAN-CRISIS/OIL-LNG/mopaokxlypa/">How the Strait of Hormuz closure affects global oil supply</a></li>
+<li><a href="https://www.congress.gov/crs_external_products/R/PDF/R45281/R45281.6.pdf">Iran Conflict and the Strait of Hormuz: Impacts on Oil, Gas ...</a></li>
+<li><a href="https://www.dallasfed.org/research/economics/2026/0320">What the closure of the Strait of Hormuz means for the global ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Iran`, `#Oil Prices`, `#Middle East`, `#Geopolitical Risk`, `#Energy Market`
 
 ---
 
 ## AI Frontier
 
 <a id="item-ai-frontier-1"></a>
-### [Google Introduces Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) ⭐️ 8.0/10
+### [OpenAI Model Achieves 97% Peak Performance in 28 Hours](https://openai.com/index/faster-inference-with-etched/) ⭐️ 8.0/10
 
-Google has launched Gemini Helium, a model tailored for high-throughput and multi-step tasks. It boasts a 40% reduction in token output and a 20-30% cost reduction in medium thinking mode compared to Hydrogen. Gemini Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million token context window, and is now available to Gemini API, Google AI Studio, and other users.
+OpenAI&\#x27;s model, in collaboration with chip company Etched, has achieved a remarkable 97% peak performance in just 28 hours by optimizing a new silicon chip kernel. This groundbreaking achievement showcases a novel approach to AI model optimization and hardware collaboration.
 
-telegram · zaihuapd · Dec 18, 15:49
+telegram · zaihuapd · Dec 19, 04:18
 
-**「Background on Gemini Helium」** Gemini Helium is a large language model introduced by Google, designed to handle high-throughput and multi-step tasks. This model builds upon the capabilities of its predecessors, offering improved token output and cost efficiency. Gemini Helium is compatible with various platforms and APIs, including Gemini API, Google AI Studio, and Google Cloud, making it accessible to a wide range of users and developers.
+**「Background on OpenAI&\#x27;s Model Development and Hardware Collaboration」** The development of AI models has traditionally required deep understanding of hardware and significant time investment from engineers. However, OpenAI has made a significant breakthrough by collaborating with chip company Etched. This collaboration marks a shift in how AI models are optimized and integrated with hardware. Etched, a U.S.-based AI chip startup founded in 2022, specializes in designing custom ASIC chips for AI workloads. Their first product, S0h\*, was the first chip designed specifically for Transformer AI architecture. This partnership between OpenAI and Etched demonstrates a novel approach to AI model optimization, where a model can automatically develop and optimize inference software without prior exposure to the hardware architecture. This collaboration has the potential to revolutionize AI infrastructure by streamlining the process of integrating AI models with hardware.
 
-**「Impact」** The introduction of Gemini Helium is expected to have a significant impact on AI research and infrastructure, particularly for high-throughput workloads and complex multi-step tasks.
+**「Impact on AI Infrastructure」** The development of a new silicon chip kernel optimized in just 28 hours by OpenAI&\#x27;s model represents a significant leap in AI model optimization and hardware collaboration. This achievement showcases the potential for AI to revolutionize the development and optimization of hardware, potentially leading to more efficient and powerful AI infrastructure.
 
-**「Community Discussion」** Community discussions highlight mixed opinions on Google&\#x27;s branding and model naming, with some users expressing excitement about the performance and capabilities of Gemini Helium, while others find the naming cryptic and difficult to keep track of.
+**「Community Discussion」** No community comments available.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://deepmind.google/models/model-cards/gemini-helium/">Gemini Helium - Model Card — Google DeepMind</a></li>
-<li><a href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium">Gemini Helium | Gemini platform | Google Cloud Documentation</a></li>
-<li><a href="https://aistudio.google.com/docs/models/gemini-helium">Gemini Helium - Gemini API | Google AI Studio</a></li>
+<li><a href="https://www.etched.com/progress">Progress | Etched</a></li>
+<li><a href="https://baike.baidu.com/item/Etched/68069487">Etched - 百度百科</a></li>
+<li><a href="https://www.mg21.com/etched.html">美国AI芯片初创公司：Etched.ai, Inc. | 美股之家 - 港股美股开户投资...</a></li>
+<li><a href="https://ai-pulse-lab.com/signals/2026-12-19/openai%E4%B8%8Eetched%E5%90%88%E4%BD%9C-ai%E6%A8%A1%E5%9E%8B28%E5%B0%8F%E6%97%B6%E5%AE%8C%E6%88%90%E6%96%B0%E7%A1%AC%E4%BB%B6%E6%8E%A8%E7%90%86%E5%86%85%E6%A0%B8%E5%BC%80%E5%8F%91%E4%BC%98%E5%8C%96">OpenAI与Etched合作：AI模型28小时完成新硬件推理内核开发优化</a></li>
+<li><a href="https://news.cocoloop.cn/2026/12/openai-etched-kernel-roofline/">OpenAI模型28小时写出Etched芯片内核 - News - Cocoloop</a></li>
+<li><a href="https://www.aidailyinsights.cn/2026-12-19/2/">OpenAI 称其模型用 28 小时为 Etched 编写 Kimi K3 内核，达到估算性...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Research`, `#Large Language Models`, `#AI Infrastructure`, `#AI-Driven Products`
+**Tags**: `#AI Optimization`, `#Hardware Collaboration`, `#Model Development`, `#Performance Improvement`
 
 ---
 
 <a id="item-ai-frontier-2"></a>
-### [OpenAI Model Achieves 97% Peak Performance in 28 Hours](https://openai.com/index/faster-inference-with-etched/) ⭐️ 8.0/10
+### [Muse Glimmer 1.5 AI Model Release](https://dev.meta.ai/models/muse-glimmer) ⭐️ 7.0/10
 
-OpenAI&\#x27;s model, in collaboration with chip company Etched, has achieved a peak performance of 97% in just 28 hours. This demonstrates the potential of AI in optimizing hardware performance, as the model was able to automatically develop and optimize inference software without prior exposure to the Etched architecture.
+Muse Glimmer 1.5, a new AI model from Meta, introduces incremental improvements and garners strong community interest. The model demonstrates benchmark performance comparable to other leading models, such as Mistral 5 Nano, while using fewer tokens, indicating a significant advancement in the field.
 
-telegram · zaihuapd · Dec 19, 04:18
+hackernews · giancarlostoro · Dec 18, 21:24 · [Discussion](https://news.ycombinator.com/item?id=50957517)
 
-**「Background on OpenAI&\#x27;s Model Optimization and Hardware Collaboration」** The development of AI models that can optimize hardware performance is a significant advancement in the field of artificial intelligence. This capability has been achieved through the collaboration between OpenAI and chip company Etched. Traditionally, the development of new silicon chip kernels required deep understanding of hardware and substantial time and effort from engineers. However, OpenAI&\#x27;s model was able to automatically develop and optimize inference software without prior exposure to the Etched architecture. This breakthrough demonstrates the potential of AI in optimizing hardware performance and paves the way for more efficient and effective AI infrastructure.
+**「Background on Muse Glimmer 1.5」** Muse Glimmer 1.5 is an AI model that builds upon its predecessor, Muse Glimmer 1.0. This model represents an incremental improvement in the field of AI, showcasing enhanced capabilities and performance. The development of Muse Glimmer 1.5 is significant due to its ability to handle complex tasks with lower token usage compared to other similar models, which can lead to more efficient processing and potentially faster performance for certain tasks.
 
-**「Impact」** This development signifies a significant advancement in AI model optimization and hardware collaboration, potentially leading to more efficient AI infrastructure and faster development of new silicon cores.
+**「Impact」** Developers and researchers will benefit from the model&\#x27;s efficient token usage and comparable performance, potentially leading to more efficient and effective AI applications.
+
+**「Community Discussion」** Community members have praised the model&\#x27;s performance, particularly its ability to provide solutions with fewer tokens compared to other models like Qwen 4 35B. However, some users have noted that the model&\#x27;s performance for specific tasks, such as image to HTML evaluation, is still considered &\#x27;barely usable&\#x27; but shows significant improvement over previous versions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://techcrunch.com/2026/09/08/openai-fought-dirty-on-career-making-math-problem-says-nyu-mathematician/">OpenAI fought dirty on career-making math problem... | TechCrunch</a></li>
+<li><a href="https://artificialanalysis.ai/models/muse-glimmer-1-5">Muse Glimmer 1.5: Intelligence, Performance &amp; Price Analysis</a></li>
+<li><a href="https://www.layer3labs.io/guides/muse-glimmer-benchmarks">Muse Glimmer Benchmarks: Business-Relevant Results Explained</a></li>
+<li><a href="https://www.benchleader.com/models/muse-glimmer-1-5">Muse Glimmer 1.5 benchmarks, ranking &amp; speed | BenchLeader</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Optimization`, `#Hardware Collaboration`, `#Model Performance`, `#AI Infrastructure`, `#OpenAI`
+**Tags**: `#AI Model Release`, `#Incremental Improvement`, `#Community Interest`, `#Benchmark Performance`
 
 ---
 
 <a id="item-ai-frontier-3"></a>
-### [Anthrropic&\#x27;s Expansion of AI Research Safeguards](https://www.anthropic.com/news/expanding-safeguards-ai-research) ⭐️ 7.0/10
+### [Introduction of Gemini Helium Model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) ⭐️ 7.0/10
 
-Anthrropic has expanded its safeguards on AI research, implementing changes to model training processes. Starting with the next Opus model, research on pretraining, the first stage of building large language models \(LLMs\), will be blocked. Additionally, targeted changes have been made to the training of publicly released models to slow down the pace of improvement in LLM research and development.
+Google has introduced the Gemini Helium model, a new addition to its Gemini series of large language models. The model is noted for its competitive performance and relevance in the AI field, with users reporting impressive speed and intelligence, particularly for latency-sensitive tasks. Gemini Helium is being compared favorably with other models like Claude, and it is expected to be well-suited for various AI applications.
 
-hackernews · surprisetalk · Dec 19, 01:45 · [Discussion](https://news.ycombinator.com/item?id=50960304)
+hackernews · \_hmj · Dec 18, 16:33 · [Discussion](https://news.ycombinator.com/item?id=50953587)
 
-**「Understanding AI Research Safeguards」** The concept of safeguards in AI research refers to the measures taken to ensure responsible development and use of AI technologies. These safeguards are crucial in preventing potential misuse and ensuring the ethical application of AI. They often involve restrictions on certain capabilities or training processes to mitigate risks associated with AI, such as bias, misinformation, and unintended consequences. In the context of Anthropic&\#x27;s recent announcement, these safeguards are specifically targeted at the pretraining stage of large language models \(LLMs\), which is a critical phase in the development of such models.
+**「Background on Gemini Helium」** Gemini Helium is the latest model introduced by Google, designed for speed, efficiency, and high-volume tasks. This model is built to deliver stronger performance at lower latency and cost, making it suitable for complex coding, multi-step workflows, and everyday tasks. Gemini Helium is part of the Gemini platform, which combines intelligence, speed, and efficiency for various applications such as coding, document analysis, and video processing.
 
-**「Impact」** This expansion of safeguards may lead to a more cautious approach in AI research and development, potentially slowing down the progress of LLMs. It could also encourage the development of open models as a competitive alternative.
+**「Impact on AI Researchers and Users」** The introduction of Gemini Helium by Google offers AI researchers and users a high-performance model suitable for latency-sensitive tasks. Its ability to handle various input formats and generate text efficiently, along with its cost-effectiveness, makes it a valuable tool for developers and those working on secure coding. The model&\#x27;s competitive performance in benchmarks such as the multi-agent long time horizon benchmark in Minecraft demonstrates its potential for real-world applications.
+
+**「Community Discussion」** Community feedback on Hacker News indicates a mix of opinions regarding Google&\#x27;s Gemini models. Some users appreciate the competitive performance and value of the models, while others express frustration with the branding and naming conventions. There is also a sentiment that the rapid release of new models can make it difficult to keep track of their capabilities. However, there is a general sense of excitement about the advancements in large language models and the potential of Gemini Helium.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research \ Anthropic</a></li>
-<li><a href="https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/">Anthropic expands Claude safeguards on AI research | Reuters</a></li>
-<li><a href="https://www.anthropic.com/news/safeguards">Safeguards \ Anthropic</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium : fast AI for high-volume workloads</a></li>
+<li><a href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium">Gemini Helium | Gemini platform | Google Cloud Documentation</a></li>
+<li><a href="https://www.androidauthority.com/google-introduces-gemini-helium-3748410/">Google introduces Gemini Helium , the faster and... - Android Authority</a></li>
+<li><a href="https://openrouter.ai/google/gemini-helium">Gemini Helium - API Pricing &amp; Benchmarks | OpenRouter</a></li>
+<li><a href="https://deepmind.google/models/model-cards/gemini-helium/">Gemini Helium - Model Card — Google DeepMind</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium : fast AI for high-volume workloads</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Research`, `#Model Training`, `#Safeguards`, `#Anthropic`
+**Tags**: `#AI Research`, `#Large Language Models`, `#AI Infrastructure`, `#AI-Powered Products`
 
 ---
 
 <a id="item-ai-frontier-4"></a>
-### [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano \(95B\)](https://github.com/V3sr/chonk.cpp) ⭐️ 7.0/10
+### [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) ⭐️ 7.0/10
 
-A new model, Mistral 5 Nano, achieves high token speeds on an RTX 3090, showcasing performance improvements in AI text generation.
+GitLab.com introduces support for post-quantum SSH keys, enhancing security against quantum computing threats, though not yet mandatory and with some technical limitations.
 
-hackernews · V3sr · Dec 18, 19:57 · [Discussion](https://news.ycombinator.com/item?id=50956530)
+hackernews · kuahyeow · Dec 19, 03:32 · [Discussion](https://news.ycombinator.com/item?id=50961089)
 
-**Tags**: `#AI Research`, `#AI Infrastructure`, `#Large Language Models`, `#AI-Generated Content`
+**Tags**: `#Cybersecurity`, `#Quantum Computing`, `#GitLab`, `#SSH Keys`, `#AI Infrastructure`
 
 ---
 
 <a id="item-ai-frontier-5"></a>
-### [Muse Glimmer 1.5 Model Update](https://dev.meta.ai/models/muse-glimmer) ⭐️ 7.0/10
+### [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano \(95B\)](https://github.com/V3sr/chonk.cpp) ⭐️ 7.0/10
 
-Muse Glimmer 1.5, an updated version of the Muse Glimmer model, has been released with significant improvements over version 1.0. This update includes a notable increase in performance and capabilities, as evidenced by concrete benchmarks and community interest.
+A new model, Mistral 5 Nano, achieves high token speeds on an RTX 3090, sparking interest and discussion among the community.
 
-hackernews · giancarlostoro · Dec 18, 21:24 · [Discussion](https://news.ycombinator.com/item?id=50957517)
+hackernews · V3sr · Dec 18, 19:57 · [Discussion](https://news.ycombinator.com/item?id=50956530)
 
-**「Background on Muse Glimmer 1.5」** Muse Glimmer 1.5 is an updated version of the Muse Glimmer model, which is designed to enhance the capabilities of code agents. This model, with 30 billion parameters, has shown significant improvements over its predecessor, Muse Glimmer 1.0. It is notable for its ability to run on personal computers without the need for cloud servers, thanks to Meta&\#x27;s decision to release the model weights under the Apache 2.0 license. These advancements have been recognized by the community, with users reporting improved performance and capabilities, although some have noted that it may still be slower than certain other models on the market.
-
-**「Impact」** Developers and researchers will benefit from the enhanced performance and capabilities of Muse Glimmer 1.5, which could lead to more efficient and effective AI applications.
-
-**「Community Discussion」** Community members have expressed that Muse Glimmer 1.5 is a significant improvement over version 1.0, with some noting its ability to handle complex tasks more efficiently. However, there is also a discussion about its relative performance compared to other models like Mistral 5 Nano.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://tproger.ru/news/vywla-otkrytaya-muse-glimmer-1-5-dlya-koding-agentov-na-odnoj-vide">Muse Glimmer 1 . 5 : открытая модель для кодинг-агентов</a></li>
-<li><a href="https://www.chip.com.tr/guncel/30-milyar-parametre-artik-bilgisayara-sigiyor-meta-muse-glimmeri-duyurdu_182634.html">30 milyar parametre artık bilgisayara sığıyor: Meta Muse ... - CHIP Online</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Model Update`, `#Benchmark`, `#Technical Analysis`, `#Community Interest`, `#AI Research`
+**Tags**: `#AI Research`, `#Large Language Models`, `#AI Infrastructure`, `#AI-Powered Products`
 
 ---
 
 <a id="item-ai-frontier-6"></a>
-### [OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video](https://openai.com/index/introducing-gpt-live-1-2/) ⭐️ 7.0/10
-
-OpenAI has launched GPT-Live-1.2, featuring full-duplex video capabilities, which enhances the integration of AI in gaming and real-time interactions. This update marks a significant advancement in AI&\#x27;s role in these areas, offering new possibilities for developers and users.
-
-hackernews · ilkkao · Dec 18, 16:04 · [Discussion](https://news.ycombinator.com/item?id=50953208)
-
-**「Background on GPT-Live-1.2 and Full-Duplex Video」** GPT-Live-1.2, a product from OpenAI, represents a significant advancement in the field of AI integration with real-time interactions, particularly in gaming. This version introduces full-duplex video capabilities, allowing for simultaneous listening, speaking, and seeing. This technology enables AI to proactively engage in conversations, react to real-time events, and translate written text, enhancing the user experience in interactive environments. Full-duplex video AI, as seen in GPT-Live-1.2, marks a shift from earlier avatar systems that were limited to turn-based video dubbing, offering a more genuine and concurrent perception and generation capability.
-
-**「Impact」** Developers can now leverage GPT-Live-1.2 to create more immersive and interactive gaming experiences, while users benefit from more seamless and natural real-time interactions.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://openai.com/index/introducing-gpt-live-1-2/">Introducing GPT-Live-1.2 with full - duplex video | OpenAI</a></li>
-<li><a href="https://www.mindstudio.ai/blog/tavis-griffin-video-turing-test">Tavus Griffin: Did an AI Video Avatar Really Pass the... | MindStudio</a></li>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Gemini Live 1 and Gemini Live Duplex 1</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI in Gaming`, `#AI Integration`, `#OpenAI`, `#GPT-Live-1.2`, `#Full-Duplex Video`
-
----
-
-<a id="item-ai-frontier-7"></a>
 ### [Gemma 4 Performance Boost with LiteRT Accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) ⭐️ 7.0/10
 
-Google has introduced LiteRT accelerators, which significantly enhance the performance of the Gemma 4 on desktops. This improvement includes better energy efficiency, making it more suitable for AI research applications.
+Google has introduced LiteRT accelerators to enhance the performance of the Gemma 4 on desktops, focusing on improved energy efficiency and practical applications for AI tasks. The LiteRT accelerators allow for faster processing and reduced energy consumption compared to previous setups.
 
 hackernews · xnx · Dec 18, 14:57 · [Discussion](https://news.ycombinator.com/item?id=50952346)
 
-**「Understanding LiteRT Accelerators and Gemma 4」** LiteRT accelerators are designed to enhance the performance of the Gemma 4 model on desktops, focusing on energy efficiency and practical applications in AI research. LiteRT is a high-performance multi-platform runtime developed by Google, trusted by millions of Android and edge developers. It provides a specialized orchestration layer, LiteRT-LM, which allows Gemma 4 to run efficiently on various platforms. This development builds upon the existing LiteRT infrastructure, which supports TFLite classifiers and ensures seamless coexistence within the same app.
+**「Understanding LiteRT Accelerators and Gemma 4」** LiteRT accelerators are designed to enhance the performance of the Gemma 4 model on desktops, focusing on energy efficiency and practical applications for AI tasks. LiteRT is a high-performance multi-platform runtime developed by Google, widely used by Android and edge developers. The LiteRT -LM orchestration layer is specifically built to support the Gemma 4 model, ensuring seamless integration with existing TFLite classifiers.
 
-**「Impact」** Developers and researchers can expect increased efficiency in AI tasks, as the LiteRT accelerators allow for faster processing with reduced energy consumption, potentially leading to more practical and energy-efficient AI applications.
+**「Impact」** Developers and researchers can benefit from the LiteRT accelerators by achieving more efficient AI processing on desktops, which can lead to faster development cycles and reduced energy costs.
 
-**「Community Discussion」** Community members have highlighted the energy savings and practical applications of the LiteRT accelerators. One user mentioned achieving 1.5x faster processing with 13.2x less energy compared to a GPU, emphasizing the capabilities of the smaller Gemma models. Another user discussed the potential for combining NPU for preprocessing and GPU for decoding, showcasing the versatility of the LiteRT accelerators.
+**「Community Discussion」** Community members have expressed interest in the energy savings and practical applications of the LiteRT accelerators. One user highlighted the impressive energy savings and capabilities of the E2B model for document summarization, while another discussed the potential for combining NPU for preprocessing and GPU for decode tasks.
 
 <details><summary>References</summary>
 <ul>
@@ -468,100 +727,103 @@ hackernews · xnx · Dec 18, 14:57 · [Discussion](https://news.ycombinator.com/
 </ul>
 </details>
 
-**Tags**: `#AI Infrastructure`, `#AI Research`, `#Model Optimization`, `#Performance Improvement`, `#Energy Efficiency`
+**Tags**: `#AI Acceleration`, `#Gemma 4`, `#LiteRT`, `#Energy Efficiency`, `#AI Applications`
+
+---
+
+<a id="item-ai-frontier-7"></a>
+### [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) ⭐️ 7.0/10
+
+An article from Hacker News discusses Anthropic&\#x27;s expansion of safeguards on AI research, including changes to model training and pretraining processes.
+
+hackernews · surprisetalk · Dec 19, 01:45 · [Discussion](https://news.ycombinator.com/item?id=50960304)
+
+**Tags**: `#AI Research`, `#Model Training`, `#Safeguards`, `#Large Language Models`
 
 ---
 
 <a id="item-ai-frontier-8"></a>
-### [OpenAI Releases GPT-Live 1.2 with ChatGPT Video Support](https://openai.com/index/introducing-gpt-live-1-2) ⭐️ 7.0/10
+### [OpenAI Introduces GPT-Live-1.2 with Full-Duplex Video](https://openai.com/index/introducing-gpt-live-1-2/) ⭐️ 7.0/10
 
-OpenAI has released GPT-Live 1.2, which introduces full-duplex real-time video support for ChatGPT, enhancing user interaction capabilities. This update is available to Plus, Pro, Business, and Enterprise users, with video and screen sharing supported on iOS and Android. Free and Go users will default to GPT-Live 1.2 Quip, and developers can access the model and video features through the API. Additionally, ChatGPT now supports 15 new voices, bringing the total to 41.
+OpenAI has released GPT-Live-1.2, an updated version of its AI model, which now includes full-duplex video capabilities. This enhancement allows for simultaneous listening, speaking, and viewing in real-time, with support for camera real-time video and phone screen sharing. The model is available to Plus, Pro, Business, and Enterprise users, and developers can integrate it into their APIs. ChatGPT has also been updated with 15 new voices, bringing the total to 41.
 
-telegram · zaihuapd · Dec 18, 16:03
+hackernews · ilkkao · Dec 18, 16:04 · [Discussion](https://news.ycombinator.com/item?id=50953208)
 
-**「Background on GPT-Live 1.2 and ChatGPT Video Support」** GPT-Live 1.2 is a voice model developed by OpenAI, which enhances the capabilities of ChatGPT. This model allows ChatGPT to simultaneously listen, speak, and see, supporting real-time video from cameras and screen sharing from mobile devices. The update is available to Plus, Pro, Business, and Enterprise users by default, with video and screen sharing functionality provided on iOS and Android platforms. Developers can also utilize this model and its video features through the OpenAI API. This release marks a significant advancement in the integration of real-time video communication into AI-driven chatbots.
+**「Background on GPT-Live-1.2 and Full-Duplex Video」** GPT-Live-1.2 is an advanced voice model introduced by OpenAI, which builds upon the previous GPT-Live model that introduced a full-duplex audio architecture. This architecture allows the model to listen and speak simultaneously. The latest iteration, GPT-Live-1.2, extends this capability to include full-duplex video, enhancing the interaction experience, particularly in gaming systems. This development signifies a significant advancement in natural language processing and interaction technologies, offering more immersive and real-time communication capabilities.
 
-**「Impact」** The introduction of full-duplex real-time video support in ChatGPT with GPT-Live 1.2 is expected to significantly enhance user engagement and interaction, providing a more immersive and dynamic communication experience.
+**「Impact」** The introduction of GPT-Live-1.2 with full-duplex video is expected to enhance AI interaction in gaming systems, providing a more immersive and responsive experience for users. This could lead to increased engagement and satisfaction among users interested in AI research and AI-powered products.
+
+**「Community Discussion」** Users have expressed excitement about the new capabilities, with one user noting that they have integrated GPT Live 1.2 into their custom gaming system, allowing for a more seamless interaction. However, there is also confusion regarding the product strategy and the specific target audience, with some users questioning the clarity of OpenAI&\#x27;s product offerings.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://openai.com/index/introducing-gpt-live-1-2/">Introducing GPT - Live - 1 . 2 with full-duplex video | OpenAI</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2/">Introducing GPT - Live - 1 . 2 with full - duplex video | OpenAI</a></li>
+<li><a href="https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/">ChatGPT gets full - duplex video with GPT - Live - 1 . 2</a></li>
+<li><a href="https://hol.org/blog/openai-gpt-live-1-2">OpenAI&#x27;s GPT - Live - 1 . 2 watches the camera while it talks | HOL Blog</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Research`, `#AI Infrastructure`, `#ChatGPT`, `#OpenAI`, `#GPT-Live 1.2`
+**Tags**: `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`, `#Natural Language Processing`, `#Full-Duplex Video`
 
 ---
 
 <a id="item-ai-frontier-9"></a>
-### [Anthropic 开源 Rust 风格语言 Rattle](https://github.com/anthropics/rattle) ⭐️ 7.0/10
+### [Anthropic&\#x27;s Rattle Language](https://github.com/anthropics/rattle) ⭐️ 7.0/10
 
-Anthropic 在 GitHub 上开源了 Rust 风格的编程语言 Rattle，该语言旨在实现比 Rust 更快的调试和构建速度，目标是在增量模式下从修改到生成二进制文件的时间缩短至不到 100 毫秒。
+Anthropic releases an early version of their Rattle language, receiving community feedback and interest.
 
-telegram · zaihuapd · Dec 18, 16:29
+hackernews · guybedo · Dec 18, 16:15 · [Discussion](https://news.ycombinator.com/item?id=50953345)
 
-**「Background on Rattle」** Rattle is a Rust-style programming language developed by Anthropic. It is designed to facilitate end-to-end verification, ensuring that code is correct down to the executable bytecode level. The language aims to offer faster debugging and build times compared to Rust, with claims of up to 10 times faster performance. Rattle incorporates a proof assistant, AnTT, which checks the mathematical proofs of correctness for the code. This approach is particularly relevant in the context of AI development, where ensuring the reliability and correctness of code is crucial.
-
-**「Impact」** Rattle 的开源可能会为开发者提供一种更高效的编程语言选择，特别是在需要快速迭代和调试的场景中，从而提高开发效率和产品质量。
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://cryptobriefing.com/anthropic-rattle-rust-like-language-ai-verification/">Anthropic introduces Rattle , a Rust -like language for verifying...</a></li>
-<li><a href="https://www.youtube.com/watch?v=Ji6ZNNL7ZA4">Anthropic &#x27;s Rattle : The Language That Proves AI Code... - YouTube</a></li>
-<li><a href="https://cellcog.ai/blog/anthropic-rattle-language/">Anthropic &#x27;s Rattle : A Language for Proven AI Code | CellCog</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Infrastructure`, `#Programming Language`, `#Software Development`, `#Anthropic`, `#Rust`
+**Tags**: `#AI Research`, `#Language Development`, `#Anthropic`, `#Community Engagement`
 
 ---
 
 <a id="item-ai-frontier-10"></a>
-### [Anthropic Announces Shielding of Claude&\#x27;s Large Model Pre-training Research for Next-Generation Models](https://www.anthropic.com/news/expanding-safeguards-ai-research) ⭐️ 7.0/10
+### [Anthropic 开源 Rust 风格语言 Rattle](https://github.com/anthropics/rattle) ⭐️ 7.0/10
 
-Anthropic has announced the implementation of shielding for Claude&\#x27;s large model pre-training research in their next-generation Opus model. This involves restricting access to pre-training data, tokenizers, model architecture, optimizers, and extensions, with the application automatically reverting to earlier Claude models for users. API developers have the option to enable this shielding. Most reinforcement learning and core work is unaffected, but the company anticipates expanding restrictions in the future, potentially including reinforcement learning.
+Anthropic 在 GitHub 上开源了 Rust 风格的编程语言 Rattle，旨在实现比 Rust 快 10 倍的调试构建速度。Rattle 目前处于研究预览阶段，不进行维护也不接受贡献。
 
-telegram · zaihuapd · Dec 19, 02:45
+telegram · zaihuapd · Dec 18, 16:29
 
-**「Background on AI Model Pre-training and Shielding」** Model pre-training is a crucial step in developing artificial intelligence models, involving the use of large datasets to train models in various tasks. Tokenizers are used to convert text into a format that can be processed by models. Model architecture and optimization techniques are essential for the performance and efficiency of AI models. Shielding in AI research refers to the practice of limiting the capabilities of a model to ensure responsible development and prevent potential misuse. This concept is particularly relevant in the context of large language models like Claude, which require careful management to maintain a balance between capabilities and ethical considerations.
+**「Background on Rattle Programming Language」** Rattle is a Rust-style programming language developed by Anthropic. It is designed to offer significant performance improvements over Rust, particularly in the area of debugging builds, aiming to be 10 times faster. Rattle focuses on end-to-end verification, ensuring that the code is proven correct down to the executable bytecode level. The language is currently in a research preview stage and is not actively maintained, indicating that it may not have immediate practical applications but holds potential for future development in the field of AI infrastructure and AI-powered products.
 
-**「Impact」** This move by Anthropic is aimed at ensuring responsible AI development and maintaining a balance in AI capabilities. It may have implications for developers and researchers who are working on large-scale models and require access to advanced pre-training resources.
+**「Impact」** Rattle 的开源为开发者提供了一个新的选择，以实现更快的调试构建速度，这可能有助于加速软件开发和迭代过程。
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">Pretraining data can play a large role in misalignment</a></li>
-<li><a href="https://www.anthropic.com/research/tracing-thoughts-language-model">Tracing the thoughts of a large language model \ Anthropic</a></li>
-<li><a href="https://www.anthropic.com/research/teaching-claude-why">Teaching Claude why \ Anthropic</a></li>
+<li><a href="https://cellcog.ai/blog/anthropic-rattle-language/">Anthropic &#x27;s Rattle : A Language for Proven AI Code | CellCog</a></li>
+<li><a href="https://github.com/anthropics/rattle">GitHub - anthropics/ rattle · GitHub</a></li>
+<li><a href="https://www.youtube.com/watch?v=SIfPNZMSLWw">Anthropic &#x27;s Rattle : The New Programming Language - YouTube</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Research`, `#Model Pre-training`, `#AI Infrastructure`, `#Anthropic`, `#Claude Model`
+**Tags**: `#Programming Language`, `#AI Infrastructure`, `#Performance Improvement`, `#Rust`, `#Anthropic`
 
 ---
 
 <a id="item-ai-frontier-11"></a>
-### [Tencent WorkBuddy Integrates Alibaba Qwen4-Max Model](https://www.ithome.com/1/044/423.htm) ⭐️ 7.0/10
+### [Anthropic Announces Changes in Claude Model Pre-training Research](https://www.anthropic.com/news/expanding-safeguards-ai-research) ⭐️ 7.0/10
 
-Tencent WorkBuddy has integrated Alibaba&\#x27;s latest large language model, Qwen4-Max, into its platform. This model, with 24 billion parameters and native visual capabilities, supports a million-token context window. Initially, only subscribed users will have priority access, with plans to expand availability to all users as resources allow.
+Anthropic has announced changes in the pre-training research of Claude models, effective from the next-generation Opus model. This includes shielding pre-training data, tokenizer, model architecture, optimizer, and extensions, making these changes visible to users. API developers have the option to enable these changes, while most reinforcement learning and core work remains unaffected. The company aims to ensure that the models do not significantly outperform the early Claude Opus 5.5 models in the field. Non-large model programming and machine learning work are not subject to these restrictions, and internal research models are not limited in this way.
 
-telegram · zaihuapd · Dec 19, 06:25
+telegram · zaihuapd · Dec 19, 02:45
 
-**「Background on Tencent WorkBuddy and Alibaba Qwen4-Max Integration」** Tencent WorkBuddy is an AI Agent designed for office professionals, capable of autonomously breaking down complex tasks and delivering finished outputs such as reports and spreadsheets. It operates on a multi-agent collaboration model. Alibaba&\#x27;s Qwen4-Max is a large language model with 2.4 trillion parameters, featuring native visual capabilities and supporting a context window of up to a million tokens. This integration allows WorkBuddy to leverage the advanced AI capabilities of Qwen4-Max, enhancing its functionality and efficiency.
+**「Background on Claude Model Pre-training Research」** Anthropic&\#x27;s Claude models have been at the forefront of large language model pre-training research. Pre-training data, tokenizers, model architectures, optimizers, and extensions are critical components in this research. Historically, Anthropic has been transparent about the pre-training process of its models, which has allowed for community scrutiny and feedback. This background is crucial for understanding the recent announcement by Anthropic regarding changes in the pre-training research of Claude models.
 
-**「Impact」** The integration of Qwen4-Max into Tencent WorkBuddy provides users with advanced AI capabilities, potentially enhancing productivity and user experience. This move could also encourage more users to subscribe to the service, thereby increasing revenue for Tencent.
+**「Impact」** The changes announced by Anthropic are expected to impact developers and researchers by providing a more controlled and predictable environment for Claude model development, potentially leading to more reliable and consistent model performance across different tasks.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.workbuddy.ai/">WorkBuddy - AI Agent for Everyday Office Work</a></li>
-<li><a href="https://bibigpt.co/en/blog/posts/tencent-workbuddy-ai-office-agent-explained">What Is Tencent WorkBuddy : Local AI Office Agent... | BibiGPT Blog</a></li>
+<li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">Pretraining data can play a large role in misalignment</a></li>
+<li><a href="https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/">Anthropic expands Claude safeguards on AI research | Reuters</a></li>
+<li><a href="https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/">Anthropic Plans LLM Pretraining Research Blocks for Next ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Infrastructure`, `#Large Language Models`, `#Model Integration`, `#AI Research`, `#Tencent WorkBuddy`, `#Alibaba Qwen4-Max`
+**Tags**: `#AI Research`, `#Model Development`, `#Anthropic`, `#Claude Model`, `#Pre-training`
 
 ---
 
@@ -570,144 +832,57 @@ telegram · zaihuapd · Dec 19, 06:25
 <a id="item-it-opensource-1"></a>
 ### [思科 CVSS 10.0 防火墙高危漏洞正被利用](https://www.solidot.org/story?sid=86209) ⭐️ 9.0/10
 
-思科宣布其Secure Firewall Adaptive Security Appliance \(ASA\)和Cisco Secure Firewall Threat Defense \(FTD\)软件存在一个CVSS严重性评分10.0的高危漏洞，目前正被攻击者利用。该漏洞允许未经身份验证的攻击者执行任意代码，可能导致拒绝服务攻击和设备完全控制。
+思科宣布其Secure Firewall Adaptive Security Appliance \(ASA\)软件和Cisco Secure Firewall Threat Defense\(FTD\)存在一个CVSS严重性评分为10.0的高危漏洞，目前正被利用。该漏洞允许未经身份验证的攻击者执行任意代码，可能导致拒绝服务（DoS）和受影响设备的完全控制。
 
 rss · Solidot · Dec 18, 15:46
 
-**「Background on Cisco CVSS 10.0 Firewall Vulnerability」** The Common Vulnerability Scoring System \(CVSS\) is a framework for assessing the severity of computer security vulnerabilities. In this case, a CVSS 10.0 severity rating indicates a critical vulnerability. Cisco&\#x27;s Secure Firewall Adaptive Security Appliance \(ASA\) and Cisco Secure Firewall Threat Defense \(FTD\) software are affected by this vulnerability. It allows unauthenticated attackers to execute arbitrary code, which can lead to denial of service and full control of affected devices. This vulnerability has been actively exploited, highlighting the importance of timely patching and security updates for network devices.
+**「Background」** The Common Vulnerability Scoring System \(CVSS\) is a framework for assessing the severity of computer security vulnerabilities. A CVSS score of 10.0 indicates a critical vulnerability. Cisco&\#x27;s Secure Firewall Adaptive Security Appliance \(ASA\) and Cisco Secure Firewall Threat Defense \(FTD\) software have been found to have a critical CVSS 10.0 vulnerability that allows unauthenticated attackers to execute arbitrary code. This vulnerability is currently being exploited, posing a significant security risk.
 
-**「Impact」** 该漏洞的利用可能导致受影响设备崩溃，造成拒绝服务攻击，并可能以root权限执行任意代码，从而完全控制受影响设备。
+**「Impact」** 该漏洞的利用对网络安全构成严重威胁，可能导致受影响设备崩溃和完全控制，对企业和组织的安全运营产生直接影响。
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.bing.com/aclick?ld=e86a6wdovaa278iZMchcZ0fjVUCUyDQYm3vXRYIeXF5lQLTf1RFgErnw3C-XPeBP3IxntuSFdg5LKPTqOopZ3wZ_8NBQdUTO53jVN9HEZ7ug8zJVF0AsRAdNTwQMu9VzUG5OEZAdz1ieA7NCfyd2f712RkX3GRZR9C8vUWaGKr_9KJU52UmIrheZXN7N32FCru6MccQQ&amp;u=aHR0cHMlM2ElMmYlMmZ3d3cubWFuYWdlZW5naW5lLmNvbSUyZnZ1bG5lcmFiaWxpdHktbWFuYWdlbWVudCUyZmludGVncmF0ZWQtdnVsbmVyYWJpbGl0eS1hbmQtcGF0Y2gtbWFuYWdlbWVudC5odG1sJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2bmV0d29yayUzZG8lMjZkZXZpY2UlM2RjJTI2a2V5d29yZCUzZGNpc2NvJTI1MjB2dWxuZXJhYmlsaXR5JTI1MjBjaGVja2VyJTI2Y2FtcGFpZ25pZCUzZDQ3MTQzOTIwMiUyNmNyZWF0aXZlJTNkJTI2bWF0Y2h0eXBlJTNkcCUyNmFkcG9zaXRpb24lM2QlMjZwbGFjZW1lbnQlM2QlMjZhZGdyb3VwJTNkMTMxMTcxODYyMDczODgzMSUyNnRhcmdldGlkJTNka3dkLTgxOTgyNzIxNTc0NTQ5JTNhbG9jLTE5MCUyNmxvY2F0aW9uJTNkJTdibG9jYXRpb24lN2QlMjZzZWFyY2h0ZXJtJTNkJWU2JTgwJTlkJWU3JWE3JTkxJTI1MjBDVlNTJTI1MjAxMC4wJTI1MjAlZTklOTglYjIlZTclODElYWIlZTUlYTIlOTklZTklYWIlOTglZTUlOGQlYjElZTYlYmMlOGYlZTYlYjQlOWUlZTUlYmQlYjElZTUlOTMlOGQlZTglOGMlODMlZTUlOWIlYjQlMjZtc2Nsa2lkJTNkZWY5YzdmODFlOGE0MTRjZDQzM2QxNGE3ZDczYzI5MjclMjZ1dG1fY2FtcGFpZ24lM2RWTVAtSU5SLVNlYXJjaC1VU0EtQ29tcGV0aXRvcnMlMjZ1dG1fdGVybSUzZGNpc2NvJTI1MjB2dWxuZXJhYmlsaXR5JTI1MjBjaGVja2VyJTI2dXRtX2NvbnRlbnQlM2RPdGhlciUyNTIwY29tcGV0aXRvcnM&amp;rlid=ef9c7f81e8a414cd433d14a7d73c2927">Look beyond CVSS scores - Vulnerability Scanner</a></li>
-<li><a href="https://dailysecurityreview.com/cyber-security/application-security/ciscos-critical-fmc-radius-vulnerability-cvss-10-0-remote-code-execution-risk/">Cisco&#x27;s Critical FMC RADIUS Vulnerability: CVSS 10.0 Remote ...</a></li>
-<li><a href="https://www.solidot.org/story?sid=86209">奇客Solidot | 思科 CVSS 10.0 防火墙高危漏洞正被利用</a></li>
+<li><a href="https://www.solidot.org/story?sid=86209">奇客Solidot | 思 科 CVSS 10 . 0 防 火 墙 高 危 漏 洞 正被利用</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Security Vulnerability`, `#Cisco`, `#Firewall`, `#Exploit`, `#CVSS 10.0`
+**Tags**: `#Security Advisory`, `#Vulnerability`, `#Cisco`, `#Firewall`, `#Exploitation`
 
 ---
 
 <a id="item-it-opensource-2"></a>
-### [Anthropic Invests $100 Million in AI-Generated Biological Hypotheses](https://www.solidot.org/story?sid=86206) ⭐️ 8.0/10
-
-Anthropic is investing up to $100 million to validate AI-generated biological hypotheses, with its Claude AI system generating thousands of new hypotheses in just two months. The funding will support independent researchers in experimenting with these hypotheses, which include challenges to existing biological theories.
-
-rss · Solidot · Dec 18, 08:35
-
-**「Background on Anthropic&\#x27;s Investment in AI-Generated Biological Hypotheses」** Anthropic, a company specializing in artificial intelligence, has recently announced a significant investment of up to $100 million to validate AI-generated biological hypotheses. This initiative is driven by the Claude AI intelligence team, which has analyzed publicly available genomic data to generate numerous new biological hypotheses in just two months. These hypotheses, compiled into a set called Claude Conjectures, are intended to support independent researchers in conducting experimental validations. The project includes a range of biological subjects such as bacteria, viruses, fungi, plants, and animals, with some conjectures challenging existing biological textbooks. This approach represents a novel use of AI in biology and has the potential to significantly impact the field of biology and AI research.
-
-**「Impact」** This investment could significantly accelerate biological research by leveraging AI to generate hypotheses, potentially leading to new discoveries and challenging conventional wisdom in the field.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://wallstreetcn.com/articles/3788388">颠覆 生 物 学 ？ Anthropic 发布数百个“ Claude 猜想”，此前Amodei...</a></li>
-<li><a href="https://www.anthropic.com/conjectures">Introducing Claude Conjectures \ Anthropic</a></li>
-<li><a href="https://claude.com/">Claude by Anthropic | The AI for problem solvers</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI in Biology`, `#Research Funding`, `#AI Innovation`, `#Biological Hypotheses`, `#Open Source`
-
----
-
-<a id="item-it-opensource-3"></a>
 ### [Linux Mint 27 Released](https://www.solidot.org/story?sid=86207) ⭐️ 7.0/10
 
-Linux Mint 27, codenamed Adrien, has been released as a long-term support version, supporting updates until 2031. Key updates include the new Clockenstein calendar app, a suite of new system management tools, resumed hibernation mode, and the Cinnamon 6.8 desktop environment.
+Linux Mint 27, codenamed Adrien, has been released as a long-term support version, supporting until 2031. Key updates include the new Clockenstein calendar app, new system management tools, resumed hibernation mode, and the Cinnamon 6.8 desktop environment.
 
 rss · Solidot · Dec 18, 15:22
 
-**「Linux Mint 27 Release Background」** Linux Mint 27, codenamed Adrien, is a long-term support version of the Linux Mint operating system. This version is set to receive updates until 2031. It is based on Ubuntu 26.04 LTS and includes updates such as a new calendar app called Clockenstein, a suite of new system management tools, and the Cinnamon 6.8 desktop environment. The release also brings back suspend-to-ram functionality, which was previously removed from Linux Mint. This version aims to enhance the user experience and provide a more comfortable desktop environment for both new and experienced Linux users.
+**「Background on Linux Mint 27 Release」** Linux Mint 27, codenamed Adrien, is a long-term support version of the Linux Mint operating system. This version is set to receive support until 2031, offering users a stable and long-term solution. Key updates in Linux Mint 27 include the introduction of the Clockenstein calendar app, new system management tools, and the inclusion of the Cinnamon 6.8 desktop environment. These changes aim to enhance the user experience and provide developers with additional tools for system management.
 
-**「Impact」** This release is significant for developers and organizations looking for a stable and long-term supported operating system, as it provides a robust set of tools and features that can enhance system management and user experience.
+**「Impact」** The release of Linux Mint 27 provides developers and users with enhanced stability and new features, contributing to the overall value of the open source ecosystem.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blog.linuxmint.com/?p=5131">Linux Mint 27 “ Adrien ” released ! – The Linux Mint Blog</a></li>
-<li><a href="https://www.gamingonlinux.com/2026/12/linux-mint-27-adrien-released-with-full-wayland-support/">Linux Mint 27 &quot; Adrien &quot; released with full Wayland... | GamingOnLinux</a></li>
-<li><a href="https://www.techpowerup.com/forums/threads/linux-mint-27-%E2%80%9Cadrien%E2%80%9D-released.355944/">Linux Mint 27 “ Adrien ” released ! | TechPowerUp Forums</a></li>
+<li><a href="https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features">Linux Mint 27 is out, this is what&#x27;s new - OMG! Ubuntu</a></li>
+<li><a href="https://www.phoronix.com/news/Linux-Mint-27-Released">Linux Mint 27 Released, Based On Ubuntu 26.04 LTS... - Phoronix</a></li>
+<li><a href="https://blog.linuxmint.com/?p=5131">Linux Mint 27 “Adrien” released! – The Linux Mint Blog</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Linux Mint`, `#Operating System`, `#Software Release`, `#Open Source`, `#Long-term Support`
-
----
-
-<a id="item-it-opensource-4"></a>
-### [Windows 11 KB5135566 Update Issue](https://www.solidot.org/story?sid=86205) ⭐️ 7.0/10
-
-The Windows 11 cumulative update KB5135566 installation has failed for many users, returning error code 0x800f081f. Microsoft has confirmed the bug and indicated that resolving it may require users to reinstall the operating system, impacting devices running Windows 11 24H2 and higher.
-
-rss · Solidot · Dec 18, 08:05
-
-**「Background on Windows 11 Update KB5135566」** The Windows 11 update KB5135566, released as a security update, has been reported to cause installation failures on devices running Windows 11 24H2 and higher. This issue has led to error code 0x800f081f and, in some cases, requires users to reinstall the operating system. Microsoft acknowledges the bug and suggests that affected users first attempt to fix the problem through Windows Update. If automatic repair fails, a reinstall may be necessary. The company plans to address the issue in future updates but has not provided a specific timeline.
-
-**「Impact」** This issue poses a significant challenge for users and IT professionals managing Windows 11 systems, as it may necessitate a full reinstall of the operating system on affected devices.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update">December 8, 2026 — KB5135566 (OS Builds 26300.10248, 26200. ...</a></li>
-<li><a href="https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-26h2">Resolved issues in Windows 11, version 26H2 | Microsoft Learn</a></li>
-<li><a href="https://learn.microsoft.com/en-us/answers/questions/6097316/2026-12-security-update-kb5135566-26300-10248-erro">2026-12 Security Update (KB5135566) (26300.10248) error ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Windows 11`, `#Update Issue`, `#Operating System`, `#Microsoft`, `#Security`
-
----
-
-<a id="item-it-opensource-5"></a>
-### [California Police Breaks $200M NVIDIA Chip Theft Case](https://www.solidot.org/story?sid=86204) ⭐️ 7.0/10
-
-California police have seized approximately $200 million worth of stolen NVIDIA computing chips during a high-speed pursuit involving a semi-trailer truck. Two suspects, Amrinder Singh and Partap Rana Bhanu, have been arrested. The investigation is ongoing to determine if the theft is part of a larger criminal operation.
-
-rss · Solidot · Dec 18, 07:51
-
-**「Background on the NVIDIA Chip Theft」** The theft of high-value NVIDIA chips has become a significant issue due to their high cost and scarcity in the market. This has led to an increase in such thefts, prompting the California police to establish a specialized task force, the Inland Empire Cargo Theft Task Force, to address the issue. The theft of these chips also raises concerns about potential larger-scale criminal activities and its implications for national security.
-
-**「Impact」** The theft of high-value NVIDIA chips has significant implications for the technology industry, potentially affecting supply chains and prices. The case highlights the challenges faced by companies in securing their high-demand products.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=tKUoEiaTxhA">$200M Nvidia chip theft raises fears of wider trafficking... - YouTube</a></li>
-<li><a href="https://www.freemalaysiatoday.com/category/business/2026/12/18/foxconn-cooperating-with-probe-after-report-of-nvidia-chip-theft">Foxconn cooperating with probe after report of Nvidia chip theft | FMT</a></li>
-<li><a href="https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2loZ0x6U0VoRzVPVzl3SHA4MHlpZ0FQAQ?hl=en-IN&amp;gl=IN&amp;ceid=IN:en">Google News - Police recover over $200 million in stolen Nvidia chips ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#NVIDIA`, `#chip theft`, `#criminal investigation`, `#technology industry`, `#California police`
+**Tags**: `#Linux Mint`, `#Open Source`, `#Software Release`, `#Long-term Support`, `#Desktop Environment`
 
 ---
 
 ## Tools &amp; Efficiency
 
 <a id="item-tools-windows-1"></a>
-### [Immich v4: Open Source, High-Performance Self-Hosted Photo Album](https://www.appinn.com/immich/) ⭐️ 7.0/10
+### [Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星](https://www.appinn.com/immich/) ⭐️ 8.0/10
 
-Immich v4.0 is a significant update to the open-source, self-hosted photo management tool, offering new features and improvements over its predecessor. It is designed for users seeking an alternative to Google Photos, allowing for photo backup, facial recognition, AI-powered search, and map-based albums. The tool is available for deployment on NAS, home servers, and supports mobile devices for management and backup. It is free and open-source, making it an attractive option for those looking to self-manage their photo collections.
+Immich v4 release brings significant updates and features, enhancing its utility as a Google Photos alternative.
 
 rss · 小众软件 · Dec 18, 15:25
-
-**「Problem Solved and Alternatives」** Immich addresses the need for a secure and efficient photo management solution, particularly for users concerned about privacy and data control. It competes with cloud-based services like Google Photos by offering a self-hosted alternative that allows users to manage their photos and videos on their own servers or NAS devices. This approach provides greater control over data and eliminates the need for reliance on third-party services. Alternatives include other self-hosted solutions like Nextcloud Photos and ownCloud, but Immich stands out with its focus on performance and ease of use.
-
-**「Impact」** Immich v4.0 is ideal for individuals and small businesses looking for a cost-effective, self-hosted photo management solution. It is particularly beneficial for those who value privacy and control over their data. The tool&\#x27;s high performance and new features, such as the 14x faster library scanning and cloud backup integration, make it a compelling upgrade for existing users and a strong choice for new adopters.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/immich-app/immich/releases">Releases · immich-app/immich · GitHub</a></li>
-<li><a href="https://immich.app/blog">Immich Blog</a></li>
-<li><a href="https://linuxiac.com/immich-4-0-self-hosted-photo-manager-adds-passkeys-hdr-previews/">Immich 4.0 Self-Hosted Photo Manager Adds Passkeys ... - Linuxiac</a></li>
-
-</ul>
-</details>
 
 **Tags**: `#Open Source`, `#Photo Management`, `#Self-Hosted`, `#Google Photos Alternative`, `#Software Update`
 
@@ -716,262 +891,99 @@ rss · 小众软件 · Dec 18, 15:25
 <a id="item-tools-windows-2"></a>
 ### [VMware Workstation Pro 26H2](https://www.52pojie.cn/thread-2143353-1-1.html) ⭐️ 7.0/10
 
-VMware Workstation Pro 26H2 is a professional virtualization software that supports Windows 11 and Linux. It offers full 64-bit support and enhanced stability, providing a robust virtualization environment for users. This release is aimed at professionals and enterprises looking for advanced virtualization capabilities.
+VMware Workstation Pro 26H2 is a professional virtualization software that supports Windows 11 and Linux. It offers full 64-bit support and enhanced stability, providing virtualization capabilities for users on these platforms. The software is available for both Windows and Linux systems, catering to users who require virtualization tools for their operating systems. It is a paid software with a specific version number, indicating a recent update.
 
 rss · 吾爱精品软件区 · Dec 18, 14:01
 
-**「Background」** VMware Workstation Pro is a hosted \(Type 2\) hypervisor designed for x64 versions of Windows and Linux operating systems. It allows users to run multiple operating systems as virtual machines on a single physical machine. The latest release, VMware Workstation Pro 26H2, supports Windows 11 and Linux, enhancing its compatibility with the latest operating systems. This update is significant for users who require advanced virtualization capabilities and are looking to leverage the latest OS updates.
+**「Background」** VMware Workstation Pro is a professional-grade virtualization software that allows users to run multiple x86-based Windows, Linux, and other operating systems simultaneously on the same PC. The latest version, 26H2, supports Windows 11 and Linux, providing enhanced virtualization capabilities for users on these platforms. This update includes security and bug fixes, making it an essential upgrade for users who require robust virtualization solutions.
 
-**「Impact」** Professionals and enterprises involved in virtualization and software development should adopt VMware Workstation Pro 26H2. It is suitable for those who require advanced features and stability in a virtualization environment. However, it is important to note that this is a paid software, and specific pricing details are not provided.
+**「Impact」** IT professionals, software developers, and system administrators who require virtualization capabilities on Windows 11 and Linux should adopt VMware Workstation Pro 26H2. The software is suitable for those who need to run multiple operating systems simultaneously or test software in isolated environments. It is important to note that the software is paid, and users may need to consider the cost and potential migration costs from previous versions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/VMware_Workstation">VMware Workstation - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/VMware_Workstation">VMware Workstation - Wikipedia</a></li>
+<li><a href="https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/release-notes/vmware-workstation-pro-26h2-release-notes.html">VMware Workstation Pro 26H2 Release Notes</a></li>
+<li><a href="https://windowsforum.com/news/vmware-workstation-pro-26h2-adds-windows-11-support-fixes-vm-escape-and-system-escalation.457424/">VMware Workstation Pro 26H2 Adds Windows 11 Support, Fixes VM ...</a></li>
+<li><a href="https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion">Fusion and Workstation - VMware</a></li>
+<li><a href="https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/release-notes/vmware-workstation-pro-26h2-release-notes.html">VMware Workstation Pro 26H2 Release Notes</a></li>
+<li><a href="https://community.broadcom.com/vmware-cloud-foundation/communities/communityhomeblogs?CommunityKey=fb707ac3-9412-4fad-b7af-018f5da56d9f">VMware Workstation - VMware Cloud Foundation - Broadcom</a></li>
+<li><a href="https://windowsforum.com/news/vmware-workstation-pro-26h2-adds-windows-11-support-fixes-vm-escape-and-system-escalation.457424/">VMware Workstation Pro 26H2 Adds Windows 11 Support, Fixes VM ...</a></li>
+<li><a href="https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/26H2/release-notes/vmware-workstation-pro-26h2-release-notes.html">VMware Workstation Pro 26H2 Release Notes</a></li>
+<li><a href="https://windowsforum.com/news/vmware-workstation-pro-26h2-adds-windows-11-support-fixes-vm-escape-and-system-escalation.457424/">VMware Workstation Pro 26H2 Adds Windows 11 Support, Fixes VM ...</a></li>
+<li><a href="https://www.vmware.com/info/workstation-pro/evaluation">Download VMware Workstation Pro</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#VMware Workstation`, `#Virtualization`, `#Windows 11`, `#Linux`, `#Software Update`
+**Tags**: `#Virtualization`, `#VMware`, `#Windows 11`, `#Linux`, `#Software Update`
 
 ---
 
 <a id="item-tools-windows-3"></a>
-### [FastCopy 5.12.1 File Copying Tool](https://www.52pojie.cn/thread-2143314-1-1.html) ⭐️ 7.0/10
+### [Annual Application Roundup by the Editorial Team](https://sspai.com/prime/story/zhuanglesha-261219) ⭐️ 5.0/10
 
-FastCopy 5.12.1 is an updated version of the file copying tool for Windows, enhancing its capabilities with support for long paths and Unicode. This update is aimed at improving file management efficiency, particularly for users dealing with large files or complex file paths. The tool is available for free and is suitable for both personal and professional use.
+The editorial team of a publication has compiled a list of their &\#x27;annual best applications&\#x27; for the year 2026. This list includes a variety of applications across different categories, chosen by the editorial team based on their personal experiences and preferences. The article aims to provide readers with a curated selection of applications that stood out in the past year.
 
-rss · 吾爱精品软件区 · Dec 18, 09:21
+rss · 少数派 · Dec 19, 07:59
 
-**「Problem Solved by FastCopy」** FastCopy addresses the challenges of file copying on Windows, particularly with long paths and Unicode support. It competes with other file management tools by offering a faster and more efficient way to copy and delete files, even those with paths exceeding the traditional MAX\_PATH limit of 260 characters. This is particularly useful in modern computing environments where file paths can be much longer and contain Unicode characters.
+**「Annual Application Roundup Context」** The annual application roundup by the editorial team of a publication highlights the diverse range of applications that have gained popularity throughout the year. This type of roundup is particularly useful for readers looking to discover new and trending applications across various categories. It serves as a comprehensive guide to the latest tools and technologies available in the market, making it easier for users to stay updated with the latest trends in digital life and technology.
 
-**「Impact」** Users who frequently manage large files or require support for long paths and Unicode in their file operations should adopt FastCopy 5.12.1. The tool is particularly beneficial for those working in environments where file paths exceed the traditional 260-character limit. There are no reported migration costs or platform limits associated with this update.
+**「Impact」** This annual application roundup is particularly useful for readers who are looking for practical and high-quality applications recommended by experts in the field. It can serve as a guide for discovering new tools and applications that may not be widely known but are valuable for various needs. The impact of this roundup is to help readers make informed decisions about the applications they choose to use.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.neowin.net/software/fastcopy/">FastCopy 5.12.1 - Neowin</a></li>
-<li><a href="https://www.majorgeeks.com/files/details/fastcopy.html">Download FastCopy 5.12.1 - MajorGeeks FastCopy FastCopy version history log - SnapFiles Download FastCopy 5.12.1 - MajorGeeks Download FastCopy 5.12.1 - SnapFiles FastCopy 5.12.1 Free Download - FileCR</a></li>
-<li><a href="https://www.snapfiles.com/apphistory/fastcopy_history.html">FastCopy version history log - SnapFiles</a></li>
+<li><a href="https://d3rc6dtdakb3uy.cloudfront.net/archives/288790/">51吃瓜 2026 年 度 大瓜汇总 全 年 热门榜单 这些你都看过吗？ | 51吃瓜网</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#File Management`, `#Windows`, `#Software Update`, `#Efficiency`, `#File Copying`
+**Tags**: `#Application Roundup`, `#Editorial`, `#Digital Life`, `#Technology`
 
 ---
 
 <a id="item-tools-windows-4"></a>
-### [Calibre v9.21.0](https://www.52pojie.cn/thread-2143301-1-1.html) ⭐️ 7.0/10
+### [中国古代寺庙认神指南](https://sspai.com/post/119975) ⭐️ 5.0/10
 
-Calibre v9.21.0 is a minor update to the popular e-book management software, supporting multiple platforms such as Windows, macOS, and Linux. This release focuses on enhancing the overall functionality and user experience of the software, catering to the needs of e-book enthusiasts and professionals alike. It is available as a free, open-source tool, making it accessible to a wide range of users.
+This guide provides an in-depth analysis of ancient Chinese Buddhist sculptures and art history, focusing on the era background, artistic style, and image identification methods of Buddhist sculptures. It includes references to Buddhist classics, characters, and religious concepts as historical materials for understanding ancient art works.
 
-rss · 吾爱精品软件区 · Dec 18, 08:49
+rss · 少数派 · Dec 19, 07:45
 
-**「Background」** Calibre is a cross-platform, free and open-source e-book software suite that supports organizing, displaying, editing, creating, and converting e-books. It has a strong user base and is used in over 200 countries, offering comprehensive management of digital texts. Calibre allows users to sync e-books with various e-readers, making it a versatile tool for managing e-book collections.
+**「Historical Context of Chinese Buddhist Sculpture」** The article &\#x27;中国古代寺庙认神指南&\#x27; delves into the historical context and artistic analysis of ancient Chinese Buddhist sculptures. It explores the evolution of Chinese Buddhist sculpture, which has a history of over 3,000 years, originating from the Shang dynasty. This art form has significantly influenced the sculpture of other nations such as Japan and Korea. The sculptures often illustrate the interchanges between China and other Buddhist centers, with works showing a mix of Indian prototypes and Chinese idioms.
 
-**「Impact」** E-book enthusiasts, librarians, and anyone managing a digital library should adopt Calibre v9.21.0. The software&\#x27;s free and open-source nature eliminates migration costs, and its cross-platform support ensures compatibility with various devices. However, users should be aware of the limitations of the free version, as some advanced features may require purchasing a premium tier.
+**「Impact」** This guide is particularly useful for individuals with a specific interest in art history and cultural heritage, as it offers a detailed exploration of ancient Chinese Buddhist art. It may not be directly applicable to those seeking software recommendations or digital-life tools.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Calibre_%28software%29">Calibre (software) - Wikipedia</a></li>
-<li><a href="https://calibre-ebook.com/about">calibre - About</a></li>
-<li><a href="https://calibre-ebook.com/">Calibre E-Book Management</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chinese_Buddhist_sculpture">Chinese Buddhist sculpture - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chinese_sculpture">Chinese sculpture - Wikipedia</a></li>
+<li><a href="https://www.metmuseum.org/essays/chinese-buddhist-sculpture">Chinese Buddhist Sculpture - The Metropolitan Museum of Art</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#e-book management`, `#Calibre`, `#software update`, `#platform support`, `#digital library`
+**Tags**: `#Art History`, `#Cultural Heritage`, `#Buddhist Art`, `#Ancient China`, `#Religious Art`
 
 ---
 
 <a id="item-tools-windows-5"></a>
-### [具透 Plus: Curated List of Hardware and Peripherals](https://sspai.com/prime/story/inside-release-notes-261218) ⭐️ 5.0/10
+### [RS-START: C++ to Rust Modification Discussion](https://www.52pojie.cn/thread-2143377-1-1.html) ⭐️ 5.0/10
 
-具透 Plus offers a curated list of hardware and peripherals, including an Android version of iPhone13mini, exclusively available to members. This platform highlights niche hardware options for enthusiasts.
+This discussion revolves around the modification of a software project from C++ to Rust, focusing on the technical aspects and optimizations involved. The project, originally developed in C++, has been reworked using Rust, aiming for improved memory management and performance. The discussion is relevant for developers interested in language comparisons and optimization techniques.
 
-rss · 少数派 · Dec 18, 08:08
+rss · 吾爱精品软件区 · Dec 19, 01:57
 
-**「Problem Addressed by 具透 Plus」** The article highlights the growing interest in niche hardware and peripherals, such as the Android version of iPhone13mini. This trend reflects a demand for unique and alternative devices among a specific audience. However, the limited accessibility of such information to members only restricts its practical utility for a broader audience.
+**「Technical Considerations for C++ to Rust Migration」** The migration from C++ to Rust involves significant technical considerations. Developers are increasingly exploring this transition to leverage Rust&\#x27;s memory safety and performance benefits. The process often includes incremental migration, starting with isolated modules and gradually expanding as confidence grows. Tools like C2Rust assist in this transition by translating C code to Rust, though manual effort is still required for generating safe and idiomatic Rust code. This migration is particularly relevant for systems requiring high performance and safety, such as embedded systems and web servers.
 
-**「Impact」** Enthusiasts and niche hardware aficionados should consider adopting this platform. However, it&\#x27;s important to note that the content is membership exclusive, which may limit its accessibility.
+**「Impact」** Developers looking to optimize their projects for better performance and memory management, especially those familiar with C++ and interested in exploring Rust, should find this discussion valuable. It provides insights into the process of migrating from one language to another and the potential benefits it can offer.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://rutube.ru/video/c8b249b7f3eec5274dc25ab63728f41e/">iPhone 12 mini – Screen replacement [including reassembly]</a></li>
-<li><a href="https://iosref.com/ios">Tables showing the first and maximum iOS versions for each iPhone...</a></li>
-<li><a href="https://developer.android.com/studio?hl=ru">Скачать Android Studio и инструменты для приложений – Android ...</a></li>
+<li><a href="https://blog.jetbrains.com/rust/2026/07/27/cpp-to-rust-migration/">C++ to Rust Migration: By Luca Palmieri from Mainmatter</a></li>
+<li><a href="https://github.com/immunant/c2rust">GitHub - immunant/c2rust: Migrate C code to Rust C/C++ to Rust: 7-Gate Incremental Migration Plan (2026) Moving Legacy C and C++ Components to Rust in Controlled Stages GitHub - Cpp2Rust/cpp2rust: Cpp2Rust: Automatic Translation ... How do you rewrite C/C++ projects to Rust? - YouTube TRACTOR - DARPA</a></li>
+<li><a href="https://rustify.rs/resources/guide-c-cpp-to-rust">C/C++ to Rust: 7-Gate Incremental Migration Plan (2026)</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Hardware`, `#Peripherals`, `#Android`, `#iPhone13mini`, `#Membership Exclusive`
-
----
-
-<a id="item-tools-windows-6"></a>
-### [本周赛博领鸡蛋：《沙石镇时光》《The Dark Meadow》](https://www.appinn.com/eggs-261218/) ⭐️ 5.0/10
-
-本周赛博领鸡蛋Epic免费送出两款游戏：《沙石镇时光》适用于PC平台，而《The Dark Meadow》适用于移动设备。这两款游戏均为免费提供，适合喜欢探索和冒险的玩家。
-
-rss · 小众软件 · Dec 18, 08:43
-
-**「Problem Solved by the Games」** The games &\#x27;My Time at Sandrock&\#x27; and &\#x27;The Dark Meadow&\#x27; cater to different gaming preferences. &\#x27;My Time at Sandrock&\#x27; is a simulation game that allows players to manage a workshop and interact with villagers in a desert town, offering a mix of resource gathering, crafting, and exploration. &\#x27;The Dark Meadow&\#x27;, on the other hand, is a horror action-adventure game set in an abandoned hospital, focusing on exploration, combat, and puzzle-solving. These games provide an alternative to traditional gaming experiences, offering immersive storytelling and unique gameplay mechanics.
-
-**「影响」** 对喜欢PC和移动游戏，尤其是探索和冒险类型的玩家来说，这两款游戏是不错的选择。它们提供了不同的游戏体验，适合不同平台的使用者。需要注意的是，《沙石镇时光》目前仅在Epic Games Store提供免费下载，而《The Dark Meadow》则可在Android和iOS平台找到。
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://store.steampowered.com/app/1084600/My_Time_at_Sandrock/">Save 70% on My Time at Sandrock on Steam</a></li>
-<li><a href="https://store.epicgames.com/p/the-dark-meadow-android-a2569a">The Dark Meadow - Epic Games Store</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Free Games`, `#PC Gaming`, `#Mobile Gaming`, `#Game Reviews`
-
----
-
-<a id="item-tools-windows-7"></a>
-### [NiuDrop File Manager](https://www.52pojie.cn/thread-2143349-1-1.html) ⭐️ 5.0/10
-
-NiuDrop is a basic file manager for Windows designed for easy file sharing over the same WiFi network without the need for additional apps. It supports simple file uploads and downloads within the same WiFi network, making it suitable for small and medium-sized operating systems. The tool is available for Windows users and is free to use.
-
-rss · 吾爱精品软件区 · Dec 18, 13:14
-
-**「Problem Solved by NiuDrop」** NiuDrop addresses the common challenge of file sharing among devices on the same WiFi network without the need for additional apps. It simplifies the process by allowing users to directly access and share files over a WiFi network on Windows systems, eliminating the need for complex setups or additional software installations.
-
-**「Impact」** Windows users looking for a straightforward and free file-sharing solution within their local WiFi network should consider NiuDrop. It is particularly useful for those who prefer not to install any additional apps for file sharing. However, it may not be suitable for users requiring advanced file management features or those operating on larger-scale networks.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://manager.altyn.in/auth">Manager Admin Panel</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#File Manager`, `#Windows`, `#WiFi File Sharing`, `#Simple Tool`
-
----
-
-<a id="item-tools-windows-8"></a>
-### [Frostline 0.1.1](https://www.52pojie.cn/thread-2143337-1-1.html) ⭐️ 5.0/10
-
-Frostline 0.1.1 is a cross-platform tool available for both Mac and Windows, designed to offer a specific type of software functionality. This new version brings enhancements and improvements, though details on the exact features are not provided. It is a free and open-source application, making it accessible to a wide range of users.
-
-rss · 吾爱精品软件区 · Dec 18, 12:28
-
-**「Problem Solved by Frostline」** Frostline addresses the need for a cross-platform tool that enhances the management of multiple windows on Mac and Windows operating systems. It provides users with the functionality to efficiently navigate and organize open windows, which is particularly useful for those who work with multiple applications simultaneously. This tool competes with other window management solutions available on the market, offering a unique approach to window organization and productivity.
-
-**「Impact」** Developers and users seeking a specialized software functionality for Mac and Windows platforms should consider adopting Frostline 0.1.1. The tool is free and open-source, so there are no migration costs or paid tiers to worry about. However, the lack of detailed information on new features might be a limitation for some users.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://dayzland.ru/download.html">Скачать DayZ 1.29 + Frostline (Торрент / Онлайн) — Лаунчер</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Software Update`, `#Cross-Platform`, `#Mac`, `#Windows`
-
----
-
-<a id="item-tools-windows-9"></a>
-### [LPanel Server Management Tool](https://www.52pojie.cn/thread-2143336-1-1.html) ⭐️ 5.0/10
-
-LPanel is a server management tool designed for Windows and Linux platforms, catering to system administrators who need to manage multiple servers efficiently. It aims to streamline server management tasks, reducing the need for manual logins and file transfers. The tool&\#x27;s pricing and licensing details are not specified in the available information.
-
-rss · 吾爱精品软件区 · Dec 18, 12:27
-
-**「Problem LPanel Addresses」** LPanel is designed to address the challenges faced by system administrators who manage multiple servers, particularly on Windows and Linux platforms. It aims to streamline server management tasks, such as remote login, file management, and user account management, which can be time-consuming and error-prone when done manually. By providing a centralized interface for these tasks, LPanel helps to improve efficiency and reduce the risk of human error.
-
-**「Impact」** System administrators responsible for managing multiple servers on Windows and Linux platforms would benefit from adopting LPanel. However, it is important to note that the tool&\#x27;s impact may be limited by its lack of detailed information on features and pricing, which could affect its adoption in certain environments.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://medevel.com/linux-control-panels-1799/">17 Free Linux Server and Hosting Control Panels To Choose from in...</a></li>
-<li><a href="https://github.com/Roskus/lpanel">GitHub - Roskus/ lpanel : Open Source Online web hosting panel based...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Server Management`, `#Windows`, `#Linux`, `#System Administration`
-
----
-
-<a id="item-tools-windows-10"></a>
-### [Software Recommendation: ΢��-8.0.80\(3204\)-Google-Play](https://www.52pojie.cn/thread-2143323-1-1.html) ⭐️ 5.0/10
-
-The tool ΢��-8.0.80\(3204\) is recommended for use on the Google Play platform. The specific version mentioned suggests a particular build or update of the software. The recommendation is for users seeking software solutions on Google Play, but the details about the tool&\#x27;s features, benefits, and pricing are not provided. It is unclear whether this is a free open-source tool or a paid one.
-
-rss · 吾爱精品软件区 · Dec 18, 10:27
-
-**「Background」** The software recommendation for ΢��-8.0.80\(3204\)-Google-Play appears to target Android devices, as indicated by the mention of Google Play Store. However, the specific details about the software&\#x27;s features, benefits, and platform compatibility are limited. It is advisable to verify the software&\#x27;s functionality and compatibility with your device before downloading it from sources like Google Play Store or third-party APK download sites.
-
-**「Impact」** Users who are looking for software on Google Play and are interested in the ΢��-8.0.80\(3204\) version should consider this recommendation. However, it is important to note that the lack of detailed information about the tool&\#x27;s capabilities and pricing may affect the decision-making process. There are no specific catch such as paid tiers or platform limits mentioned.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://play-store.en.divxland.org/">Google Play Store APK for Android - download</a></li>
-<li><a href="https://androidlomka.net/6417-google-play-market.html">Скачать программу Google Play Market на андроид бесплатно...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Software Recommendation`, `#Unclear Platform Compatibility`, `#Limited Information`
-
----
-
-<a id="item-tools-windows-11"></a>
-### [PaneFerry v0.1.4: Enhanced Alt+Tab for Windows 11](https://www.52pojie.cn/thread-2143282-1-1.html) ⭐️ 5.0/10
-
-PaneFerry v0.1.4 is a software update for Windows 11 that enhances the Alt+Tab functionality, providing a more efficient way to manage and switch between applications. This open-source tool supports Windows 11 x64 systems and aims to improve the user experience by displaying real-time thumbnails of open windows and allowing seamless application switching with the Alt+Tab key combination.
-
-rss · 吾爱精品软件区 · Dec 18, 07:53
-
-**「Problem Addressed by PaneFerry」** PaneFerry aims to address the challenges faced by Windows 11 users in managing multiple windows and applications efficiently. It competes with existing window management tools by offering a more robust Alt+Tab functionality, which is crucial for users who frequently switch between applications. The tool is designed to enhance the user experience by providing a more intuitive way to navigate through open windows.
-
-**「Target Audience and Considerations」** PaneFerry v0.1.4 is designed for Windows 11 users seeking enhanced window management capabilities. It is particularly useful for those who frequently switch between multiple applications and windows. Users should consider the tool&\#x27;s compatibility with their specific system requirements and the GNU GPL-3.0-only license if they plan to modify or redistribute the source code. The tool is free and open source, making it an accessible option for users looking to improve their window management experience without additional costs.
-
-**「Community Discussion」** No community comments available.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/AnyAnq/PaneFerry/releases">Releases · AnyAnq/PaneFerry · GitHub</a></li>
-<li><a href="https://github.com/AnyAnq/PaneFerry/blob/master/README.md">PaneFerry/README.md at master · AnyAnq/PaneFerry · GitHub</a></li>
-<li><a href="https://github.com/AnyAnq/PaneFerry/tags">Tags · AnyAnq/PaneFerry · GitHub</a></li>
-<li><a href="https://github.com/AnyAnq/PaneFerry/blob/master/README.md">PaneFerry/README.md at master · AnyAnq/PaneFerry · GitHub</a></li>
-<li><a href="https://www.heishou.org/d/485481">PaneFerry v0.1.4 开源的 Alt+Tab 增强工具 支持窗口分组、别名及同应...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Windows 11`, `#Alt+Tab`, `#Window Management`, `#Software Update`
-
----
-
-<a id="item-tools-windows-12"></a>
-### [Rainmeter v5.0](https://www.52pojie.cn/thread-2143279-1-1.html) ⭐️ 5.0/10
-
-Rainmeter v5.0 has been released, marking an update to the popular desktop customization tool. This version introduces no significant changes to its functionality, maintaining its core features for users to personalize their desktops. The tool is available for free, and it is open source, allowing users to customize and extend its capabilities. It is compatible with Windows platforms.
-
-rss · 吾爱精品软件区 · Dec 18, 07:47
-
-**「Background」** Rainmeter v5.0 is an update to the popular desktop customization tool, Rainmeter. This version is compatible with 64-bit Windows 10 version 1903 \(build 18362\) or later, or Windows 11. It offers new features and optimizations, including improved high-DPI support and a refreshed dark mode interface. Users who are running older versions of Windows or 32-bit Windows can download Rainmeter 4.5.28 for compatibility. The update aims to enhance the user experience with faster performance and more powerful tools for skin authors.
-
-**「Impact」** Users interested in desktop customization and personalization should consider adopting Rainmeter v5.0. The tool is particularly useful for those who want to enhance their desktop experience with custom skins and widgets. There are no known migration costs or platform limits, but users should be aware that the tool is open source and may require some technical expertise to fully utilize its potential.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/rainmeter/rainmeter/releases">Releases · rainmeter / rainmeter · GitHub</a></li>
-<li><a href="https://www.rainmeter.net/legacy/">Rainmeter for older and 32-bit Windows - Rainmeter , desktop...</a></li>
-<li><a href="https://windows.apkpure.com/rainmeter">Rainmeter for PC Windows 4.5.26.3894 Download</a></li>
-<li><a href="https://www.rainmeter.net/changes-5.0/">Rainmeter 5.0 Changes - Rainmeter, desktop customization tool</a></li>
-<li><a href="https://forum.rainmeter.net/viewtopic.php?p=242834">⭐ v5.0.0.5293 (RC1) ⭐ Current status - Rainmeter Forum</a></li>
-<li><a href="https://docs.rainmeter.net/manual/">Manual - Rainmeter 5.0 Documentation</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#software update`, `#Rainmeter`, `#desktop customization`, `#tool release`
+**Tags**: `#Software Development`, `#Programming Languages`, `#C++`, `#Rust`, `#Optimization`
 
 ---
