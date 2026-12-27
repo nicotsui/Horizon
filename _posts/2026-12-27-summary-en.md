@@ -5,183 +5,239 @@ date: 2026-12-27
 lang: en
 ---
 
-> From 145 items, 21 important content pieces were selected
+> From 159 items, 23 important content pieces were selected
 
 ---
 
 **China Macro &amp; A-Share**
-1. [China&\#x27;s &\#x27;Two New&\#x27; Policy to Undergo Dynamic Optimization in 2024](#item-cn-macro-1) ⭐️ 7.0/10
-2. [Hong Kong&\#x27;s Economic Growth Surpasses Expectations](#item-cn-macro-2) ⭐️ 7.0/10
-3. [Chinese Economy Strength and Resilience Highlighted by Data](#item-cn-macro-3) ⭐️ 7.0/10
+1. [Upcoming Capital Market Events: New Social Security Fund Investment Regulations to Take Effect](#item-cn-macro-1) ⭐️ 8.0/10
+2. [Major Financial Acquisition in China&\#x27;s Banking Sector](#item-cn-macro-2) ⭐️ 7.0/10
+3. [Major Asset Restructuring Announced for Two A-share Companies](#item-cn-macro-3) ⭐️ 7.0/10
+4. [China&\#x27;s Economic Strength and Resilience Highlighted by Key Data](#item-cn-macro-4) ⭐️ 7.0/10
 
 **Global Market**
-1. [AI-Driven Hack Affects Over 50 Chinese Payment Companies](#item-global-market-1) ⭐️ 7.0/10
-2. [SK海力士启动HBM4E芯片生产，加剧与三星的竞争](#item-global-market-2) ⭐️ 7.0/10
-3. [Israel Strikes Senior Hezbollah Member](#item-global-market-3) ⭐️ 7.0/10
-4. [Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset](#item-global-market-4) ⭐️ 7.0/10
-5. [China Accelerates Data Rule Development for AI](#item-global-market-5) ⭐️ 7.0/10
-6. [中国前 11 个月芯片设备进口额达 315 亿美元创纪录](#item-global-market-6) ⭐️ 7.0/10
+1. [Gulf Markets Decline Amid Geopolitical Tensions](#item-global-market-1) ⭐️ 7.0/10
+2. [Israel Conducts Strikes in Lebanon After Hezbollah Commander&\#x27;s Killing](#item-global-market-2) ⭐️ 7.0/10
+3. [AI-Driven Cyber Attack on Chinese Payment Companies](#item-global-market-3) ⭐️ 7.0/10
+4. [Israel Strikes Senior Hezbollah Member](#item-global-market-4) ⭐️ 7.0/10
+5. [Unlocking Iraq&\#x27;s Oil Megafield: ExxonMobil and Chevron Deals](#item-global-market-5) ⭐️ 7.0/10
+6. [Hackers Use AI to Attack Chinese Payment Institutions](#item-global-market-6) ⭐️ 7.0/10
 7. [China&\#x27;s Industrial Profits Surge](#item-global-market-7) ⭐️ 7.0/10
+8. [SK Hynix Starts Mass Production of HBM4E](#item-global-market-8) ⭐️ 7.0/10
 
 **AI Frontier**
-1. [OpenAI华人研究员：纯代码击败神经网络](#item-ai-frontier-1) ⭐️ 8.0/10
-2. [The Bitter Lesson of Biology: Compute doesn’t always win](#item-ai-frontier-2) ⭐️ 7.0/10
-3. [Frontier AI Models in Laptop-Sized Open Models](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [Ant Group&\#x27;s Ling-3.3-flash Model Achieves Second Place in Global Open-Source Models](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [Rust-rewritten Open-Source WeChat Client on GitHub](#item-ai-frontier-5) ⭐️ 7.0/10
-6. [Gastric Cancer Prevention Vaccine Shows Promise in Mouse Experiments](#item-ai-frontier-6) ⭐️ 7.0/10
+1. [OpenAI华人研究员提出纯代码AI模型Astra](#item-ai-frontier-1) ⭐️ 8.0/10
+2. [New Collision Attacks on SHA-512](#item-ai-frontier-2) ⭐️ 7.0/10
+3. [Dav1d 1.6.0 Concorde](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [Frontier AI in Laptop-Sized Open Models](#item-ai-frontier-4) ⭐️ 7.0/10
+5. [State of Obsidian 2026](#item-ai-frontier-5) ⭐️ 7.0/10
+6. [Natural Antibody Against Helicobacter pylori Prevents Gastric Cancer in Mice](#item-ai-frontier-6) ⭐️ 7.0/10
+7. [Grok 4.8 Outperforms Gemini 4 Neon in Benchmarks](#item-ai-frontier-7) ⭐️ 7.0/10
 
 **IT &amp; Open Source**
-1. [仓颉输入法发明人朱邦复去世](#item-it-opensource-1) ⭐️ 9.0/10
-2. [Discovery of Natural Antibodies Against Helicobacter pylori](#item-it-opensource-2) ⭐️ 7.0/10
+1. [EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序](#item-it-opensource-1) ⭐️ 7.0/10
 
 **Tools &amp; Efficiency**
-1. [ViewRS: A Lightweight Image Viewer for Windows, macOS, and Linux](#item-tools-windows-1) ⭐️ 7.0/10
-2. [Epic Games圣诞特别版免费游戏推荐](#item-tools-windows-2) ⭐️ 5.0/10
-3. [Ǭ֮ v5.2](#item-tools-windows-3) ⭐️ 5.0/10
+1. [AI and the Concept of &\#x27;Lying Flat&\#x27;: Implications for Young People](#item-tools-windows-1) ⭐️ 5.0/10
+2. [Obsidian 2026 用户调查分析](#item-tools-windows-2) ⭐️ 5.0/10
+3. [Epic Games圣诞特别版免费游戏推荐](#item-tools-windows-3) ⭐️ 5.0/10
 
 ---
 
 ## China Macro &amp; A-Share
 
 <a id="item-cn-macro-1"></a>
-### [China&\#x27;s &\#x27;Two New&\#x27; Policy to Undergo Dynamic Optimization in 2024](https://www.cls.cn/detail/2573650) ⭐️ 7.0/10
+### [Upcoming Capital Market Events: New Social Security Fund Investment Regulations to Take Effect](https://www.cls.cn/detail/2573773) ⭐️ 8.0/10
 
-The &\#x27;Two New&\#x27; policy in China is set to undergo dynamic optimization in 2024, focusing on improving people&\#x27;s lives, green低碳, industrial upgrading, and safety resilience. Experts suggest that the policy, which has been in effect since 2024, will continue to support expanding consumption, stabilizing investment, benefiting the public, and promoting transformation. The policy will be refined to target短板 and strengthen strengths in areas such as living quality enhancement and safety hazard elimination.
+Key economic and regulatory news impacting the Chinese stock market and global markets are highlighted, including the implementation of new social security fund investment regulations, the deadline for the US export control bill, and the potential for the S&amp;P 500 index to continue its double-digit growth for four consecutive years.
 
-rss · 财联社电报 · Dec 27, 06:42
+rss · 财联社电报 · Dec 27, 13:23
 
-**「Background on China&\#x27;s &\#x27;Two New&\#x27; Policy」** The &\#x27;Two New&\#x27; policy, implemented in 2024, has been instrumental in expanding consumption, stabilizing investment, benefiting the public, and promoting transformation. This policy has been a significant economic issue, aiming to improve people&\#x27;s lives, promote green and low-carbon development, upgrade industries, and enhance safety resilience. As China&\#x27;s consumption stage undergoes profound changes, the policy requires dynamic optimization to focus on areas such as improving living standards, eliminating safety hazards, and addressing短板 and weaknesses in these domains.
+**「Previous Economic and Regulatory Context」** The upcoming regulatory news and economic data in the Chinese stock market and global markets are influenced by several factors. The Export Controls Modernization Act of 2026 aims to expand export restrictions on advanced semiconductors, artificial intelligence chips, and related technologies, particularly targeting China. This act, passed by the US House of Representatives, is expected to have significant implications for the global tech industry. Additionally, the S&amp;P 500 index has been on a continuous uptrend for four years, with a potential for further growth, reflecting a strong performance in the US stock market. These factors, along with the implementation of new regulations on social security fund investments and other economic policies, contribute to the current landscape of the Chinese and global markets.
 
-**「Impact」** Investors should be aware that the dynamic optimization of the &\#x27;Two New&\#x27; policy may lead to shifts in market focus towards sectors that align with the policy&\#x27;s priorities, such as green energy and industrial upgrades. There may be a need to reassess investments in light of these changes, particularly in sectors that could be affected by the policy&\#x27;s adjustments.
+**「Impact on Investors」** The implementation of the new regulations on social security fund investments, which limit the proportion of stocks and related securities to 40%, may lead to a shift in capital allocation within the Chinese stock market. This could potentially impact investors who have been relying on the significant inflow of social security fund investments. Additionally, the upcoming expiration of the US export control bill and the potential changes in the US stock market could create uncertainty for global investors, particularly those with exposure to technology and semiconductor sectors.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://capital-cities.info/2026/12/12/world/asia/china/china-set-to-achieve-record-trade-surplus-sparking-tensions-with-us-and-eu/">China &#x27;s Record Trade Surplus 2024 : Impact on US &amp; EU Relations...</a></li>
+<li><a href="https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E7%8E%B0%E4%BB%A3%E5%8C%96%E6%B3%95%E6%A1%88">2026年出口管制现代化法案 - 维基百科，自由的百科全书</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026">Export Controls Modernization Act of 2026 - Wikipedia</a></li>
+<li><a href="https://www.top1markets.com/cn/insights/indices/sp-500-index-analysis-forecast-f28">標普500指數連四漲逼近歷史高點！還會繼續漲嗎？未來走勢如何？</a></li>
+<li><a href="https://www.toutiao.com/article/7708935777949860390/">炸了！美股连涨四年两位数回报，牛市见没见顶谁都说不准！</a></li>
+<li><a href="https://www.gate.com/zh/news/detail/sp-500-shiller-cape-hits-41-amid-fourth-consecutive-year-of-double-digit-23545152">标普500指数连续第四年取得两位数回报，席勒市盈率升至41倍</a></li>
+<li><a href="https://news.qq.com/rain/a/20261208A06SZS00">3.8万亿社保基金迎来投资新规：40%上限背后的长期资金账</a></li>
+<li><a href="https://news.qq.com/rain/a/20261209A0DDXD00">3.8万亿元社保基金能投什么、怎么投、怎么管？_腾讯新闻</a></li>
+<li><a href="https://news.cctv.com/2026/12/09/ARTI4TQudHUkh7c7SzAnoWxN261209.shtml">3.8万亿元社保基金能投什么、怎么投、怎么管？ | 解读梳理→</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Chinese Economy`, `#Policy Optimization`, `#Market Implications`, `#Economic Policy`, `#Stock Market`
+**Tags**: `#Chinese Stock Market`, `#Regulatory News`, `#Economic Data`, `#Global Markets`, `#Social Security Fund`
 
 ---
 
 <a id="item-cn-macro-2"></a>
-### [Hong Kong&\#x27;s Economic Growth Surpasses Expectations](https://www.cls.cn/detail/2573645) ⭐️ 7.0/10
+### [Major Financial Acquisition in China&\#x27;s Banking Sector](https://www.cls.cn/detail/2573740) ⭐️ 7.0/10
 
-Hong Kong&\#x27;s economic growth in the first three quarters of this year reached 5.1% year-on-year, marking the fastest pace in five years and exceeding expectations. The government has raised its full-year growth forecast to 4.8%.
+Major financial institution, Sumitomo Mitsui Financial Group, plans to acquire Yes Bank for over 1.3 trillion yen, impacting the banking sector and stock market.
 
-rss · 财联社电报 · Dec 27, 06:17
+rss · 财联社电报 · Dec 27, 11:25
 
-**「Prior Economic Performance and Policy Environment」** In the past, Hong Kong&\#x27;s economic growth has been influenced by factors such as the status as a trade and financial center in Southeast Asia, as well as the recovery of domestic demand and capital flows from the mainland. The government&\#x27;s supportive policies and the continuous optimization of the business environment have contributed to Hong Kong becoming a &\#x27;safe harbor&\#x27; for global investment. This has been reflected in the significant increase in new listings and fundraising in the Hong Kong stock market. Additionally, the overall economic growth in China, with its stable performance and continuous improvement in trade and investment, has also had a positive impact on Hong Kong&\#x27;s economy.
+**「Background on the Acquisition」** The Sumitomo Mitsui Financial Group \(SMFG\), one of Japan&\#x27;s largest financial institutions, has a long history dating back to its establishment in 2002. SMFG, known as Japan&\#x27;s second-largest financial enterprise, has a significant presence in the banking sector. On the other hand, Yes Bank, an Indian banking and financial services company, was founded in 2003 and has its headquarters in Mumbai, India. Yes Bank has undergone several transformations, including a crisis in 2020, but has since been rebuilding its position in the market.
 
-**「Impact」** The robust economic performance is expected to positively impact the Hong Kong and A-share markets, potentially leading to increased investor confidence and investment opportunities in these sectors.
+**「Impact」** The acquisition is expected to have a significant impact on the banking sector and the stock market, potentially leading to changes in market dynamics and investor sentiment.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://webfv.com/analysis/2026-06-09-wallstreetcn-3116619/">余伟文： 香 港 经 济 增 速 创新高，资金流入印证投资者信心 - AI...</a></li>
-<li><a href="https://k.sina.com.cn/article_1784473157_6a5ce64502003jzhy.html">k.sina.com.cn/article_1784473157_6a5ce64502003jzhy.html</a></li>
-<li><a href="https://world.people.com.cn/n1/2026/1225/c1002-40857482.html">稳健 前 行，当好世界 经 济 增 长的“稳定锚”（和音） --国际--人民网</a></li>
+<li>三井住友金融集团_百度百科</li>
+<li>三井住友金融集团 - 维基百科，自由的百科全书</li>
+<li>三井住友金融集团-轻识</li>
+<li>Yes Bank - Wikipedia</li>
+<li>Yes Bank History: 2004, 2020 Crisis, 2025 Rebuild – Pestel-analysis.com</li>
+<li>Yes Bank | Company Overview &amp; News</li>
 
 </ul>
 </details>
 
-**Tags**: `#Hong Kong Economy`, `#Economic Growth`, `#A-share Market`, `#Policy Impact`, `#Global Trade`
+**Tags**: `#Banking`, `#Mergers and Acquisitions`, `#Financial News`, `#Stock Market`, `#China`
 
 ---
 
 <a id="item-cn-macro-3"></a>
-### [Chinese Economy Strength and Resilience Highlighted by Data](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nbXcyR1drbU05SkNBRmFwLU9qY1ZjekRuaDRwWUd2WWM1Y2gzSWZLQzlqTUJ2RGU0ejRWT0xJcHh3SE9JUWl0OFZ5bFMzVTdQUXNva3JWeTh5cllnMnlhSVFqTGozdU1H?oc=5) ⭐️ 7.0/10
+### [Major Asset Restructuring Announced for Two A-share Companies](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tTjdQdUxTSndmU2FlR1VseHVVdDk4LUU1d1J0UmpKTVhjU3ZndzZUR2h5SUpnYUpKelExSERFSTZfX2U0bndXdHljY2ZhWC1MdlJiUmRHYjJfTGlzbElsMEN3?oc=5) ⭐️ 7.0/10
 
-A set of economic data indicates a strong and resilient Chinese economy, with growth rates exceeding expectations. This routine data release is significant for those tracking China&\#x27;s economy and stock market.
+The China Securities Regulatory Commission and the People&\#x27;s Bank of China have announced major asset restructuring for two A-share companies, impacting the market significantly. The details of the restructuring and its implications are yet to be disclosed.
 
-google\_news · 紫牛新闻 · Dec 27, 02:13
+google\_news · 证券之星 · Dec 27, 11:52
 
-**「Economic Data and Policy Stance Preceding the Latest Release」** Prior to the latest economic data release, China&\#x27;s economy had been showing signs of resilience. The World Bank&\#x27;s Economic Update from June 2025 noted that growth was supported by accommodative macroeconomic policies and export strength. Additionally, DBS&\#x27; chief China economist, Ji Mo, highlighted China&\#x27;s strong export competitiveness in sectors such as machinery, electric vehicles, batteries, and electronics, contributing to the transition from &\#x27;Made in China&\#x27; to &\#x27;Created in China&\#x27;. These factors laid the groundwork for the recent data indicating a strong and resilient Chinese economy.
+**「Market Background」** The Chinese A-share market has recently been experiencing significant developments, particularly with regards to major asset restructuring. In the past, there have been instances where regulatory bodies such as the Central Bank and the China Securities Regulatory Commission have taken major actions, impacting the market significantly. For example, there was a situation where two A-share companies announced major asset restructuring, leading to a sudden surge of over 37%. This indicates that the recent deployment by regulatory bodies for two A-share companies is part of a broader trend in the market, where such actions can lead to substantial market movements.
 
-**「Impact」** The positive economic data is likely to boost investor confidence in the Chinese stock market, potentially leading to increased investments in A-share markets.
+**「Impact」** This major asset restructuring could lead to significant shifts in the A-share market, potentially affecting investor sentiment and sector performance. Investors should monitor the developments closely for actionable insights.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://thedocs.worldbank.org/en/doc/8ae5ce818673952a85fee1ee57c3e933-0070012025/original/CEU-June-2025-EN.pdf">China Economic Update (June 2025)</a></li>
-<li><a href="https://www.chinadaily.com.cn/a/202612/09/WS6b188f5ce4b03ebf851a1053.html">AI, consumer demand to support growth - Chinadaily.com.cn</a></li>
+<li><a href="https://m.21jingji.com/article/20260830/herald/0e9c572cad03da0c22c193fe333ac149.html">突然，暴涨超37...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Chinese economy`, `#economic data`, `#resilience`, `#stock market`
+**Tags**: `#A-share market`, `#asset restructuring`, `#regulatory news`, `#market developments`, `#China&\#x27;s economy`
+
+---
+
+<a id="item-cn-macro-4"></a>
+### [China&\#x27;s Economic Strength and Resilience Highlighted by Key Data](https://news.google.com/rss/articles/CBMijAFBVV95cUxONGwydDBIRmNmQlp4ckdKb2wyRzhnclowbi11QWNKcFRBVE1tNnRXYUd4TzhNa1RkRUpva09TeHdBMTh3bUo0eTY3QkZZUkNZNUxucGJmOVVvYzZxNEN1OWU2MDBEUzc4bF9UOTdKdlpNTlptREcyd2lZUEI4ZkRpNjV3b2F1bFFENkxPaQ?oc=5) ⭐️ 7.0/10
+
+Key economic data indicates China&\#x27;s economic strength and resilience, with significant growth figures surpassing expectations. The data reflects the country&\#x27;s robust economic performance, providing insights into the Chinese economy and stock market.
+
+google\_news · 21财经 · Dec 27, 09:30
+
+**「Historical Context of China&\#x27;s Economic Data」** In recent years, China has been releasing a variety of economic data to reflect its economic performance. This includes data on industrial production, retail sales, fixed asset investment, and trade balance. These indicators have been closely watched by both domestic and international investors to gauge the health of the Chinese economy. The data released in 2026, as analyzed by 21财经, indicates a strong and resilient economy, which is a continuation of the trends observed in previous years.
+
+**「Impact」** Investors in the A-share market may find this data encouraging, as it suggests a strong and resilient economic environment. This could lead to increased confidence in the market and potentially higher investment activity.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://m.21jingji.com/article/20261227/herald/06325754e2f9885fd7a72c0dd299840d.html">稳增长 创新高！一组数据看中国经济强劲韧性和底气 - 21财经</a></li>
+<li><a href="https://www.sohu.com/a/1120389573_429139">稳增长 创新高！一组数据看中国经济强劲韧性和底气</a></li>
+<li><a href="https://cbgc.scol.com.cn/news/8259242">稳增长 创新高！一组数据看中国经济强劲韧性和底气|川观新闻</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese economy`, `#economic data`, `#A-share market`, `#China stock market`, `#macroeconomic news`
 
 ---
 
 ## Global Market
 
 <a id="item-global-market-1"></a>
-### [AI-Driven Hack Affects Over 50 Chinese Payment Companies](https://reut.rs/4ma6jSg) ⭐️ 7.0/10
+### [Gulf Markets Decline Amid Geopolitical Tensions](https://reut.rs/4B8dnU4) ⭐️ 7.0/10
 
-Over 50 Chinese payment companies have been affected by an AI-powered hack, as reported by Caixin. This significant cyber attack has a broad impact on financial services in China.
+Major Gulf markets experienced a decline due to tanker attacks, ongoing conflicts between Saudi Arabia and the Houthi rebels, and heightened risks associated with Iran. These geopolitical events have put pressure on the affected regions and global financial markets.
 
-rss · 路透社 Reuters · Dec 27, 05:51
+rss · 路透社 Reuters · Dec 27, 13:36
 
-**「Prior Cybersecurity Incidents and AI-Driven Attacks」** Recent reports indicate a growing trend of AI-driven cyber attacks impacting various sectors, including financial services. Previous incidents have shown that while most AI frameworks in financial services are designed to govern models in production, there is a gap in governing the testing environments. This has been highlighted by significant cyber attacks, such as those in Japan and Canada, where AI-powered hacks forced apps and websites offline and led to data breaches. Additionally, an operation believed to serve China&\#x27;s interests has been using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. These incidents underscore the evolving nature of cyber threats and the need for robust security measures.
+**「Background on Gulf Market Decline」** The recent decline in major Gulf markets is attributed to a series of geopolitical events. Iran has been prioritizing military spending, allocating nearly 13% of its public budget to bolster military capabilities, despite financial pressure from the war with the United States. This increase in military spending, coupled with the seizure of a significant portion of the country&\#x27;s oil wealth by the military, has raised concerns about the economic implications for the region and global markets. Additionally, recent tanker attacks and hostilities between Saudi Arabia and the Houthi rebels in Yemen have contributed to the instability in the region, further affecting market sentiment.
 
-**「Impact」** The cyber attack is expected to lead to increased concerns about payment security and potentially impact consumer confidence in digital transactions within the affected companies.
+**「Market Impact」** The geopolitical tensions have led to a concrete consequence for markets, with a notable decline in Gulf market indices, reflecting the direct impact of these events on investor confidence and market stability.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.linkedin.com/pulse/sandbox-control-lessons-financial-services-firms-from-amit-lakhani-is2ne">The Sandbox as a Control: Lessons for Financial Services Firms from...</a></li>
-<li><a href="https://myelectricsparks.com/ai-powered-hacks-japan-canada-wave/">AI Powered Hacks Hit Japan And Canada Networks</a></li>
-<li><a href="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/">AI - powered ARTEX attacks target US chipmakers, federal agencies</a></li>
+<li><a href="https://www.globalmilitary.net/countries/irn/">Iran Military Power 2026: World Rank #26, Army, Navy &amp; Air Force Iran’s Military Has Seized the Country’s Oil Wealth to Fund a ... Top Stories Iran prioritises military spending as war squeezes finances The Full Costs of the Iran War Are Clearer By the Day - Forbes What We Know About Iran’s Military Budget - The New York Times Defiant Iran plans record military spending in 2027 Iran prioritises military spending in war-hit budget | The ...</a></li>
+<li><a href="https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html">Iran’s Military Has Seized the Country’s Oil Wealth to Fund a ...</a></li>
+<li><a href="https://www.al-monitor.com/originals/2026/12/iran-prioritises-military-spending-war-squeezes-finances">Iran prioritises military spending as war squeezes finances</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Cyber Attack`, `#Financial Services`, `#Payment Security`, `#China`, `#AI`
+**Tags**: `#Geopolitical Events`, `#Market Decline`, `#Tanker Attacks`, `#Saudi Arabia`, `#Iran`, `#Houthi`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [SK海力士启动HBM4E芯片生产，加剧与三星的竞争](https://reut.rs/3Y4UiDM) ⭐️ 7.0/10
+### [Israel Conducts Strikes in Lebanon After Hezbollah Commander&\#x27;s Killing](https://reut.rs/3WLSlvG) ⭐️ 7.0/10
 
-SK海力士宣布提前启动下一代AI用DRAM &\#x27;HBM4E&\#x27;的量产，比原计划提前，首先投产八层32GB版本。这一举措正值与三星电子在半导体领域的竞争加剧。
+Israel has conducted a series of strikes in eastern Lebanon following the targeted killing of a Hezbollah military commander. This action, which follows the assassination, could escalate tensions in the region and potentially impact global financial markets.
 
-rss · 路透社 Reuters · Dec 27, 00:31
+rss · 路透社 Reuters · Dec 27, 12:15
 
-**「Background on HBM4E Chip Production and Competition」** High Bandwidth Memory \(HBM\) is a 3D-stacked synchronous dynamic random-access memory \(SDRAM\) interface, initially developed by Samsung, AMD, and SK Hynix. HBM4E is the successor to HBM4, designed to meet the bandwidth demands of AI accelerators. Samsung Electronics has introduced a thermal management solution for HBM4E, integrating a 4nm logic-based die with hybrid copper bonding \(HCB\) technology. SK Hynix&\#x27;s early production of HBM4E chips, using a sixth-generation 10nm process and 12nm base chips, represents a significant development in the semiconductor industry, particularly in the context of AI and high-performance computing.
+**「Background on Hezbollah-Israel Conflict」** The conflict between Hezbollah and Israel has its roots in the Lebanese Civil War, where Iran&\#x27;s increasing involvement in Lebanon&\#x27;s internal affairs led to the first engagement between the two sides. This conflict has been ongoing since 2023, with many senior leaders and military commanders of Hezbollah being targeted by Israeli air strikes. The recent killing of a Hezbollah military commander and the subsequent Israeli strikes on Lebanon are part of this ongoing conflict.
 
-**「Market Impact」** The launch of SK Hynix&\#x27;s HBM4E chips, featuring advanced 10-nanometer-class DRAM technology and higher memory capacity, is expected to enhance the competitive landscape in the semiconductor industry. This development may lead to increased demand for high-performance memory solutions, potentially benefiting the overall semiconductor market.
+**「Impact」** The strikes may lead to increased geopolitical risk in the Middle East, potentially affecting energy prices and investor sentiment, especially in regions heavily reliant on Middle Eastern energy supplies.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory">High Bandwidth Memory - Wikipedia</a></li>
-<li><a href="https://troy-technical.com/2026/10/11/hbm4e-samsungs-4nm-base-die-and-thermal-specs-for-nvidia/">HBM4E: Samsung’s 4nm base die and thermal specs for NVIDIA</a></li>
-<li><a href="https://rcrtech.com/semiconductor-news/hbm4e-and-what-will-it-bring-to-ai/">HBM4E: what Samsung and SK hynix&#x27;s new AI memory does</a></li>
-<li><a href="https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies">SK Hynix starts HBM 4 E chip production | The Straits Times</a></li>
-<li><a href="https://deepintellica.com/physics-science/hbm-ate-the-fab-2/">HBM Ate the Fab - Deep Intellica</a></li>
-<li><a href="https://www.deloitte.com/us/en/insights/industry/technology/technology-media-telecom-outlooks/semiconductor-industry-outlook.html">2026 Semiconductor Industry Outlook | Deloitte Insights</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hezbollah%E2%80%93Israel_conflict">Hezbollah – Israel conflict - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/History_of_Hezbollah">History of Hezbollah - Wikipedia</a></li>
+<li><a href="https://www.britannica.com/topic/Hezbollah">Hezbollah | Meaning, History , Ideology, Iran, Israel , &amp; Flag | Britannica</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#semiconductor industry`, `#technology trends`, `#equities`, `#SK Hynix`, `#Samsung`
+**Tags**: `#Geopolitical Event`, `#Military Action`, `#Israel`, `#Lebanon`, `#Hezbollah`
 
 ---
 
 <a id="item-global-market-3"></a>
+### [AI-Driven Cyber Attack on Chinese Payment Companies](https://reut.rs/4ma6jSg) ⭐️ 7.0/10
+
+Over 50 Chinese payment companies have been affected by a major AI-powered cyber attack, as reported by Reuters. This significant incident has the potential to disrupt financial markets and erode consumer confidence.
+
+rss · 路透社 Reuters · Dec 27, 05:51
+
+**「Background on AI-Powered Cyber Attacks」** Recent reports have highlighted the increasing threat of AI-powered cyber attacks on financial institutions. These attacks leverage advanced technologies to bypass traditional security measures, posing a significant risk to the integrity and stability of financial systems. In the UK, cyber attacks in the finance sector have reached record levels, driven by the relentless use of AI in hacking attempts. Similarly, in Australia, a major bank and a supermarket were targeted by hackers utilizing AI to disrupt their services. These incidents underscore the urgency for robust cybersecurity measures in the financial sector.
+
+**「Impact」** The cyber attack could lead to a temporary halt in payment transactions, affecting both businesses and consumers, and may result in increased cybersecurity spending by payment companies to reinforce their systems.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.linkedin.com/posts/cnbc_an-artificial-intelligence-powered-cyberattack-activity-7542171562611875840-ugDE">An artificial intelligence- powered cyberattack on a central bank and...</a></li>
+<li><a href="https://www.ft.com/cyber-security">Cyber Security | Financial Times</a></li>
+<li><a href="https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856">Australian bank and supermarket latest to be hit in AI -fuelled cyber ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cybersecurity`, `#financial services`, `#china`, `#payment systems`, `#market disruption`
+
+---
+
+<a id="item-global-market-4"></a>
 ### [Israel Strikes Senior Hezbollah Member](https://reut.rs/4jTODsI) ⭐️ 7.0/10
 
 The Israeli military has reported a strike against a senior Hezbollah member, an event that is expected to affect geopolitical relations and market sentiment, particularly in the Middle East region.
 
 rss · 路透社 Reuters · Dec 26, 20:16
 
-**「Background on Hezbollah-Israel Conflict」** The recent military strike by Israel against a senior Hezbollah member is part of an ongoing conflict between Hezbollah and Israel, which dates back to 2023. This conflict has been further complicated by the 2026 Lebanon war, which occurred during the 2026 Iran war and was marked by the assassination of Ali Khamenei. The situation has been further escalated by Hezbollah&\#x27;s retaliatory strikes against Israel following the start of a joint U.S.-Israeli military campaign against Iran in February 2026. This ongoing conflict has led to several escalations, including a 10-day truce agreed between Israel and Lebanon, which was later extended multiple times.
+**「Historical Context of Israel and Hezbollah Conflict」** The recent military strike by Israel against a senior Hezbollah member is part of a long-standing conflict between Israel and Hezbollah. This conflict dates back over four decades, characterized by intermittent fighting and tense calm. In 2026, the situation escalated further with the Lebanon war, which began after Hezbollah launched strikes on Israel in response to Israel and the United States launching a war against Iran, Hezbollah&\#x27;s main backer. The Israel-Lebanon peace talks that opened in 2026 followed the renewed fighting between Israel and Hezbollah, indicating ongoing efforts to resolve the tensions in the region.
 
 **「Impact」** This military action could lead to increased tensions in the Middle East, potentially impacting regional stability and affecting market sentiment, especially in the energy sector due to the region&\#x27;s significance in global oil supply.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Hezbollah%E2%80%93Israel_conflict_%282023%E2%80%93present%29">Hezbollah – Israel conflict (2023–present) - Wikipedia</a></li>
-<li><a href="https://www.cfr.org/backgrounders/what-hezbollah">What Is Hezbollah ? | Council on Foreign Relations</a></li>
-<li><a href="https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire">Israel hits ‘ military target’ near Beirut in worst breach... | The Guardian</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_Israel%E2%80%93Lebanon_peace_talks">2026 Israel–Lebanon peace talks - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_Lebanon_war">2026 Lebanon war - Wikipedia</a></li>
+<li><a href="https://apnews.com/article/israel-hezbollah-conflict-timeline-a2f7978dee7f29af1d50f690d032e4d3">Timeline of conflict between Israel and Hezbollah | AP News</a></li>
 
 </ul>
 </details>
@@ -190,22 +246,22 @@ rss · 路透社 Reuters · Dec 26, 20:16
 
 ---
 
-<a id="item-global-market-4"></a>
-### [Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset](https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html) ⭐️ 7.0/10
+<a id="item-global-market-5"></a>
+### [Unlocking Iraq&\#x27;s Oil Megafield: ExxonMobil and Chevron Deals](https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html) ⭐️ 7.0/10
 
-Iraq has signed agreements with ExxonMobil and Chevron to develop major oilfields, aiming to boost its oil production capacity. The deals are part of Iraq&\#x27;s strategy to increase its production to 10 million barrels per day by 2030–2032, and they involve the development of the Majnoon and West Qurna 2 oilfields, with a target production capacity of 970,000 bpd for ExxonMobil and 2.5 million bpd for the Common Seawater Supply Project.
+Iraq has signed agreements with ExxonMobil and Chevron to develop major oilfields, aiming to boost its oil production capacity. The deals are part of Iraq&\#x27;s strategy to increase production to 10 million barrels per day by 2030–2032, while currently seeking a quota raise to 5.9 million bpd from OPEC+.
 
 rss · OilPrice · Dec 27, 00:00
 
-**「Background on Iraq&\#x27;s Oilfield Development Deals」** Iraq has been actively seeking to increase its oil production capacity, aiming for a long-term target of 10 million barrels per day \(bpd\) by 2030–2032. To achieve this, the country has signed agreements with major international oil companies, including ExxonMobil and Chevron. These deals are focused on developing key oilfields, such as the supergiant Majnoon and West Qurna 2, which are crucial for Iraq&\#x27;s oil production goals. The agreements with ExxonMobil and Chevron are part of a broader strategy to enhance Iraq&\#x27;s oil sector and contribute to global oil supply.
+**「Historical Context of Iraq&\#x27;s Oil Sector」** Iraq has a long history of oil production, with significant international involvement. For instance, the Tengiz Field, jointly developed in 1993 by Chevron Texaco, US ExxonMobil, KazMunayGas, and LukArco, is a notable example of such collaboration. This joint venture, known as Tengizchevroil \(TCO\), has been instrumental in developing the Tengiz and Korolev oil fields. Additionally, Iraq has previously signed agreements with Chevron and ExxonMobil to advance major oilfield projects, aiming to boost the country&\#x27;s production and export capacity. These historical collaborations and projects provide a backdrop to the recent deals signed for the development of the Majnoon and West Qurna 2 oilfields.
 
-**「Impact」** The increased oil production capacity in Iraq, facilitated by the deals with ExxonMobil and Chevron, is expected to positively impact global oil markets by potentially increasing the supply of crude oil, which could lead to a decrease in oil prices.
+**「Impact」** The increased production capacity from these oilfields could significantly impact global oil markets, potentially leading to a surplus in supply and potentially influencing oil prices.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.reuters.com/business/energy/chevron-iraqs-basra-oil-company-sign-term-sheet-west-qurna-2-field-2026-12-16/">Iraq signs agreements with US oil majors to advance projects ...</a></li>
-<li><a href="https://www.upstreamonline.com/field-development/iraq-signs-deals-with-exxonmobil-and-chevron-to-drive-major-oilfield-expansions/2-1-2090197">Iraq signs deals with ExxonMobil and Chevron to drive major ...</a></li>
-<li><a href="https://www.arabnews.com/energy/iraq-signs-agreements-with-chevron-and-exxonmobil-to-advance-major-oilfield-projects-3016728">Iraq signs agreements with Chevron and ExxonMobil ... - Arab News</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tengiz_Field">Tengiz Field - Wikipedia</a></li>
+<li><a href="https://www.arabnews.com/energy/iraq-signs-agreements-with-chevron-and-exxonmobil-to-advance-major-oilfield-projects-3016728">Arab News | Iraq signs agreements with Chevron and ExxonMobil to...</a></li>
+<li><a href="https://www.chevron.com/what-we-do/energy/oil-and-natural-gas/assets/tengiz">Tengiz — Chevron</a></li>
 
 </ul>
 </details>
@@ -214,327 +270,327 @@ rss · OilPrice · Dec 27, 00:00
 
 ---
 
-<a id="item-global-market-5"></a>
-### [China Accelerates Data Rule Development for AI](https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports) ⭐️ 7.0/10
+<a id="item-global-market-6"></a>
+### [Hackers Use AI to Attack Chinese Payment Institutions](https://finance.caixin.com/2026-12-26/102519369.html) ⭐️ 7.0/10
 
-China plans to expedite the establishment of data rules to support the use of legally obtained data for AI training, according to a report by CCTV. The move indicates a policy shift in China regarding data usage for AI, which could impact the global AI industry and financial markets.
+Hackers have exploited AI to breach the settlement accounts of over 50 domestic payment institutions, resulting in substantial financial losses for some enterprises, with individual accounts losing hundreds of thousands of yuan. This marks the first such incident in China since the end of September 2026, amidst a global surge in AI-based cyber attacks on financial systems.
 
-telegram · zaihuapd · Dec 26, 11:05
+telegram · zaihuapd · Dec 26, 15:08
 
-**「Background on China&\#x27;s Data Policy and AI Development」** China has historically governed AI through a combination of data and cybersecurity laws, service-specific rules, and technical standards, rather than a single AI Act. This approach has allowed for a nuanced regulatory environment where binding requirements are distinguished from recommended standards, guidance, and proposals. The 2026 AI Governance Framework highlights the implications of these regulations for official Chinese sources and enterprises. Additionally, China&\#x27;s diverse open-weight AI ecosystem, as analyzed in 2025, has significant policy implications due to its widespread global diffusion. The country&\#x27;s recent push for AI governance reflects a broader effort to shape global AI rules, as detailed in a report from October 2026.
+**「Background on AI-Driven Cyber Attacks in the Financial Sector」** The use of artificial intelligence \(AI\) in cyber attacks has been a growing concern in the financial sector. AI has the capability to accelerate the speed, frequency, and breadth of vulnerability discovery and potential exploitation, which can lead to significant breaches in financial systems. This has been highlighted by recent reports of AI-driven cyber attacks on global financial systems, including the case of hackers using AI to attack domestic payment institutions in China. These attacks have shown that AI can be used to exploit vulnerabilities in financial systems, emphasizing the need for robust cybersecurity measures in the financial sector.
 
-**「Impact」** This policy change could lead to increased investment in AI development and potentially alter the landscape of data governance in the technology sector.
+**「Impact」** The cyber attack has raised concerns about the security of payment systems in China, potentially impacting consumer trust and prompting a review of cybersecurity measures within the financial sector.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://gaeedu.org/ai-governance-profiles/china">China AI Governance Framework 2026 | AIGW Policy Observatory</a></li>
-<li><a href="https://hai.stanford.edu/policy/beyond-deepseek-chinas-diverse-open-weight-ai-ecosystem-and-its-policy-implications">Beyond DeepSeek: China&#x27;s Diverse Open-Weight AI Ecosystem and ...</a></li>
-<li><a href="https://thediplomat.com/2026/10/chinas-ai-governance-push-and-the-race-to-shape-global-ai-rules/">China’s AI Governance Push and the Race to Shape Global AI ...</a></li>
+<li><a href="https://www.imf.org/en/publications/imf-notes/issues/2026/06/29/artificial-intelligence-and-cybersecurity-in-the-financial-sector-576706">Artificial Intelligence and Cybersecurity in the Financial Sector</a></li>
+<li><a href="https://www.imf.org/-/media/files/publications/imf-notes/2026/english/insea2026005.pdf">Artificial Intelligence and Cybersecurity in the Financial ...</a></li>
+<li><a href="https://home.treasury.gov/system/files/136/Managing-Artificial-Intelligence-Specific-Cybersecurity-Risks-In-The-Financial-Services-Sector.pdf">Managing Artificial Intelligence-Specific Cybersecurity Risks ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#China`, `#Data Policy`, `#AI Development`, `#Financial Markets`, `#Technology`
-
----
-
-<a id="item-global-market-6"></a>
-### [中国前 11 个月芯片设备进口额达 315 亿美元创纪录](https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys) ⭐️ 7.0/10
-
-China&\#x27;s semiconductor equipment imports reached a record USD 31.5 billion in the first 11 months of 2026, with a shift in purchasing trends and increased reliance on Southeast Asian suppliers.
-
-telegram · zaihuapd · Dec 26, 12:13
-
-**Tags**: `#Semiconductor Market`, `#Global Imports`, `#Supply Chain`, `#Southeast Asia`, `#Technology`
+**Tags**: `#cyber attack`, `#AI in finance`, `#payment security`, `#financial loss`, `#China`
 
 ---
 
 <a id="item-global-market-7"></a>
 ### [China&\#x27;s Industrial Profits Surge](https://www.peopleapp.com/column/30053859878-500007847075) ⭐️ 7.0/10
 
-China&\#x27;s industrial profits increased by 14.8% in the first 11 months of 2026, with electronic equipment profits soaring by 103.1%. This data, released by the National Bureau of Statistics, indicates a robust growth in the industrial sector, particularly in the electronic equipment industry.
+China&\#x27;s industrial profits increased by 14.8% in the first 11 months of 2026, with electronic equipment profits soaring by 103.1%. This growth, particularly in the electronic equipment sector, is significant for financial market observers, considering the impact on central bank policies and technological advancements.
 
 telegram · zaihuapd · Dec 27, 04:27
 
-**「Historical Context of Industrial Profits in China」** In the first 10 months of 2026, China&\#x27;s industrial profits grew by 16.0%, with a significant contribution from the electronic industry. The profit growth in the electronic industry was attributed to the increasing demand for artificial intelligence-related equipment, which in turn boosted profits in storage chips and related manufacturing sectors. These trends suggest a positive outlook for the industrial sector, which could be an indication of broader market growth.
+**「Previous Market Trends and Industrial Profit Growth」** In the context of the global market, there has been a notable trend of profit growth in the industrial sector, particularly in the electronics industry. This trend has been driven by the rapid expansion of new technologies such as artificial intelligence, which has led to an increased demand for related equipment. This growth has been significant, with the electronics industry&\#x27;s profits growing by 1.1 times year-on-year, contributing to a substantial portion of the overall industrial profit growth. Additionally, high-tech manufacturing industries have also seen a significant increase in profits, with manufacturing profits growing by 18.8% and high-tech manufacturing profits by 50.1%. These figures highlight the dynamic nature of the market and the impact of technological advancements on industrial profitability.
 
-**「Impact」** The significant growth in electronic equipment profits, driven by the rising demand for artificial intelligence-related devices, is expected to positively impact the broader market, potentially leading to increased investment and market confidence in the sector.
+**「Impact」** The surge in electronic equipment profits, driven by the demand for artificial intelligence-related devices, is expected to positively influence the overall market trends, particularly in the technology sector.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261127_1965949.html">2026年1—10月份全国规模以上工业企业利润增长16.0%</a></li>
-<li><a href="https://www.stats.gov.cn/sj/sjjd/202611/t20261127_1965950.html">国家统计局工业司首席统计师于卫宁解读2026年1—10月份工业企业利润数...</a></li>
-<li><a href="https://news.qq.com/rain/a/20261127A0CA6B00">（图表）数说中国丨2026年前10个月全国规模以上工业企业利润增长16.0%</a></li>
+<li><a href="https://news.sina.cn/znl/2026-09-28/detail-initkhxe2958841.d.html?vt=4">news.sina.cn/znl/ 2026 -09-28/detail-initkhxe2958841.d.html?vt=4</a></li>
+<li><a href="https://jsnews.jschina.com.cn/jsyw/202611/t20261103_s6ae96535e4b0623f765fef07.shtml">jsnews.jschina.com.cn/jsyw/202611/t20261103_s6ae96535e4b0623...</a></li>
+<li><a href="https://juejin.cn/post/7678969473363935258">每天60秒读懂世界｜ 2026 年8月28日@TOC 每天60秒读懂世界｜ 2026 ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Industrial Profits`, `#China Economy`, `#Market Trends`, `#Electronic Equipment`
+**Tags**: `#Industrial Profits`, `#Electronic Equipment`, `#Market Trends`, `#China Economy`
+
+---
+
+<a id="item-global-market-8"></a>
+### [SK Hynix Starts Mass Production of HBM4E](https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry) ⭐️ 7.0/10
+
+SK Hynix has commenced mass production of the advanced HBM4E DRAM, launching the eight-layer 32 GB version ahead of schedule. This move, which is a month earlier than the original plan, highlights the company&\#x27;s technological leadership in the AI and high-performance computing sectors, particularly amidst heightened competition with Samsung.
+
+telegram · zaihuapd · Dec 27, 06:06
+
+**「Background on SK Hynix&\#x27;s HBM4E Production」** SK Hynix, a leading manufacturer of memory semiconductors, has been at the forefront of DRAM technology development. The company has a history of introducing advanced DRAM technologies, such as the 1c LPDDR6 and the sixth-generation 10nm-class DRAM, which showcase its commitment to innovation and technological leadership. SK Hynix&\#x27;s development of the Advanced MR-MUF packaging process has also been a significant step forward in enhancing the performance and reliability of high-density 3D packaging, particularly in AI accelerator chips. This background is crucial in understanding the significance of SK Hynix&\#x27;s early mass production of the HBM4E, which represents a major technological advancement in the AI and high-performance computing sectors.
+
+**「Impact」** The early production of HBM4E with enhanced speed and efficiency is expected to bolster SK Hynix&\#x27;s position in the AI and high-performance computing markets, potentially leading to increased demand for its products.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory">High Bandwidth Memory - Wikipedia</a></li>
+<li><a href="https://semiconductor.samsung.com/dram/hbm/hbm4/">HBM4 | DRAM | Samsung Semiconductor Global</a></li>
+<li><a href="https://www.jedec.org/standards-documents/docs/jesd270-4a">High Bandwidth Memory (HBM4) DRAM | JEDEC</a></li>
+<li><a href="https://news.skhynix.com/en/1c-lpddr6-development-2026/">SK hynix Develops 1c LPDDR6, 6th-Generation 10nm-Class DRAM</a></li>
+<li><a href="https://news.skhynix.com/cn/roundtable-on-world-first-1c-ddr5/">全球首款第六代10纳米级DDR5 DRAM开发主管圆桌讨论会 – SK海力士全球...</a></li>
+<li><a href="https://keia.org/analysis/sk-hynixs-10nm-dram-and-the-expanding-power-of-compute/">SK Hynix’s 10nm DRAM and the Expanding Power of Compute</a></li>
+<li><a href="https://dl.21ic.com/download/sk-981870.html">SK海力士Advanced MR-MUF封装技术深度解析.docx- 技术资料下载 - 21ic...</a></li>
+<li><a href="https://troy-technical.com/2026/07/05/sk-hynixs-advanced-mr-muf-packaging-process-reduces-hbm4-thermal-resistance-by-17-contributing-to-ai-accelerator-chip-stabilization/">SK Hynix’s Advanced MR-MUF Packaging Process Reduces HBM4 ...</a></li>
+<li><a href="https://news.skhynix.com/en/rulebreaker-revolutions-mr-muf-unlocks-hbm-heat-control/">[Rulebreakers’ Revolutions] How MR-MUF’s Heat Control ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Technology`, `#DRAM`, `#SK Hynix`, `#HBM4E`, `#Market Competition`
 
 ---
 
 ## AI Frontier
 
 <a id="item-ai-frontier-1"></a>
-### [OpenAI华人研究员：纯代码击败神经网络](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652752419&amp;idx=1&amp;sn=b46fd1934b2f405570a153e5c1055fcf) ⭐️ 8.0/10
+### [OpenAI华人研究员提出纯代码AI模型Astra](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&amp;mid=2652752419&amp;idx=1&amp;sn=b46fd1934b2f405570a153e5c1055fcf) ⭐️ 8.0/10
 
-OpenAI researcher demonstrates the power of code over neural networks with a new model, Astra, achieving high accuracy in various tasks without using neural networks.
+OpenAI华人研究员翁家翌提出了一种名为Astra的纯代码AI模型，该模型在图像分类、雅达利游戏和围棋等任务中击败了经典神经网络模型，如AlexNet和DQN。Astra模型完全不用神经网络，仅靠纯代码和启发式学习，在ImageNet上获得了66.0%的准确率，远超AlexNet的56.5%。
 
 rss · 新智元 · Dec 26, 15:11
+
+**「Background on Astra and Code-Based AI」** The concept of using code in AI development has been evolving. Historically, neural networks have been the predominant method for AI applications. However, recent advancements, such as the development of the Astra model by OpenAI researcher Wang Jiayi, challenge this traditional approach. Astra, a code-based AI model, demonstrates high accuracy in various tasks without relying on neural networks. This development signifies a shift towards using code as a primary tool in AI, potentially leading to more efficient and effective AI systems.
+
+**「Impact on AI Development」** The development of the Astra model, which achieves high accuracy in various tasks without using neural networks, challenges traditional views on AI and neural networks. This could lead to a shift in AI development, emphasizing the potential of code over neural networks, potentially impacting the future of AI research and applications.
+
+**「Community Discussion」** No community comments available.
+
+<details><summary>References</summary>
+<ul>
+<li>GPT-6 Astra: A new generation of intelligence | OpenAI</li>
+<li>Introducing GPT‑6.3 Astra | OpenAI</li>
+<li>GPT-6 Astra: The next generation in intelligence for work | OpenAI</li>
+<li>OpenAI hails ‘new era of artificial general intelligence’ with Astra model release | AI (artificial intelligence) | The Guardian</li>
+<li>OpenAI claims we&#x27;ve entered the AGI era — has GPT-6 Astra really demonstrated general intelligence? | Live Science</li>
+<li>OpenAI’s Astra model and how close it might be to AGI — DailyTopAI</li>
+
+</ul>
+</details>
 
 **Tags**: `#AI Research`, `#Neural Networks`, `#Artificial Intelligence`, `#Innovation`
 
 ---
 
 <a id="item-ai-frontier-2"></a>
-### [The Bitter Lesson of Biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) ⭐️ 7.0/10
+### [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) ⭐️ 7.0/10
 
-The article discusses the challenges in applying computational methods in biology, emphasizing the complexities and limitations that hinder direct translation from computational success in other fields.
+Research has uncovered practical collision attacks on SHA-512, reducing the number of steps required to 38, which has implications for cryptographic security.
 
-hackernews · JohnHammersley · Dec 26, 14:51 · [Discussion](https://news.ycombinator.com/item?id=51061657)
+hackernews · quantumauditlab · Dec 27, 11:10 · [Discussion](https://news.ycombinator.com/item?id=51072633)
 
-**「Understanding Computational Limitations in Biology」** The application of computational methods in biology faces significant challenges due to the inherent complexities and limitations of biological systems. These complexities arise from the lack of clear &\#x27;API&\#x27; boundaries in biology, where molecules like DNA and RNA can exhibit diverse functions, and the effectiveness of proteins and enzymes can be influenced by various factors. Additionally, the quality and granularity of biological data are often poor, with many studies relying on single time points or data points spread throughout the day, leading to a loss of temporal structure information. These factors contribute to the difficulty in directly translating computational successes from other fields into effective solutions in biology.
+**「Understanding SHA-512 Collision Attacks」** SHA-512 is a cryptographic hash function with a design that includes 80 steps to ensure security. Collision attacks involve finding two different inputs that produce the same hash output. Historically, collision attacks on SHA-512 were limited to a maximum of 36 steps. However, recent research has demonstrated practical collision attacks on SHA-512 down to 38 steps, which is a significant advancement. This development is particularly concerning as it indicates potential vulnerabilities in cryptographic security. The terminology used, such as &\#x27;steps&\#x27; instead of &\#x27;rounds,&\#x27; is specific to hashing algorithms and refers to the number of iterations or transformations in the hash function.
 
-**「Community Discussion」** Community members agree on the complexities of biology, with one highlighting the lack of &\#x27;API&\#x27; boundaries in biology and the poor quality of data in studies. Another points to the limitations of AI-based solutions for continuous, changing biological systems.
+**「Impact」** This development indicates a significant reduction in the security of SHA-512, potentially affecting the integrity of cryptographic systems relying on this hashing algorithm.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Michael_J._Tarr">Michael J. Tarr - Wikipedia</a></li>
-<li><a href="https://sites.google.com/andrew.cmu.edu/tarrlab/people/michael-j-tarr">tarrlab - michael j tarr - Google Sites</a></li>
-<li><a href="https://www.cmu.edu/ni/people/faculty/mike-tarr">Mike Tarr | Neuroscience Institute - Carnegie Mellon University</a></li>
+<li><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a></li>
+<li><a href="https://quantumauditlab.com/en/articles/sha-512-38-step-collision-attack-explained/">SHA-512 38-Step Collision Attack: Is SHA-512 Broken?</a></li>
+<li><a href="https://dl.acm.org/doi/10.1007/978-3-032-01901-1_7">New Collision Attacks on Round-Reduced SHA-512 | Advances in ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Research`, `#AI Infrastructure`, `#Biology and AI`, `#Computational Limitations`
+**Tags**: `#Cryptographic Security`, `#SHA-512`, `#Collision Attacks`, `#Cryptography Research`, `#AI and Cryptography`
 
 ---
 
 <a id="item-ai-frontier-3"></a>
-### [Frontier AI Models in Laptop-Sized Open Models](https://epoch.ai/data-insights/laptop-open-models-eci-gap) ⭐️ 7.0/10
+### [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) ⭐️ 7.0/10
 
-Community discussions have highlighted the performance of new AI models, such as GPT-5 and Qwen 3.8 27b, in the context of laptop-sized open models. The debate centers around the equivalence of these models, with concerns raised about the limitations of Qwen 3.8 27b compared to GPT-5, including smaller context windows and increased susceptibility to context collapse.
+Dav1d 1.6.0 introduces optimizations and improvements to the AV1 codec, with discussions on Hacker News indicating technical interest and potential impact on streaming platforms.
 
-hackernews · ksec · Dec 26, 16:19 · [Discussion](https://news.ycombinator.com/item?id=51062875)
+hackernews · ksec · Dec 27, 06:48 · [Discussion](https://news.ycombinator.com/item?id=51071146)
 
-**「Prerequisites for Laptop-Sized Open Models」** The development of laptop-sized open models in AI has been made possible by advancements in model distillation techniques and the availability of more efficient hardware. Model distillation allows for the transfer of knowledge from larger, more powerful models to smaller, more resource-efficient ones. This process has been crucial in creating models like Qwen 3.8 27b and Mistral 5 Nano, which are designed to run on laptops and other portable devices. Additionally, the evolution of GPUs and other hardware components has enabled these models to perform complex tasks without the need for high-end servers.
-
-**「Community Discussion」** The community has expressed differing opinions on the performance of AI models. One user, bastawhiz,质疑了Qwen 3.8 27b与GPT-5的等效性，指出Qwen 3.8 27b存在一些限制。SwellJoe讨论了RAM限制对模型性能的影响，并提出了更现实的替代方案。vinay\_ys强调了本地AI在隐私保护方面的作用，而inventor7777则对35B模型与GPT-Sol的性能差异表示困惑。
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://vramcalculator.com/qwen-3-8-27b-distillation/">Qwen 3 . 8 27 B Ties GPT - 5 .6: The Small Model Distillation Era</a></li>
-<li><a href="https://www.youtube.com/watch?v=kjWAZtwxA_Q">How Good is Qwen 3 . 8 27 B ? The Brutally Honest Comparison</a></li>
-<li><a href="https://aimlapi.com/models/qwen-3-8-27b">Qwen 3 . 8 27 B API: Pricing and Benchmarks</a></li>
-<li><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">mistralai/NemoChonk- Nano -95B-A7B-Preview · Hugging Face</a></li>
-<li><a href="https://ollama.com/library/mistral-5-nano">mistral - 5 - nano</a></li>
-<li><a href="https://miniapps.ai/models/mistral-5-nano">Mistral 5 Nano : Benchmarks, Speed, Context &amp; Cost | miniapps.ai</a></li>
-<li><a href="https://www.cognativ.com/blog/local-ai-agents-guide/">Local AI Agents: A Basic Guide to Implementation | Cognativ</a></li>
-<li><a href="https://localairig.com/blog/why-run-ai-locally-use-cases-2026/">Why Run AI Locally? 8 Real Use Cases for Local LLM Deployment ...</a></li>
-<li><a href="https://www.ema.ai/additional-blogs/addition-blogs/ultimate-guide-building-local-ai-agents">Local AI Agents: Enterprise Setup Guide (2026) - ema.ai</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Models`, `#Open Models`, `#Technical Analysis`, `#Community Engagement`, `#AI Research`
+**Tags**: `#AV1 codec`, `#video compression`, `#AI in media`, `#codec optimization`, `#Hacker News`
 
 ---
 
 <a id="item-ai-frontier-4"></a>
-### [Ant Group&\#x27;s Ling-3.3-flash Model Achieves Second Place in Global Open-Source Models](https://www.bjnews.com.cn/detail/1798260168129048.html) ⭐️ 7.0/10
+### [Frontier AI in Laptop-Sized Open Models](https://epoch.ai/data-insights/laptop-open-models-eci-gap) ⭐️ 7.0/10
 
-Ant Group has released and open-sourced the Ling-3.3-flash model, which supports 1M Token context. The model has achieved second place in global open-source models, with a score improvement from the previous generation&\#x27;s 30 to 41 points, ranking first in open-source Flash models.
+Community discussions have emerged regarding the performance comparison of GPT-5 and Qwen 3.8 27b models, with differing opinions on their equivalence and practical implications. The debate centers around the models&\#x27; context window size, propensity to context collapse, and function calling capabilities.
 
-telegram · zaihuapd · Dec 26, 07:55
+hackernews · ksec · Dec 26, 16:19 · [Discussion](https://news.ycombinator.com/item?id=51062875)
 
-**「Background on Ant Group&\#x27;s Ling-3.3-flash Model」** Ant Group, a prominent player in the AI industry, has recently open-sourced the Ling-3.3-flash model. This model is a native multimodal MoE \(Modular Multitask Learning\) with a total of 560 billion parameters and 25 billion activated per token. It supports a 1 million token context, which is a significant improvement over its predecessors. The model has been noted for its enhancements in scientific reasoning, multi-step tasks, and PDF parsing capabilities. This release follows the success of Ant Group&\#x27;s previous models and represents a significant advancement in the field of AI models.
+**「Background on AI Model Comparison and Community Discussion」** The discussion surrounding the performance comparison of GPT-5 and Qwen 3.8 27b models reflects a significant level of technical interest and community engagement in the field of AI. This interest is rooted in the ongoing development and refinement of large language models, which are becoming increasingly powerful and versatile. The debate over the equivalence of these models highlights the complexity of evaluating AI performance and the diverse perspectives within the AI research community. The availability of models like Qwen 3.8 27b, which aims to provide a cost-effective and long-context mid-size model, demonstrates the industry&\#x27;s focus on creating accessible AI solutions for various applications.
 
-**「Impact」** The improved performance and ranking of the Ling-3.3-flash model may lead to increased adoption and development of open-source AI models, potentially speeding up innovation in the field.
+**「Community Discussion」** Comments indicate a range of opinions. Some argue that Qwen 3.8 27b is not on par with GPT-5 due to its limitations in context window size and function calling. Others suggest that the performance gap is not as significant as some might believe, with some users experiencing positive results with Qwen 3.8 27b.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.kucoin.com/news/flash/ant-group-open-sources-ling-3-3-flash-model-with-1m-context-support">Ant Group Open Sources Ling - 3 . 3 - flash Model with... | KuCoin</a></li>
-<li><a href="https://boisegazette.com/article/ant-group-s-new-medical-ai-model-outperforms-closed-systems-on-health-benchmarks/">Ant Group &#x27;s New Medical AI Model Outperforms... | Boise Gazette</a></li>
-<li><a href="https://vc.ru/ai/3355414-ling-3-3-flash-ot-ant-group-otkrytaya-model-s-lizentsiey-mit">Ling - 3 . 3 - flash от Ant Group : второе место среди... — AI на vc.ru</a></li>
+<li><a href="https://vramcalculator.com/qwen-3-8-27b-distillation/">Qwen 3 . 8 27 B Ties GPT - 5 .6: The Small Model Distillation Era</a></li>
+<li><a href="https://unlimited.aiprimetech.io/blog/qwen3-8-27b-api/">Qwen 3 . 8 27 B vs Claude, GPT &amp; Gemini: Where... | AI Prime Tech Blog</a></li>
+<li><a href="https://canitrun.dev/models/compare/qwen3.8-27b-vs-nemotron-3.5-lightning-30b-a3b/">Qwen 3 . 8 27 B vs Nemotron 3. 5 Lightning 30B-A3B</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Model`, `#Open Source`, `#Performance Improvement`, `#Ant Group`, `#Artificial Intelligence`
+**Tags**: `#AI Model Comparison`, `#Community Discussion`, `#Technical Analysis`, `#AI Research`, `#AI Infrastructure`
 
 ---
 
 <a id="item-ai-frontier-5"></a>
-### [Rust-rewritten Open-Source WeChat Client on GitHub](https://github.com/thisnick/agent-wechat) ⭐️ 7.0/10
+### [State of Obsidian 2026](https://obsidian.md/2026/) ⭐️ 7.0/10
 
-A Rust-based, open-source WeChat client named &\#x27;agent-wechat&\#x27; has been developed on GitHub. This client completely replicates the native WeChat protocol, using pure Rust and without OpenSSL, and can even be compiled to WASM for third-party reuse. It supports a wide range of features including one-on-one and group voice and video calls, SILK voice, video accounts, Moments, notes, transfers, red envelopes, official accounts, and mini-programs. The client is implemented in a unified Rust architecture for cross-platform desktop, CLI, HTTP/SSE/WebSocket API, and AI Agent plugins. The author achieved this in less than 11 months with almost a single-person effort, writing 750,000 lines of code.
+The note-taking app Obsidian has received positive feedback from users, with many expressing appreciation for its Graph view and simplicity. Users have also suggested improvements, such as the addition of a self-hosted sync server and better conflict resolution in the sync feature.
 
-telegram · zaihuapd · Dec 26, 14:33
+hackernews · kepano · Dec 26, 21:54 · [Discussion](https://news.ycombinator.com/item?id=51067212)
 
-**「Background on Rust-rewritten Open Source WeChat Client」** The development of an open-source WeChat client rewritten in Rust represents a significant technical achievement. This client, known as agent-wechat, is designed to replicate the native protocol of WeChat without relying on official clients, DLL Hook, or RPA. It is implemented using pure Rust, which allows it to be compiled into WebAssembly for third-party reuse. The client offers a wide range of features, including one-on-one and group voice and video calls, SILK voice, video accounts, Moments, notes, transfers, red envelopes, official accounts, and mini-programs. It is built using a unified Rust implementation for cross-platform native desktops, CLI, HTTP/SSE/WebSocket APIs, and AI Agent plugins. The project was developed by a single individual over approximately 11 months, resulting in 750,000 lines of code. This development is notable for its scope and technical approach, indicating its high value for those interested in AI research and infrastructure.
+**「Background on Obsidian」** Obsidian, an AI-powered note-taking app, was first released on March 30, 2020, by Shida Li and Erica Xu, the creators of Dynalist. The app has since introduced features like Canvas for spatial note-taking, enhancing its capabilities and user experience. As of December 2026, Obsidian has grown to become a popular choice among users, with a strong community engaged in discussions about the app&\#x27;s features and improvements.
 
-**「Impact」** The development of &\#x27;agent-wechat&\#x27; has significant implications for developers and researchers interested in AI infrastructure. It provides a robust, open-source tool for studying and potentially improving upon the WeChat protocol, which could lead to advancements in communication and social media platforms.
+**「Community Discussion」** Users have mixed feelings about Obsidian. Some are happy with the product and its features, while others wish for additional functionalities like a self-hosted sync server and improved conflict resolution. The CEO of Obsidian, kepano, has engaged with the community, acknowledging the feedback and expressing his role in the company.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/thisnick/agent-wechat">GitHub - thisnick/agent-wechat: Open source WeChat client ...</a></li>
-<li><a href="https://github.com/SpenserCai/weixin-agent-sdk-rs">GitHub - SpenserCai/weixin-agent-sdk-rs: Rust SDK for ...</a></li>
-<li><a href="https://www.apollotechnical.com/why-ai-infrastructure-is-moving-to-rust/">Why AI Infrastructure Is Moving to Rust (2026 Data) - Apollo ...</a></li>
+<li>History of Obsidian: Release Date, Founders and AI (2026)</li>
+<li>Obsidian (software) - Wikipedia</li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Infrastructure`, `#Open Source`, `#Software Development`, `#WeChat`, `#Rust`
+**Tags**: `#AI-powered note-taking`, `#Obsidian`, `#user feedback`, `#product improvement`, `#community engagement`
 
 ---
 
 <a id="item-ai-frontier-6"></a>
-### [Gastric Cancer Prevention Vaccine Shows Promise in Mouse Experiments](https://news.sciencenet.cn/htmlnews/2026/12/576923.shtm) ⭐️ 7.0/10
+### [Natural Antibody Against Helicobacter pylori Prevents Gastric Cancer in Mice](https://news.sciencenet.cn/htmlnews/2026/12/576923.shtm) ⭐️ 7.0/10
 
-A new vaccine targeting Helicobacter pylori, a known risk factor for gastric cancer, has shown promise in mouse experiments. Researchers have identified a class of IgG antibodies that can prevent the bacteria from attaching to the stomach lining, leading to the development of the vaccine. The vaccine&\#x27;s effectiveness has been demonstrated in animal models, but further research is needed to determine its safety and efficacy in humans.
+Researchers at Umeå University, Göteborg University, and Karolinska Institute have discovered a natural IgG antibody in human serum that can prevent Helicobacter pylori from attaching to the gastric mucosa. Based on this finding, they have developed a vaccine that prevented gastric cancer in mice. The vaccine&\#x27;s effectiveness has been demonstrated in animal models, but further research is needed to determine its safety and efficacy in humans.
 
 telegram · zaihuapd · Dec 27, 03:53
 
-**「Background on Helicobacter pylori and Gastric Cancer」** Helicobacter pylori is a gastric pathogen that infects approximately 50% of the world&\#x27;s population. Chronic infection with H. pylori is known to cause chronic inflammation and significantly increases the risk of developing duodenal and gastric ulcer disease, as well as gastric cancer. Studies have consistently shown that chronic H. pylori infection is a primary risk factor for gastric adenocarcinoma, a leading cause of cancer-related death globally.
+**「Background on Helicobacter pylori and Gastric Cancer Research」** Helicobacter pylori is a bacterium that can infect the human stomach, leading to various gastrointestinal disorders, including gastric cancer. Previous research has focused on the development of diagnostic tests and treatments for H. pylori infections, such as antibody detection methods and antibiotic therapies. The recent study builds upon this knowledge by identifying a natural antibody that can prevent the attachment of H. pylori to the stomach lining, potentially offering a new approach to gastric cancer prevention.
 
-**「Impact」** The development of this vaccine has the potential to significantly impact cancer prevention strategies, particularly in the context of gastric cancer. If proven effective and safe in humans, it could offer a new therapeutic approach for preventing gastric cancer, which is a significant advancement in the field of medical research.
+**「Impact」** This research has the potential to significantly impact cancer prevention, particularly in relation to gastric cancer. If proven effective in humans, the vaccine could offer a new therapeutic approach for preventing gastric cancer.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2952980/">Helicobacter pylori and Gastric Cancer: Factors That Modulate ...</a></li>
-<li><a href="https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/h-pylori-fact-sheet">Helicobacter pylori (H. pylori) and Cancer - NCI</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10470974/">Risk factors associated with gastric malignancy during ...</a></li>
+<li><a href="https://news.mydrivers.com/1/1176/1176224.htm">news.mydrivers.com/1/1176/1176224.htm</a></li>
+<li><a href="https://richmondgastro.com.sg/zh/%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C/">幽 门 螺 杆 菌 检测与治疗 – 尿素呼气测试 | 瑞盟腸 胃 科中心</a></li>
+<li><a href="https://wei.39.net/a/230724/s5a4n0l.html">幽 门 螺 杆 菌 抗 体 检测_39健康网_ 胃 病</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Research`, `#Cancer Prevention`, `#Vaccine Development`, `#Helicobacter pylori`
+**Tags**: `#Cancer Research`, `#Vaccine Development`, `#Helicobacter pylori`, `#Gastric Cancer`, `#Antibody Therapy`
+
+---
+
+<a id="item-ai-frontier-7"></a>
+### [Grok 4.8 Outperforms Gemini 4 Neon in Benchmarks](https://x.com/elonmusk/status/2137043760143814680) ⭐️ 7.0/10
+
+Elon Musk announced on X that Grok 4.8 has outperformed Gemini 4 Neon in multiple benchmark tests. He mentioned that if the data for Neon 2 is accurate, it might require a 3.6T model to match. Musk also noted improvements in the Artificial Analysis intelligent index v5.1.1 since the last evaluation, where Grok 4.7 scored 34.4 points and ranked 26th, while Gemini 4 Neon scored 59.4 points and ranked 4th.
+
+telegram · zaihuapd · Dec 27, 07:46
+
+**「Background on AI Models Grok 4.8 and Gemini 4 Neon」** Grok 4.8 and Gemini 4 Neon are two advanced AI models that have been the subject of recent benchmarking comparisons. Grok 4.8 is developed by xAI, while Gemini 4 Neon is a product of Google. The comparison of these models is significant in the context of AI research and large language models, as it reflects advancements in the field. Grok 4.8&\#x27;s performance in benchmark tests has been highlighted, suggesting improvements over Gemini 4 Neon. This development is particularly relevant for developers and researchers interested in the capabilities and limitations of current AI models.
+
+**「Impact」** This development could have significant implications for AI researchers and developers, potentially leading to further advancements in large language models and benchmarking techniques.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://help.apiyi.com/en/grok-4-8-neon-is-google-gemini-4-neon-en.html">Grok 4 . 8 ’s target Neon : It’s Google’s Gemini 4 , and... - Apiyi.com Blog</a></li>
+<li><a href="https://www.benchleader.com/compare/gemini-4-neon-vs-muse-ember-1-1">Gemini 4 Neon vs Muse Ember 1.1: 4 Neon ahead on quality</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Models`, `#Benchmarking`, `#AI Research`, `#Large Language Models`, `#Tech News`
 
 ---
 
 ## IT &amp; Open Source
 
 <a id="item-it-opensource-1"></a>
-### [仓颉输入法发明人朱邦复去世](https://www.solidot.org/story?sid=86264) ⭐️ 9.0/10
+### [EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序](https://www.solidot.org/story?sid=86266) ⭐️ 7.0/10
 
-朱邦复，仓颉输入法和汉卡的发明人，于2026年12月25日去世，享年89岁。他的贡献对中文计算和输入方法的发展产生了深远影响。
+Popular torrent site EZTV hacked, TV show files replaced with Windows malware.
 
-rss · Solidot · Dec 26, 13:41
+rss · Solidot · Dec 27, 09:47
 
-**「Background on Zhu Bangfu&\#x27;s Contributions」** Zhu Bangfu, the inventor of the Cangjie input method, made significant contributions to the development of Chinese computing and input methods. In the 1970s, Zhu, who had a background in agriculture and publishing, began to focus on improving Chinese printing technology. His work led to the invention of the Cangjie input method in 1976, which was named after the ancient Chinese figure Cang Jie. This method, using 52 keys based on Chinese characters, was a groundbreaking development for Chinese computing. Zhu also played a role in the development of Chinese printing technology and the creation of the Han card, a low-cost solution for Chinese computers. His work on integrating Chinese characters with computer technology has had a lasting impact on the open source ecosystem.
-
-**「Impact」** 朱邦复的发明，如仓颉输入法和汉卡，为中文电脑的发展奠定了基础，对开发者而言，这些贡献提供了更高效和便捷的中文输入方式。
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://zh.wikipedia.org/zh-tw/%E6%9C%B1%E9%82%A6%E5%BE%A9">朱邦復 - 維基百科，自由的百科全書</a></li>
-<li><a href="https://zh.wikipedia.org/zh/%E6%9C%B1%E9%82%A6%E5%BE%A9">朱邦復 - 维基百科，自由的百科全书</a></li>
-<li><a href="https://baike.baidu.com/item/%E6%9C%B1%E9%82%A6%E5%A4%8D/2821142">朱邦复 - 百度百科 “中文电脑之父”朱邦复逝世 享年89岁！他发明的仓颉输入法至今仍在使用 仓颉输入法发明人朱邦复辞世，终年89岁_澎湃号·媒体_澎湃新闻-The Pap... 倉頡輸入法一代至五代演進史 懷念把中文帶進電腦的傳奇——朱邦復 - 電... 朱邦復辭世中文電腦之父享年89歲｜倉頡輸入法陪香港人打字半世紀</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Chinese Computing`, `#Input Methods`, `#Open Source`, `#Innovation`, `#Legacy`
-
----
-
-<a id="item-it-opensource-2"></a>
-### [Discovery of Natural Antibodies Against Helicobacter pylori](https://www.solidot.org/story?sid=86263) ⭐️ 7.0/10
-
-A study published in &\#x27;Science Translational Medicine&\#x27; reveals a new immune mechanism in humans against Helicobacter pylori, suggesting a potential vaccine to prevent stomach cancer. The research, which involves the development of a vaccine based on the bacteria&\#x27;s adhesion protein, shows promise in preventing胃癌 in mice.
-
-rss · Solidot · Dec 26, 13:01
-
-**「Background on Helicobacter pylori Infection and Stomach Cancer Research」** Helicobacter pylori infection is a significant risk factor for stomach cancer, with the bacteria causing chronic infections that can lead to duodenal ulcers and cancer. The search for new preventive strategies that do not rely on antibiotics has been a crucial direction in gastroenterology and tumor research. Previous studies have shown that H. pylori infection increases the risk of stomach cancer sixfold or more compared to non-infected individuals. Long-term infection with H. pylori is directly linked to gastritis, duodenal ulcers, gastric mucosal-associated lymphoid tissue \(MALT\) lymphoma, and stomach cancer.
-
-**「Impact on Developers and Organizations」** The discovery of a natural immune mechanism against Helicobacter pylori and the development of a potential vaccine could significantly impact developers and organizations in the healthcare sector. This could lead to the creation of new preventive strategies for stomach cancer, reducing the reliance on antibiotics and potentially lowering healthcare costs associated with treating chronic infections and their complications.
-
-**「Community Discussion」** No community comments available.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://cont.jd.com/content/729439">幽 门 螺 杆 菌 感 染 与 胃 癌 的 关 系 -京东健康</a></li>
-<li><a href="https://www.msn.com/zh-cn/news/other/%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E5%92%8C%E8%83%83%E7%99%8C%E6%9C%89%E6%B2%A1%E6%9C%89%E7%9B%B4%E6%8E%A5%E5%85%B3%E7%B3%BB/ar-AA1S8u4N">幽 门 螺 杆 菌 和 胃 癌 有没有直接 关 系</a></li>
-<li><a href="https://xhyxzz.pumch.cn/cn/article/id/deabde32-c9a5-4e34-8144-c34d2e40368d">幽 门 螺 杆 菌 相 关 性慢性萎缩性 胃 炎 与 胃 癌 关 系 的 研 究 进展</a></li>
-<li><a href="https://www.ijbiol.com/CN/10.3760/cma.j.issn.1673-4211.2012.02.008">幽门螺杆菌疫苗研究进展 - ijbiol.com</a></li>
-<li><a href="https://www.docin.com/p-4838400038.html">幽门螺杆菌疫苗研究进展-全面剖析 - 豆丁网</a></li>
-<li><a href="https://med.wanfangdata.com.cn/Paper/Detail/PeriodicalPaper_gwyx-yfzdzlyswzpfc201202008">幽门螺杆菌疫苗研究进展-论文-万方医学网</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Health Research`, `#Gastroenterology`, `#Vaccine Development`, `#Helicobacter pylori`, `#Stomach Cancer`
+**Tags**: `#Security Breach`, `#Malware`, `#Cybersecurity`, `#Torrent Sites`, `#Windows`
 
 ---
 
 ## Tools &amp; Efficiency
 
 <a id="item-tools-windows-1"></a>
-### [ViewRS: A Lightweight Image Viewer for Windows, macOS, and Linux](https://www.appinn.com/viewrs/) ⭐️ 7.0/10
+### [AI and the Concept of &\#x27;Lying Flat&\#x27;: Implications for Young People](https://sspai.com/post/121442) ⭐️ 5.0/10
 
-ViewRS is a lightweight image viewer developed in Rust, designed for Windows, macOS, and Linux users seeking an alternative to the default Windows photo viewer. It is known for its fast startup, low memory usage, and support for various image formats. The tool is open-source and available under the MITNC-1.0 license, making it a cost-effective choice for users looking for a simple and efficient image viewing solution.
+The article discusses the growing influence of AI on young people&\#x27;s work ethic and the concept of &\#x27;lying flat&\#x27;. It highlights the importance of individual effort in harnessing the potential of AI, but does not provide specific tool recommendations.
 
-rss · 小众软件 · Dec 26, 07:46
+rss · 少数派 · Dec 27, 07:30
 
-**「Problem ViewRS Addresses」** The default Windows photo viewer has been criticized for its slow startup speed and high memory usage. ViewRS aims to address these issues by providing a lightweight and efficient image viewer for Windows, macOS, and Linux. It is developed using Rust, a language known for its performance, and is open-source, making it an appealing alternative for users looking to replace the default Windows photo viewer.
+**「The Impact of AI on Young People&\#x27;s Work Ethic」** The article discusses the growing influence of AI on young people&\#x27;s work ethic and lifestyle. It raises concerns about the potential for AI to become a significant multiplier, with the ultimate outcome depending on the individual&\#x27;s actions. This shift is particularly relevant in the context of academic integrity and career readiness, as AI tools are increasingly used to prevent fabrication and reduce templated sameness in resumes. However, the integration of AI in education also brings ethical challenges, such as data privacy, equity in educational resources, and algorithmic biases. These factors contribute to the broader discussion on how AI affects young people&\#x27;s work ethic and their approach to the concept of &\#x27;lying flat&\#x27;.
 
-**「Impact」** Users who are dissatisfied with the performance and memory usage of the default Windows photo viewer, or those looking for a fast and lightweight image viewer, should consider adopting ViewRS. Its open-source nature and low resource footprint make it an attractive option for both individual users and developers. However, it is important to note that the tool is currently not tested on macOS and Linux, which may be a limitation for some users.
+**「Impact」** This article is particularly relevant for young professionals and students who are navigating the evolving digital landscape. It emphasizes the need for adaptability and personal initiative in the face of technological advancements.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://imageglass.org/">ImageGlass – A Fast, Seamless Photo Viewer | ImageGlass</a></li>
+<li><a href="https://www.youtube.com/watch?v=bT3dWTWt1a4">4 1 2026 Ethically Speaking AI and the Right to Refusal - YouTube</a></li>
+<li><a href="https://resumegrade.ai/blog/ai-academic-integrity-career-readiness-ethical-resume-tools">AI , Academic Integrity &amp; Ethical Resume Tools | ResumeGrade</a></li>
+<li><a href="https://link.springer.com/article/10.1007/s10805-025-09660-w">Ethical Challenges Associated with the Use of Artificial Intelligence in...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Software Review`, `#Image Viewer`, `#Open Source`, `#Rust`, `#Windows`
+**Tags**: `#AI Impact`, `#Digital Lifestyle`, `#Work Ethic`, `#Youth Culture`
 
 ---
 
 <a id="item-tools-windows-2"></a>
-### [Epic Games圣诞特别版免费游戏推荐](https://www.appinn.com/eggs-christmas-2026/) ⭐️ 5.0/10
+### [Obsidian 2026 用户调查分析](https://www.appinn.com/obsidian-2026/) ⭐️ 5.0/10
 
-Epic Games在圣诞特别版活动中提供免费游戏，包括电脑端和手机端的游戏。电脑端限免游戏为《UNBEATABLE》，一款手绘动画风格的音乐节奏冒险游戏；手机端限免游戏为《Calico》，一款休闲模拟经营游戏。此外，还有额外限免的3款游戏和1个DLC。这些游戏均为限时免费，领取截止时间不同。
+Obsidian 2026年度用户调查结果显示，用户最看重的是本地存储和Markdown功能。91.1%的用户选择本地存储和离线使用，81.9%的用户选择Markdown文件。此外，超过40%的用户搭配AI工具使用Obsidian，其中整理笔记、按意思搜索笔记、提取信息和写作生成内容是最常见的应用场景。
 
-rss · 小众软件 · Dec 27, 04:39
+rss · 小众软件 · Dec 27, 12:17
 
-**「Epic Games 圣诞送游戏活动概述」** Epic Games 在圣诞期间推出了免费游戏活动，为电脑端和手机端用户提供限免游戏。这些游戏通常在北京时间0点更换，且每日限免一款。用户可以免费领取这些游戏，并在游戏库中保留。此次活动中，电脑端限免游戏包括《UNBEATABLE》等，手机端限免游戏包括《Calico》等。此外，还有额外的3款游戏和1个DLC提供限免。这些限免游戏的具体领取截止时间各不相同，用户需要关注相关信息。Epic Games官方提供了免费游戏入口，方便用户获取这些游戏。
+**「Problem Solved by Obsidian」** Obsidian addresses the need for a personal knowledge base and note-taking application that emphasizes privacy and Markdown-based organization. It competes with other note-taking tools by offering a unique system of linking notes together, creating a rich network of interconnected ideas. The software&\#x27;s popularity is driven by its emphasis on local storage and Markdown, which appeals to users who value privacy and a structured approach to note-taking. Additionally, the availability of a wide range of plugins and themes allows users to customize their experience according to their specific needs.
 
-**「影响」** 游戏爱好者、尤其是喜欢音乐节奏冒险和休闲模拟经营游戏的玩家，可以关注这次活动。需要注意的是，这些游戏均为限时免费，玩家需要及时领取。
+**「影响」** 对于注重数据安全和隐私的用户来说，Obsidian的本地存储选项是一个重要的吸引力。同时，对于需要强大笔记管理和搜索功能的用户，Obsidian提供了丰富的插件和AI集成，使其成为一个强大的工具。
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://beebom.com/epic-games-holiday-free-games-2026/">All Epic Games Holiday Free Games (December 2026) - Beebom</a></li>
-<li><a href="https://www.thegamer.com/every-free-game-epic-games-stores-2026-holiday-sale/">Epic Games Store: Every Free Game In The 2026 Holiday Sale</a></li>
-<li><a href="https://www.theclick.gg/epic-games-mystery-games-2026/">Epic Games Mystery Games 2026: Full Christmas List - The Click</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Obsidian_%28software%29">Obsidian ( software ) - Wikipedia</a></li>
+<li><a href="https://obsidian.md/">Obsidian - Sharpen your thinking</a></li>
+<li><a href="https://obsidian.md/2026/">State of Obsidian 2026</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Gaming`, `#Free Games`, `#Epic Games`, `#Windows`, `#Mobile`
+**Tags**: `#Software`, `#User Survey`, `#Note-taking`, `#Obsidian`, `#Markdown`
 
 ---
 
 <a id="item-tools-windows-3"></a>
-### [Ǭ֮ v5.2](https://www.52pojie.cn/thread-2144617-1-1.html) ⭐️ 5.0/10
+### [Epic Games圣诞特别版免费游戏推荐](https://www.appinn.com/eggs-christmas-2026/) ⭐️ 5.0/10
 
-Version 5.2 of the utility tool Ǭ֮ has been released for Windows. The tool is known for its practical functionalities and is designed for users seeking a small and efficient software solution. The latest version, 5.2, is available for download with a file size of 28.9MB.
+Epic Games在圣诞特别版活动中提供多款免费游戏，包括电脑端的音乐节奏冒险游戏《UNBEATABLE》和手机端的休闲模拟经营游戏《Calico》。此外，还有额外三款游戏和一款DLC免费领取。这些游戏均为限时免费，领取截止时间不一。
 
-rss · 吾爱精品软件区 · Dec 26, 09:50
+rss · 小众软件 · Dec 27, 04:39
 
-**「Background」** The tool Ǭ֮ v5.2 is a utility tool for Windows, which is designed to assist with various tasks. However, the details on new features and benefits in this version are limited. It is important to note that the tool is available for Windows users, but specific use cases and licensing information are not provided. This lack of information makes it challenging to assess the practical utility and novelty of the new version.
+**「Background」** Epic Games regularly hosts limited-time free game offers, known as the &\#x27;Daily Free Game&\#x27; promotion. These offers are available on both Windows and mobile platforms, allowing users to access a selection of games for free during a specified period. The promotion typically features a daily mystery game, along with additional games and DLCs that are also available for free. This event is part of Epic Games&\#x27; strategy to attract and retain a user base, as well as to promote the Epic Games Store. It competes with other platforms that offer free games, such as Steam and GOG, by providing exclusive titles and limited-time offers.
 
-**「Impact」** Users who require a lightweight and efficient utility tool for Windows may find Ǭ֮ v5.2 beneficial. The tool is suitable for those looking for a small software solution without additional costs, as it is available for free. However, without specific details on new features, it is unclear if this version introduces significant improvements over previous ones.
+**「影响」** 游戏爱好者、休闲玩家和希望体验新游戏的用户可以关注这次活动。需要注意的是，这些游戏均为限时免费，玩家需在截止时间内领取。
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blog.csdn.net/weixin_28872035/article/details/151604958">Vivado完整license文件获取与配置指南-CSDN博客</a></li>
-<li><a href="https://github.com/tuofangzhe/dsh-plugins">GitHub - tuofangzhe/dsh-plugins: Community plugin registry ...</a></li>
-<li><a href="https://www.houdao.com/d/14440-zhi-pu-GLM5-2-kai-yuan-bu-shu-zhi-nan-744B-MoE-mo-xing-ying-jian-xu-qiu-yu-vLLM-SGLang-fang-an-xiang-jie">智谱GLM-5.2开源部署指南：744B MoE模型硬件需求与vLLM/SGLang方案详...</a></li>
+<li><a href="https://www.youtube.com/watch?v=QFUK0zY76gE">FREE EPIC GAMES Christmas MysteryGame Event 2026 - YouTube</a></li>
+<li><a href="https://blox-fruits.fandom.com/wiki/Christmas_Event/2026">Christmas Event / 2026 | Blox Fruits Wiki | Fandom</a></li>
+<li><a href="https://unsquared.com/unbox/christmas-event-2026/">Christmas Event 2026 · Unboxing Simulator Wiki</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Software Update`, `#Windows Tool`, `#Utility Tool`, `#Platform Compatibility`
+**Tags**: `#Gaming`, `#Free Games`, `#Epic Games`, `#Software Deals`
 
 ---
