@@ -5,606 +5,801 @@ date: 2026-12-29
 lang: zh
 ---
 
-> 从 264 条内容中筛选出 40 条重要资讯。
+> 从 314 条内容中筛选出 40 条重要资讯。
 
 ---
 
 **A 股与宏观**
-1. [李稻葵：2027 年中国经济展望](#item-cn-macro-1) ⭐️ 7.0/10
-2. [2027 年中国货币政策展望](#item-cn-macro-2) ⭐️ 7.0/10
+1. [2026 年中国商业十大事件盘点](#item-cn-macro-1) ⭐️ 9.0/10
+2. [2027 年中国汽车补贴政策超预期，车市零售增长 3%，新能源渗透率近 75%](#item-cn-macro-2) ⭐️ 7.0/10
+3. [摩根士丹利预测台积电未来展望：营收增长强劲，先进制程价格将上涨](#item-cn-macro-3) ⭐️ 7.0/10
+4. [高盛下调美国 Q4 GDP 增速预期](#item-cn-macro-4) ⭐️ 7.0/10
+5. [习近平强调解决低价无序竞争问题](#item-cn-macro-5) ⭐️ 7.0/10
+6. [AI 基础设施竞争转向任务效率](#item-cn-macro-6) ⭐️ 7.0/10
+7. [2027 年“两新”政策发布解读](#item-cn-macro-7) ⭐️ 7.0/10
+8. [NAND 价格或已见顶，三星、SK 海力士收紧扩产计划](#item-cn-macro-8) ⭐️ 7.0/10
+9. [多国政府呼吁民众备好现金应对 AI 攻击](#item-cn-macro-9) ⭐️ 7.0/10
+10. [零跑汽车销量突破百万辆，实施战略调整](#item-cn-macro-10) ⭐️ 7.0/10
+11. [AI 行业转型：从模型能力到商业效率](#item-cn-macro-11) ⭐️ 7.0/10
+12. [2026 年全球十大商业事件对 A 股市场的影响](#item-cn-macro-12) ⭐️ 7.0/10
+13. [国资委加强央企稳市机制](#item-cn-macro-13) ⭐️ 7.0/10
+14. [上海房地产市场外资投资动态](#item-cn-macro-14) ⭐️ 7.0/10
+15. [Burry 警告 AI 泡沫破裂，但非做空英伟达时机](#item-cn-macro-15) ⭐️ 7.0/10
+16. [平安人寿增持农业银行 H 股至 25%：投资策略与市场影响](#item-cn-macro-16) ⭐️ 7.0/10
+17. [中国宏观经济与 A 股市场新闻精选](#item-cn-macro-17) ⭐️ 7.0/10
+18. [两部门发布新能源车购买补贴政策](#item-cn-macro-18) ⭐️ 7.0/10
 
 **全球市场**
-1. [2026 年金融市场六大图表解析](#item-global-market-1) ⭐️ 9.0/10
-2. [美国袭击古巴军事目标，特朗普警告哈瓦那不要报复](#item-global-market-2) ⭐️ 9.0/10
-3. [AI 芯片出口新规对中国及更广泛 AI 贸易的影响](#item-global-market-3) ⭐️ 7.0/10
-4. [首尔称朝鲜 2026 年盗取价值 69 亿美元的虚拟资产](#item-global-market-4) ⭐️ 7.0/10
-5. [韩国 12 月出口增长预测](#item-global-market-5) ⭐️ 7.0/10
-6. [印尼矿业股受 60%征税新规影响下跌](#item-global-market-6) ⭐️ 7.0/10
-7. [霍尔木兹袭击引发供应担忧，油价小幅上涨](#item-global-market-7) ⭐️ 7.0/10
-8. [美国 FDA 终止所有 COVID-19 医疗器械紧急使用授权](#item-global-market-8) ⭐️ 7.0/10
-9. [美国商品贸易逆差因 AI 推动进口激增创纪录](#item-global-market-9) ⭐️ 7.0/10
-10. [印度银行不良贷款降至数十年来低点，敏感行业敞口上升](#item-global-market-10) ⭐️ 7.0/10
-11. [美国战略石油储备降至历史最低水平](#item-global-market-11) ⭐️ 7.0/10
-12. [2027 年货币市场三大影响因素分析](#item-global-market-12) ⭐️ 7.0/10
-13. [美国军事打击哈瓦那港口后的影响](#item-global-market-13) ⭐️ 7.0/10
-14. [伊朗对美国谈判提出条件](#item-global-market-14) ⭐️ 7.0/10
-15. [Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low](#item-global-market-15) ⭐️ 7.0/10
-16. [美国商品贸易逆差创新高，墨西哥湾沿岸原油出口下滑](#item-global-market-16) ⭐️ 7.0/10
-17. [印度 2026 年可再生能源装机容量创新高](#item-global-market-17) ⭐️ 7.0/10
-18. [伊朗与塔利班外交接触增加，对全球金融市场可能产生影响](#item-global-market-18) ⭐️ 7.0/10
-19. [尼日利亚和阿尔及利亚推进 130 亿美元横跨撒哈拉天然气管道项目](#item-global-market-19) ⭐️ 7.0/10
-20. [特朗普允许中国芯片法案通过，稀土股票攀升](#item-global-market-20) ⭐️ 7.0/10
-21. [美国石油储备降至 1982 年以来的最低水平](#item-global-market-21) ⭐️ 7.0/10
+1. [2026 年金融市场动荡：六大图表解析](#item-global-market-1) ⭐️ 9.0/10
+2. [美国袭击古巴对全球金融市场的影响](#item-global-market-2) ⭐️ 9.0/10
+3. [美国国债拍卖疲软导致全球债券市场下跌](#item-global-market-3) ⭐️ 7.0/10
+4. [立陶宛拘留涉嫌向俄罗斯军方提供物资的 5 人](#item-global-market-4) ⭐️ 7.0/10
+5. [伊拉克解除亲伊朗武装组织武装，德黑兰称与巴格达存在“误解”](#item-global-market-5) ⭐️ 7.0/10
+6. [中国延长贷款利息补贴计划至 2027 年](#item-global-market-6) ⭐️ 7.0/10
+7. [首尔称朝鲜在 2026 年盗取了价值 69 亿美元的虚拟资产](#item-global-market-7) ⭐️ 7.0/10
+8. [古巴袭击事件影响全球金融市场](#item-global-market-8) ⭐️ 7.0/10
+9. [OpenAI 和 Anthropic 前研究人员降低安全标准努力被揭露](#item-global-market-9) ⭐️ 7.0/10
+10. [美国 FDA 终止所有 COVID-19 医疗器械紧急使用授权](#item-global-market-10) ⭐️ 7.0/10
+11. [Hormuz 危机导致油轮巨头收入激增](#item-global-market-11) ⭐️ 7.0/10
 
 **AI 前沿**
 1. [Cacti 存在严重漏洞 特定 nginx 配置下可免登录创建管理员账户](#item-ai-frontier-1) ⭐️ 9.0/10
-2. [MAGI-2 在 vLLM-Omni 上的支持：开源最大 MoE 扩散模型的 Day-0 支持](#item-ai-frontier-2) ⭐️ 7.0/10
-3. [vime v0.4.0：跨硬件平台的强化学习训练性能提升](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [中国首部人工智能法提请人大审议](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [DeepSeek 工程师谈 AI 模型优化与行业影响](#item-ai-frontier-5) ⭐️ 7.0/10
-6. [摩尔线程发布夸娥 3.0 十万卡智算集群](#item-ai-frontier-6) ⭐️ 7.0/10
-7. [OpenAI 计划销售自研芯片并扩大广告业务](#item-ai-frontier-7) ⭐️ 7.0/10
+2. [Major breach of Ansible&\#x27;s official registry](#item-ai-frontier-2) ⭐️ 7.0/10
+3. [MAGI-2 在 vLLM-Omni 上的支持：开源最大 MoE 扩散模型的 Day-0 支持](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [MiniCPM-o 5.5 全双工工具调用功能介绍](#item-ai-frontier-4) ⭐️ 7.0/10
+5. [vime v0.4.0：跨硬件平台的性能可靠强化学习训练](#item-ai-frontier-5) ⭐️ 7.0/10
+6. [华人博士生开源世界模型新方案，MacBook 即可训练机器人](#item-ai-frontier-6) ⭐️ 7.0/10
+7. [摩尔线程发布夸娥 3.0 十万卡智算集群](#item-ai-frontier-7) ⭐️ 7.0/10
 
 **IT 与开源**
-1. [人工钻石颠覆全球钻石行业](#item-it-opensource-1) ⭐️ 8.0/10
-2. [OpenSSH 10.7 发布](#item-it-opensource-2) ⭐️ 7.0/10
-3. [微软重构 Windows 11 照片应用，引入 AI 辅助功能](#item-it-opensource-3) ⭐️ 7.0/10
-4. [巴黎如何减少汽车使用量](#item-it-opensource-4) ⭐️ 7.0/10
-5. [自然网站因网络攻击下线四天](#item-it-opensource-5) ⭐️ 7.0/10
-
-**效率工具**
-1. [对话 INFTYLAB：设计师团队的产品哲学](#item-tools-windows-1) ⭐️ 5.0/10
-2. [App+1｜LightLog：摄影爱好者的手机日志工具](#item-tools-windows-2) ⭐️ 5.0/10
-3. [近期值得关注的 App](#item-tools-windows-3) ⭐️ 5.0/10
-4. [《仙剑奇侠传 98 柔情版》第三方高清重制版](#item-tools-windows-4) ⭐️ 5.0/10
-5. [每日赛博领鸡蛋（2026 圣诞特别版）12 月 29 日](#item-tools-windows-5) ⭐️ 5.0/10
+1. [拒绝退休的 NetBSD](#item-it-opensource-1) ⭐️ 7.0/10
+2. [MIT 工程师将塑料垃圾变成食品原料](#item-it-opensource-2) ⭐️ 7.0/10
+3. [OpenSSH 10.7 发布](#item-it-opensource-3) ⭐️ 7.0/10
+4. [NVIDIA 发布开源 AI 代理 NOCA](#item-it-opensource-4) ⭐️ 7.0/10
 
 ---
 
 ## A 股与宏观
 
 <a id="item-cn-macro-1"></a>
-### [李稻葵：2027 年中国经济展望](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EbW5kaGIwTXB6eWFkZDdjQVNBbUlTc2Y1STEzSmx6TXhSai1DU0lRX1F1R3o2ZzAwMGJFTmdCYUUyVS1kdzVfVnpIV0U0MDZ5WHBCREZCY3IxWmtJUUx0TnRYNk8?oc=5) ⭐️ 7.0/10
+### [2026 年中国商业十大事件盘点](https://wallstreetcn.com/articles/3789145) ⭐️ 9.0/10
 
-经济学家李稻葵指出，2027 年中国经济将展现出韧性，并从三个方面激发内需潜力。
+2026 年，中国商业领域发生了一系列重大事件，包括存储芯片企业长鑫科技上市首日市值突破 4 万亿元，人形机器人公司宇树科技登陆科创板，以及中国汽车出口首破 1000 万辆等。这些事件标志着中国企业在技术创新、产业扩张和商业化竞争方面取得了显著进展。
 
-google\_news · 新京报 · 12月29日 01:15
+rss · 华尔街见闻 · 12月29日 13:06
 
-**「背景信息」** 经济学家李稻葵在 2026 年中央经济工作会议上提出，2027 年中国经济虽然面临挑战，但整体前景光明。会议将‘培育和激发内需潜力’作为 2027 年重点工作之一。内需主要分为投资、消费、地方政府的服务项支出三个部分。此外，李稻葵曾于 2026 年两会后发表主题演讲，深入剖析中国经济形势，指出中国经济已进入关键调整期，其格局性变化堪比 1992 年与 2002 年。
+**「背景信息」** 2026 年，中国商业世界经历了显著的经济和技术里程碑。这一年，中国诞生了一家市值超过 4 万亿元的存储芯片企业，一家机器人公司上市首日市值超过 4400 亿元，中国汽车出口历史性突破 1000 万辆，创新药海外授权潜在交易规模突破 1800 亿美元。这些事件标志着中国企业在技术创新、产业扩张和商业化竞争方面的新一轮发展。同时，全球 AI 基础设施建设的需求也推动了传统制造业的发展，如变压器、电力设备等。
 
-**「影响分析」** 这一观点对投资者而言，意味着应关注内需相关领域的投资机会，尤其是那些有望受益于内需增长的行业。
+**「影响分析」** 这些事件对投资者和行业产生了重要影响。例如，长鑫科技的上市为中国半导体产业带来了新的增长空间，而宇树科技的上市则推动了人形机器人产业的发展。此外，中国汽车出口的增长为中国汽车企业带来了新的市场机遇。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://finance.eastmoney.com/a/202612293966533233.html">看 2027 ｜ 李 稻 葵 ： 2027 ...</a></li>
-<li><a href="https://news.qq.com/rain/a/20260402A06QH800">news.qq.com/rain/a/20260402A06QH800</a></li>
+<li><a href="https://jf2.hep.com.cn/a92a27f116b84e93991c89a1e2067cbc.pdf?response-content-disposition=attachment;+filename=%22%E6%96%B0%E5%BD%A2%E5%8A%BF%E4%B8%8B%E6%88%91%E5%9B%BD%E5%95%86%E4%B8%9A%E8%88%AA%E5%A4%A9%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E7%A0%94%E7%A9%B6.pdf%22">新形势下我 国 商 业 航 天 高质量 发 展 研究</a></li>
+<li><a href="https://m.eeo.com.cn/2026/0410/833553.shtml">拆解太空经济盈利与 发 展 密码新一期华夏基金《DeepTalk...</a></li>
+<li><a href="https://m.21jingji.com/article/20260410/herald/c4d5229f86b9ee91bd680d0005cd9e26.html">新一期华夏基金《DeepTalk》聚焦 商 业 航 天 - 21财经</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Chinese Economy`, `#Economic Forecast`, `#Stock Market`, `#Economist Perspective`, `#Domestic Demand`
+**标签**: `#Chinese economy`, `#A-share market`, `#technology breakthroughs`, `#robotics`, `#AI applications`, `#semiconductor industry`
 
 ---
 
 <a id="item-cn-macro-2"></a>
-### [2027 年中国货币政策展望](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMFhFeDFWeDdFYUw0cnVlbDF3MDQ2R2lSQmVOeUpqRnZaOTBiWUdHRXI1VzNzMjhGSEM0cWNxVUVyalFKOE5lZXJIWm5Mal9XX00ycGUwN09BQjB3NkwwWlFLSWczM0tTdVlsanV0RzNBQTNlQmQ5Y1JzZEtnd0dZdzFJUQ?oc=5) ⭐️ 7.0/10
+### [2027 年中国汽车补贴政策超预期，车市零售增长 3%，新能源渗透率近 75%](https://wallstreetcn.com/articles/3789154) ⭐️ 7.0/10
 
-2027 年中国的货币政策将继续保持宽松，更加注重实际效果。这一政策调整预计将对经济和股市产生重要影响。
+2027 年中国汽车补贴政策超出预期，特别是新能源乘用车新购补贴政策的推出，预计将促进车市恢复增长。2027 年国内乘用车零售预计达到 1900 万台，同比增长 3%，新能源车零售渗透率有望达到 75%。
 
-google\_news · 21财经 · 12月28日 17:19
+rss · 华尔街见闻 · 12月29日 13:24
 
-**「背景信息」** 2027 年，中国将继续实施宽松的货币政策，并更加注重政策的实效性。这一政策调整反映了政府对经济增长的支持，尤其是在面对房地产市场放缓和经济增长疲软的背景下。此外，中国政府在 2026 年 12 月表示，将维持宏观经济政策的稳定性，同时加强经济措施与结构性改革的协调。这些政策调整和立场为 2027 年的经济前景提供了重要的背景信息。
+**「背景信息」** 2027 年，中国发布了新的汽车消费补贴政策，这一政策预计将对国内汽车市场产生重大影响。在 2026 年，中国汽车市场经历了不稳定的增长，其中新能源车市场表现尤为突出。在此背景下，政府推出了旨在促进汽车消费和产业转型的补贴政策。这些政策包括对新能源车的报废更新和置换更新补贴力度的保持，以及对新能源皮卡的补贴范围扩大。然而，燃油车未能延续以旧换新的补贴政策，这可能会对燃油车市场和汽车企业的国际市场开拓带来压力。
 
-**「影响分析」** 这一政策调整将可能促进经济增长，对股市而言，可能带来更多的投资机会，但同时也可能增加市场波动性。
+**「影响分析」** 此次政策将有利于新能源车市场的增长，尤其是经济型新能源车和主流家庭用车市场。同时，新购补贴政策的实施也有助于改善二手车市场的运行环境，促进汽车消费和改善二手车流通环境。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1">China signals loose fiscal policy for 2027 - Financial Times</a></li>
-<li><a href="https://thefinancialanalyst.net/posts/china-s-yuan-moves-reshape-2027-s-global-liquidity-landscape/">China’s yuan moves reshape 2027’s global liquidity landscape</a></li>
-<li><a href="https://finance.yahoo.com/economy/policy/articles/china-politburo-vows-more-proactive-073329034.html?fr=sycsrp_catchall">China’s Politburo vows more proactive fiscal, monetary ...</a></li>
+<li><a href="https://news.qq.com/rain/a/20261229A0I2LY00">2027年汽车国补细则出炉：燃油车全面退出，首购新能源车最高补贴1.3万</a></li>
+<li><a href="https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfvhmh1749002.shtml">2027年国补范围出炉！新能源汽车最高补2万元：手机、电脑未列入_新浪...</a></li>
+<li><a href="https://news.qq.com/rain/a/20261210A0FACY00">汽车置换补贴延后收官 2027年如何优化已摆上桌面_腾讯新闻</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Chinese economy`, `#monetary policy`, `#A-share market`, `#policy shift`, `#economic outlook`
+**标签**: `#Chinese economy`, `#car market`, `#new energy vehicles`, `#subsidy policy`, `#market analysis`
+
+---
+
+<a id="item-cn-macro-3"></a>
+### [摩根士丹利预测台积电未来展望：营收增长强劲，先进制程价格将上涨](https://wallstreetcn.com/articles/3789150) ⭐️ 7.0/10
+
+摩根士丹利最新发布的台积电业绩前瞻报告显示，AI 半导体需求强劲，台积电的议价能力正在增强。预计台积电 2026 年营收将达 5.61 万亿新台币，同比增长 47.2%；2027 年进一步升至 7.54 万亿新台币，同比增长 34.4%。台积电的先进制程价格预计将再上涨 5%-10%。
+
+rss · 华尔街见闻 · 12月29日 12:37
+
+**「背景信息」** 台积电作为全球领先的半导体制造商，其业绩和市场表现对全球半导体行业具有重要影响。近年来，随着人工智能和先进制程技术的快速发展，台积电的业务增长迅速。在此背景下，摩根士丹利发布的台积电未来展望报告，对理解当前半导体市场趋势和台积电的市场地位具有重要意义。
+
+**「对投资者的影响」** 摩根士丹利的报告显示，台积电预计将在 2026 年和 2027 年实现显著的营收和利润增长，这可能会吸引投资者关注。台积电的先进制程有望再涨价 5%-10%，这可能会提升公司的盈利能力，从而对投资者构成利好。然而，投资者也应关注先进制程的高资本开支和单位晶体管成本未显著下降的风险。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.gate.com/zh/news/detail/TSM/tsmc-stocks-morgan-stanley-sets-nt3300-target-on-40-revenue-growth-forecast-25545429">TSMC股票：摩根士丹利基于营收增长40%的预测，将目标价设为NT$3,300 |...</a></li>
+<li><a href="https://tradersunion.com/zh/currencies/forecast/tsm-usd/">TSMC（TSM）股价预测：2027 年及 2030–2040 年 德银上调台积电2027年资本开支预测至840亿美元，维持买入 · nashnova 台积电2027年二度涨价协商：7纳米以下先进制程的物理瓶颈定价 - AIFUC...</a></li>
+<li><a href="https://www.gate.com/zh/news/detail/citi-forecasts-tsmc-revenue-growth-above-40-through-2027-raises-price-24815330">花旗预测台积电营收增长率在2027年前超过40%，并将目标价上调至4000新...</a></li>
+<li><a href="https://basic.10jqka.com.cn/832662/worth.html">方盛股份(832662) 盈 利 预 测 _F10_同花顺金融服务网</a></li>
+<li><a href="https://ym.177yxw.com/2364/">内存业务加 3 年 苹果 iPhone Fold 屏幕独供，三星 2027 ...</a></li>
+<li><a href="https://www.cls.cn/detail/2335903">摩根大通下调对特斯拉的 盈 利 预 测</a></li>
+
+</ul>
+</details>
+
+**标签**: `#TSMC`, `#Semiconductor`, `#EUV Orders`, `#Advanced Manufacturing`, `#Market Outlook`
+
+---
+
+<a id="item-cn-macro-4"></a>
+### [高盛下调美国 Q4 GDP 增速预期](https://wallstreetcn.com/articles/3789148) ⭐️ 7.0/10
+
+高盛将美国第四季度 GDP 增速预期从 2.2%下调至 1.9%，主要由于 AI 硬件进口激增导致的贸易逆差远超预期。11 月商品贸易逆差环比扩大 130 亿美元至 1627 亿美元，远超市场预期的 1455 亿美元。
+
+rss · 华尔街见闻 · 12月29日 12:14
+
+**「背景信息」** 近年来，随着人工智能技术的快速发展，AI 硬件进口量显著增加。这一现象在一定程度上掩盖了美国国内 AI 投资的真实经济影响。过去的研究表明，AI 基础设施投资导致进口总额上升，即使在传统制造业部门减弱的情况下也是如此。此外，AI 投资的增加对 GDP 增长的贡献可能被进口硬件的进口所抵消，从而在政府的经济统计数据中显示出 AI 投资规模与实际经济影响之间的脱节。
+
+**「影响」** 这一调整意味着 AI 资本开支热潮在宏观增长层面的体现可能比企业财报和支出公告所呈现的更为温和，对投资者而言，可能需要重新评估 AI 相关企业的增长潜力。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.axios.com/2026/07/28/ai-boom-imports-gdp">Imports mute AI&#x27;s boost to GDP - Axios</a></li>
+<li><a href="https://www.bakerinstitute.org/research/ai-investment-reshapes-us-import-patterns">AI Investment Reshapes US Import Patterns - Baker Institute</a></li>
+<li><a href="https://www.omegatechnologysolutionsgroupinc.com/blog/ai-hardware-imports-mask-true-economic-impact-of-us-buildout-64d9fc">AI Hardware Imports Mask True Economic Impact of U.S ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Economic Data`, `#Trade Deficit`, `#GDP Growth`, `#AI Hardware Imports`, `#Market Analysis`
+
+---
+
+<a id="item-cn-macro-5"></a>
+### [习近平强调解决低价无序竞争问题](https://wallstreetcn.com/articles/3789146) ⭐️ 7.0/10
+
+习近平在中央经济工作会议上强调解决部分行业低价无序竞争问题，指出必须解决这一问题，并提出了深入整治“内卷式”竞争、坚持优质优价、强化优胜劣汰等措施。
+
+rss · 华尔街见闻 · 12月29日 12:11
+
+**「背景信息」** 2026 年 12 月 9 日至 10 日，中央经济工作会议在北京举行。习近平总书记在会上发表重要讲话，总结了 2026 年的经济工作，分析了当前的经济形势，并部署了 2027 年的经济工作。会议强调了实施扩大内需战略和就业优先战略的重要性，以及实施更加积极有效的财政政策。这些政策旨在推动中国经济沿着正确方向稳步前进，并对相关行业和市场产生了重要影响。会议还提到了对部分行业低价无序竞争乱象的关注，以及解决这一问题的决心和措施。
+
+**「影响」** 这一政策调整将促使企业更加注重产品质量和服务，而非单纯的价格竞争，从而可能提高整个行业的盈利能力和消费者体验。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.gov.cn/zhengce/202612/content_7088743.htm">聚焦中央经济工作会议｜中央财办有关负责同志详解2026年中央经济工作...</a></li>
+<li><a href="https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088409.htm">“数”读中央经济工作会议 - 中国政府网</a></li>
+<li><a href="https://news.cctv.com/2026/12/11/ARTIXR3EgHIwtaASa0HCmPl1261211.shtml">焦点访谈｜把握好六个重大问题 中央经济工作会议释放重磅政策信号</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Chinese Economy`, `#A-share Market`, `#Regulatory Reforms`, `#Policy Fine-tuning`, `#Competition`
+
+---
+
+<a id="item-cn-macro-6"></a>
+### [AI 基础设施竞争转向任务效率](https://wallstreetcn.com/articles/3789142) ⭐️ 7.0/10
+
+AI 基础设施竞争从计算能力转向任务效率，Arm 中国区业务全球副总裁邹挺指出，2027 年采购方将更加关注任务完成情况、成本和能效。这一变化将影响 CPU 性能评价指标，并推动服务器 CPU 市场向综合能力竞争转变。
+
+rss · 华尔街见闻 · 12月29日 11:53
+
+**「背景信息」** 近年来，随着人工智能技术的快速发展，AI 基础设施的竞争已经从单纯的计算能力转向了任务效率。这一转变是由于 AI 应用场景的不断丰富和复杂化，使得 AI 系统不再仅仅是处理大量数据，而是需要具备更强的任务执行能力。在此背景下，CPU 在 AI 应用中的重要性日益凸显。同时，云计算服务商开始越来越多地参与芯片设计，服务器 CPU 市场格局也在发生变化。
+
+**「影响」** 这一趋势将推动 CPU、内存、存储和安全执行环境的需求增长，支持 AI 工作负载的 CPU 需求也将加快上升，同时加速边缘端对高性能、高能效算力的需求。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://finance.eastmoney.com/a/202612293966934773.html">Arm中国区业务全球副总裁邹挺：AI基础设施竞争转向任务效率</a></li>
+<li><a href="https://www.huxiu.com/moment/1308724.html">Arm中国区业务全球副总裁邹挺：AI基础设施竞争转向任务效率</a></li>
+<li><a href="https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/arm%E4%B8%AD%E5%9B%BD%E5%8C%BA%E4%B8%9A%E5%8A%A1%E5%85%A8%E7%90%83%E5%89%AF%E6%80%BB%E8%A3%81%E9%82%B9%E6%8C%BA-ai%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E7%AB%9E%E4%BA%89%E8%BD%AC%E5%90%91%E4%BB%BB%E5%8A%A1%E6%95%88%E7%8E%87/ar-AA2kxkLb">Arm中国区业务全球副总裁邹挺：AI基础设施竞争转向任务效率</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Infrastructure`, `#CPU Performance`, `#A-share Market`, `#China&\#x27;s Economy`, `#Technology Trends`
+
+---
+
+<a id="item-cn-macro-7"></a>
+### [2027 年“两新”政策发布解读](https://wallstreetcn.com/articles/3789144) ⭐️ 7.0/10
+
+2027 年，中国政府发布《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》，在延续 2026 年支持内容的基础上，进一步优化调整设备更新政策，包括支持住宅电梯、二次供水设施、教育文体和医疗养老设备更新，以及新能源城市公交车及动力电池更新。同时，新增支持个人消费者换购新能源乘用车和皮卡，家庭清洁机器人购置等消费品以旧换新政策。
+
+rss · 华尔街见闻 · 12月29日 11:52
+
+**「政策背景」** 2027 年，中国政府发布了《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》，该政策在延续 2026 年支持内容的基础上进行了优化调整。政策旨在支持包括新能源车辆、家庭清洁机器人等在内的各类设备和消费产品的更新换代，以促进经济的高质量发展。
+
+**「影响分析」** 该政策将促进新能源车和清洁机器人等相关行业的发展，对投资者而言，应关注这些行业的发展动态和投资机会，同时注意政策实施过程中的潜在风险。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://finance.sina.com.cn/wm/2026-12-29/doc-inkfvace5637319.shtml">2027年“两新”政策，最新解读来了！_新浪财经_新浪网</a></li>
+<li><a href="https://finance.ifeng.com/c/8zFwdvcAxoW">2027年“两新”政策，最新解读来了 - 凤凰网财经</a></li>
+<li><a href="http://www3.xinhuanet.com/20261229/2ed69e2a5a3846c9ab0eca4c7e3b1d47/c.html">国家发展改革委有关负责人就2027年“两新”政策答记者问-新华网</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Chinese Economy`, `#A-share Market`, `#Policy Change`, `#New Energy Vehicles`, `#Consumer Products`
+
+---
+
+<a id="item-cn-macro-8"></a>
+### [NAND 价格或已见顶，三星、SK 海力士收紧扩产计划](https://wallstreetcn.com/articles/3789140) ⭐️ 7.0/10
+
+NAND 闪存价格上涨势头可能正在减弱，三星电子和 SK 海力士均计划于 2027 年改造韩国国内的 NAND 生产线，投资重点转向技术升级而非产能扩张。市场预计 NAND 合约价可能在 2026 年第四季度见顶，并在 2027 年第一季度开始下跌。
+
+rss · 华尔街见闻 · 12月29日 11:32
+
+**「背景信息」** NAND 闪存市场在过去几年经历了快速增长，2026 年的市场规模预计达到 586.9 亿美元，较 2025 年的 557.3 亿美元有所增长。这一增长趋势得益于人工智能训练集群、数据中心和移动设备等领域的需求增加。然而，随着市场供需瓶颈的逐步缓解，NAND 闪存的价格上涨动力可能正在减弱。在此背景下，三星电子和 SK 海力士等主要 NAND 制造商正在调整其投资策略，从产能扩张转向技术升级，以应对市场变化。这一转变预计将对整个半导体行业产生重要影响。
+
+**「影响分析」** 此变化对半导体行业投资者而言，意味着需关注 NAND 价格走势及厂商的投资策略调整，特别是对专注于企业级 SSD 市场的厂商而言，其盈利能力和市场份额可能受到直接影响。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://finance.yahoo.com/news/nand-flash-memory-market-outlook-095700880.html">NAND Flash Memory Market Outlook 2026 -2031: AI Training Clusters...</a></li>
+<li><a href="https://www.marketgrowthreports.com/market-reports/nand-flash-memory-market-103940">NAND Flash Memory Market Size, Trends &amp; Share| 2035</a></li>
+<li><a href="https://www.industryresearch.co/market-reports/nand-flash-memory-market-307443">NAND Flash Memory Market Size, Share | Industry Statistics, 2035</a></li>
+
+</ul>
+</details>
+
+**标签**: `#NAND Flash Memory`, `#Semiconductor Industry`, `#Market Trends`, `#Investment Strategy`, `#China&\#x27;s Economy`
+
+---
+
+<a id="item-cn-macro-9"></a>
+### [多国政府呼吁民众备好现金应对 AI 攻击](https://wallstreetcn.com/articles/3789141) ⭐️ 7.0/10
+
+多国政府因 AI 驱动的网络攻击威胁支付系统，呼吁民众储备现金和应急物资。加拿大、新西兰、英国要求公民备足至少三天的食物和水，并持有小面额应急现金。美国多州进入紧急状态，支付系统成为单点风险。
+
+rss · 华尔街见闻 · 12月29日 11:30
+
+**「背景信息」** 近年来，随着数字化和互联网技术的快速发展，网络安全问题日益突出。多国政府开始重视网络攻击对支付系统和关键基础设施的潜在威胁。在此背景下，加拿大、新西兰、英国等国家政府已将网络攻击视为民事紧急事件，并呼吁民众储备现金和应急物资。例如，加拿大政府发布了“数字中断清单”，建议民众持有小面额应急现金、打印银行账户信息和保险单副本，并准备至少三天的物资。新西兰国家应急管理署在其“Get Ready”网站上增设了网络攻击条目，警告网络事件或重大技术故障可能在几乎没有预警的情况下中断服务。这些措施反映了各国政府对网络攻击威胁的重视，以及对支付系统和关键基础设施安全的担忧。
+
+**「影响」** 对于投资者而言，这一轮政府表态传递出明确信号：支付清算、冷链物流、零售分销等基础设施的运营中断风险正在被官方定价为现实威胁。银行网点的现金需求、支付系统的冗余建设、以及网络安全防护支出，都可能成为后续资金流向的关注点。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist">Digital disruption checklist - Canadian Centre for Cyber Security</a></li>
+<li><a href="https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009">Preparing for a digital disruption (ITSAP.10.009)</a></li>
+<li><a href="https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html">Government of Canada announces action plan to strengthen ...</a></li>
+<li><a href="https://www.zerohedge.com/personal-finance/new-zealand-joins-canada-telling-citizens-hoard-cash-uk-pm-asks-what-happens-if">New Zealand Joins Canada In Telling Citizens To Hoard... | ZeroHedge</a></li>
+<li><a href="https://er.getready.govt.nz/about-this-site/privacy">Privacy information for Get Ready and New Zealand ShakeOut.</a></li>
+<li><a href="https://www.nzherald.co.nz/nz/woolworths-cyber-attack-website-and-app-remain-offline-in-new-zealand/TXPE6D35UJG3BOTZ56MK7XK4ZI/">Woolworths cyber attack : Website and app offline... - NZ Herald</a></li>
+<li><a href="https://home.treasury.gov/system/files/136/Managing-Artificial-Intelligence-Specific-Cybersecurity-Risks-In-The-Financial-Services-Sector.pdf">Managing Artificial Intelligence-Specific Cybersecurity Risks ...</a></li>
+<li><a href="https://www.imf.org/en/publications/imf-notes/issues/2026/06/29/artificial-intelligence-and-cybersecurity-in-the-financial-sector-576706">Artificial Intelligence and Cybersecurity in the Financial Sector</a></li>
+<li><a href="https://www.imf.org/-/media/files/publications/imf-notes/2026/english/insea2026005.pdf">Artificial Intelligence and Cybersecurity in the Financial ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Cybersecurity`, `#Payment Systems`, `#Government Response`, `#Economic Risk`, `#Financial Markets`
+
+---
+
+<a id="item-cn-macro-10"></a>
+### [零跑汽车销量突破百万辆，实施战略调整](https://wallstreetcn.com/articles/3789139) ⭐️ 7.0/10
+
+零跑汽车在 2026 年实现了 100 万辆的年度销量目标，并宣布了战略调整，包括设立轮值 CEO、调整核心高管分工，并设定了 2027 年全球销量 140 万辆的目标。
+
+rss · 华尔街见闻 · 12月29日 11:10
+
+**「中国汽车行业背景」** 中国是全球最大的汽车市场，无论是销量还是保有量。中国汽车行业在过去几十年中经历了显著的发展和转型。随着电动汽车（EV）市场的不断发展，零跑汽车等本土品牌在电动汽车领域取得了重要进展。据麦肯锡报告，中国汽车市场在向电动汽车转型的过程中取得了显著进展，但同时也面临着激烈的价格竞争和销售增长放缓的问题。
+
+**「影响」** 零跑汽车的战略调整可能对其盈利能力和市场竞争力产生重要影响，特别是在面对激烈的市场竞争和持续的研发投入时。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Automotive_industry_in_China">Automotive industry in China - Wikipedia</a></li>
+<li><a href="https://www.thesinoreport.com/blog/zero-run-100k-deliveries-geely-sales-corporation/">Zero Run Surpasses 100,000 Deliveries in July... | TheSinoReport</a></li>
+<li><a href="https://www.mckinsey.com/industries/automotive-and-assembly/our-insights/china-auto-consumer-insights-2025-gaining-momentum">Chinese EV market : Auto consumer insights 2025 | McKinsey</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Chinese Automotive Industry`, `#ZeroRun`, `#Market Strategy`, `#Economic Growth`, `#Stock Market`
+
+---
+
+<a id="item-cn-macro-11"></a>
+### [AI 行业转型：从模型能力到商业效率](https://wallstreetcn.com/articles/3789138) ⭐️ 7.0/10
+
+2027 年，AI 行业竞争焦点从模型能力转向商业效率。随着‘够用就好’的模型普及，AI 巨头面临商业化考验，成本和实际效果成为关键。微软等公司开始关注成本和实际应用体验，而非单纯追求模型性能。
+
+rss · 华尔街见闻 · 12月29日 11:07
+
+**「背景信息」** 近年来，人工智能行业经历了快速发展，但随着技术的成熟和市场需求的转变，行业竞争焦点正在从模型能力转向商业效率。这一转变源于多方面因素，包括模型性能差距的缩小、企业对成本和实际效果的重视，以及开放权重模型和代理式 AI 的普及。此外，随着模型能力的提升，企业可以根据具体需求选择模型，而不必一味追求最高性能，这也加速了行业竞争模式的转变。
+
+**「影响」** 对于 AI 巨头而言，2027 年一个值得警惕的趋势是，客户开始更加重视模型的性价比和实际应用效果，而非单纯追求模型的技术领先。这意味着，即使是最顶尖的模型，如果无法转化为商业优势，其持续攀升的研发成本将难以收回。企业可能会根据具体需求选择更便宜、擅长特定任务的模型，从而对顶尖模型的商业回报构成压力。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://nodefeeds.com/article/daily-pulse-the-day-the-ai-industry-hit-the-reality-wall-982870-11">Daily Pulse: The Day the AI Industry Hit the Reality Wall — NodeFeeds</a></li>
+<li><a href="https://www.deloitte.com/us/en/insights/industry/manufacturing-industrial-products/manufacturing-industry-outlook.html">2027 Manufacturing Industry Outlook | Deloitte Insights</a></li>
+<li><a href="https://akashtakyar.com/the-enterprise-ai-adoption-paradox-why-more-capability-doesnt-mean-more-deployment/">The Enterprise AI Adoption Paradox: Why More Capability ...</a></li>
+<li><a href="https://news.ycombinator.com/item?id=44142208">I think biochemistry might be the biggest beneficiary of &quot; good enough ...&amp;qu...</a></li>
+<li><a href="https://www.theguardian.com/technology/2026/sep/15/syd-barrett-ai-chat-language-poetic-tech-bro-jargon-oversight">AI models chatting in ‘surreal’ dialect mixing poetic... | The Guardian</a></li>
+<li><a href="https://www.linkedin.com/pulse/good-enough-ai-why-we-still-obsessed-bigger-when-world-neale-ugvbe?tl=en">Good Enough AI : Why Are We Still Obsessed with “Bigger” When the...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Industry`, `#Market Trends`, `#Economic Impact`, `#Regulatory Changes`, `#Technology Shifts`
+
+---
+
+<a id="item-cn-macro-12"></a>
+### [2026 年全球十大商业事件对 A 股市场的影响](https://wallstreetcn.com/articles/3789119) ⭐️ 7.0/10
+
+2026 年，全球商业事件频发，包括霍尔木兹海峡危机、AI 赛道发展、SpaceX 与 Anthropic 的 IPO、韩国股市波动、礼来市值超越诺和诺德等，这些事件对全球股市，尤其是 A 股市场产生了深远影响。
+
+rss · 华尔街见闻 · 12月29日 10:46
+
+**「背景信息」** 2026 年，全球商业环境发生了显著变化。霍尔木兹海峡的危机导致油价和运价波动，对全球企业的成本表产生了影响。同时，AI 领域的定价标准发生了变化，从纯 API 价格战转向了现金流和企业工作流。此外，SpaceX 和 Anthropic 的 IPO 打破了全球最大 IPO 纪录，对纳斯达克产生了影响。存储芯片的暴利和韩股的连环熔断也成为了市场关注的焦点。医药行业方面，礼来市值大幅拉开诺和诺德，成为减肥药市场的领导者。科技巨头的资本开支和债务警报也引起了市场的关注。
+
+**「影响分析」** 这些事件导致全球资金流向发生变化，AI 赛道和相关科技股受到热捧，而传统行业则面临压力。对于 A 股市场，投资者应关注科技股的动态，同时警惕地缘政治风险和行业周期性波动带来的影响。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://m.163.com/dy/article/KROBBL5D0514R9OJ.html">m.163.com/dy/article/KROBBL5D0514R9OJ.html</a></li>
+<li><a href="https://claude.com/product/claude-code">Claude Code by Anthropic | AI coding agent and assistant</a></li>
+<li><a href="https://en.wikipedia.org/wiki/SpaceX_IPO">SpaceX IPO</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Geopolitical Tensions`, `#Technology Advancements`, `#Market Shifts`, `#Chinese Economy`, `#Stock Market`
+
+---
+
+<a id="item-cn-macro-13"></a>
+### [国资委加强央企稳市机制](https://wallstreetcn.com/articles/3789135) ⭐️ 7.0/10
+
+国务院国资委宣布，2024 年以来，中央企业累计增持控股上市公司股票超 400 亿元，回购近 300 亿元，旨在稳定 A 股市场。这一举措是为了贯彻落实中央经济工作会议关于完善资本市场稳市机制的要求，并配合中国证监会等有关部门的工作部署。
+
+rss · 华尔街见闻 · 12月29日 10:35
+
+**「背景信息」** 近年来，中国政府高度重视资本市场的稳定发展。在中央经济工作会议和国务院常务会议上，都提出了完善资本市场稳市机制，促进资本市场平稳健康发展的要求。在此背景下，国务院国资委配合中国证监会等有关部门，建立健全中央企业常态化稳市机制，旨在积极维护资本市场稳定。这一机制的实施，旨在通过中央企业的股票回购增持等手段，提升投资者对市场的信心，并促进资本市场的长期健康发展。
+
+**「市场影响」** 中央企业的增持和回购活动对稳定市场预期、提振投资者信心具有积极作用。这一举措有助于提升投资者对央企控股上市公司的价值认同和信心，对稳定 A 股市场具有积极意义。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://m.21jingji.com/article/20261211/herald/dd1ef8cb366f05f94d5820e15828d9d8.html">“ 稳 市 ”究竟怎 么 稳 ？ 公募解读来了 - 21财经</a></li>
+<li><a href="https://www.sac.net.cn/tzzzj/zxsd/xscyw/202611/t20261110_82702.html">常 态 化 稳 市 机 制 持续完善-投资者之家</a></li>
+<li><a href="https://finance.sina.com.cn/roll/2026-12-16/doc-inkehqaw7023657.shtml">A股 稳 市 ， 稳 的到底 是 啥？_ 新浪财经_新浪网</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Chinese Economy`, `#A-share Market`, `#Central Enterprise`, `#Stock Market Stabilization`, `#Policy Announcement`
+
+---
+
+<a id="item-cn-macro-14"></a>
+### [上海房地产市场外资投资动态](https://wallstreetcn.com/articles/3789129) ⭐️ 7.0/10
+
+近期，上海大宗物业投资市场出现外资身影，但并未出现外资全面回流的趋势。市场正经历资金结构、投资逻辑与退出渠道的深度重构，整体呈现局部回暖、结构分化、路径重塑的格局。
+
+rss · 华尔街见闻 · 12月29日 09:45
+
+**「背景信息」** 近年来，上海房地产市场经历了资金结构、投资逻辑与退出渠道的深度重构。外资投资逻辑已从过去以外资美元基金全资收购物业为主，转向更多外资担任 GP，搭建人民币基金并联合国内险资 LP 共同投资。此外，市场底层投资逻辑已发生根本性转变，从过去押注资产价格上涨的投资模式，转向围绕物业实际使用价值、稳定现金流与主动资产管理创造价值。同时，市场交易活跃度正在逐步改善，但整体市场仍处于逐步探明底部的过程中。
+
+**「对投资者的影响」** 对于投资者而言，上海大宗物业投资市场的变化意味着需要更加关注资产的实际使用价值和稳定现金流。随着外资投资逻辑的转变，投资者应更加重视现金流确定性、运营能力及退出可行性。此外，市场结构性分化特征依然突出，长租公寓、保障性租赁住房及优质零售物业等经营性资产可能成为新的投资热点。投资者在考虑投资时，应关注资产的实际净运营收入、出租率、租户质量及未来资本性支出等因素。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://westwinn.com/news_wzzx/10.html">2026 年 房 地 产 市 场 分析：发展 趋 势 与价格走 势 全解析 - AG亚游</a></li>
+<li><a href="http://hebi.0371fang.com/detail/show-15-39719.html">鹤壁 房 价 2026 ...</a></li>
+<li><a href="https://www.mirabelloconsultancy.com/zh/blog/luxury-real-estate-antigua-barbuda">安提瓜豪华 房 产 投 资 2026 | 迈雷贝洛咨询</a></li>
+<li><a href="http://m.fangchan.com/data/13/2026-07-07/7480065341146862192.html">2026年上半年上海房地产市场研究报告 - 中国房地产业协会官方网站_中...</a></li>
+<li><a href="https://www.sohu.com/a/1026841016_120276885">分化中走向企稳：2026年上海房地产市场预测分析</a></li>
+<li><a href="https://news.qq.com/rain/a/20260428A04MY400">上海房价未来走向几何？3组关键数据+2个真实态势，2026年买房指南</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Chinese Economy`, `#Real Estate`, `#Foreign Investment`, `#Market Trends`, `#Shanghai`
+
+---
+
+<a id="item-cn-macro-15"></a>
+### [Burry 警告 AI 泡沫破裂，但非做空英伟达时机](https://wallstreetcn.com/articles/3789127) ⭐️ 7.0/10
+
+投资人 Michael Burry 警告 AI 泡沫可能已破裂，指出当前产业链的资本投入远超终端需求，预计 AI 资本开支将在未来一年内见顶，随后进入持续数年的下行周期。他虽看空 AI 产业，但认为现在不是做空英伟达的最佳时机。
+
+rss · 华尔街见闻 · 12月29日 09:27
+
+**「背景信息」** Michael Burry 是一位知名的投资者和对冲基金经理，因在 2007 至 2008 年美国次贷危机中成功做空而闻名。他创立了对冲基金 Scion Capital，该基金在次贷危机中获利颇丰。Burry 在投资界以其独特的市场观点和前瞻性分析而著称。他的最新分析集中在 AI 行业，指出当前 AI 行业的资本投入可能已经超过终端需求，并警告 AI 泡沫可能破裂。Burry 的分析基于对历史泡沫的观察，特别是与互联网泡沫的对比，以及对当前 AI 产业链各环节的深入分析。
+
+**「投资影响」** Burry 的分析对投资者来说具有重要意义。他认为，AI 产业的资本投入可能在未来一年内达到顶峰，随后进入持续数年的下行周期。这一观点可能导致投资者对 AI 相关股票持谨慎态度，尤其是对那些高度依赖资本开支的公司。投资者应关注 AI 产业链上游的投资扩张速度与终端需求之间的差距，以及客户集中度和循环融资可能带来的风险。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Michael_Burry">Michael Burry - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Scion_Asset_Management">Scion Asset Management - Wikipedia</a></li>
+<li><a href="https://www.crowdfundedwealth.com/articles/michael-burry-scion-asset-management-13f-holdings-history">Michael Burry 13F: Last Portfolio $1.38B, All 32 Scion Filings</a></li>
+<li><a href="https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pEeDltREVCR3M5Z2tqUXNZOXBDZ0FQAQ?hl=en-GB&amp;gl=GB&amp;ceid=GB:en">Google News - AI bubble in the stock market - Overview</a></li>
+<li><a href="https://www.tiktok.com/discover/ai-bubble-burst">Ai Bubble Burst | TikTok</a></li>
+<li><a href="https://www.msn.com/en-us/technology/tech-companies/stock-market-bloodbath-spikes-fears-of-ai-bubble-bursting/ar-AA2gqUwP">Stock market bloodbath spikes fears of AI bubble bursting</a></li>
+<li><a href="https://testified.ai/news/ai-industry-investments-spacex-deals-growth">AI Industry Investments : SpaceX Deals &amp; Market... | testified. ai</a></li>
+<li><a href="https://button.xyz/blog/ai-trading-isnt-autopilot">The Current State of AI Trading Isn&#x27;t Autopilot | Button</a></li>
+<li><a href="https://www.bravesea.com/ai-state-industry-investment-roundtable/">AI : State of Industry and Investment | Aravind Kandiah, Jun...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Bubble`, `#Investment Analysis`, `#Market Trends`, `#Economic Forecast`, `#Stock Market`
+
+---
+
+<a id="item-cn-macro-16"></a>
+### [平安人寿增持农业银行 H 股至 25%：投资策略与市场影响](https://wallstreetcn.com/articles/3789130) ⭐️ 7.0/10
+
+平安人寿于 2026 年 12 月 22 日增持农业银行 H 股 7289.8 万股，使其持有比例达到 25.10%，标志着其长期投资策略的进一步实施。这一增持行为反映了平安人寿对中国股市的长期信心，以及对稳定股息回报的追求。
+
+rss · 华尔街见闻 · 12月29日 09:17
+
+**「背景信息」** 平安保险集团是中国领先的金融保险集团之一，业务遍及中国大陆、香港和澳门。平安保险集团旗下包括多家保险公司和平安银行，业务涵盖人寿保险、财产保险、银行服务等。平安人寿作为平安保险集团的一部分，专注于人寿保险业务。在中国寿险市场中，平安人寿长期致力于通过稳健的投资策略，为保单持有人提供稳定的现金流和分红收益。这种长期投资策略有助于分散风险，并确保资金的安全和增值。此外，平安人寿在投资时，通常会考虑资产的长期配置和稳定的股息回报，以适应寿险资金的特点和需求。
+
+**「投资策略对市场的影响」** 平安人寿的长期投资策略可能对金融板块产生积极影响，尤其是对那些被其增持的银行和保险 H 股。这种策略可能吸引更多长期投资者关注，从而稳定相关股票的价格，并可能对整个股市的长期稳定运行产生积极作用。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Ping_An_Insurance">Ping An Insurance - Wikipedia</a></li>
+<li><a href="https://ru.wikipedia.org/wiki/Ping_An_Insurance">Ping An Insurance — Википедия</a></li>
+<li><a href="https://allchinareview.com/marketing-life-insurance-in-china-how-cultural-taboo-matters/">Marketing Life Insurance in China : How Cultural... | All China Review</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Chinese stock market`, `#Insurance investment`, `#Financial institutions`, `#Long-term investment`, `#Dividend yield`
+
+---
+
+<a id="item-cn-macro-17"></a>
+### [中国宏观经济与 A 股市场新闻精选](https://www.cls.cn/detail/2576185) ⭐️ 7.0/10
+
+国务院国资委指导中国诚通、中国国新等中央企业积极开展股票回购和增持；发布大规模设备更新和消费品以旧换新政策；单抗生物药集采开标，24 家企业 45 个产品拟中选；NAND 价格或将见顶，三星电子和 SK 海力士转向升级产线；京东方 A 墨西哥工厂发生火灾，预计损失不超 6500 万美元；永信至诚董事长被留置；永泰能源股票收盘价首次低于 1 元，存在退市风险；生益科技子公司拟投资高性能覆铜板项目；海航控股控股股东一致行动人拟增持 B 股股份。
+
+rss · 财联社电报 · 12月29日 13:43
+
+**「背景信息」** 2027 年，中国将实施大规模设备更新和消费品以旧换新政策，支持乘用车新能源替代和家庭清洁机器人购置等。此外，NAND 闪存价格可能已见顶，三星电子和 SK 海力士将投资重心从扩大产能转向升级现有产线。这些政策调整和市场趋势对投资者和公司产生重要影响。
+
+**「影响」** 京东方 A 下属墨西哥工厂发生火灾事故，预计直接财产损失不超 6500 万美元，这可能会对公司的短期财务状况产生影响，并可能对公司的供应链和运营造成一定影响。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.autohome.com.cn/news/202612/1319192.html">【图】商务部： 2027 ... | 汽车之家</a></li>
+<li><a href="https://news.mydrivers.com/1/1172/1172841.htm">2027 年 国补有 新 变化！家电补贴或向三 大 方向倾斜 | 快科技</a></li>
+<li><a href="https://news.qq.com/rain/a/20261212A0AHKD00">闪存价格两年来首次下跌，存储“超级周期”见顶？_腾讯新闻</a></li>
+<li><a href="https://news.qq.com/rain/a/20261201A0CLVM00">NAND合约价23个月来首次下跌！存储超级周期见顶之争升温</a></li>
+<li><a href="https://www.cls.cn/detail/2549645">NAND合约价23个月来首次下跌！存储超级周期见顶之争升温</a></li>
+<li><a href="https://news.qq.com/rain/a/20261229A0HDJD00">京东方A：下属墨西哥工厂发生火灾事故 预计直接财产损失不超6500万美...</a></li>
+<li><a href="https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfvnta1117521.shtml">京东方A：墨西哥工厂失火 初步评估直接财产损失不超6500万美元</a></li>
+<li><a href="https://static.cninfo.com.cn/finalpage/2026-12-30/1225756119.PDF">京东方科技集团股份有限公司 关于下属子公司发生火灾事故的自愿性信息...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Economic Policy`, `#Stock Market`, `#Market Trends`, `#Corporate News`, `#Regulatory Changes`
+
+---
+
+<a id="item-cn-macro-18"></a>
+### [两部门发布新能源车购买补贴政策](https://www.cls.cn/detail/2576175) ⭐️ 7.0/10
+
+国家发改委和财政部宣布，2027 年将实施大规模设备更新和消费品以旧换新政策，支持个人消费者新购新能源乘用车和新能源皮卡车，最高补助金额为 1.3 万元。
+
+rss · 财联社电报 · 12月29日 13:27
+
+**「背景信息」** 2027 年，国家发展和改革委员会以及财政部发布了大规模设备更新和消费品以旧换新政策。这一政策旨在优化消费品的以旧换新实施方式，强调精准化和精细化的要求，旨在促进消费的同时，更加注重新消费模式的推广。该政策包括对乘用车新能源替代的支持，具体措施包括对报废旧车并购买新能源乘用车或皮卡车的个人消费者提供补贴。
+
+**「影响分析」** 此政策将直接促进新能源车市场的增长，对新能源汽车制造商和销售商构成利好，同时也可能推动消费者转向购买新能源车，从而提高新能源汽车的市场份额。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://k.sina.com.cn/article_5953189932_162d6782c06705739k.html">2027年大规模设备更新和消费品以旧换新政策发布：支持乘用车新能源替...</a></li>
+<li><a href="https://news.cctv.com/2026/12/29/ARTIUyRPjpAlDn5zjxaz4Vm9261229.shtml">2027年“两新”政策“上新”_新闻频道_央视网 (cctv.com)</a></li>
+<li><a href="https://news.qq.com/rain/a/20261229A0G9F600">2027年“两新”政策明确：支持范围、补助标准、实施方式一文看懂</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Policy Announcement`, `#New Energy Vehicle`, `#Subsidy`, `#Market Influence`, `#China`
 
 ---
 
 ## 全球市场
 
 <a id="item-global-market-1"></a>
-### [2026 年金融市场六大图表解析](https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html) ⭐️ 9.0/10
+### [2026 年金融市场动荡：六大图表解析](https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html) ⭐️ 9.0/10
 
-2026 年，美国股市在人工智能、石油冲击和央行政策的影响下经历了动荡。标准普尔 500 指数在 3 月低点上涨超过 20%，创下历史新高，但随后在 11 月出现回调。投资者对人工智能的热情起伏不定，而美联储在 9 月和 12 月两次加息，将基准隔夜贷款利率提高到 4.00%至 4.25%之间。
+2026 年，全球金融市场经历了动荡的一年。标准普尔 500 指数在经历了从 3 月低点上涨超过 20%的反弹后，于 10 月 6 日创下 7,818.93 点的历史新高，但随后在 11 月出现回调。投资者在人工智能、地缘政治事件和美联储政策变化中寻找方向。
 
 rss · CNBC Finance · 12月28日 17:31
 
-**「背景信息」** 2026 年，全球金融市场经历了多方面的重大变化。年初，投资者对人工智能的信心推动股市创下新高，但随着 Nvidia 等科技股的领导危机以及投资者对风险承受能力的担忧，股市随后出现回调。2 月底爆发的伊朗战争对全球能源供应造成了重大影响，导致全球能源供应路线发生重大变化。美联储在 2026 年采取了更为紧缩的货币政策，以应对持续高于 2%目标的通胀率。此外，比特币作为黄金的替代品，其吸引力也受到了考验。
+**「背景信息」** 2026 年，全球金融市场经历了动荡的一年。年初，投资者对人工智能的信心推动了股市的上涨，但随着 Nvidia 等科技股的领导危机以及投资者对风险承受能力的担忧，股市出现了波动。2 月底爆发的伊朗战争对全球能源供应造成了重大影响，导致原油价格飙升，金融市场动荡，通货膨胀担忧加剧。美联储在 2026 年采取了更紧的货币政策，以应对持续的通货膨胀，并在 9 月和 12 月两次加息。此外，比特币作为黄金的替代品，其吸引力也受到了考验。
 
-**「市场影响」** 2026 年，全球金融市场受到人工智能、石油冲击和央行政策的影响，导致股市波动。例如，标准普尔 500 指数在经历了年初的上涨后，于 11 月出现回调，但最终在年底前再次回升。此外，NVIDIA 等科技股的波动也反映了投资者对人工智能领域的风险偏好。石油价格的上涨加剧了通货膨胀的担忧，而美联储的加息政策则对市场利率和股票估值产生了影响。
+**「市场影响」** 2026 年，全球金融市场经历了剧烈波动，其中伊朗战争导致全球能源供应路线中断，原油价格上升，金融市场动荡，并引发通胀担忧。此外，美联储在 2026 年转向更紧的货币政策，利率上升，对股市和债券市场产生影响。这些事件对全球金融市场产生了显著影响，包括股市、债券、大宗商品和货币。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.businesstimes.com.sg/international/global/energy-crisis-triggered-iran-war-pushes-asia-think-twice-doubling-down-lng">Energy crisis triggered by Iran war pushes Asia to think twice before...</a></li>
-<li><a href="https://www.nytimes.com/2026/06/08/business/energy-environment/iran-war-energy-oil.html">The Iran War is Forcing Energy -Importing Countries to Turn Inward...</a></li>
-<li><a href="https://news.abplive.com/videos/news/world-global-energy-impact-oil-crisis-deepens-as-hormuz-blockade-impacts-global-supply-during-iran-war-1830700">Global energy impact : Oil Crisis Deepens as Hormuz Blockade...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war">Economic impact of the 2026 Iran war - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis">2026 Iran war fuel crisis - Wikipedia</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/10/11/what-the-iran-war-has-done-to-the-worlds-energy-supply-in-charts">What the Iran war has done to the world’s energy supply, in ...</a></li>
 <li><a href="https://en.wikipedia.org/wiki/Federal_Reserve">Federal Reserve - Wikipedia</a></li>
-<li><a href="https://www.federalreserve.gov/monetarypolicy/2026-07-mpr-part1-accessible.htm">The Fed - Monetary Policy : Monetary Policy Report (Branch)</a></li>
 <li><a href="https://www.federalreserve.gov/">The Federal Reserve Board of Governors in Washington DC.</a></li>
+<li><a href="https://www.realclearmarkets.com/articles/2026/09/09/opposite_what_youre_told_monetary_policy_isnt_conducted_8_days_a_year_1204420.html">Opposite What You&#x27;re Told, Monetary Policy ... | RealClearMarkets</a></li>
 <li><a href="https://www.investing.com/analysis/top-10-global-economic-events-of-2026-that-moved-financial-markets-200682295">Top 10 Global Economic Events of 2026 That Moved Financial ...</a></li>
 <li><a href="https://www.imf.org/en/publications/weo/issues/2026/04/14/world-economic-outlook-april-2026">World Economic Outlook, April 2026: Global Economy in the ...</a></li>
-<li><a href="https://www.deloitte.com/us/en/insights/topics/economy/global-economic-outlook-2026.html">Global economic outlook 2026 | Deloitte Insights</a></li>
+<li><a href="https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/economic-conditions-outlook">Global economic outlook 2026 report | McKinsey</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Global Financial Markets`, `#Central Bank Policy`, `#AI in Finance`, `#Oil Shocks`, `#Market Trends`
+**标签**: `#Global Financial Markets`, `#Central Bank Policies`, `#Equities`, `#Commodities`, `#Geopolitical Events`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [美国袭击古巴军事目标，特朗普警告哈瓦那不要报复](https://reut.rs/4AQQoMh) ⭐️ 9.0/10
+### [美国袭击古巴对全球金融市场的影响](https://reut.rs/4BdUIX8) ⭐️ 9.0/10
 
-美国总统特朗普下令对古巴的军事目标进行打击，并警告哈瓦那不要进行报复。这一事件可能导致全球资产价格出现即时调整。
+美国对古巴的袭击引发了全球金融市场的连锁反应。这一事件对全球金融市场产生了重大影响，尤其是对中央银行、股票、债券、大宗商品和货币市场。
 
-rss · 路透社 Reuters · 12月28日 17:20
+rss · 路透社 Reuters · 12月29日 13:35
 
-**「背景信息」** 古巴和美国之间的关系一直冷淡，源于历史上的冲突和不同的政治意识形态。美国对古巴的制裁时间比任何其他国家都要长。在奥巴马总统任期内，这一做法有所改变，他采取了前所未有的措施来正常化双边关系，与古巴总统劳尔·卡斯特罗会面，并恢复全面外交关系。
+**「背景信息」** 美国对古巴的军事打击增加了全球金融市场的地缘政治不确定性。这发生在全球金融市场已经面临人工智能贸易和避险资产需求上升等问题的背景下。
 
-**「影响」** 此次军事行动可能导致投资者风险厌恶情绪加剧，进而影响全球金融市场。
+**「影响」** 投资者对风险的规避情绪加剧，这可能导致全球金融市场的不稳定，尤其是对那些与古巴有贸易往来的国家和地区。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations">Cuba – United States relations - Wikipedia</a></li>
-<li><a href="https://www.cfr.org/backgrounders/us-cuba-relations">U . S .- Cuba Relations Explained | Council on Foreign Relations</a></li>
-<li><a href="https://history.state.gov/countries/cuba">Cuba - Countries - Office of the Historian</a></li>
+<li><a href="https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-strikes-on-cuba-what-the-airstrikes-mean-for-global-financial-markets/articleshow/137132113.cms">US strikes on Cuba: What the airstrikes mean for global ...</a></li>
+<li><a href="https://www.usatoday.com/story/money/personal-finance/2026/12/28/cuba-strikes-stocks-sp500-travel-shipping-cruise-industry/93396370007/">What the Cuba strike means for U.S. consumers - USA TODAY</a></li>
+<li><a href="https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike">US markets dip amid geopolitical tensions and Cuba military ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Geopolitical Event`, `#US Cuba Relations`, `#Military Action`, `#Global Financial Markets`
+**标签**: `#Geopolitical Events`, `#Global Financial Markets`, `#Central Banks`, `#Equities`, `#Commodities`
 
 ---
 
 <a id="item-global-market-3"></a>
-### [AI 芯片出口新规对中国及更广泛 AI 贸易的影响](https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories) ⭐️ 7.0/10
+### [美国国债拍卖疲软导致全球债券市场下跌](https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories) ⭐️ 7.0/10
 
-针对中国的人工智能芯片出口新规可能导致更广泛的市场影响，光学股票下跌，而稀土股票上涨，这可能引发中国的报复措施。
+美国国债拍卖疲软，受到超级计算器需求增加和通货膨胀压力的影响，导致全球债券市场下跌。
 
-rss · MarketWatch Top Stories · 12月28日 18:13
+rss · MarketWatch Top Stories · 12月29日 12:36
 
-**「背景」** 近期，美国对中国人工智能芯片的出口控制措施引发了市场的广泛关注。这些措施可能导致光学和稀土股票市场出现波动。此前，中国曾表示，如果美国实施芯片出口限制，将考虑采取报复措施，包括对稀土出口实施禁令。这一系列事件表明，全球供应链和贸易关系正面临新的挑战。
+**「背景信息」** 2026 年，全球债券市场面临挑战，主要由于来自超大规模企业的需求激增与政府赤字和通货膨胀压力的叠加。超大规模企业对债券的需求增加，同时政府赤字导致债务供应增加，这可能提高借贷成本。此外，持续的通货膨胀和信用市场波动也对债券市场产生重大影响，塑造了利率、固定收益风险和投资组合定位的前景。
 
-**「影响」** 这一新规可能对光学和稀土股票市场产生具体影响，光学股票下跌，稀土股票上涨。
+**「市场影响」** 这一趋势导致全球债券市场下跌，对投资者和债券市场参与者产生了显著影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.investors.com/news/rare-earth-stocks-jump-china-vows-payback-congress-chip-controls/">Rare Earth Stocks Jump As China Considers Harsh Export Controls</a></li>
-<li><a href="https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/">China Considers Rare Earth Export Ban As Trump Declines To ...</a></li>
-<li><a href="https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-china-164803564.html?fr=sycsrp_catchall">Rare Earth Stocks Jump as China Threatens New Export Controls ...</a></li>
+<li><a href="https://www.forbes.com/sites/robertszczerba/2026/07/17/bond-investors-push-back-as-ai-debt-heads-toward-570-billion/">Bond Investors Push Back As AI Debt Heads Toward $570 Billion</a></li>
+<li><a href="https://am.jpmorgan.com/wr/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/hyperscaler-debt-issuance-ai-buildout/">Hyperscalers: Now also a credit story | J.P. Morgan Asset ...</a></li>
+<li><a href="https://www.ft.com/content/00f94018-e658-4545-b16e-1bc00e19b754?syn-25a6b1a6=1">AI hyperscalers are transforming debt - Financial Times</a></li>
+<li><a href="https://www.perissosprivatewealth.com/insights/market-memo-government-deficits">Government Deficits and Bond Yields | Market Memo</a></li>
+<li><a href="https://www.daytrading.com/government-deficits-trading">How Government Deficits Impact Your Trading - DayTrading.com</a></li>
+<li><a href="https://www.nytimes.com/1972/01/28/archives/deficits-impact-on-bonds-viewed-economist-sees-rate-rise-in-wake-of.html">DEFICIT &#x27;S IMPACT ON BONDS VIEWED - The New York Times</a></li>
+<li><a href="https://russellinvestments.com/content/ri/us/en/insights/russell-research/2026/11/inflation-pressures-fiscal-risk-bond-markets.html">Inflation pressures and fiscal risks shape bond markets</a></li>
+<li><a href="https://www.federalreserve.gov/econres/notes/feds-notes/government-bonds-safe-haven-property-and-inflationary-pressures-20261016.html">Government Bonds’ Safe-Haven Property and Inflationary Pressures</a></li>
+<li><a href="https://www.investopedia.com/articles/bonds/09/bond-market-interest-rates.asp">Navigating Bond Prices: Impact of Interest Rates and Inflation</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Chip Exports`, `#China Retaliation`, `#Market Implications`, `#Commodities`, `#Equities`
+**标签**: `#Bond Markets`, `#U.S. Treasury`, `#Global Financial Markets`, `#Inflation`, `#Government Deficits`
 
 ---
 
 <a id="item-global-market-4"></a>
-### [首尔称朝鲜 2026 年盗取价值 69 亿美元的虚拟资产](https://reut.rs/4BbvHMj) ⭐️ 7.0/10
+### [立陶宛拘留涉嫌向俄罗斯军方提供物资的 5 人](https://reut.rs/4khURBL) ⭐️ 7.0/10
+
+立陶宛当局拘留了 5 名涉嫌向俄罗斯军方提供物资的个体。
+
+rss · 路透社 Reuters · 12月29日 13:19
+
+**「背景信息」** 立陶宛与俄罗斯之间的军事关系一直紧张。近期，欧盟理事会宣布对俄罗斯和白俄罗斯军事工业领域的 115 个个人和实体进行指定。此外，俄罗斯在加里宁格勒的军事活动引起了北约的关注。这些事件表明，该地区的军事紧张局势正在加剧，这可能对国际关系和全球金融市场产生重大影响。
+
+**「影响」** 这一事件可能对国际关系和全球金融市场产生重大影响，尤其是对与商品和货币相关的市场。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Category:Lithuania%E2%80%93Russia_military_relations">Category: Lithuania – Russia military relations - Wikipedia</a></li>
+<li><a href="https://debuglies.com/2026/12/26/russia-and-belarus-two-armies-one-defence-strategy/">Russia and Belarus — Two Armies, One... - https://debuglies.com</a></li>
+<li><a href="https://www.youtube.com/watch?v=7mIj5shmDV0">Unusual Russian Flights Into Kaliningrad Alarm NATO... - YouTube</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Geopolitical Event`, `#International Relations`, `#Security`, `#Commodities`, `#Currencies`
+
+---
+
+<a id="item-global-market-5"></a>
+### [伊拉克解除亲伊朗武装组织武装，德黑兰称与巴格达存在“误解”](https://reut.rs/4ulGKQo) ⭐️ 7.0/10
+
+伊拉克开始解除与伊朗结盟的武装组织的武装，而德黑兰表示与巴格达之间存在‘误解’。这一行动可能引发地区紧张局势，对全球金融市场产生影响。
+
+rss · 路透社 Reuters · 12月29日 11:11
+
+**「背景」** 伊拉克着手解除亲伊朗武装组织的武装，这一行动与伊朗在伊拉克的影响力密切相关。自 2003 年美国入侵伊拉克以来，伊朗在伊拉克的影响力逐渐增强，特别是在什叶派武装组织中的影响力。这些组织与伊朗有着紧密的联系，并在伊拉克政治和军事中扮演着重要角色。此外，伊朗与伊拉克的关系在 1980 年至 1988 年的伊朗-伊拉克战争中达到高潮，这场战争加剧了该地区的教派紧张关系。这些历史背景为当前伊拉克解除亲伊朗武装组织的武装提供了重要的背景信息。
+
+**「市场影响」** 伊拉克解除亲伊朗武装组织的武装可能引发地区紧张局势，进而影响全球金融市场。这可能对中央银行的货币政策和汇率走势产生影响。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Iranian_intervention_in_Iraq_%282014%E2%80%93present%29">Iranian intervention in Iraq (2014–present) - Wikipedia Iranian involvement in the Iraq War - Wikipedia Iran-backed group warns Iraqi forces against entering its ... Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq ... Who are Iran&#x27;s allies? Countries with ties to Middle Eastern ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Iranian_involvement_in_the_Iraq_War">Iranian involvement in the Iraq War - Wikipedia</a></li>
+<li><a href="https://www.wilsoncenter.org/article/profiles-irans-militia-allies-iraq">Profiles: Iran’s Militia Allies in Iraq | Wilson Center</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_relations">Iran–Iraq relations - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war">Iraq in the 2026 Iran war - Wikipedia</a></li>
+<li><a href="https://www.cfr.org/articles/how-much-influence-does-iran-have-iraq">How Much Influence Does Iran Have in Iraq? | Council on ...</a></li>
+<li><a href="https://www.imf.org/en/publications/gfsr/issues/2026/04/14/global-financial-stability-report-april-2026">Global Financial Markets Confront the War in the Middle East ...</a></li>
+<li><a href="https://www.ark.international/ark-blog/the-impact-of-irans-domestic-crisis-on-iran-aligned-militia-groups-iamgs-in-iraq">The Impact of Iran&#x27;s Domestic Crisis on Iran-Aligned Militia ...</a></li>
+<li><a href="https://jcfa.org/wp-content/uploads/2026/01/aviram_iraq_iran_25jan26.pdf">Iraq: Iran’s Last Financial Lifeline</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Geopolitical Tensions`, `#Regional Stability`, `#Central Bank Policies`, `#Currency Movements`
+
+---
+
+<a id="item-global-market-6"></a>
+### [中国延长贷款利息补贴计划至 2027 年](https://reut.rs/4ul1iZj) ⭐️ 7.0/10
+
+中国决定将贷款利息补贴计划延长至 2027 年，旨在刺激需求和投资。这一政策调整将对多个行业产生影响，与之前的政策形成鲜明对比。
+
+rss · 路透社 Reuters · 12月29日 11:11
+
+**「背景信息」** 中国此前实施了四项贷款利息补贴计划，旨在为个人消费者、小型企业和其他行业提供更便宜的贷款。这些政策原本计划于 2026 年底结束。为了刺激需求和投资，中国政府决定将这一贷款利息补贴计划延长至 2027 年底。这一决策是中国协调财政和金融政策的一部分，旨在提振国内需求。
+
+**「影响」** 该政策延长预计将促进国内投资增长，尤其是对中小企业和新兴产业的支持，从而可能对股市和债市产生积极影响。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.reuters.com/world/china-extends-loan-interest-subsidy-plans-through-2027-boost-demand-investment-2026-12-29/">China extends loan interest subsidy plans through 2027 to ...</a></li>
+<li><a href="https://english.www.gov.cn/news/202612/29/content_WS6b33b75ac6d00ca5f9a0f26f.html">China extends four loan interest subsidy policies through ...</a></li>
+<li><a href="https://finance.biggo.com/news/01c9e715-11c7-4ff1-995b-2157b32f80ab">China Extends Four Loan-Interest Subsidy Programs to End-2027 ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#China`, `#Economic Policy`, `#Loan Interest Subsidy`, `#Investment`, `#Demand`
+
+---
+
+<a id="item-global-market-7"></a>
+### [首尔称朝鲜在 2026 年盗取了价值 69 亿美元的虚拟资产](https://reut.rs/4BbvHMj) ⭐️ 7.0/10
 
 首尔报告称，朝鲜在 2026 年盗取了价值 69 亿美元的虚拟资产。
 
 rss · 路透社 Reuters · 12月29日 06:55
 
-**「背景信息」** 近年来，朝鲜在网络安全领域表现出活跃的攻击行为。2026 年，朝鲜被指控从海外公司窃取了价值 69 亿美元的虚拟资产。这一事件与之前朝鲜负责的 6 亿美元以上的 Binance 攻击事件相呼应，表明朝鲜在网络安全攻击方面的持续活动。据 TRM Labs 报道，朝鲜在 2026 年窃取的加密货币总额达到 128 亿美元，其中 74 亿美元是在 2026 年窃取的。
+**「背景信息」** 根据相关报道，朝鲜在 2026 年盗取了价值 69 亿美元的虚拟资产。这一事件与之前北朝鲜从加密货币交易所 Binance 盗取超过 60 亿美元的虚拟资产事件有关。FBI 将这一盗窃活动归咎于朝鲜的 TraderTraitor 行为者，并指出盗窃活动发生在 2026 年 10 月 29 日左右。这些信息为理解当前事件提供了背景。
 
-**「影响」** 这一事件可能对全球金融市场产生重大影响，尤其是对虚拟资产市场。
+**「影响」** 此次虚拟资产盗窃事件可能对全球金融市场产生重大影响，尤其是对虚拟货币市场。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack">North Korea Responsible for $6 Billion+ Binance Attack — FBI</a></li>
-<li><a href="https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/">North Korea stole virtual assets worth $6.9 billion in 2026 ...</a></li>
-<li><a href="https://www.trmlabs.com/resources/blog/north-korea-has-stolen-usd-128-billion-in-crypto-usd-74-billion-of-it-in-2026">North Korea Crypto Theft Totals USD 12.8 Billion | TRM Labs</a></li>
+<li><a href="https://www.ally.security/incidents/binance-virtual-asset-theft-2026">Binance virtual - asset theft | Ally Incident Briefings</a></li>
+<li><a href="https://www.pk-sharma.com/briefing/fbi-attributes-binance-6-billion-theft-to-north-korea-tradertraitor-laundering-addresses-published">FBI: North Korea stole $6bn+ from Binance; 628 addresses to block</a></li>
+<li><a href="https://finalogic.com/news/tradertraitor-six-billion-binance-theft">A six billion dollar theft and the laundering window that... — Finalogic</a></li>
 
 </ul>
 </details>
 
-**标签**: `#cybersecurity`, `#financial theft`, `#North Korea`, `#virtual assets`, `#global financial markets`
-
----
-
-<a id="item-global-market-5"></a>
-### [韩国 12 月出口增长预测](https://reut.rs/3Wa0SIB) ⭐️ 7.0/10
-
-据路透社调查，韩国 12 月出口预计增长 87.9%，这一增长主要得益于芯片行业的繁荣。这一数据远超市场预期，为关注全球金融市场动态的读者提供了重要信息。
-
-rss · 路透社 Reuters · 12月29日 06:07
-
-**「背景信息」** 韩国的半导体产业是全球半导体制造输出的重要组成部分，占全球半导体制造输出的 55%。该行业雇佣了 75 万人，芯片出口总额达到 5650 亿美元，占韩国总出口的 17.2%。2026 年 1 月的前 20 天，半导体占韩国总出口的 29.5%，这一比例远高于近年来的水平。三星代工在 2026 年第一季度的全球代工市场中占据了 6.5%的份额，而台积电占据了 72%。此外，2026 年 5 月，韩国的出口同比增长了 53.2%，这是自 1984 年以来的最快增长，其中半导体出货量增长了 169.4%，这得益于对人工智能基础设施前所未有的需求。
-
-**「影响」** 韩国出口的显著增长将对全球半导体行业产生积极影响，预计将推动相关股票和市场的上涨。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://worldmetrics.org/south-korea-chip-industry-statistics/">South Korea Chip Industry Statistics 2026</a></li>
-<li><a href="https://seoulstart.com/guides/ai-compute-korea">Korea &#x27;s Place in the AI Chip Industry ( 2026 )</a></li>
-<li><a href="https://www.timesofai.com/news/south-koreas-ai-chip-boom/">How South Korea &#x27;s Silicon Monopoly Fuels the AI Economy</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Economic Indicators`, `#Chip Industry`, `#South Korea`, `#Global Markets`, `#Export Growth`
-
----
-
-<a id="item-global-market-6"></a>
-### [印尼矿业股受 60%征税新规影响下跌](https://reut.rs/4ahAvno) ⭐️ 7.0/10
-
-印尼政府新出台的 60%征税规定导致矿业股下跌。
-
-rss · 路透社 Reuters · 12月29日 05:19
-
-**「印尼矿业背景」** 印尼的矿业在印尼经济中扮演着至关重要的角色，对国内生产总值贡献约 5%。矿业部门不仅对矿工本身产生了影响，还对印尼的出口收入、税收和特许权使用费回报以及国内经济发展产生了重大影响。近年来，印尼政府对该部门实施了一系列改革，包括修订矿业法，为美国企业和中小企业在矿业项目和技术合作方面提供了新的合作伙伴关系。这些改革既带来了机遇，也带来了风险。
-
-**「影响」** 这一政策变化对矿业股产生了直接负面影响。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.pwc.com/id/en/energy-utilities-mining/assets/mining/mining-guide-2017-web.pdf">Mining in Indonesia</a></li>
-<li><a href="https://www.trade.gov/market-intelligence/indonesia-mining-sector-reform">Indonesia Mining Sector Reform</a></li>
-<li><a href="https://www.delvedatabase.org/uploads/resources/Mining-and-Development-in-Indonesia.pdf">Mining and Development in</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Mining Shares`, `#Tax Policy`, `#Indonesia`, `#Equities`, `#Commodities`
-
----
-
-<a id="item-global-market-7"></a>
-### [霍尔木兹袭击引发供应担忧，油价小幅上涨](https://reut.rs/4C2BTX3) ⭐️ 7.0/10
-
-霍尔木兹海峡发生袭击事件，引发市场对石油供应的担忧，导致油价小幅上涨。布伦特原油价格升至每桶 91.21 美元，西德克萨斯中质原油价格为每桶 80.88 美元。
-
-rss · 路透社 Reuters · 12月29日 02:23
-
-**「背景信息」** 2026 年 2 月 28 日，美国和以色列对伊朗发动空袭，随后伊朗封锁了霍尔木兹海峡，导致全球能源贸易的主要海上通道——霍尔木兹海峡的航运交通受到严重影响。这一事件是地缘政治驱动的石油供应中断的最新例子。霍尔木兹海峡的关闭对全球市场产生了显著影响，包括通货膨胀报告、美联储的利率调整以及股市表现等方面。亚洲经济体在油轮交通崩溃和油价飙升的情况下，成为最易受影响的地区，揭示了世界对单一海上通道的依赖性。
-
-**「影响」** 此次袭击事件可能导致全球石油市场供应紧张，进而影响全球经济。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">2026 Strait of Hormuz crisis - Wikipedia</a></li>
-<li><a href="https://www.dallasfed.org/research/economics/2026/0320">What the closure of the Strait of Hormuz means for the global ...</a></li>
-<li><a href="https://finance.yahoo.com/markets/article/the-strait-of-hormuz-was-the-biggest-game-changer-for-markets-in-2026-120000488.html?fr=sycsrp_catchall">The Strait of Hormuz was the biggest game changer for markets ... The Strait that Moves the Market: The 2026 Strait of Hormuz ... Iran conflict scenario update: The Strait of Hormuz and ... Fortem Financial | Iranian Conflict, the Strait of Hormuz ... Strait of Hormuz: What Oil Markets Got Wrong in 2026 - Forbes</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Oil Prices`, `#Hormuz Strait`, `#Supply Concerns`, `#Market Movement`, `#Global Financial Markets`
+**标签**: `#cybersecurity`, `#financial crime`, `#virtual assets`, `#North Korea`, `#market impact`
 
 ---
 
 <a id="item-global-market-8"></a>
+### [古巴袭击事件影响全球金融市场](https://reut.rs/4kjZds6) ⭐️ 7.0/10
+
+古巴遭受袭击事件导致避险需求上升，美元因此保持坚挺，而日元则持续低迷。
+
+rss · 路透社 Reuters · 12月29日 06:39
+
+**「背景信息」** 近期，美国对古巴的军事打击增加了全球金融市场的地缘政治不确定性。这一事件发生在人工智能贸易担忧和避险资产需求上升的背景下。美国战机轰炸了古巴首都哈瓦那的军事设施，以摧毁无人机和其他武器。尽管如此，全球金融市场对此反应相对平静，表明市场对这一事件的长期影响持谨慎态度。
+
+**「市场影响」** 这一事件对全球金融市场产生了显著影响，尤其是美元的走强，反映了市场对避险资产的需求增加。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-strikes-on-cuba-what-the-airstrikes-mean-for-global-financial-markets/articleshow/137132113.cms">US strikes on Cuba: What the airstrikes mean for global ...</a></li>
+<li><a href="https://www.usatoday.com/story/money/personal-finance/2026/12/28/cuba-strikes-stocks-sp500-travel-shipping-cruise-industry/93396370007/">What the Cuba strike means for U.S. consumers - USA TODAY</a></li>
+<li><a href="https://www.chosun.com/english/market-money-en/2026/12/29/6Z7H5DKDSJAYXDG2MIU6BPJTOY/">U.S. Airstrike on Cuba Has Limited Impact on Global Financial ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Global Financial Markets`, `#Currency Movement`, `#Safe-Haven Demand`, `#US Dollar`, `#Geopolitical Events`
+
+---
+
+<a id="item-global-market-9"></a>
+### [OpenAI 和 Anthropic 前研究人员降低安全标准努力被揭露](https://reut.rs/4AMRXLu) ⭐️ 7.0/10
+
+法院文件显示，OpenAI 和 Anthropic 的前研究人员详细说明了他们降低安全标准的努力。
+
+rss · 路透社 Reuters · 12月28日 17:35
+
+**「背景信息」** 近年来，人工智能（AI）技术在资本市场中的应用日益广泛。国际证监会组织（IOSCO）的研究表明，金融机构正在投资 AI 技术，并在资本市场中的各种活动中探索、试点和采用这些技术。此外，国际货币基金组织（IMF）也指出，AI 可能会改变资本市场，并对金融稳定性产生更广泛的影响。因此，AI 的安全标准成为了一个重要的议题。在此背景下，OpenAI 和 Anthropic 前研究人员降低安全标准的努力引起了广泛关注。
+
+**「影响」** 这一事件可能会对人工智能领域的安全标准和伦理实践产生深远影响。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.iosco.org/library/pubdocs/pdf/IOSCOPD788.pdf">CR/01/2025 Artificial Intelligence in Capital Markets: Use ...</a></li>
+<li><a href="https://www.imf.org/en/news/articles/2024/09/06/sp090624-artificial-intelligence-and-its-impact-on-financial-markets-and-financial-stability">Artificial Intelligence and its Impact on Financial Markets ...</a></li>
+<li><a href="https://www.bis.org/publications/fsi-insight-63-regulating-ai-financial-sector-recent-developments-and-main-challenges.pdf">Regulating AI in the financial sector: recent developments ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Artificial Intelligence`, `#Research`, `#Safety Standards`, `#Tech News`, `#AI Ethics`
+
+---
+
+<a id="item-global-market-10"></a>
 ### [美国 FDA 终止所有 COVID-19 医疗器械紧急使用授权](https://reut.rs/3VWKMC5) ⭐️ 7.0/10
 
-美国食品药品监督管理局（FDA）已终止所有 COVID-19 医疗设备的紧急使用授权，这标志着政策的重要转变。
+美国食品药品监督管理局（FDA）已终止所有与 COVID-19 相关的医疗器械的紧急使用授权。
 
 rss · 路透社 Reuters · 12月28日 17:04
 
-**「背景信息」** 美国食品药品监督管理局（FDA）的紧急使用授权（EUA）制度允许在公共卫生紧急情况下，加快必要医疗产品的可用性和使用。这一制度在 COVID-19 大流行期间发挥了重要作用，为医疗设备提供了快速审批的途径。随着疫情形势的变化，FDA 决定终止所有 COVID-19 医疗设备的紧急使用授权，这标志着政策的一个重要转变。
+**「背景信息」** 美国食品药品监督管理局（FDA）的紧急使用授权（EUA）是一种临时授权，允许在紧急情况下使用未经完全审查的医疗产品。这些授权在 COVID-19 大流行期间被广泛使用，以加快对医疗设备的审批过程。根据 FDA 的规定，当紧急情况不再存在时，EUA 将被终止。2027 年 6 月 29 日，基于这一决定，美国卫生与公众服务部（HHS）将终止授权紧急使用药物和生物制品来应对 COVID-19，这意味着与 COVID-19 相关的医疗设备的 EUA 也将随之结束。
 
-**「影响」** 这一决定可能导致市场上 COVID-19 医疗设备的供应减少，从而影响疫情的管理和医疗设备的可用性。
+**「影响」** 这一决定可能导致市场上与 COVID-19 相关的医疗器械供应减少，从而影响相关医疗机构的运营。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/emergency-use-authorization">Emergency Use Authorization | FDA</a></li>
 <li><a href="https://www.fda.gov/medical-devices/emergency-situations-medical-devices/emergency-use-authorizations-medical-devices">Emergency Use Authorizations for Medical Devices | FDA</a></li>
+<li><a href="https://www.fda.gov/medical-devices/covid-19-emergency-use-authorizations-medical-devices/personal-protective-equipment-euas">Personal Protective Equipment EUAs | FDA</a></li>
 
 </ul>
 </details>
 
-**标签**: `#COVID-19`, `#FDA`, `#Medical Devices`, `#Policy Shift`, `#Healthcare`
-
----
-
-<a id="item-global-market-9"></a>
-### [美国商品贸易逆差因 AI 推动进口激增创纪录](https://reut.rs/4BjMzAg) ⭐️ 7.0/10
-
-美国商品贸易逆差因人工智能推动的进口激增达到历史最高水平。
-
-rss · 路透社 Reuters · 12月28日 15:43
-
-**「背景信息」** 根据相关报道，美国商品贸易逆差在 2026 年 10 月达到了创纪录的水平，这主要是由于人工智能驱动的进口激增。这一数据表明，尽管美国政府试图缩小贸易逆差，但这一努力似乎并未取得预期的效果。在 2026 年的前 10 个月中，美国商品贸易逆差的累计总额达到了 1.1 万亿美元，比前一年的 1 万亿美元有所增加。这一趋势反映了全球贸易格局的变化，以及技术进步对国际贸易的影响。
-
-**「影响」** 这一贸易逆差的增加对全球金融市场产生了影响，可能导致货币和股市的波动。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates">FTSE 100 hits new all-time high ; US trade deficit ... | The Guardian</a></li>
-<li><a href="https://www.ntd.com/us-goods-trade-deficit-widens-sharply-as-imports-hit-record-high_1187816.html">US Goods Trade Deficit Widens Sharply as Imports Hit Record High</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Economic Indicators`, `#Trade Deficit`, `#AI Impact`, `#Global Markets`, `#Commodities`
-
----
-
-<a id="item-global-market-10"></a>
-### [印度银行不良贷款降至数十年来低点，敏感行业敞口上升](https://reut.rs/4B9qG6I) ⭐️ 7.0/10
-
-印度央行表示，印度银行的不良贷款已降至数十年来最低水平，但同时对敏感行业的贷款敞口有所上升。
-
-rss · 路透社 Reuters · 12月28日 14:07
-
-**「背景信息」** 印度储备银行（RBI）对非银行金融机构（NBFCs）实施了行业特定的敞口规范，以确保这些机构保持平衡和多元化的贷款组合。此外，为了限制潜在贷款违约和对通胀敏感行业过度暴露的影响，RBI 建议将 NBFCs 的资产分类和拨备规则与银行的管理规则相一致。
-
-**「影响」** 这一变化可能对市场稳定性产生影响，因为虽然不良贷款减少表明银行财务状况改善，但敏感行业贷款敞口的增加可能预示着潜在风险。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.linkedin.com/pulse/nbfc-sectoral-exposure-norms-how-rbi-audits-lending-ca-kush-tapas-waahf">NBFC Sectoral Exposure Norms: How RBI Audits Industry-Specific...</a></li>
-<li><a href="https://www.vccircle.com/rbi-wants-tighter-norms-non-banking-finance-companies">RBI Wants Tighter Norms For Non- banking Finance Companies</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Indian Economy`, `#Banking Sector`, `#Financial Stability`, `#RBI Policy`, `#Bad Loans`
+**标签**: `#US FDA`, `#COVID-19`, `#Medical Devices`, `#Regulatory News`, `#Health Policy`
 
 ---
 
 <a id="item-global-market-11"></a>
-### [美国战略石油储备降至历史最低水平](https://reut.rs/4BOFtns) ⭐️ 7.0/10
+### [Hormuz 危机导致油轮巨头收入激增](https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html) ⭐️ 7.0/10
 
-美国战略石油储备的石油库存已降至有记录以来的最低水平，这一变化将对全球石油市场产生影响。
+2026 年前九个月，由于霍尔木兹海峡危机和创纪录的运费率，全球最大的 20 家油轮公司联合净利润达到 270 亿美元，比 2025 年同期增长近 150 亿美元。
 
-rss · 路透社 Reuters · 12月28日 13:35
+rss · OilPrice · 12月29日 11:00
 
-**「背景信息」** 美国战略石油储备始于 1975 年，作为国际能源计划协议的一部分，旨在缓解未来的供应中断。这一储备是在 1973-1974 年石油禁运期间石油供应中断后建立的。战略石油储备的历史可以追溯到 1944 年，但直到 1973-1974 年的石油禁运才促使了其创建，并在 1975 年福特总统签署的《能源政策和节约法》中得到了体现。截至 2026 年 12 月 18 日，美国战略石油储备持有 259.4 百万桶原油，比前一周减少了 370 万桶，占其 714 百万桶授权容量的 36.3%。
+**「背景信息」** 2026 年，伊朗与美以联盟之间的战争导致全球燃料危机，其中霍尔木兹海峡的关闭和伊朗以及几个海湾合作委员会国家的能源基础设施遭到袭击，导致全球石油供应出现大规模中断。这一事件对全球石油市场产生了重大影响，进而影响了油轮运营商的利润。霍尔木兹海峡是全球超过 20%的石油贸易通道，其关闭导致原油运输成本飙升，从而推高了油轮运营商的收益。
 
-**「影响」** 美国战略石油储备的库存下降可能导致全球石油价格上涨。
+**「影响」** 这一利润增长对全球油轮运营商和油市产生了显著影响，预计全年利润将大幅增加。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Strategic_Petroleum_Reserve_%28United_States%29">Strategic Petroleum Reserve (United States) - Wikipedia</a></li>
-<li><a href="https://www.energy.gov/articles/history-strategic-petroleum-reserve">History of the Strategic Petroleum Reserve - Department of Energy</a></li>
-<li><a href="https://energyfactbook.com/strategic-petroleum-reserve/">U.S. Strategic Petroleum Reserve: Current Level and History</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis">2026 Iran war fuel crisis - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">2026 Strait of Hormuz crisis - Wikipedia</a></li>
+<li><a href="https://www.dallasfed.org/research/economics/2026/0320">What the closure of the Strait of Hormuz means for the global ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Oil Market`, `#Strategic Petroleum Reserve`, `#U.S. Energy Policy`, `#Global Oil Prices`, `#Market Analysis`
-
----
-
-<a id="item-global-market-12"></a>
-### [2027 年货币市场三大影响因素分析](https://reut.rs/49PyOgP) ⭐️ 7.0/10
-
-2027 年货币市场将受到三大关键因素的影响。这些因素包括中央银行的货币政策、全球经济趋势以及主要货币的汇率变动。
-
-rss · 路透社 Reuters · 12月28日 13:35
-
-**「背景」** 2027 年货币市场受到多种因素的影响，其中包括全球金融市场的整体趋势。根据相关分析，以下是一些可能影响 2027 年货币市场的主要趋势：人工智能驱动的投资、印度的经济增长、货币波动、商品波动以及利率周期的变化。这些趋势将对全球金融市场产生重大影响，并可能对货币市场产生连锁反应。了解这些趋势对于追踪金融市场的读者来说至关重要。
-
-**「市场影响」** 这些因素将直接影响全球资产的表现，尤其是对股市、债市和外汇市场产生显著影响。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.webfx.com/industries/finance/finance-trends/">10 Finance Industry Trends To Watch in 2027</a></li>
-<li><a href="https://finxinstitute.com/blog/financial-markets/global-financial-markets-in-2027">Global Financial Markets in 2027 | FinX Insights</a></li>
-<li><a href="https://www.btcc.com/en-US/academy/strategy-analysis/fundamental-analysis/2027-financial-market-calendar">2027 Financial Market Calendar: 12 Dates That Could Shape... | BTCC</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Financial Markets`, `#Currency`, `#Central Banks`, `#Economic Trends`
-
----
-
-<a id="item-global-market-13"></a>
-### [美国军事打击哈瓦那港口后的影响](https://www.youtube.com/live/dW3lesPY9Wk) ⭐️ 7.0/10
-
-美国对哈瓦那港口的军事打击导致该地区局势紧张，可能对全球金融市场产生重大影响。具体影响包括地缘政治紧张局势加剧和货币波动。
-
-rss · 路透社 Reuters · 12月28日 11:43
-
-**「背景」** 2026 年 12 月 28 日，美国对古巴的哈瓦那港口进行了军事打击。据报道，这次打击摧毁了军事设施和海军造船厂。美国总统特朗普称这次行动为‘完美的成功’。古巴民众表示，在袭击发生时，他们经历了几次巨大的爆炸声。
-
-**「影响」** 此次军事打击可能导致全球金融市场波动，尤其是对美元和古巴比索等货币的汇率产生影响。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.usatoday.com/story/news/world/2026/12/28/us-cuba-strikes/90097604007/">Did the US strike Cuba? What we know - USA TODAY</a></li>
-<li><a href="https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/">Photos show scenes in Havana after U.S. strikes on Cuba</a></li>
-<li><a href="https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk">What we know about the US strikes on Cuba | CNN Politics</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Geopolitical Events`, `#Military Strikes`, `#Global Financial Markets`, `#Geopolitical Tensions`, `#Currency Movements`
-
----
-
-<a id="item-global-market-14"></a>
-### [伊朗对美国谈判提出条件](https://reut.rs/3YtnKU4) ⭐️ 7.0/10
-
-伊朗表示，除非美国解除对其实施的制裁并结束海上封锁，否则不会与美国进行谈判。
-
-rss · 路透社 Reuters · 12月28日 10:39
-
-**「背景」** 伊朗与美国的关系长期紧张，两国之间的紧张关系始于 2001 年乔治·W·布什总统时期。在此期间，伊朗与美国之间存在相互不信任和有限的接触尝试。2001 年 9 月 11 日恐怖袭击后，伊朗最初对美国的同情态度。然而，随后两国关系恶化，特别是在伊朗试图国有化其石油工业时，美英情报机构策划了一场政变，推翻了伊朗民选总理穆罕默德·摩萨台。此外，美国对伊朗实施了制裁，导致两国关系进一步紧张。这些历史事件为当前伊朗要求解除制裁和结束海上封锁作为与美国谈判的条件提供了背景。
-
-**「影响」** 这一立场可能导致中东地区紧张局势加剧，进而影响全球石油供应和油价，对国际金融市场产生波动。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Iran%E2%80%93United_States_relations">Iran – United States relations - Wikipedia</a></li>
-<li><a href="https://www.bbc.com/news/world-middle-east-24316661">US - Iran relations : A brief history - BBC News</a></li>
-<li><a href="https://www.cnn.com/interactive/2025/06/world/us-iran-conflict-timeline-dg/">The US - Iran conflict: A timeline of how we got here</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Geopolitical`, `#Iran`, `#US Relations`, `#Sanctions`, `#Negotiations`
-
----
-
-<a id="item-global-market-15"></a>
-### [Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low](https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html) ⭐️ 7.0/10
-
-The last Russian LNG deliveries to the EU are en route, coinciding with a five-year low in gas storage, indicating a potential market shift.
-
-rss · OilPrice · 12月28日 22:00
-
-**标签**: `#Energy Market`, `#European Union`, `#Russia`, `#LNG Ban`, `#Gas Storage`
-
----
-
-<a id="item-global-market-16"></a>
-### [美国商品贸易逆差创新高，墨西哥湾沿岸原油出口下滑](https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html) ⭐️ 7.0/10
-
-美国 11 月商品贸易逆差达到创纪录的 1627 亿美元，主要由于墨西哥湾沿岸原油出口下滑和高运费导致亚洲买家减少。与 10 月相比，贸易逆差扩大了 130 亿美元。据美国人口普查局周一发布的初步估计，出口下降了 66 亿美元，进口上升了 65 亿美元。
-
-rss · OilPrice · 12月28日 19:30
-
-**「背景信息」** 在过去一年中，美国商品贸易逆差的增长有 80%来自资本货物领域的差距扩大，这一领域包括计算机等。此外，美国商品贸易逆差在 2026 年 6 月达到 1015 亿美元，低于市场预期。在 2026 年 7 月，美国商品贸易逆差大幅扩大至 1188 亿美元，主要由于进口增加和出口下降。这些数据表明，美国在全球贸易中的地位正在发生变化，对全球金融市场产生了重要影响。
-
-**「影响」** 这一贸易逆差的扩大可能会对全球金融市场产生重大影响，尤其是对中央银行、股市和商品市场。它可能导致货币价值的变化和投资决策的调整。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lneEl2VUVSR2NzR09ydDBCc2VpZ0FQAQ?hl=en-US&amp;gl=US&amp;ceid=US:en">Google News - United States goods trade deficit narrows in June...</a></li>
-<li><a href="https://www.marketreview.com/news/us-goods-trade-deficit-widens-july-2026/">U . S . Goods Trade Deficit Widens 17% to $118.8 Billion in July</a></li>
-<li><a href="https://www.latimes.com/business/story/2026-10-28/ai-boom-inflates-u-s-goods-trade-deficit">AI boom inflates U . S . goods trade deficit - Los Angeles Times</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Trade Deficit`, `#Crude Oil Exports`, `#Economic Data`, `#Global Financial Markets`, `#Commodities`
-
----
-
-<a id="item-global-market-17"></a>
-### [印度 2026 年可再生能源装机容量创新高](https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html) ⭐️ 7.0/10
-
-印度在 2026 年实现了可再生能源装机容量的新纪录，其中太阳能装机容量增长尤为显著。根据印度新能源和可再生能源部的年度回顾，2026 年 1 月至 11 月，印度新增了 51.69 吉瓦（GW）的可再生能源装机容量，高于 2025 年同期的 44.58 吉瓦。太阳能装机容量增长最为突出，截至 2026 年 11 月，新增装机容量达到 44.73 吉瓦，而去年同期为 34.98 吉瓦。
-
-rss · OilPrice · 12月28日 18:30
-
-**「印度可再生能源发展背景」** 印度在 2025 年实现了可再生能源占总发电装机容量的 50%以上的目标，比巴黎协定承诺的时间提前了五年。截至 2026 年 4 月，这一目标已经实现。此外，印度中央电力局（CEA）的最新修订案为印度的可再生能源标准引入了新的技术规范和运营成熟度。这些因素共同推动了印度可再生能源行业的快速发展。
-
-**「影响」** 这一增长对全球能源市场产生了显著影响，特别是在太阳能装机容量的快速增长方面，这表明印度能源政策的转变，并可能对全球能源格局产生影响。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Renewable_energy_in_India">Renewable energy in India - Wikipedia</a></li>
-<li><a href="https://www.linkedin.com/posts/vineet-kumar-257top_renewableenergy-bess-solarenergy-activity-7450353829717647360-Gmws">India Introduces New Renewable Energy Standards with CEA 2026 ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Renewable Energy`, `#Solar Power`, `#Energy Policy`, `#India`, `#Global Energy Markets`
-
----
-
-<a id="item-global-market-18"></a>
-### [伊朗与塔利班外交接触增加，对全球金融市场可能产生影响](https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html) ⭐️ 7.0/10
-
-伊朗为应对国际孤立和制裁，加强与塔利班控制的阿富汗的外交接触，尽管尚未正式承认塔利班政府，但双方外交交流在过去一年中增加，并在美国和以色列对伊朗的空袭后进一步加剧。这一举措可能对全球金融市场产生影响。
-
-rss · OilPrice · 12月28日 17:00
-
-**「背景」** 阿富汗和伊朗的关系可以追溯到千年之前，两国于 1935 年正式建立外交关系。自 2021 年 8 月塔利班重新掌权以来，伊朗对塔利班的回归表示欢迎，并从政治、外交和经济发展等方面与塔利班建立了联系。特别是通过伊朗的查巴哈尔港，塔利班获得了重要的经济通道。2026 年 7 月，在伊朗前最高领袖哈梅内伊的葬礼上，伊朗的新外交策略变得更加明显，这标志着伊朗外交立场的转变。
-
-**「影响」** 伊朗与塔利班在阿富汗的外交接触增加，由于两国都面临国际孤立和制裁，这可能会对全球金融市场产生影响。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Iran_relations">Afghanistan– Iran relations - Wikipedia</a></li>
-<li><a href="https://www.turancenter.org/analysis/how-iran-became-the-talibans-most-pragmatic-ally">How Iran Became the Taliban ’s Most Pragmatic Ally</a></li>
-<li><a href="https://southasiatimes.org/iran-engaging-afghan-opposition-amid-taliban-ties/">Iran Engaging the Afghan Opposition Amid Taliban Ties</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_%282023%E2%80%93present%29">Middle Eastern crisis ( 2023 –present) - Wikipedia</a></li>
-<li><a href="https://simple.wikipedia.org/wiki/2026_Iran_war">2026 Iran war - Simple English Wikipedia, the free encyclopedia</a></li>
-<li><a href="https://www.nytimes.com/2023/10/27/us/politics/us-iran-airstrikes.html">U . S . Airstrikes Contain Twin Messages to Iran , American Officials Say...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Geopolitical Events`, `#International Relations`, `#Financial Markets`, `#Sanctions`, `#Iran`
-
----
-
-<a id="item-global-market-19"></a>
-### [尼日利亚和阿尔及利亚推进 130 亿美元横跨撒哈拉天然气管道项目](https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html) ⭐️ 7.0/10
-
-尼日利亚和阿尔及利亚正在推进一项价值 130 亿美元的横跨撒哈拉天然气管道项目，预计将在 2027 年做出最终投资决定。该项目涉及早期建设工作，并计划在 2027 年初开始在尼日尔境内动工。
-
-rss · OilPrice · 12月28日 16:30
-
-**「背景信息」** 尼日利亚和阿尔及利亚正在推进一项耗资 130 亿美元的跨撒哈拉天然气管道建设，该管道预计将于 2027 年做出最终投资决定。尼日利亚国家石油公司（NNPC）和阿尔及利亚的 Sonatrach 正在推进早期建设工作，而尼日尔，该管道也将穿越其领土，已加快了为拟议管道进行的技术准备工作。尼日尔的施工工作可能于 2027 年初开始。跨撒哈拉天然气管道计划全长 4,128 公里，预计每年可输送多达 300 亿立方米的天然气，从尼日利亚通过尼日尔运往阿尔及利亚。\[1\]\[2\]\[3\]
-
-**「影响」** 该横跨撒哈拉天然气管道项目预计将对全球能源市场产生显著影响，尤其是对尼日尔和阿尔及利亚的能源出口。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Trans-Saharan_gas_pipeline">Trans-Saharan gas pipeline - Wikipedia</a></li>
-<li><a href="https://discoveryalert.com/trans-saharan-gas-pipeline-africa-energy-security/">Trans-Saharan Gas Pipeline: $13B Africa-Europe Link</a></li>
-<li><a href="https://mediplatform.org/blog/competing-gas-corridors-the-geopolitics-and-financial-viability-of-the-trans-saharan-and-african-atlantic-gas-pipelines/">Competing Gas Corridors: The Geopolitics and Financial ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Energy Infrastructure`, `#Gas Pipeline`, `#Nigeria`, `#Algeria`, `#Trans-Saharan`
-
----
-
-<a id="item-global-market-20"></a>
-### [特朗普允许中国芯片法案通过，稀土股票攀升](https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html) ⭐️ 7.0/10
-
-美国总统特朗普未签署便允许《出口控制现代化法案》（ECMA），又称 Nvidia 芯片法案成为法律，导致稀土股票在纽约盘前交易中上涨。这一法案的通过可能影响全球供应链和地缘政治关系。
-
-rss · OilPrice · 12月28日 16:00
-
-**「背景信息」** 美国总统特朗普表示不会签署所谓的“荒谬”立法，但将允许其成为法律。这项立法被称为《出口控制现代化法案》（ECMA），也称为英伟达芯片法案。该法案要求商务部工业和安全局要求出口、再出口或国内转让某些集成电路时需获得许可证。美国众议院在 12 月 21 日以 331 票赞成、0 票反对的全票通过该法案，参议院也一致通过。这一立法可能会影响全球供应链和地缘政治关系。
-
-**「影响」** 稀土股票的上涨可能反映了市场对于全球供应链和地缘政治关系可能受到影响的预期。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d">Trump won&#x27;t sign chips export control bill but it will become ...</a></li>
-<li><a href="https://www.govinfo.gov/app/details/BILLS-119s6088es">S. 6088 (ES) - Export Controls Modernization Act of 2026</a></li>
-<li><a href="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252">House unanimously passes chip export control package after ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Rare Earth Stocks`, `#Semiconductor Industry`, `#Geopolitical Relations`, `#Legislative Decisions`, `#Export Controls`
-
----
-
-<a id="item-global-market-21"></a>
-### [美国石油储备降至 1982 年以来的最低水平](https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html) ⭐️ 7.0/10
-
-美国石油储备降至 1982 年以来的最低水平，截至 12 月 25 日，战略石油储备（SPR）持有 255.7 百万桶，自 2 月底伊朗战争开始以来已减少 38%。
-
-rss · OilPrice · 12月28日 15:30
-
-**「背景信息」** 自 1982 年以来，美国紧急石油储备已降至最低水平，这表明由于伊朗战争，储备量出现了显著下降。自 2 月底伊朗战争开始以来，战略石油储备（SPR）已损失了 38%的原油。此外，美国能源部数据显示，截至 12 月 25 日，战略石油储备持有 255.7 百万桶原油，为 1982 年以来的最低水平。这一下降趋势与伊朗战争的影响密切相关，同时也反映了美国能源政策的变化。
-
-**「影响」** 美国石油储备的减少可能会对全球石油市场产生重大影响，可能导致油价上涨。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://openthemagazine.com/world/how-the-iran-war-drained-the-us-strategic-petroleum-reserve">Iran War’s Impact on US Strategic Petroleum Reserve: How ...</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/8/30/mapping-the-iran-wars-strikes-on-gulf-energy-and-what-comes-next-for-oil">Mapping Iran war’s strikes on Gulf energy and its impact on ...</a></li>
-<li><a href="https://www.dallasfed.org/~/media/documents/research/papers/2026/wp2615.pdf">How Times Have Changed: The Impact of the 2026 Iran War on ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#U.S. Oil Reserve`, `#Oil Market`, `#Strategic Petroleum Reserve`, `#Iran War`, `#Energy Policy`
+**标签**: `#Hormuz Crisis`, `#Tanker Profits`, `#Freight Rates`, `#Oil Market`, `#Global Financial News`
 
 ---
 
@@ -613,419 +808,278 @@ rss · OilPrice · 12月28日 15:30
 <a id="item-ai-frontier-1"></a>
 ### [Cacti 存在严重漏洞 特定 nginx 配置下可免登录创建管理员账户](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html) ⭐️ 9.0/10
 
-Cacti 网络监控工具存在一个严重漏洞，攻击者在特定 nginx 配置下无需登录即可创建永久管理员账户。该漏洞影响版本从 1.2.0 至 1.2.31，严重程度评分为 9.8，目前尚无修复版本，且概念验证代码已公开。
+Cacti 网络监控工具存在严重漏洞，攻击者在特定 nginx 配置下无需登录即可创建管理员账户。此漏洞影响版本从 1.2.0 至 1.2.31，评分为 9.8，目前尚无修复版本。
 
 telegram · zaihuapd · 12月28日 13:57
 
-**「背景信息」** Cacti 是一款网络监控工具，该工具存在一个严重漏洞，允许攻击者在特定 nginx 配置下无需登录即可创建管理员账户。这一漏洞的严重性在于它可能导致未经授权的远程代码执行，对网络安全构成威胁。该漏洞影响了 Cacti 的 1.2.0 至 1.2.31 版本，并已被赋予评分 9.8，表明其严重性。目前尚未发布修复版本，但概念验证代码已被公开。
+**「背景信息」** Cacti 是一款网络监控工具，而 nginx 是一种流行的 Web 服务器软件。当 nginx 在未检查文件是否存在的情况下将请求交给 PHP-FPM 时，攻击者可以创建管理员账户而不需要登录。这一漏洞影响了 Cacti 1.2.0 至 1.2.31 版本，并被评为 9.8 分，表明其严重性。
 
-**「影响」** 此漏洞可能导致未经授权的管理员账户被创建，对 Cacti 安装的安全构成严重威胁，需要用户及时更新和采取安全措施。
+**「影响」** 此漏洞可能导致未经授权的用户创建管理员账户，从而对 Cacti 和 nginx 的用户造成严重的安全风险。研究人员建议采取限制访问、添加文件存在检查或设置 cgi.fix\_pathinfo=0 等措施来防止攻击。
+
+**「社区讨论」** 目前社区中尚未出现关于此漏洞的具体讨论。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/">Unpatched Cacti zero-day with public PoC gives remote code ...</a></li>
-<li><a href="https://cybersecuritynews.com/cacti-4http2root-zero-day/">Cacti 4HTTP2ROOT Zero-Day Lets Hackers Execute Commands on ...</a></li>
+<li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-cacti-4http2shell-monitoring-plane-zero-da/">4HTTP2SHELL: Unpatched Cacti Zero-Day Turns Monitoring ...</a></li>
 <li><a href="https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html">Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP ...</a></li>
+<li><a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">Critical Cacti Flaw Lets Attackers Create Admin Accounts Without...</a></li>
+<li><a href="https://www.linkedin.com/posts/thehackernews_no-login-full-admin-access-no-patch-activity-7543191259834859520-6qJb">No login. Full admin access. No patch yet. A critical Cacti vulnerability ...</a></li>
+<li><a href="https://blackhat.pw/blog/cacti-vulnerability-rce-zero-day">Cacti Vulnerability RCE: Unpatched Zero-Day Exploit... — BlackHat</a></li>
+<li><a href="https://cystack.net/vulnerability-database/providers/cacti">Cacti Vulnerabilities &amp; CVE List (Nov 2026) | CyStack</a></li>
+<li><a href="https://cve.akaoma.com/vendor/cacti">cacti CVE Vulnerabilities &amp; Metrics</a></li>
+<li><a href="https://vulnocalypse.com/vendor/cacti">Cacti vulnerabilities : exploited and new CVEs , live | Vulnocalypse</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Cacti Vulnerability`, `#Network Security`, `#PHP-FPM`, `#nginx`, `#Security Breach`
+**标签**: `#Security Vulnerability`, `#Cacti`, `#Network Monitoring`, `#nginx`, `#Admin Account Creation`
 
 ---
 
 <a id="item-ai-frontier-2"></a>
-### [MAGI-2 在 vLLM-Omni 上的支持：开源最大 MoE 扩散模型的 Day-0 支持](https://vllm.ai/blog/2026-12-29-magi2-day0) ⭐️ 7.0/10
+### [Major breach of Ansible&\#x27;s official registry](https://lava.security/blog/ansible-galaxy-compromise) ⭐️ 7.0/10
 
-vLLM-Omni 团队宣布支持 Sand.ai 的 MAGI-2，这是一个 482B 参数的 MoE 扩散模型，能够同时生成视频和立体音频。通过优化配置，该模型在生成时间上仅略有增加，同时显著降低了 GPU 内存峰值。MAGI-2 使用多头潜在混合专家（MHL MoE）架构，并支持多种专家放置和路由策略，以提高性能和效率。
+A major security breach in Ansible&\#x27;s official registry has sparked discussions among the community, emphasizing the importance of security in AI infrastructure.
 
-rss · vLLM Blog · 12月29日 00:00
+hackernews · geerlingguy · 12月28日 17:00 · [社区讨论](https://news.ycombinator.com/item?id=51090466)
 
-**「背景信息」** MoE（Mixture of Experts）扩散模型是一种先进的深度学习模型，它通过将模型分解为多个专家和路由器来提高计算效率和生成质量。MAGI-2 是由 Sand.ai 开发的一种大型 MoE 扩散模型，具有 482B 参数，能够同时生成视频和立体音频。vLLM-Omni 是一个支持多种大型语言模型的平台，它最近宣布了对 MAGI-2 的支持，这标志着 MoE 扩散模型在开源领域的一个重要进展。
-
-**「影响」** 对于开发者、研究人员和用户来说，vLLM-Omni 对 Sand.ai 的 MAGI-2 模型的集成，特别是其 482B 参数的扩散模型，将带来显著的性能提升。这将为视频和立体音频生成提供更高效和强大的工具，从而推动 AI 研究和 AI 基础设施的发展。
-
-**「社区讨论」** 目前没有可用的社区评论。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://sand.ai/blog/magi-2/">MAGI-2: A 480B Frontier Video Generation Model - sand.ai</a></li>
-<li><a href="https://huggingface.co/sand-ai/MAGI-2">sand-ai/MAGI-2 · Hugging Face</a></li>
-<li><a href="https://magi2ai.ai/">Magi-2 AI Video Generator: 1080p Video With Sound, Up to 30s</a></li>
-<li><a href="https://github.com/vllm-project/vllm-omni">GitHub - vllm-project/ vllm - omni : A framework for efficient model...</a></li>
-<li><a href="https://vllm.ai/">vLLM</a></li>
-<li><a href="https://vllm-project.github.io/2026/10/12/magi2-preview-musa.html">MAGI - 2 Preview on vLLM - Omni : Bringing a 114B Audio-Video MoE...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI Research`, `#AI Infrastructure`, `#Large Language Models`, `#Diffusion Models`
+**标签**: `#Security Breach`, `#Ansible`, `#AI Infrastructure`, `#Community Discussion`
 
 ---
 
 <a id="item-ai-frontier-3"></a>
-### [vime v0.4.0：跨硬件平台的强化学习训练性能提升](https://vllm.ai/blog/2026-12-29-vime-v0-4-0) ⭐️ 7.0/10
+### [MAGI-2 在 vLLM-Omni 上的支持：开源最大 MoE 扩散模型的 Day-0 支持](https://vllm.ai/blog/2026-12-29-magi2-day0) ⭐️ 7.0/10
 
-vime v0.4.0 版本通过增强异步回滚和在线推测解码，提升了跨多种硬件平台的强化学习训练性能。该版本引入了在线推测解码，使得 EAGLE3 和 DSpark 模型能够在线训练以适应策略的演变，同时通过稀疏 delta 权重同步减少了数据传输量。vime 还支持 Ascend NPU，并持续改进 AMD ROCm，为更多硬件平台提供统一的强化学习训练工作流程。
+vLLM-Omni 团队宣布支持 Sand.ai 的 MAGI-2，这是一个 482B 参数的 MoE 扩散模型，能够同时生成视频和立体音频。通过优化和性能提升，MAGI-2 在 vLLM-Omni 上实现了技术优化和性能改进。
 
 rss · vLLM Blog · 12月29日 00:00
 
-**「背景」** vime v0.4.0 的发布是在强化学习（RL）训练领域的一个重要进展。它通过引入异步滚动、在线投机解码以及支持多种硬件平台，显著提高了 RL 训练的性能。vime 的前身是 vLLM，它提供了一种可插拔的权重更新系统，用于在强化学习（RL）工作流程中同步模型权重。vime v0.4.0 的发布进一步增强了这一系统，通过分布式异步滚动、在线投机解码和稀疏 delta 权重同步等新功能，使得 RL 训练更加高效和可靠。
+**「背景信息」** MoE（Mixture of Experts）扩散模型是一种先进的深度学习模型，它通过将模型分解为多个专家和路由器来提高效率和性能。MAGI-2 是由 Sand.ai 开发的一种大型 MoE 扩散模型，具有 482B 参数，能够同时生成视频和立体音频。vLLM-Omni 是一个支持多种 AI 模型和技术的平台，它最近宣布了对 MAGI-2 的支持，这标志着该平台在 AI 基础设施领域的进一步扩展。
 
-**「影响」** vime v0.4.0 的发布为开发者提供了更高效、可靠的强化学习训练工具，特别是在分布式异步 rollout 和在线投机解码方面的改进，使得训练过程更加快速和可靠。这些改进有助于缩短训练时间，提高训练效率，从而加速了 AI 模型的开发进程。
+**「影响」** MAGI-2 的推出为开发者提供了强大的视频和音频生成能力，使得他们能够更高效地创建高质量的内容。这一模型的支持将推动 AI 视频生成技术的发展，为用户带来更加丰富和沉浸式的体验。
 
 **「社区讨论」** 目前没有可用的社区评论。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://docs.vllm.ai/en/stable/training/weight_transfer/">Weight Updates and Weight Transfer - vLLM</a></li>
-<li><a href="https://docs.vllm.ai/en/v0.33.0/training/weight_transfer/">Weight Transfer - vLLM</a></li>
-<li><a href="https://vllm.ai/blog/2026-08-22-rdt-weight-transfer">Large-Scale Sharded Weight Transfer with Ray Direct Transport ...</a></li>
-<li><a href="https://vllm.ai/blog/2026-12-29-vime-v0-4-0">vime v0.4.0 — High-Performance, Reliable RL Training Across ...</a></li>
-<li><a href="https://fosswire.org/news/vime-v040-adds-distributed-async-rollout-sparse-delta-weight">vime v0.4.0 adds distributed async rollout, sparse delta ...</a></li>
-<li><a href="https://aicoder.com/news/news-20261228-vllm-vime-v0-4-0-async-rl-online-spec-decoding">vLLM Ecosystem Releases vime v0.4.0: Distributed Async ...</a></li>
-<li><a href="https://vllm.ai/blog/2026-07-10-vime-rocm">vime + ROCm: End-to-End RL Post- Training on AMD... | vLLM Blog</a></li>
+<li><a href="https://sand.ai/blog/magi-2/">MAGI - 2 : A 480B Frontier Video Generation Model</a></li>
+<li><a href="https://huggingface.co/sand-ai/MAGI-2">sand - ai / MAGI - 2 · Hugging Face</a></li>
+<li><a href="https://www.sandbase.ai/models/sandai/magi-2">MAGI - 2 API: One Model for /v1/run, Ark and Sand AI Native | SandBase</a></li>
+<li><a href="https://help.apiyi.com/en/magi-2-30-second-1080p-ai-video-with-audio-en.html">How Powerful Is MAGI - 2 : One Prompt, 30 Seconds... - Apiyi.com Blog</a></li>
+<li><a href="https://higgsfield.ai/@alpius/blogs/magi-2-without-the-morph-a-free-prompt-skill">MAGI - 2 Without the Morph: A Free Prompt Skill for Higgsfield&#x27;s New...</a></li>
+<li><a href="https://aivideodirectory.com/models/magi-2">MAGI - 2 : 4–30s Clips, 1080p, Native Audio &amp; $0.08/s (2026)</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Reinforcement Learning`, `#AI Infrastructure`, `#Hardware Integration`, `#Model Training`, `#vLLM`
+**标签**: `#AI Research`, `#Large Language Models`, `#AI Infrastructure`, `#AI-Powered Products`
 
 ---
 
 <a id="item-ai-frontier-4"></a>
-### [中国首部人工智能法提请人大审议](https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html) ⭐️ 7.0/10
+### [MiniCPM-o 5.5 全双工工具调用功能介绍](https://vllm.ai/blog/2026-12-29-minicpm-o-5-5) ⭐️ 7.0/10
 
-《中华人民共和国人工智能法（草案）》于 2026 年 12 月 28 日首次提请全国人大常委会审议。该草案共 6 章 81 条，涵盖了人工智能的发展、治理和国际合作等方面，旨在建立人工智能协调机制，构建全生命周期的安全风险防治体系，并明确相关法律责任。
+MiniCPM-o 5.5 引入了全双工工具调用功能，提高了 vLLM-Omni 实时会话的效率，并改善了语音和工具调用的分离。该模型在处理输入时，可以同时进行语音合成和工具调用，且一个工具调用可以跨越多个输入单元。
 
-telegram · zaihuapd · 12月28日 08:18
+rss · vLLM Blog · 12月29日 00:00
 
-**「背景信息」** 《中华人民共和国人工智能法（草案）》于 2026 年 12 月 28 日首次提交给全国人大常委会审议。该草案共分为 6 章 81 条，涵盖了人工智能的发展、治理和国际合作等方面，并为人工智能在各行业的应用发展预留了制度空间。草案强调了统筹发展和安全的重要性，要求建立人工智能协调机制，构建全生命周期的安全风险防治体系，并建立分级分类治理机制和动态适应的监管体系。
+**「背景信息」** MiniCPM-o 5.5 是一种全双工工具调用技术，它可以在听的同时调用工具，从而提高了 vLLM-Omni 实时会话的效率。这种技术通过改进语音和工具调用的分离，使得模型能够在执行工具调用时继续监听。MiniCPM-o 5.5 的引入是基于之前版本的 Omni-Flow 技术，该技术通过交错输入和输出，允许新的输入改变正在进行的回复。这种技术的实现涉及到将每个输出单元分为两个部分，即语音槽和非语音槽，其中非语音槽用于推理和工具调用。
 
-**「影响」** 该法案的审议对于推动中国人工智能的健康发展具有重要意义，有助于规范人工智能行业，保障人工智能安全，促进国际间的合作与交流。
+**「影响」** 这一功能为开发者提供了更高效的实时会话处理能力，特别是在需要同时处理语音和工具调用的应用中，如智能客服、语音助手等。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://finance.eastmoney.com/a/202612283965427194.html">人 工 智 能 法 草 案 提请全 国 人 大常委会会议初次审议 _ 东方财富网</a></li>
-<li><a href="https://cn.chinadaily.com.cn/a/202612/28/WS6b31f9c5e4b0e14252fd38fc.html">人 工 智 能 法 草 案 提请全 国 人 大常委会会议初次审议 - 中 国 日报网</a></li>
-<li><a href="https://t.me/xhqcankao/34007">风向旗参考快讯 – Telegram</a></li>
+<li><a href="https://vllm.ai/blog/2026-12-29-minicpm-o-5-5">Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni</a></li>
+<li><a href="https://fosswire.org/news/vllm-omni-adds-full-duplex-tool-calling-for-minicpm-o-55-rea">vLLM-Omni adds full-duplex tool calling for MiniCPM-o 5.5 ...</a></li>
+<li><a href="https://github.com/OpenBMB/MiniCPM-o">GitHub - OpenBMB/MiniCPM-o: See, hear and speak while ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Artificial Intelligence Law`, `#Legislation`, `#AI Governance`, `#China`, `#AI Safety`
+**标签**: `#AI Research`, `#AI Infrastructure`, `#AI-Powered Products`, `#Language Models`, `#MiniCPM-o 5.5`, `#vLLM-Omni`
 
 ---
 
 <a id="item-ai-frontier-5"></a>
-### [DeepSeek 工程师谈 AI 模型优化与行业影响](https://finance.sina.com.cn/roll/2026-12-28/doc-inkfsnqf5235388.shtml) ⭐️ 7.0/10
+### [vime v0.4.0：跨硬件平台的性能可靠强化学习训练](https://vllm.ai/blog/2026-12-29-vime-v0-4-0) ⭐️ 7.0/10
 
-DeepSeek 工程师刘胜表示，公司今年引入了大量华为卡，并成功将相关算子的模型浮点运算利用率优化至 95%以上。他预测 AI 将在 2027 年继续影响各个行业，并随着具身智能的发展，逐步进入物理世界。
+vime v0.4.0 版本引入了异步回滚、在线投机解码以及多个硬件平台的支持等增强功能，提高了强化学习（RL）训练的性能和可靠性。
 
-telegram · zaihuapd · 12月28日 09:15
+rss · vLLM Blog · 12月29日 00:00
 
-**「背景」** DeepSeek 是一家专注于人工智能研究的公司，其研发的算子能够优化 AI 模型的性能。DeepSeek 与清华大学的研究人员合作，于 2025 年 4 月 3 日发布了一篇论文，介绍了结合生成奖励建模（GRM）和自原则批判性调整（SPCT）的新模型，该模型被称为 DeepSeek -GRM。DeepSeek 的 V4 版本与领先的 AI 代理如 Claude Code、OpenClaw 和 OpenCode 紧密集成，并已用于 DeepSeek 内部的代理编码。此外，DeepSeek 还提供了 2026 年的本地部署指南，涵盖了硬件、量化以及软件（Ollama、vLLM）等方面，以实现高性能、私有的 AI 部署。
+**「背景」** 强化学习（RL）是一种机器学习方法，通过让智能体在与环境交互的过程中学习如何做出最优决策。vime 是一个用于 RL 训练的开源框架，它通过提供高效的训练流程和硬件支持，帮助研究人员和开发者加速 RL 模型的训练。vime v0.4.0 的发布，标志着 vime 在异步 rollout、在线 speculative decoding 以及跨硬件平台支持方面取得了显著进展。
 
-**「影响」** DeepSeek 工程师刘胜的预测表明，AI 技术的快速发展将对各个行业产生深远影响。随着 AI 模型优化技术的提升，如 DeepSeek 团队将相关算子的 MFU 优化至 95%以上，AI 在各个领域的应用将更加广泛和深入。这将为开发者、研究人员和用户提供更多创新的机会，并推动相关行业的技术进步。
+**「影响」** vime v0.4.0 的发布为研究人员和开发者提供了更高效、可靠的强化学习（RL）训练体验，特别是在大型语言模型和 AI 基础设施领域。通过引入在线投机解码、分布式完全异步滚动和稀疏 delta 权重同步等新功能，vime 显著提高了训练速度和效率，同时降低了数据传输量，从而加快了整个训练循环。
 
 **「社区讨论」** 目前没有可用的社区评论。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/DeepSeek_%28AI%29">DeepSeek (AI) - Wikipedia</a></li>
-<li><a href="https://www.deepseek.com/en/news/v4-preview/">DeepSeek | DeepSeek-V4 Preview: Entering the Era of ...</a></li>
-<li><a href="https://deepseek.ai/blog/deepseek-local-deployment-optimization-2026-guide">DeepSeek Local Deployment: The 2026 Guide to Maximum AI P…</a></li>
-<li><a href="https://alienroad.com/zh-hans/ai-optimization-for-inclusive-marketing-strategies-in-2027/">AI Optimization for Inclusive Marketing Strategies in 2027</a></li>
-<li><a href="https://www.automaticapress.com/articles/market-dynamics-analysis-ai-optimization-enhances-industrial-efficiency-san-fran-moy8j4qh">Market Dynamics Analysis: AI Optimization Enhances Industrial ...</a></li>
-<li><a href="https://reelmind.ai/blog/website-thumbnails-ai-optimization-strategies">Website Thumbnails: AI Optimization Strategies | ReelMind</a></li>
+<li><a href="https://vllm.ai/blog/2026-05-28-native-rl-apis">Native RL APIs in vLLM | vLLM Blog</a></li>
+<li><a href="https://github.com/vllm-project/vllm/issues/46439">[RFC]: `nccl-m2n` for sharding-aware weight transfer in vLLM RL...</a></li>
+<li><a href="https://docs.pytorch.org/rl/stable/reference/generated/torchrl.weight_update.llm.VLLMCollectiveTransport.html">VLLMCollectiveTransport — torchrl 0.13 documentation</a></li>
+<li><a href="https://vllm.ai/blog/2026-12-29-vime-v0-4-0">vime v0.4.0 — High-Performance, Reliable RL Training Across ...</a></li>
+<li><a href="https://github.com/vllm-project/vime">GitHub - vllm-project/vime: An LLM post-training framework ...</a></li>
+<li><a href="https://github.com/vllm-project/vime/releases">Releases · vllm-project/vime · GitHub</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Research`, `#AI Infrastructure`, `#Model Optimization`, `#Industry Impact`
+**标签**: `#Reinforcement Learning`, `#AI Infrastructure`, `#Hardware Support`, `#vLLM`, `#RL Training`
 
 ---
 
 <a id="item-ai-frontier-6"></a>
-### [摩尔线程发布夸娥 3.0 十万卡智算集群](https://tech.ifeng.com/c/8zFKuWqdsfW) ⭐️ 7.0/10
+### [华人博士生开源世界模型新方案，MacBook 即可训练机器人](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247973949&amp;idx=3&amp;sn=914e1550c71b79163c4130fb1260abdd) ⭐️ 7.0/10
 
-摩尔线程发布夸娥 3.0 十万卡智算集群，支持 10 万亿参数以上的 AI 训练，AI 算力达到 240 EFLOPS，系统内存 25PB、存储 350PB，采用十万卡单体液冷超节点设计，运行稳定性超过 95%。
+来自 UC Berkeley 的华人博士生王彦仁与团队开源了名为 MimicNow 的世界模型驱动的机器人训练框架，利用世界模型大幅降低人形机器人全身运动控制的训练成本，使得在 MacBook 上也能进行机器人训练。
 
-telegram · zaihuapd · 12月29日 04:22
+rss · 量子位 · 12月29日 04:31
 
-**「背景信息」** 摩尔线程的夸娥系列智算集群在 2024 年首次推出时，已经从千卡级别扩展至万卡规模，成为国产万卡万 P 万亿大模型训练平台。这一系列产品的升级，标志着摩尔线程在 AI 基础设施领域的持续进步。2026 年 3 月，摩尔线程签订了 6.6 亿元的夸娥智算集群大单，证明了其大规模智算集群的交付能力和市场竞争力。
+**「背景信息」** 世界模型（World Model）是一种人工智能技术，它通过学习环境中的物理规律和规则来预测未来的状态。这种技术可以应用于机器人控制、游戏 AI 等领域。近年来，随着计算能力的提升和算法的进步，世界模型在机器人控制领域的应用逐渐增多。MimicNow 是一个基于世界模型的机器人训练框架，它能够通过世界模型大幅降低人形机器人全身运动控制的训练成本。
 
-**「影响」** 该集群的发布为 AI 研究人员和开发者提供了强大的计算资源，有助于加速大规模 AI 模型的训练和研发。
+**「影响」** 这一开源方案使得 AI 研究更加普及，降低了 AI 研究的门槛，为更多研究者提供了便利。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://m.21jingji.com/article/20260427/herald/d76531e3c7cd90fb2933dae2d615af7d.html">超3000亿GPU龙头，大消息 - 21财经</a></li>
-<li><a href="https://www.iyiou.com/analysis/202407041071321">摩 尔 线 程 夸 娥 智 算 中心解决方案升级，从千 卡 级别扩展至 万 卡 规模</a></li>
-<li><a href="https://www.msn.com/zh-cn/news/other/%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E5%8E%BB%E5%B9%B4%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E5%A2%9E%E4%B8%A4%E5%80%8D-%E6%8E%A8%E8%BF%9B%E5%8D%81%E4%B8%87%E5%8D%A1%E7%BA%A7%E9%9B%86%E7%BE%A4%E5%BB%BA%E8%AE%BE/ar-AA21LuVj">摩 尔 线 程 去年营业收入同比增两倍 推进 十 万 卡 级 集 群 建设</a></li>
+<li><a href="https://arxiv.org/abs/2612.39768">[2612.39768] MimicNow: Full-Coverage, Large-Scale Motion ...</a></li>
+<li><a href="https://eu.36kr.com/en/p/4132814368237321">Train Robots with Just One MacBook: Chinese Doctoral Student ...</a></li>
+<li><a href="https://welcome.ai/content/mimicnow-humanoid-robots-track-large-motion-libraries-in-minutes">MimicNow: Humanoid Robots Track Large Motion Libraries in ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Infrastructure`, `#Supercomputing`, `#AI Training`, `#摩尔线程`, `#夸娥3.0`
+**标签**: `#AI Research`, `#AI Infrastructure`, `#AI-powered Products`, `#Open Source`, `#Robotics`
 
 ---
 
 <a id="item-ai-frontier-7"></a>
-### [OpenAI 计划销售自研芯片并扩大广告业务](https://tech.ifeng.com/c/8zEVbgVvwYz) ⭐️ 7.0/10
+### [摩尔线程发布夸娥 3.0 十万卡智算集群](https://tech.ifeng.com/c/8zFKuWqdsfW) ⭐️ 7.0/10
 
-OpenAI 计划明年销售自研芯片，并通过扩大广告业务来覆盖免费用户成本，重点发展网络安全、量化交易和生命科学市场。预计 2027 年广告收入将覆盖全球免费用户的使用成本。
+摩尔线程发布夸娥 3.0 十万卡智算集群，支持 10 万亿参数以上的 AI 训练，AI 算力达到 240 EFLOPS，系统内存和存储容量分别为 25PB 和 350PB。该集群采用十万卡单体液冷超节点设计，运行稳定性超过 95%，系统功率为 185MW。
 
-telegram · zaihuapd · 12月29日 06:48
+telegram · zaihuapd · 12月29日 04:22
 
-**「背景信息」** OpenAI 之前已经推出了自研芯片「Intelligence Processor」，该芯片的设计旨在提供全栈优势，包括芯片、配套的网络和内存以及服务模式，全部围绕自家大模型的负载来设计。此外，OpenAI 与博通的合作被认为是推动定制 ASIC 在 AI 芯片市场加速普及和技术演进的关键因素，这可能会推动通用 GPU 转向针对特定工作负载优化的专用芯片路径，从而重塑 AI 硬件生态格局。OpenAI 的自研芯片 Jalapeño 是一款为大语言模型推理从零设计的 ASIC，由 OpenAI 定义架构、博通参与芯片实现与网络系统，首批部署目标为 2026 年底。
+**「背景信息」** 摩尔线程发布的夸娥 3.0 十万卡智算集群，是针对大规模 AI 训练而设计的超级计算集群。这种集群采用十万卡单体液冷超节点设计，旨在提供高稳定性和高算力。夸娥 3.0 的 AI 算力达到 240 EFLOPS，系统内存和存储容量分别为 25PB 和 350PB。此外，摩尔线程还发布了 AI 训练套件，包括训练诊断工具 KUAE Insight 和性能仿真工具 SimuMax，以支持强化学习常用框架。
 
-**「影响」** 对于开发者、研究人员和用户来说，OpenAI 计划销售自研芯片和扩大广告业务，这可能会降低对英伟达芯片的依赖，从而降低硬件成本，并可能提高 AI 应用的性能和效率。
-
-**「社区讨论」** 目前没有可用的社区评论。
+**「影响」** 夸娥 3.0 的发布为 AI 研究和开发提供了强大的基础设施支持，使得更大规模的 AI 训练成为可能，有助于推动 AI 技术的快速发展。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://juejin.cn/post/7659997574870974502">OpenAI ...</a></li>
-<li><a href="https://m.elecfans.com/article/7163956.html">从英伟达到博通： OpenAI ...</a></li>
-<li><a href="https://segmentfault.com/a/1190000048209115">人工智能 - OpenAI 第一颗 自 研 芯 片 Jalapeño... - SegmentFault 思否</a></li>
-<li><a href="https://m.163.com/dy/article/JO2E8BVT0511B8LM.html">摆脱英伟达依赖， OpenAI ...</a></li>
-<li><a href="https://m.ithome.com/html/829882.htm">摆脱英伟达依赖， OpenAI 首款 自 研 芯 片 被曝上半年交由台积电流 片 - IT...</a></li>
-<li><a href="https://www.growthhk.cn/quan/106686.html">进击 的 OpenAI ， 自 研 芯 片 背后 的 AI 棋局 - 增长黑客</a></li>
-<li><a href="https://news.qq.com/rain/a/20261204A080PR00">OpenAI回应营收增长放缓：广告业务快速扩张，正开拓网络安全等新商业...</a></li>
-<li><a href="https://cj.sina.com.cn/articles/view/9109428651/21ef6d9ab07201v07b">OpenAI打算扩大广告业务，投AI广告的性价比高不高？</a></li>
-<li><a href="https://www.gate.com/zh/news/detail/openai-shifts-strategy-to-revenue-first-model-plans-ad-business-to-cover-26537199">OpenAI调整战略，转向营收优先模式，计划于2027年通过广告业务覆盖免...</a></li>
+<li><a href="https://www.163.com/dy/article/LFAGN3KN0511CPVM.html">国产GPU冲向十万卡！摩尔线程发布夸娥3.0：瞄准10万亿参数大模型|pb|...</a></li>
+<li><a href="https://www.ithome.com/1/048/893.htm">摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练...</a></li>
+<li><a href="https://3g.china.com/act/news/10000169/20261229/50098453.html">摩尔线程GPU支撑十万亿参数训练 超算集群亮相开发者大会</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Industry`, `#OpenAI`, `#Custom Chips`, `#Advertising`, `#Revenue Model`
+**标签**: `#AI Infrastructure`, `#Supercomputing`, `#AI Training`, `#摩尔线程`, `#夸娥 3.0`
 
 ---
 
 ## IT 与开源
 
 <a id="item-it-opensource-1"></a>
-### [人工钻石颠覆全球钻石行业](https://www.solidot.org/story?sid=86276) ⭐️ 8.0/10
+### [拒绝退休的 NetBSD](https://www.solidot.org/story?sid=86288) ⭐️ 7.0/10
 
-中国的人工培育钻石价格比天然钻石便宜 90%-95%，产能已占全球总产能的约 63%，导致全球钻石行业价格下降和生产能力增加，矿业巨头 Anglo American 寻求出售旗下钻石生产商 De Beers。
+NetBSD 项目发布了更新，解决了 Raspberry Pi 上 USB 设备不稳定的问题，修复了 Atari TT030 计算机无法启动的问题，并改进了 Sun 工作站的温度传感器和风扇支持。这些更新增强了 NetBSD 在各种设备上的适用性和可靠性。
 
-rss · Solidot · 12月28日 10:37
+rss · Solidot · 12月29日 12:53
 
-**「背景」** 人工培育钻石技术的发展，特别是中国在人工培育钻石领域的突破，是理解当前钻石行业变革的关键。过去，人工培育钻石在市场上并不常见，但随着技术的进步和成本的降低，它们开始对天然钻石市场产生显著影响。这种变化不仅体现在价格上，还体现在生产能力和消费者行为上。
+**「NetBSD 项目背景」** NetBSD 是一个基于伯克利软件发行版（BSD）的免费和开源类 Unix 操作系统。它是 386BSD 分叉后官方发布的第一个开源 BSD 后裔。NetBSD 项目自 1993 年由四名程序员发起，他们对 386BSD 非官方补丁的质量和难以合并进上游感到不满，因此开发了他们自己的版本。NetBSD 将架构独立性作为优先目标，NetBSD 0.8 于 1993 年 4 月 20 日发布。NetBSD 强调正确的设计、稳定性和效率，支持广泛的 32 位和 64 位 CPU 架构和硬件平台。NetBSD 项目最初关注质量和架构独立性，后来还从其他来源引入了变化，包括 4.4BSD Lite。
 
-**「影响」** 这一变化对开发者或组织的影响是，他们可能需要重新评估钻石市场的趋势，并考虑在产品设计和营销策略中融入人工钻石的兴起。
+**「影响」** NetBSD 的这些更新为开发者提供了更广泛的硬件兼容性，有助于他们在更多类型的设备上部署和优化系统，从而提高了开发效率和系统稳定性。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.forbes.com/councils/forbesbusinesscouncil/2026/02/12/how-lab-grown-diamonds-are-redefining-the-global-diamond-and-jewelry-market/">How Lab-Grown Diamonds Are Redefining The Global Diamond And ...</a></li>
-<li><a href="https://www.mckinsey.com/industries/metals-and-mining/our-insights/the-diamond-industry-is-at-an-inflection-point">Lab-grown diamonds: Next steps for the diamond industry ...</a></li>
-<li><a href="https://www.forbes.com/sites/garthfriesen/2025/03/22/lab-grown-diamonds-boom-is-it-game-over-for-mined-diamonds/">Lab-Grown Diamonds Boom: Is It Game Over For Mined ... - Forbes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/NetBSD">NetBSD - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Comparison_of_BSD_operating_systems">Comparison of BSD operating systems - Wikipedia</a></li>
+<li><a href="https://www.netbsd.org/about/history.html">The History of the NetBSD Project</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Diamond Industry`, `#Technology Innovation`, `#Economic Impact`, `#Consumer Behavior`, `#Open Source`
+**标签**: `#NetBSD`, `#Operating System`, `#Software Update`, `#Hardware Compatibility`, `#Open Source`
 
 ---
 
 <a id="item-it-opensource-2"></a>
-### [OpenSSH 10.7 发布](https://www.solidot.org/story?sid=86280) ⭐️ 7.0/10
+### [MIT 工程师将塑料垃圾变成食品原料](https://www.solidot.org/story?sid=86283) ⭐️ 7.0/10
 
-OpenSSH 10.7 版本发布，增加了更新频率，引入了新的加密标准，并强调安全性和 AI 辅助开发。
+MIT 研究团队开发了一种将塑料废弃物转化为食品原料的方法，利用基因工程改造的细菌将塑料分解为营养物质。这项技术为塑料回收利用提供了新思路，但目前尚未获准作为食品原料使用，需要经过严格的安全评估。
 
-rss · Solidot · 12月28日 15:54
+rss · Solidot · 12月29日 07:29
 
-**「背景」** OpenSSH 是一个完全符合 SSH 协议 2.0 的实现，包括 sftp 客户端和服务器支持。最近，OpenSSH 团队收到了大量安全漏洞报告，其中许多是由 AI 模型或 AI 辅助发现的。
+**「背景」** 塑料废弃物处理一直是环境领域的一大挑战。传统的塑料回收方法往往效率低下，且难以处理某些类型的塑料。近年来，基因工程和生物技术在塑料回收领域的应用逐渐受到关注。MIT 的研究团队通过基因工程改造细菌，开发了一种将塑料废弃物转化为食品原料的新方法。这种方法利用细菌将塑料分解产生的有机化合物转化为维生素和蛋白质等营养物质，为塑料废弃物的资源化利用提供了新的思路。
 
-**「影响」** 开发者将受益于更频繁的安全更新和 AI 辅助的 bug 发现，这有助于提高软件的安全性和可靠性。
+**「影响」** 这项技术为塑料废弃物资源化利用提供了新思路，有助于减少塑料污染，并为食品生产提供了一种新的原料来源。对于开发者来说，这可能意味着在食品科技和废物管理领域的新机遇，同时也需要关注食品安全评估和监管方面的挑战。
+
+**「社区讨论」** 目前没有可用的社区评论。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.openssh.org/releasenotes.html">OpenSSH: Release Notes</a></li>
+<li><a href="https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224">MIT engineers turn plastic waste into food ingredients</a></li>
+<li><a href="https://sustainability.mit.edu/article/mit-engineers-turn-plastic-waste-food-ingredients">MIT engineers turn plastic waste into food ingredients</a></li>
+<li><a href="https://phys.org/news/2026-12-plastic-food-ingredients.html">An unlikely transformation: Turning plastic waste into food ...</a></li>
+<li><a href="https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224">MIT engineers turn plastic waste into food ingredients</a></li>
+<li><a href="https://phys.org/news/2026-12-plastic-food-ingredients.html">An unlikely transformation: Turning plastic waste into food ...</a></li>
+<li><a href="https://sustainability.mit.edu/article/mit-engineers-turn-plastic-waste-food-ingredients">MIT engineers turn plastic waste into food ingredients</a></li>
+<li><a href="https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf?sfvrsn=bb0e1348_2">GUIDELINE FOR THE CONDUCT OF FOOD SAFETY ASSESSMENT OF FOODS ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3791249/">Genetically modified foods: safety, risks and public concerns ...</a></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S2666833525000644">Advances in genetically engineered microorganisms ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#OpenSSH`, `#Security`, `#Encryption`, `#AI in Development`, `#Software Update`
+**标签**: `#plastic recycling`, `#food technology`, `#genetic engineering`, `#waste management`, `#environmental innovation`
 
 ---
 
 <a id="item-it-opensource-3"></a>
-### [微软重构 Windows 11 照片应用，引入 AI 辅助功能](https://www.solidot.org/story?sid=86278) ⭐️ 7.0/10
+### [OpenSSH 10.7 发布](https://www.solidot.org/story?sid=86280) ⭐️ 7.0/10
 
-微软对 Windows 11 内置的照片应用进行了重构，引入了 AI 辅助功能。最初使用 Claude Code，后来转向 GitHub Copilot，并将部分代码命名为 VibePhotos。
+OpenSSH 10.7 版本发布，引入了增强的安全特性和提高的更新频率。开发者计划在 AI 辅助下增加发布频率，以便用户能够更快地获得安全更新。同时，针对椭圆曲线加密标准 ECC P-256 的弱点，OpenSSH 在生成新密钥时默认使用 NIST P-384，并新增了对 ML-DSA-87 / ECDSA NIST 等后量子加密算法的支持。
 
-rss · Solidot · 12月28日 13:18
+rss · Solidot · 12月28日 15:54
 
-**「背景」** 微软在 Windows 11 中对照片应用进行了重构，引入了人工智能技术。最初使用 Claude Code，后来转向 GitHub Copilot。这一变化标志着软件工程领域的一个重要进展，因为它展示了人工智能在软件开发中的应用和重要性。
+**「背景」** OpenSSH 是一个完全符合 SSH 协议 2.0 的实现，包括 sftp 客户端和服务器支持。OpenSSH 10.7 的发布是 OpenSSH 项目对古典密码学，特别是有限域密码学和 256 位素域中的椭圆曲线密码学的日益不确定性的初步回应。随着近期 AI 安全漏洞报告的增加，OpenSSH 的发布频率也在提高，这使得用户能够更快地获得安全更新。
 
-**「影响」** 这一更新为开发者提供了更强大的 AI 辅助工具，有助于提高照片编辑的效率和准确性。
+**「影响」** 对于开发者和组织来说，OpenSSH 10.7 的发布意味着能够获得更频繁的安全更新，从而提高系统的安全性。特别是对于依赖 OpenSSH 的系统，这一更新将有助于增强其安全性，减少潜在的安全风险。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://thinking.inc/en/tool-comparisons/claude-code-vs-github-copilot/">Claude Code vs GitHub Copilot (2026) — Full Comparison</a></li>
-<li><a href="https://justinmckelvey.com/blog/github-copilot-vs-claude-code">GitHub Copilot vs Claude Code (2026 Developer Comparison)</a></li>
-<li><a href="https://www.datacamp.com/blog/claude-code-vs-git-hub-copilot">Claude Code vs. GitHub Copilot: Which Should You Use?</a></li>
+<li><a href="https://www.openssh.org/txt/release-10.7">openssh .org/txt/ release - 10 . 7</a></li>
+<li><a href="https://lwn.net/Articles/1116736/">OpenSSH 10 . 7 released [LWN.net]</a></li>
+<li><a href="https://www.phoronix.com/news/OpenSSH-10.7-Released">OpenSSH 10 . 7 Released , More Frequent Releases ... - Phoronix</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI in Software`, `#Microsoft Windows 11`, `#Software Engineering`, `#GitHub Copilot`, `#AI Integration`
+**标签**: `#OpenSSH`, `#Security Update`, `#Encryption`, `#Open Source`, `#Software Release`
 
 ---
 
 <a id="item-it-opensource-4"></a>
-### [巴黎如何减少汽车使用量](https://www.solidot.org/story?sid=86275) ⭐️ 7.0/10
+### [NVIDIA 发布开源 AI 代理 NOCA](https://www.producthunt.com/products/nvidia) ⭐️ 7.0/10
 
-巴黎通过扩展自行车道、步行街以及推广‘15 分钟城市’概念，显著减少了汽车的使用量。这一转变包括将自行车道从 430 英里扩展到 930 英里，将多条街道改为步行街，并取消了超过 7 万个汽车停车位，新增了 18 万个自行车停车位。
+NVIDIA 推出了开源 AI 代理 NOCA，专注于安全的计算机自动化。这是 AI 和自动化领域的一项有趣发展，预计将对开源生态系统产生重大影响，对开发者和系统管理员具有很高的价值。
 
-rss · Solidot · 12月28日 09:34
+rss · Product Hunt · 12月29日 04:33
 
-**「背景」** 巴黎通过扩展自行车道、步行街以及推广‘15 分钟城市’概念，显著减少了汽车的使用量。这一转变始于 2014 年，当时巴黎有 430 英里的自行车道，而如今这一数字增至 930 英里，其中至少 450 英里配备了物理隔离设施。此外，巴黎将 200 多条街改为步行街，并计划再增加 500 条街。为了鼓励市民使用自行车，巴黎取消了超过 7 万个汽车停车位，并新增了 18 万个自行车停车位。这一转变的关键人物是提出‘15 分钟城市’概念的 Carlos Moreno 教授。‘15 分钟城市’理念主张在 15 分钟内通过步行或骑行获得各类基础服务。这一理念在巴黎市内骑行出行的比例已超过了驾车出行，前者为 11.2%，后者为 4.3%。这一转变是在短短五年内实现的。
+**「背景」** NVIDIA Open Computer Agent \(NOCA\) 是一款开源的 AI 代理，专注于安全的计算机自动化。这种计算机自动化技术是人工智能和自动化领域的一项有趣发展。它可能对开源生态系统产生重大影响，并对开发人员和系统管理员具有很高的价值。
 
-**「影响」** 这一转变对城市规划和可持续发展产生了积极影响，为其他城市提供了减少汽车使用量的成功案例。
+**「影响」** NOCA 的推出为开发者和系统管理员提供了一个强大的工具，以实现计算机自动化，同时确保安全性。这可能会提高自动化解决方案的采用率，并促进开源 AI 技术的发展。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://56paris.com/en/15-minute-city-concept-in-paris">15 - Minute City Concept in Paris | 56 Paris</a></li>
-<li><a href="https://urbanland.uli.org/trends/paris-embracing-the-compact-density-of-15-minute-neighborhoods">Paris Embracing the Compact Density of 15 - Minute Neighborhoods</a></li>
-<li><a href="https://blog.stp.de/en/15-minute-city">More than just short distances: what the 15 - minute city really means</a></li>
+<li><a href="https://github.com/NVIDIA/NOCA">GitHub - NVIDIA / NOCA : NVIDIA Open Computer Agent ...</a></li>
+<li><a href="https://arxiv.org/abs/2612.29645">[2612.29645] NVIDIA -Labs Open Computer Agent ( NOCA ): Secure...</a></li>
+<li><a href="https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope">Five Controls That Help Keep Computer -Use Agents ... | Research</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Urban Planning`, `#Sustainability`, `#Transportation`, `#Biking`, `#City Infrastructure`
-
----
-
-<a id="item-it-opensource-5"></a>
-### [自然网站因网络攻击下线四天](https://www.solidot.org/story?sid=86274) ⭐️ 7.0/10
-
-全球第二大科研出版商施普林格·自然因重大网络攻击，导致其多个出版系统下线，影响了包括《自然》（Nature）、SpringerLink 和 BioMed Central 在内的主要出版平台，科学期刊、研究论文的访问以及手稿提交服务中断。
-
-rss · Solidot · 12月28日 07:53
-
-**「背景」** 学术出版巨头施普林格·自然（Springer Nature）遭受了网络攻击，导致其多个出版系统下线。此次攻击影响了包括《自然》（Nature）、SpringerLink 和 BioMed Central 在内的主要出版平台，这些平台托管着全球众多顶级研究期刊。施普林格·自然在 12 月 25 日的声明中提到，其内部团队正在与外部网络安全专家合作，以确定事件范围，但未提供关于事件性质或服务恢复时间的详细信息。
-
-**「影响」** 此次事件对研究人员和学术机构造成了不便，因为他们无法访问必要的科学文献。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/">Academic publishing giant Springer Nature hit by cyberattack</a></li>
-<li><a href="https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592">Notice of Cybersecurity Incident at Springer Nature ...</a></li>
-<li><a href="https://cyberattacktracker.com/outage-or-cyberattack/springer-nature-cybersecurity-incident-2026-12-24/">Nature and Springer Down: Cyber Incident</a></li>
-
-</ul>
-</details>
-
-**标签**: `#cybersecurity`, `#publishing`, `#research`, `#network attack`, `#Scholarly publishing`
-
----
-
-## 效率工具
-
-<a id="item-tools-windows-1"></a>
-### [对话 INFTYLAB：设计师团队的产品哲学](https://sspai.com/post/121807) ⭐️ 5.0/10
-
-本文是一篇与设计团队 INFTYLAB 的访谈，讨论了他们在设计美学与用户需求之间的平衡哲学。文章深入探讨了设计团队如何看待设计与功能的平衡，以及如何在追求美感和满足用户需求之间做出取舍。
-
-rss · 少数派 · 12月29日 06:23
-
-**「背景」** INFTYLAB 是由 BenQ 产品设计和用户体验研究团队创立的品牌，专注于为 Mac 用户设计桌面配件。该品牌的产品旨在延续苹果的设计语言和人体工程学原则，以实现设计美感和用户需求的平衡。
-
-**「影响」** 对于对设计哲学和用户体验感兴趣的读者来说，本文提供了宝贵的见解。然而，由于文章并未提供具体的软件推荐或数字生活工具新闻，因此对于寻找具体软件解决方案的读者可能不太相关。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://inftylab.benq.com/en-us/home.html">INFTYLAB — Peripherals Designed for Mac® Users | INFTYLAB US</a></li>
-<li><a href="https://finance.yahoo.com/technology/articles/benq-launches-inftylab-desktop-accessories-120000611.html">BenQ Launches INFTYLAB , its Desktop Accessories Brand...</a></li>
-<li><a href="https://inftylab.benq.eu/en-uk/about.html">About INFTYLAB | INFTYLAB UK</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Design Philosophy`, `#User Experience`, `#Interview`, `#Design Team`
-
----
-
-<a id="item-tools-windows-2"></a>
-### [App+1｜LightLog：摄影爱好者的手机日志工具](https://sspai.com/post/120982) ⭐️ 5.0/10
-
-LightLog 是一款专为摄影爱好者设计的手机应用，旨在提升使用移动设备进行摄影的体验。该应用将信息和日志整合到手机中，为摄影爱好者提供便捷的摄影记录和管理功能。
-
-rss · 少数派 · 12月29日 02:39
-
-**「背景」** LightLog 是一款专为摄影爱好者设计的应用程序，旨在通过将信息和日志记录到手机中，提升使用移动设备进行摄影的体验。该应用允许用户记录胶卷摄影的帧数、管理胶卷、匹配扫描并导出带有 EXIF 信息的照片。LightLog 支持离线使用，无需账户即可记录。此外，LightLog 提供免费和 Plus 两种计划，以满足不同用户的需求，包括胶卷日志记录、批量照片匹配、EXIF 导出和高级工作流程等功能。
-
-**「影响」** 摄影爱好者，特别是那些喜欢使用手机进行摄影的用户，可以通过 LightLog 来记录和管理摄影日志，从而提升摄影体验。由于信息有限，目前不清楚该应用的定价和平台兼容性，可能存在付费或平台限制的情况。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://lightlog.app/pricing/">LightLog Pricing - Free and Plus Plans</a></li>
-<li><a href="https://lightlog.app/">LightLog — Film Photography Logbook &amp; EXIF Export</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Photography`, `#Mobile App`, `#Digital Life`, `#App Review`
-
----
-
-<a id="item-tools-windows-3"></a>
-### [近期值得关注的 App](https://sspai.com/post/121804) ⭐️ 5.0/10
-
-少数派编辑部整理了近期值得关注的 Windows、Android 和自托管平台的应用程序，旨在为读者提供实用、好用的正版软件推荐。这些应用涵盖了多种类别，旨在提升用户的数字生活体验。
-
-rss · 少数派 · 12月28日 10:03
-
-**「背景」** 该文章是对近期值得关注的应用的汇总，涵盖了 Windows、Android 和自托管平台的应用。这些应用包括但不限于 WidgetWall 和 Neo Store 等，它们为用户提供了更多实用和好用的选择。这些应用不仅限于特定平台，还涵盖了多种操作系统，为用户提供了更多的选择和便利。
-
-**「影响」** 对于寻求提升数字生活体验的用户来说，这些应用推荐具有实际意义。它们可以帮助用户发现新颖的工具，提高日常工作效率和生活质量。需要注意的是，部分应用可能需要付费或订阅，用户在选择时需考虑自己的需求和经济状况。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/Elbullazul/awesome-android-selfhosted">GitHub - Elbullazul/awesome- android - selfhosted : This a list of known...</a></li>
-<li><a href="https://www.noesisapient.com/p/a04-app">近 期 值 得 关 注 的 App - by Marvix - 重新思考 · RÉ</a></li>
-<li><a href="https://www.buaq.net/go-120248.html">派评 | 近 期 值 得 关 注 的 App</a></li>
-
-</ul>
-</details>
-
-**标签**: `#app-review`, `#software-roundup`, `#digital-life`, `#technology`
-
----
-
-<a id="item-tools-windows-4"></a>
-### [《仙剑奇侠传 98 柔情版》第三方高清重制版](https://www.appinn.com/pal98-hd-windows/) ⭐️ 5.0/10
-
-《仙剑奇侠传 98 柔情版》是一款经典的仙侠游戏，现在推出了第三方高清重制版，支持 Windows 平台。该版本免费下载，提供了高清画质和在线版本，适合怀旧玩家体验经典游戏的新面貌。
-
-rss · 小众软件 · 12月29日 06:55
-
-**「背景」** 《仙剑奇侠传 98 柔情版》是一款经典的国产角色扮演游戏，由独立开发者基于开源游戏引擎 SDLPal 进行了第三方高清重制。这个重制版对游戏地图、人物、过场动画、仙术特效进行了大规模的高清化改造，并提供了完整的游戏资源。该版本支持 iOS、Android、macOS 和原生鸿蒙系统，为玩家带来了更加细腻和沉浸式的游戏体验。
-
-**「影响」** 对喜欢经典仙侠游戏的玩家来说，这是一个不容错过的更新。对于想要体验游戏新画质的玩家，这个高清重制版提供了更好的视觉体验。需要注意的是，Windows 版本需要自行编译。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://baike.baidu.com/item/%E4%BB%99%E5%89%91%E5%A5%87%E4%BE%A0%E4%BC%A098%E6%9F%94%E6%83%85%E7%AF%87/7399197">仙剑奇侠传98柔情篇 - 百度百科 28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，... Steam Community :: Guide :: 仙剑奇侠传95DOS版/win95版/98柔情篇版... 《仙剑奇侠传》上架STEAM。98柔情篇+DOS版，分辨率可选，支持窗口，还... 《仙剑奇侠传1》98柔情与新仙剑Steam版对比全解析｜哪个更值得入手？_...</a></li>
-<li><a href="https://www.bilibili.com/video/BV1PyCQzjEEo/">《仙剑奇侠传 98 柔情版》在28 年后迎来第三方高清重制版，免费下载，...</a></li>
-<li><a href="https://www.appinn.com/pal98-hd/">28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Game Update`, `#Windows`, `#Classic Game`, `#High-Definition Remaster`
-
----
-
-<a id="item-tools-windows-5"></a>
-### [每日赛博领鸡蛋（2026 圣诞特别版）12 月 29 日](https://www.appinn.com/eggs-christmas-2026/) ⭐️ 5.0/10
-
-Daily free game deals and limited-time offers on various platforms are highlighted.
-
-rss · 小众软件 · 12月29日 06:01
-
-**标签**: `#Gaming`, `#Free Games`, `#Digital Deals`, `#Platform Offers`, `#Software Updates`
+**标签**: `#AI`, `#Open Source`, `#Automation`, `#NVIDIA`, `#Computer Security`
 
 ---
