@@ -5,85 +5,616 @@ date: 2027-01-01
 lang: en
 ---
 
-> From 238 items, 40 important content pieces were selected
+> From 231 items, 40 important content pieces were selected
 
 ---
 
 **China Macro &amp; A-Share**
-1. [Evergrande Group Bankruptcy Announced by Guangzhou Intermediate People&\#x27;s Court](#item-cn-macro-1) ⭐️ 7.0/10
+1. [Evergrande Group Bankruptcy: Guangzhou Intermediate People&\#x27;s Court Declaration](#item-cn-macro-1) ⭐️ 9.0/10
+2. [Major Revision of &\#x27;People&\#x27;s Bank of China Law&\#x27;](#item-cn-macro-2) ⭐️ 9.0/10
+3. [US Tariffs Impact on Copper Market](#item-cn-macro-3) ⭐️ 7.0/10
+4. [Global Sovereign Wealth Funds Shift Investments in 2026](#item-cn-macro-4) ⭐️ 7.0/10
+5. [2026 Chinese New Energy Vehicle Sales Review](#item-cn-macro-5) ⭐️ 7.0/10
+6. [2027 Capital Markets Outlook: Focus on &\#x27;Expected Differences&\#x27;](#item-cn-macro-6) ⭐️ 7.0/10
+7. [Record-Breaking Decline in Gold and Silver Prices in 2026](#item-cn-macro-7) ⭐️ 7.0/10
+8. [New Medical Insurance Payment Standard for CAR-T Therapy Implemented](#item-cn-macro-8) ⭐️ 7.0/10
+9. [South Korea&\#x27;s Exports Surge in December](#item-cn-macro-9) ⭐️ 7.0/10
+10. [2026 Global Market Review](#item-cn-macro-10) ⭐️ 7.0/10
+11. [Chinese Automotive Industry Faces Challenges in 2027](#item-cn-macro-11) ⭐️ 7.0/10
+12. [2026 Global Asset Movements Overview](#item-cn-macro-12) ⭐️ 7.0/10
+13. [US Dollar&\#x27;s Strongest Annual Performance in Years](#item-cn-macro-13) ⭐️ 7.0/10
+14. [Impact of New Regulations on Chinese New Energy Vehicle Industry](#item-cn-macro-14) ⭐️ 7.0/10
+15. [US Bond Yields Reach Highest Year-End Level Since 1999](#item-cn-macro-15) ⭐️ 7.0/10
+16. [Chinese Stock Market Outlook 2027](#item-cn-macro-16) ⭐️ 7.0/10
+17. [Market Volatility Due to US Tariffs and Iran Tensions](#item-cn-macro-17) ⭐️ 7.0/10
+18. [长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息](#item-cn-macro-18) ⭐️ 7.0/10
+19. [2027 January 1st Market Overview](#item-cn-macro-19) ⭐️ 7.0/10
+20. [2026 A-share Market Overview: Dividends Rise, AI Dominates, Total Trading Volume Hits 560 Trillion Yuan](#item-cn-macro-20) ⭐️ 7.0/10
+21. [2026年A股：从暴涨到暴跌、从科技转向红利 - Caixin Global](#item-cn-macro-21) ⭐️ 7.0/10
+22. [Chinese Economy Analysis: Resilience and Vitality](#item-cn-macro-22) ⭐️ 7.0/10
 
 **Global Market**
 1. [Evergrande&\#x27;s Main Property Unit Declared Bankrupt](#item-global-market-1) ⭐️ 9.0/10
-2. [Iran Warns of Regional Threat from US Attack](#item-global-market-2) ⭐️ 9.0/10
-3. [Traders Anticipate Multiple Fed Rate Hikes Due to Inflation](#item-global-market-3) ⭐️ 8.0/10
+2. [Bond Market Warning for Stocks and Economy](#item-global-market-2) ⭐️ 7.0/10
+3. [Foreign Investment in Indian Bonds Surges](#item-global-market-3) ⭐️ 7.0/10
 4. [South Korea&\#x27;s Exports Reach Best Annual Performance in Over Half a Century](#item-global-market-4) ⭐️ 7.0/10
 5. [U.S. Raises Canadian Passenger Vehicle Tariffs](#item-global-market-5) ⭐️ 7.0/10
-6. [Federal Reserve Injects $20.5B into Repo Facility](#item-global-market-6) ⭐️ 7.0/10
-7. [India&\#x27;s Bond Market Suffers Worst Year Since 2022](#item-global-market-7) ⭐️ 7.0/10
+6. [Market Anticipates Multiple Fed Rate Hikes](#item-global-market-6) ⭐️ 7.0/10
+7. [Federal Reserve Injects $20.5B into Repo Facility](#item-global-market-7) ⭐️ 7.0/10
 8. [US Dollar&\#x27;s Best Annual Performance Since 2015](#item-global-market-8) ⭐️ 7.0/10
 9. [中国撤销受调查政治局委员的全国人大职务](#item-global-market-9) ⭐️ 7.0/10
-10. [China Country Garden Suspends Over 12B USD Offshore Debt Payments](#item-global-market-10) ⭐️ 7.0/10
-11. [China&\#x27;s Yuan Currency Basket Adjustment in 2027](#item-global-market-11) ⭐️ 7.0/10
-12. [China Passes Financial Sector Law](#item-global-market-12) ⭐️ 7.0/10
-13. [Hormuz Strait Tanker Incident](#item-global-market-13) ⭐️ 7.0/10
-14. [Oil Prices Surge Amid Geopolitical Tensions](#item-global-market-14) ⭐️ 7.0/10
-15. [Europe’s New Russia Sanctions Reveal a Deeper Security Fear](#item-global-market-15) ⭐️ 7.0/10
+10. [India&\#x27;s Petronet Extends Force Majeure on LNG Supplies](#item-global-market-10) ⭐️ 7.0/10
+11. [BYD Sets New Sales Record in 2026](#item-global-market-11) ⭐️ 7.0/10
 
 **AI Frontier**
-1. [Grok 5 AI Model Update](#item-ai-frontier-1) ⭐️ 8.0/10
-2. [River AI&\#x27;s 2.66T-parameter Open-Weight Model](#item-ai-frontier-2) ⭐️ 7.0/10
-3. [AI Audits in Scientific Papers: Challenges and Ethical Considerations](#item-ai-frontier-3) ⭐️ 7.0/10
-4. [Claude Sift Beacon Evidence](#item-ai-frontier-4) ⭐️ 7.0/10
-5. [Home Assistant&\#x27;s Versatile Smart Home Automation](#item-ai-frontier-5) ⭐️ 7.0/10
-6. [Unkernel: Real Linux Kernel Compiled to WebAssembly](#item-ai-frontier-6) ⭐️ 7.0/10
-7. [4B开源模型在图像识别任务中胜过GPT-5.4](#item-ai-frontier-7) ⭐️ 7.0/10
-8. [Huawei Atlas 650E Breaks Single-Card Decoding Throughput Barrier](#item-ai-frontier-8) ⭐️ 7.0/10
+1. [River-1-Base: 2.66T-parameter open-weight model release](#item-ai-frontier-1) ⭐️ 9.0/10
+2. [Grok 5: Enhanced Large Language Model](#item-ai-frontier-2) ⭐️ 8.0/10
+3. [Unkernel: Real Linux Kernel Compiled to WebAssembly](#item-ai-frontier-3) ⭐️ 7.0/10
+4. [4B开源模型战胜GPT-5.4的秘密：引入‘反面教师’](#item-ai-frontier-4) ⭐️ 7.0/10
+5. [Ant Group&\#x27;s LLaDA3.0-Live Voice AI Model](#item-ai-frontier-5) ⭐️ 7.0/10
+6. [Huawei Atlas 650E Breaks Single-Card Decoding Throughput Barrier](#item-ai-frontier-6) ⭐️ 7.0/10
 
 **IT &amp; Open Source**
-1. [AI-Generated Proof May Solve Part of Langlands Program](#item-it-opensource-1) ⭐️ 9.0/10
-2. [NSA Confirms Vulnerabilities in ECC, DSA, and Diffie-Hellman Encryption](#item-it-opensource-2) ⭐️ 9.0/10
-3. [Firefox Gains 8 Million New Users in Europe](#item-it-opensource-3) ⭐️ 7.0/10
-
-**Tools &amp; Efficiency**
-1. [Unsloth Creative Studio](#item-tools-windows-1) ⭐️ 7.0/10
-2. [ViewRS - Lightweight Image Viewer](#item-tools-windows-2) ⭐️ 7.0/10
-3. [New Products Used by the Editorial Team](#item-tools-windows-3) ⭐️ 5.0/10
-4. [Epic Christmas Game Giveaways and More](#item-tools-windows-4) ⭐️ 5.0/10
-5. [Ladybird Browser](#item-tools-windows-5) ⭐️ 5.0/10
-6. [Ubiquiti UniFi OS Security Update](#item-tools-windows-6) ⭐️ 5.0/10
-7. [Strata 0.2.47 发布，8GB 显卡也能用 GPU 读图了｜但我可能要叛变了](#item-tools-windows-7) ⭐️ 5.0/10
-8. [EverDefault v2.2.0 Windows Default Application Setter](#item-tools-windows-8) ⭐️ 5.0/10
-9. [ZTEPlus v2.4.4](#item-tools-windows-9) ⭐️ 5.0/10
-10. [bili-music-core 1.0.0 Review](#item-tools-windows-10) ⭐️ 5.0/10
-11. [APK Downloader Tool](#item-tools-windows-11) ⭐️ 5.0/10
-12. [VideoConverterX Video Conversion Tool](#item-tools-windows-12) ⭐️ 5.0/10
-13. [FastStone Capture 11.4 Screen Capture Tool](#item-tools-windows-13) ⭐️ 5.0/10
+1. [Firefox Gains 8 Million New Users in Europe Due to EU&\#x27;s Browser Choice Law](#item-it-opensource-1) ⭐️ 7.0/10
 
 ---
 
 ## China Macro &amp; A-Share
 
 <a id="item-cn-macro-1"></a>
-### [Evergrande Group Bankruptcy Announced by Guangzhou Intermediate People&\#x27;s Court](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2S18ycjdwbnlSbkdQTUJrNjl5aEFwbml6WlBqRktwdW5TOFhER3BUMURIZUwtVUxjWFJiUnZTbWM0cUlXZE1qdlBMQTh1OG5pbDVIVk9KZ2pGenRsbUZfalBfeDcwY25ac0VXNXJYSQ?oc=5) ⭐️ 7.0/10
+### [Evergrande Group Bankruptcy: Guangzhou Intermediate People&\#x27;s Court Declaration](https://wallstreetcn.com/articles/3789362) ⭐️ 9.0/10
 
-The Guangzhou Intermediate People&\#x27;s Court has declared Evergrande Group bankrupt, a significant event in the Chinese real estate sector that could impact the broader economy and stock market.
+The Guangzhou Intermediate People&\#x27;s Court has declared Evergrande Group bankrupt due to its inability to repay debts, a significant event in the Chinese real estate market. The court&\#x27;s decision, made on December 31, 2026, follows a专项审计 and actual investigation revealing that Evergrande could not meet its maturing debt obligations and had insufficient assets to cover all debts.
 
-google\_news · 中国经济网 · Jan 1, 07:09
+rss · 华尔街见闻 · Jan 1, 02:04
 
-**「Background on Evergrande Group&\#x27;s Bankruptcy」** Evergrande Group, once China&\#x27;s largest property developer, faced a significant financial crisis in 2021, leading to a default on its debt. This default, with liabilities of about US$300 billion, has had a profound impact on the Chinese real estate sector and the broader economy. The situation has been closely watched by global markets, as a potential collapse of Evergrande could lead to market turbulence and economic repercussions. The bankruptcy of Evergrande&\#x27;s main property unit has been a pivotal event in this crisis.
+**「Background on Evergrande Group Bankruptcy」** Evergrande Group, one of China&\#x27;s largest real estate developers, has been facing significant financial difficulties due to its high level of debt. This situation has been a major concern for the Chinese real estate market and the broader economy. The company&\#x27;s debt problems have raised concerns about the stability of the real estate sector and its potential impact on the financial system. The bankruptcy of Evergrande Group is a significant event that has implications for the A-share market and the global economy.
 
-**「Impact」** The bankruptcy of Evergrande Group may lead to a liquidity crunch in the real estate sector, affecting both investors and companies in the industry.
+**「Impact on Investors and Companies」** The bankruptcy of Evergrande Group, a major player in the Chinese real estate market, has significant implications for investors and companies. It could lead to a widespread sell-off in the A-share market, as investors react to the uncertainty and potential contagion effects. Companies with significant exposure to the real estate sector may face financial distress, and there could be a ripple effect on the broader economy, including the financial system.
 
 <details><summary>References</summary>
 <ul>
+<li><a href="https://www.nytimes.com/article/evergrande-debt-crisis.html">Why Evergrande &#x27;s Debt Problems Threaten China - The New York...</a></li>
+<li><a href="https://www.linkedin.com/pulse/china-evergrande-bankruptcy-sparks-urgency">China Evergrande Bankruptcy Sparks Urgency for Swift and...</a></li>
 <li><a href="https://www.trtworld.com/article/12777025">How the Chinese Evergrande crisis affects global markets - TRT World</a></li>
-<li><a href="https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt">Evergrande &#x27;s property unit declared bankrupt | The Straits Times</a></li>
-<li><a href="https://en.namu.wiki/w/2021%EB%85%84+%ED%97%9D%EB%8B%A4%EA%B7%B8%EB%A3%B9+%ED%8C%8C%EC%82%B0+%EC%9C%84%EA%B8%B0">Hengda Group Bankruptcy Crisis in 2021 - NamuWiki</a></li>
+<li><a href="https://www.trtworld.com/article/12777025">How the Chinese Evergrande crisis affects global markets - TRT World</a></li>
+<li><a href="https://asiatimes.com/2021/09/calls-to-protect-evergrande-homebuyers-over-investors/">Calls to protect Evergrande homebuyers over investors - Asia Times</a></li>
+<li><a href="https://www.nationalreview.com/articles/china-never-grand">China Evergrande Group Bankruptcy</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Evergrande Group`, `#bankruptcy`, `#Chinese real estate`, `#economy`, `#stock market`
+**Tags**: `#Chinese Real Estate Market`, `#Evergrande Group Bankruptcy`, `#A-share Market`, `#Economic Policy`, `#Financial Regulation`
+
+---
+
+<a id="item-cn-macro-2"></a>
+### [Major Revision of &\#x27;People&\#x27;s Bank of China Law&\#x27;](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tR1FVZmRRYXVRX1hMazNWVU5GNmtZeXpwT3pvb3cwWkY5ckJIV3NGS0tkZkdqZzdPY3ZPbmt0d0VYWUV2b0EzRWZQUlJndTk5WHl1OG1qeW1LT1RWWjZLLUpR?oc=5) ⭐️ 9.0/10
+
+After six years, the &\#x27;People&\#x27;s Bank of China Law&\#x27; has been revised, marking a significant policy shift and regulatory reform that impacts the Chinese economy and stock market.
+
+google\_news · Caixin Global · Jan 1, 04:50
+
+**「Background on the Revision of the People&\#x27;s Bank of China Law」** The revision of the &\#x27;People&\#x27;s Bank of China Law&\#x27; after six years signifies a significant policy shift and regulatory reform in China. This reform aims to strengthen banking regulations and protect citizen assets, emphasizing institutional changes. The State Council of China has approved a draft revision, indicating a move towards centralized financial regulation and implications for digital currency oversight. This legislative development is crucial for understanding the market rules and economic policies in China.
+
+**「Impact」** This revision is expected to influence market rules and economic policies in China, potentially affecting investors&\#x27; strategies and sector performance.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.valuethemarkets.com/cryptocurrency/news/chinas-financial-reform-understanding-the-peoples-bank-of-china-law-revision">China &#x27;s Financial Reform: Understanding the People &#x27; s Bank of China ...</a></li>
+<li><a href="https://npcobserver.com/legislation/law-on-the-peoples-bank-of-china/">Law on the People &#x27; s Bank of China - NPC Observer</a></li>
+<li><a href="https://cryptobriefing.com/china-cabinet-central-bank-law-revision/">China cabinet discusses draft revision to central bank law , signaling...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Policy Shift`, `#Regulatory Reform`, `#Chinese Economy`, `#A-share Market`, `#Central Bank`
+
+---
+
+<a id="item-cn-macro-3"></a>
+### [US Tariffs Impact on Copper Market](https://wallstreetcn.com/articles/3789357) ⭐️ 7.0/10
+
+The US has announced stepped tariffs on refined copper, effective from January 1, 2027, with a rate of 15% increasing to 30% on January 1, 2028. However, high inventory levels in the US may抑制 import demand and put downward pressure on copper prices in the first half of the year. Analysts suggest that the actual impact of these tariffs may be limited due to factors such as financing costs, delivery friction, and policy exemptions.
+
+rss · 华尔街见闻 · Jan 1, 10:48
+
+**「Background on US Tariffs and Copper Market Dynamics」** The US government has announced a phased tariff on refined copper imports, with a 15% tariff effective from January 1, 2027, which is set to increase to 30% on January 1, 2028. This policy change is expected to impact the global copper market, particularly affecting inventory levels and price dynamics. The implementation of these tariffs comes amidst concerns about high inventory levels in the US, which may抑制 import demand and put downward pressure on copper prices in the first half of the year. The situation is further complicated by factors such as financing and warehousing costs, as well as the uncertainty of policy exemptions, which could erode the arbitrage space for traders.
+
+**「Impact on Copper Market」** The implementation of the US tariffs on refined copper is expected to lead to a challenging market environment for copper in the first half of 2027. The high inventory levels in the US, coupled with the lack of urgency among buyers to chase high premiums for short-term shortages, are likely to suppress copper prices. This situation may result in a lack of trend-driven price increases for LME copper, but could lead to short-term, sharp price movements if there are disruptions in the supply of taxed sources to the New York \(COMEX\) market.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://timesofindia.indiatimes.com/business/international-business/us-to-impose-15-tariff-on-refined-copper-imports-from-2027-raise-it-to-30-in-2028-what-it-means-for-india/articleshow/137207823.cms">Us Refined Copper Tariff : US to impose 15... - The Times of India</a></li>
+<li><a href="https://www.borsatek.com/en/abd-rafine-bakir-gumruk-vergisi/">US to impose 15 percent tariff on refined copper imports... - Borsatek</a></li>
+<li><a href="https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html">Trump slaps 15% tariff on refined copper starting... | The Independent</a></li>
+<li><a href="https://www.datamintelligence.com/blogs/copper-market-procurement-supply-risk-2027">Copper Market Outlook 2027: Supply Risks and Procurement ...</a></li>
+<li><a href="https://www.kitco.com/news/article/2026-12-29/2027-copper-market-outlook">2027 copper market outlook | Kitco News</a></li>
+<li><a href="https://discoveryalert.com/analysis/copper-outlook-2027-surplus-december-2026/">Copper Outlook 2027: 368,000t Surplus Clouds Prices</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#US Tariffs`, `#Copper Market`, `#Inventory Levels`, `#Market Dynamics`
+
+---
+
+<a id="item-cn-macro-4"></a>
+### [Global Sovereign Wealth Funds Shift Investments in 2026](https://wallstreetcn.com/articles/3789373) ⭐️ 7.0/10
+
+In 2026, global sovereign wealth funds significantly reallocated their investments, with a notable increase in investment in China and Asia. The investment in China alone surged fourfold compared to the previous year. This shift is a significant indicator for those tracking China&\#x27;s economy and stock market.
+
+rss · 华尔街见闻 · Jan 1, 08:25
+
+**「Global Sovereign Wealth Fund Investment Trends」** In recent years, global sovereign wealth funds have been actively reallocating their investments. Historically, these funds have shown a preference for stable and high-yield markets. The shift in investment patterns, particularly the significant increase in investment in China and Asia, reflects a broader trend in the global financial landscape. This trend is influenced by various factors, including economic growth prospects, geopolitical considerations, and the search for higher returns. To understand this shift, it is important to consider the historical context of sovereign wealth fund investments and the evolving global economic environment.
+
+**「Impact on Chinese Stock Market」** The significant increase in investment by global sovereign wealth funds in China, with a fourfold increase in investment compared to the previous year, is expected to positively impact the Chinese stock market. This influx of capital could lead to increased liquidity and potentially drive up stock prices, benefiting companies listed on the A-share market.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://globalswf.com/reports">Monthly Newsletters &amp; Annual Reports - Global SWF</a></li>
+<li><a href="https://lcbackerblog.blogspot.com/2026/01/global-swf-2026-annual-report.html">Law at the End of the Day: Global SWF 2026 Annual Report</a></li>
+<li><a href="https://www.cnbc.com/2026/10/22/sovereign-wealth-funds-china-hong-kong.html">Sovereign wealth funds return to China - CNBC</a></li>
+<li><a href="https://uecn.org/sovereign-wealth-inflows-to-mainland-china-and-hong-kong-surge-190-percent/">Sovereign Wealth Inflows to Mainland China and Hong Kong ...</a></li>
+<li><a href="https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital">Sovereign wealth funds cut US investments as AI rises | The ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Investment Trends`, `#Sovereign Wealth Funds`, `#Asia Market`, `#China Economy`, `#Stock Market`
+
+---
+
+<a id="item-cn-macro-5"></a>
+### [2026 Chinese New Energy Vehicle Sales Review](https://wallstreetcn.com/articles/3789375) ⭐️ 7.0/10
+
+In 2026, Chinese new energy vehicle \(NEV\) brands reported robust sales growth, with several brands exceeding their annual sales targets. Zero Run topped the list with over 1 million deliveries, followed by Hongmeng Zhixing with over 470,000, Xpeng with over 450,000, Xiaomi with over 430,000, and Li Auto with over 400,000 deliveries.
+
+rss · 华尔街见闻 · Jan 1, 08:22
+
+**「Background on Chinese New Energy Vehicle Market」** The Chinese new energy vehicle \(NEV\) market has been experiencing rapid growth, with significant advancements in technology and consumer demand. In 2026, the market saw a surge in sales, with several brands surpassing their annual sales targets. This growth is attributed to government policies promoting NEVs, technological innovations, and increasing consumer awareness of environmental sustainability. The market is characterized by a diverse range of players, including traditional automakers and new entrants, leading to a competitive landscape with varying performance outcomes.
+
+**「Impact」** The strong sales performance of NEV brands in China indicates a growing market for electric vehicles. Investors in the A-share market and the automotive industry should monitor these trends closely, as they may reflect increased demand and potential investment opportunities in the sector.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.163.com/dy/article/JEPRUL05051480KF.html">新 能 源 汽 车 渗透率连续三月突破50%！ 零跑CEO...</a></li>
+<li><a href="https://jxt.hubei.gov.cn/bmdt/rdjj/202612/t20261224_6153405.shtml">年 度盘点丨 2026 工业热点-湖北省经济和信息化厅</a></li>
+<li><a href="https://auto.cnr.cn/2015xc/20261216/t20261216_527905455.shtml">专家： 新 能 源 车 明 年 “国补”预计将延续并细化_央广网</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese stock market`, `#new energy vehicles`, `#automotive industry`, `#sales data`, `#market trends`
+
+---
+
+<a id="item-cn-macro-6"></a>
+### [2027 Capital Markets Outlook: Focus on &\#x27;Expected Differences&\#x27;](https://wallstreetcn.com/articles/3789374) ⭐️ 7.0/10
+
+The Chinese and global capital markets are expected to see significant shifts and policy changes in 2027. The analysis highlights the potential risks and opportunities in the market, focusing on the dynamics of policy, inflation, and technology investments. Key areas of concern include the weakening of the TACO effect in the US, the impact of inflation on long-term interest rates, and the credit cycle in the AI sector.
+
+rss · 华尔街见闻 · Jan 1, 08:15
+
+**「Market Dynamics and Policy Stance Prior to 2027」** In 2026, the global capital markets were characterized by asset price movements that defied traditional valuation rules. The A-share technology and growth sectors experienced fluctuations, with some technology theme funds returning over 100% in the first half of the year, only to see their gains erased by the end of the year. Geopolitical conflicts pushed Brent crude oil prices above $120 per barrel, while the traditional &\#x27;safe haven&\#x27; status of gold was challenged as London spot gold prices retreated over 30% from their early-year highs. The US dollar index strengthened throughout the year, while the Chinese yuan appreciated against the US dollar. This context sets the stage for the analysis of potential market shifts and policy changes in 2027.
+
+**「Impact on Investors」** Investors should be cautious as the market shifts and policy changes in the Chinese and global capital markets for 2027 could lead to increased volatility. The expectation of a slowdown in the AI hardware sector and potential decline in orders could impact technology stocks. Additionally, the risk of a reversal in the US dollar and yuan exchange rate, along with the potential for gold prices to remain subdued, could affect investment strategies. It is advisable for investors to closely monitor these developments and consider diversifying their portfolios to mitigate risks.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=JKyT_B4akmQ">大摩首席王滢Laura...</a></li>
+<li><a href="https://finance.sina.com.cn/roll/2024-08-07/doc-inchtxut6324372.shtml">社论丨 全 球 资 本 市 场 剧烈波动，中国 资 产或迎时机| 资 产_新浪财经_新浪网</a></li>
+<li><a href="https://kpmg.com/cn/zh/insights/2023/04/q4-venture-pulse-report-global.html">风投脉搏：2022 年 第四季度 全 球 风投趋势 分 析 报告</a></li>
+<li><a href="https://www.blackrock.com/cn/insights/global-investment-outlook">2027年全球投资展望|贝莱德 - BlackRock</a></li>
+<li><a href="https://news.qq.com/rain/a/20261227A0BG2R00">2027年全球市场最密集的考验，就在3月中旬至4月底_腾讯新闻</a></li>
+<li><a href="https://finance.sina.com.cn/roll/2026-11-11/doc-iniyiiae5400459.shtml">中信建投：2027年全球股市、经济、债市、全产业链投资策略展望_新浪财...</a></li>
+<li><a href="https://www.blackrock.com/cn/insights/global-investment-outlook">2027年全球投资展望|贝莱德 - BlackRock</a></li>
+<li><a href="https://am.gs.com/zh-cn/institutions/insights/article/investment-outlook">2027年投资展望：越过高标 - Goldman Sachs Asset Management</a></li>
+<li><a href="https://finance.sina.com.cn/roll/2026-11-11/doc-iniyiiae5400459.shtml">中信建投：2027年全球股市、经济、债市、全产业链投资策略展望_新浪财...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Capital Markets`, `#Economic Policy`, `#Market Trends`, `#Inflation`, `#Technology Investments`
+
+---
+
+<a id="item-cn-macro-7"></a>
+### [Record-Breaking Decline in Gold and Silver Prices in 2026](https://wallstreetcn.com/articles/3789370) ⭐️ 7.0/10
+
+In 2026, gold and silver prices experienced a historic decline, with the annual decline in dollar-denominated prices reaching record levels. Factors such as interest rate hikes, inflation, and a strong US dollar contributed to this trend, affecting both the Chinese and global stock markets.
+
+rss · 华尔街见闻 · Jan 1, 07:20
+
+**「Background on Gold and Silver Price Decline in 2026」** In 2026, the decline in gold and silver prices was influenced by a combination of factors including interest rate hikes, inflation, and a strong US dollar. This decline impacted both the Chinese and global stock markets. The year started with both gold and silver at historical highs, but by the end of the year, both had seen significant declines. The Comex gold price fell by 17.13% for the year, while the Comex silver price fell by a staggering 39.48%. This decline was attributed to factors such as speculative selling, inflation concerns, and the anticipation of further interest rate hikes by the Federal Reserve. The strong US dollar also played a role, making gold and silver more expensive for holders of other currencies. Additionally, geopolitical tensions and market uncertainty contributed to the decline in prices.
+
+**「Impact on Investors」** The record-breaking decline in gold and silver prices in 2026 has significant implications for investors. With gold prices falling by 17.13% and silver by a staggering 39.48%, investors in precious metals may see substantial losses. This decline is likely to lead to a reevaluation of investment strategies, particularly for those who had allocated a significant portion of their portfolios to gold and silver as a hedge against inflation and market volatility. Investors may need to consider diversifying their portfolios to mitigate the risk associated with the volatility in precious metal prices.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.linkedin.com/pulse/silver-gold-price-analysis-first-half-2026-dahab-masr-cwu7e">Silver &amp; Gold Price Analysis for the First Half of 2026</a></li>
+<li><a href="https://www.youtube.com/watch?v=hUC3CLoT1ss">JAMIE DIMON: 99% OF SILVER &amp; GOLD INVESTORS... - YouTube</a></li>
+<li><a href="https://www.bgasc.com/knowledge-center/factors-influencing-gold-and-silver-prices">Factors Influencing Gold and Silver Prices</a></li>
+<li><a href="https://www.sprottmoney.ca/blog/iran-war-global-supply-chain-impact-gold-silver-prices">War&#x27;s Lengthening Reach: Iran War&#x27;s Impact ... | Sprott Money Canada</a></li>
+<li><a href="https://www.tiktok.com/discover/effects-of-gold-and-silver-price-drops">Effects of Gold and Silver Price Drops | TikTok</a></li>
+<li><a href="https://azertag.az/en/xeber/gold_and_silver_prices_decline_on_global_markets-4505925">Gold and silver prices decline on global markets - AZERTAC</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Economic Data`, `#Market Trends`, `#Gold and Silver Prices`, `#Policy Changes`, `#Inflation`
+
+---
+
+<a id="item-cn-macro-8"></a>
+### [New Medical Insurance Payment Standard for CAR-T Therapy Implemented](https://wallstreetcn.com/articles/3789371) ⭐️ 7.0/10
+
+Starting January 1, 2027, a new medical insurance payment standard for CAR-T therapy has been implemented, significantly reducing costs for patients. The drug, Rijilunsa Injection, which is used for certain types of lymphoma, now has a医保 payment standard of 288,600 yuan, a decrease of over 70% from its initial price of 1.29 million yuan per dose.
+
+rss · 华尔街见闻 · Jan 1, 06:37
+
+**「Background on CAR-T Therapy and its Integration into the National Medical Insurance Scheme」** CAR-T therapy, a groundbreaking immunotherapy, involves modifying a patient&\#x27;s T cells to recognize and attack cancer cells. This therapy has been a significant advancement in cancer treatment, particularly for blood cancers. The high cost of CAR-T therapy has been a barrier for many patients. The national medical insurance scheme in China has recently implemented a new payment standard for CAR-T therapy, aiming to reduce the financial burden on patients and increase access to this innovative treatment. This policy change is expected to have a substantial impact on the healthcare system and patients in need of CAR-T therapy.
+
+**「Impact on Patients and Healthcare System」** The implementation of the new medical insurance payment standard for CAR-T therapy is expected to significantly reduce the financial burden on patients. With the price of CAR-T treatment dropping from 129万元 to 28.86万元, this change makes the therapy more accessible to patients who were previously unable to afford it due to high costs. Additionally, the inclusion of related medical services such as &\#x27;cell treatment assessment and scheme formulation fee&\#x27;, &\#x27;autologous T cell reinfusion treatment fee&\#x27;, and &\#x27;blood sample cryopreservation fee&\#x27; in the医保 payment range further eases the financial strain on patients.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/CAR_T_cell">CAR T cell - Wikipedia</a></li>
+<li><a href="https://my.clevelandclinic.org/health/treatments/17726-car-t-cell-therapy">CAR T-Cell Therapy: What It Is &amp; How It Works - Cleveland Clinic</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10835665/">CAR‑T cell therapy: A breakthrough in traditional cancer ...</a></li>
+<li><a href="https://www.caixinglobal.com/2026-12-25/in-depth-chinas-car-t-coverage-breakthrough-tests-economics-of-cell-therapy-102519069.html">In Depth: China’s CAR-T Coverage Breakthrough Tests Economics ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Healthcare Policy`, `#Medical Insurance`, `#CAR-T Therapy`, `#Economic Impact`, `#Healthcare Innovation`
+
+---
+
+<a id="item-cn-macro-9"></a>
+### [South Korea&\#x27;s Exports Surge in December](https://wallstreetcn.com/articles/3789369) ⭐️ 7.0/10
+
+South Korea&\#x27;s exports doubled in December 2026, with semiconductor exports contributing nearly three-quarters of the increase, driven by AI infrastructure investment. The total export value reached 1413 billion USD, marking a significant deviation from expectations. The strong export performance led to a record trade surplus of over 60 billion USD and a year-on-year increase of 68.2% in total exports for 2026.
+
+rss · 华尔街见闻 · Jan 1, 05:30
+
+**「Prior Economic Context」** South Korea has been actively transitioning from a sole semiconductor exporter to a comprehensive AI infrastructure exporter. This shift has been driven by significant investments in AI, particularly in the semiconductor sector. The country&\#x27;s export growth has been bolstered by this transition, with a particular focus on AI infrastructure investment. This trend has been in place since 2025, with the government aiming to alleviate resource pressure in the capital region and promote regional balance. The strong export performance in 2026, with a significant contribution from the semiconductor industry, reflects this strategic shift.
+
+**「Impact on Investors」** The surge in South Korea&\#x27;s semiconductor exports, driven by AI infrastructure investment, has significant implications for investors. The strong growth in this sector could lead to increased demand for semiconductor stocks, potentially benefiting investors in the technology and hardware sectors. However, the reliance on a single sector for export growth raises concerns about economic vulnerability and the need for diversification. Investors should monitor the sustainability of the AI investment trend and the potential risks associated with over-reliance on the semiconductor industry.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://news.qq.com/rain/a/20260705A04JPH00">向AI全链条出口国转型？详解韩国巨额投资计划背后的考量</a></li>
+<li><a href="https://news.qq.com/rain/a/20270101A0DBQ100">韩国12月半导体出口744.5亿美元，AI基建需求拉动存储芯片出口</a></li>
+<li><a href="https://www.zaobao.com.sg/news/world/story20270101-10232801">人工智能投资带动 韩国2026年出口创53年来最佳 | 联合早报</a></li>
+<li><a href="https://news.qq.com/rain/a/20261103A02Q5800">韩国半导体产业“一枝独秀”存隐忧_腾讯新闻</a></li>
+<li><a href="https://www.mk.co.kr/cn/economy/12247820">韩国今年出口也前景向好……克服“半导体过度集中”成为一项课题 - MK</a></li>
+<li><a href="https://news.jkn.co.kr/editions/chinese/post/1219359">出口创下历史新高，但对半导体依赖度进一步加深</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Economic Growth`, `#Semiconductor Industry`, `#International Trade`, `#South Korea`
+
+---
+
+<a id="item-cn-macro-10"></a>
+### [2026 Global Market Review](https://wallstreetcn.com/articles/3789365) ⭐️ 7.0/10
+
+In 2026, the S&amp;P 500 index rose 6% despite challenges, with eight months of declines. Key market drivers included the largest oil supply shock due to the closure of the Strait of Hormuz, the Federal Reserve&\#x27;s shift from cutting rates to raising them, and the surge in AI capital expenditures. The year ended with a simultaneous sell-off of stocks and bonds, and marked significant changes in market trends and policy decisions.
+
+rss · 华尔街见闻 · Jan 1, 05:30
+
+**「Market Dynamics in 2026」** In 2026, the global market was significantly influenced by major events such as the closure of the Strait of Hormuz, the shift in Federal Reserve policy under Jay Powell, and the surge in AI capital expenditures. The closure of the Strait of Hormuz led to a major oil supply shock, disrupting global energy markets. The Federal Reserve, under Powell&\#x27;s leadership, transitioned from a dovish to a hawkish stance, raising interest rates and affecting global financial markets. Additionally, the rapid growth in AI capital expenditures posed challenges for financing and market dynamics. These events collectively shaped the market trends and policy changes that influenced the global market in 2026.
+
+**「Impact on Investors and Sectors」** The surge in AI capital expenditures in 2026 has significantly impacted investors and sectors. The rapid growth in AI investments has led to a shift in market dynamics, with technology and semiconductor sectors benefiting the most. However, the increased competition and rising costs associated with AI have also posed challenges for companies in these sectors. Investors are closely monitoring the sustainability of these capital expenditures and their impact on company earnings.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://news.qq.com/rain/a/20260301A02HVF00">霍尔木兹海峡关闭，世界石油供应为之颤抖_腾讯新闻</a></li>
+<li><a href="https://news.qq.com/rain/a/20260917A0EV9X00">国泰海通｜宏观：美联储“鹰派”加息，沃什开启独立之路——2026年9月美联...</a></li>
+<li><a href="https://news.qq.com/rain/a/20260812A04YZZ00?adChannelId=tech">AI ...</a></li>
+<li><a href="https://m.163.com/dy/article/KTRPMV9P05198NMR.html">AI ...</a></li>
+<li><a href="https://www.ebrun.com/20261123/722863.shtml">资 本 开 支 暴涨527%：马化腾的 AI 焦虑 值不值814亿？ - AI - 亿邦动力</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Market Trends`, `#Economic Policy`, `#Global Market`, `#Oil Supply`, `#Central Bank`, `#AI Capital Expenditure`
+
+---
+
+<a id="item-cn-macro-11"></a>
+### [Chinese Automotive Industry Faces Challenges in 2027](https://wallstreetcn.com/articles/3789366) ⭐️ 7.0/10
+
+The Chinese automotive industry is facing significant challenges in 2027 due to economic data and regulatory changes. Domestic car sales fell by nearly 5 million in the first 11 months of 2026, and the industry&\#x27;s profit margin dropped to 3.1%. The industry is shifting away from frequent model updates, which were previously a common practice.
+
+rss · 华尔街见闻 · Jan 1, 03:17
+
+**「Background on the Chinese Automotive Industry」** The Chinese automotive industry has experienced rapid growth over the past five years, with frequent updates and price reductions becoming the norm. However, this strategy has led to challenges such as declining profit margins and increased costs. The industry has been influenced by factors such as economic data, regulatory changes, and the impact of new technologies like AI and electric vehicles. These changes have forced automakers to reconsider their strategies and focus on long-term sustainability.
+
+**「Impact on Investors and Companies」** The shift towards longer vehicle update cycles and reduced frequency of model changes is expected to impact investors and companies in the Chinese automotive industry. This change will require companies to focus more on long-term profitability and sustainability, rather than short-term gains through frequent model updates. Investors may need to reassess their expectations for growth and profitability, particularly for companies that have relied heavily on rapid model updates to drive sales. The increased emphasis on research and development for long-term technological advancements could also lead to higher costs in the short term, potentially affecting the financial performance of these companies.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.fxbaogao.com/detail/5168239">[ 中 国 银河证券]： 汽 车 行 业 2026 ... | 发现报告</a></li>
+<li><a href="https://www.catarc-adc.com/">中 汽 数 据</a></li>
+<li><a href="https://news.qq.com/rain/a/20261214A04T6F00">回首2026：这一年汽车行业都发生了什么？_腾讯新闻</a></li>
+<li><a href="https://news.qq.com/rain/a/20261225A0HHP800">账期治理、标准加严、价格管控 汽车业进入强监管周期 | 2026年终盘点_...</a></li>
+<li><a href="https://www.jiemian.com/article/15479460.html">中国汽车产业迎来竞争规则重塑｜回望2026|界面新闻 · 汽车</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese Economy`, `#Automotive Industry`, `#Regulatory Changes`, `#Market Trends`, `#Economic Data`
+
+---
+
+<a id="item-cn-macro-12"></a>
+### [2026 Global Asset Movements Overview](https://wallstreetcn.com/charts/41960482) ⭐️ 7.0/10
+
+In 2026, key global asset movements were marked by the highest 10-year US bond yields since 1999, reaching 5.20%, and the highest 30-year US Treasury yields in six years at 5.58%. The US dollar had its best year since 2015, while the euro faced its worst. Stock markets in the US, Japan, South Korea, and Europe set year-end closing records but experienced significant volatility. Commodity prices saw a strong finish, with Brent crude and WTI crude oil reaching their highest year-end prices since 2013. Conversely, precious metals and cryptocurrencies performed poorly, with silver, gold, and platinum posting their worst annual closes in years, and Bitcoin experiencing its first back-to-back annual declines.
+
+rss · 华尔街见闻 · Jan 1, 02:23
+
+**「Historical Context of Global Asset Movements in 2026」** In 2026, the global financial landscape was marked by significant movements in bond yields, currency performance, stock markets, and commodity prices. The year saw the 10-year U.S. Treasury yield reach its highest annual level since 1999, with the 30-year bond yield also hitting a record high. The U.S. dollar had its best year since 2015, while the euro experienced its worst year. Stock markets in the U.S., Japan, South Korea, and Europe set new closing records but faced substantial volatility. The oil market saw its best annual closing price since 2021, with Brent crude and WTI crude oil reaching their highest annual prices since 2013. On the other hand, precious metals and cryptocurrencies like silver, gold, and bitcoin faced poor performances. This context is crucial for understanding the impact of these movements on the global financial landscape.
+
+**「Impact」** These movements have significant implications for investors, particularly in the bond and stock markets. The rise in bond yields suggests a potential increase in borrowing costs, affecting corporate and consumer spending. The volatility in stock markets may lead to cautious investment strategies, while the strong performance of commodities could benefit energy and materials sectors. Investors in precious metals and cryptocurrencies may face challenges due to the poor performance of these assets.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.coindesk.com/zh/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk">中国 10 年 期 国 债 收 益 率 创 历 史 新低， 美 国银行提示经济衰退风险</a></li>
+<li><a href="https://www.exchange-rates.org/zh/exchange-rate-history/eur-usd">EUR兑换USD的历史汇率 - Exchange Rates</a></li>
+<li><a href="https://cn.investing.com/indices/msci-world-stock-historical-data">MSCI全球所有国家指数历史数据：指数历史行情，走势图_英为财情</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Global Economic Trends`, `#Bond Yields`, `#Currency Performance`, `#Stock Market Movements`, `#Commodity Prices`
+
+---
+
+<a id="item-cn-macro-13"></a>
+### [US Dollar&\#x27;s Strongest Annual Performance in Years](https://wallstreetcn.com/articles/3789358) ⭐️ 7.0/10
+
+The US dollar ended 2026 with its strongest annual performance since 2015, driven by factors such as the Federal Reserve&\#x27;s policies, AI investment capital, and safe-haven demand. The dollar index rose by 9.32% in 2026, and the Federal Reserve is expected to continue raising interest rates in 2027.
+
+rss · 华尔街见闻 · Jan 1, 02:21
+
+**「Background on the US Dollar&\#x27;s Performance in 2026」** The strong performance of the US dollar in 2026 can be attributed to several factors. The Federal Reserve&\#x27;s鹰派政策, the influx of capital into AI investments, and the demand for safe-haven assets have all contributed to the dollar&\#x27;s strength. The Federal Reserve has been raising interest rates, which has attracted foreign capital and strengthened the dollar. Additionally, the global economic landscape, including the performance of the US economy and the uncertainty in other regions, has also played a role in the dollar&\#x27;s strength. The rise in AI investments has further bolstered the dollar&\#x27;s appeal as a safe-haven currency.
+
+**「Impact」** The strong performance of the US dollar may lead to increased investment flows into the US, potentially affecting global currency movements and impacting the Chinese stock market. Investors should be cautious about the potential risks associated with currency fluctuations.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Federal_Reserve">Federal Reserve - Wikipedia</a></li>
+<li><a href="https://www.fxstreet.com/news/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112">Gold climbs back above $3,600 as US Dollar rally stalls, US PCE...</a></li>
+<li><a href="https://www.linkedin.com/pulse/us-dollar-under-scanner-federal-reserve-tightening-shekhar-ss--j2aqc">US Dollar Under Scanner: Federal Reserve Tightening Its Grip</a></li>
+<li><a href="https://www.roundhillinvestments.com/etf/chat/">AI ETF | Invest in Generative AI Stocks with... | Roundhill Investments</a></li>
+<li><a href="https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/global-economics-intelligence">Global Economics Intelligence executive summary (October 2026 )</a></li>
+<li><a href="https://www.youtube.com/watch?v=MN4vMxZJVRg">Scott Bennett: Following Billion- Dollar Funds And Using... - YouTube</a></li>
+<li><a href="https://www.linkedin.com/pulse/major-markets-letter-4-testing-us-treasury-safe-haven-status-z1kde">Major Markets Letter #4: Testing US Treasury safe haven status</a></li>
+<li><a href="https://www.fxstreet.com/news/swiss-franc-declines-as-safe-haven-demand-supports-us-dollar-202608100424">Swiss Franc declines as safe - haven demand supports US Dollar</a></li>
+<li><a href="https://www.tmgapac.com/en/analysis/market-news/article/swiss-franc-remains-stronger-as-easing-safe-haven-demand-weighs-on-us-dollar-202610300449">Swiss Franc remains stronger as easing safe - haven demand weighs...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#US dollar`, `#Federal Reserve`, `#Chinese stock market`, `#macroeconomics`, `#currency movements`
+
+---
+
+<a id="item-cn-macro-14"></a>
+### [Impact of New Regulations on Chinese New Energy Vehicle Industry](https://wallstreetcn.com/articles/3789359) ⭐️ 7.0/10
+
+New regulations on the Chinese new energy vehicle \(NEV\) industry, including the implementation of digital ID management for NEV batteries and stricter recycling regulations, are set to impact the automotive sector and the broader A-share market. These changes come as the industry faces challenges such as high maintenance costs and the need for stricter oversight of battery recycling.
+
+rss · 华尔街见闻 · Jan 1, 02:06
+
+**「Background on Chinese New Energy Vehicle Industry and A-share Market」** The Chinese new energy vehicle \(NEV\) industry has been experiencing significant growth, with the national NEV保有量 reaching 48.97 million as of June 2026. This growth has been supported by various policies and incentives, including extended warranties, high-interest returns on bank loans, and insurance underwriting losses. However, these supporting factors have started to loosen since 2025, prompting the industry to reassess its business models. The implementation of new regulations on NEV, such as the digital ID management for NEV battery packs and the integration of vehicle and battery scrapping, is expected to have a profound impact on the industry and the broader A-share market.
+
+**「Impact on Investors and Companies」** The implementation of new regulations on新能源汽车 and the tightening of battery recycling regulations will significantly impact the automotive industry and investors. Investors in the sector should be concerned about the increased costs for vehicle maintenance and the potential decline in the value of used新能源汽车 due to higher repair costs. Companies involved in battery recycling and after-sales services are likely to benefit from the new regulations, as they may see an increase in demand for their services.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://news.qq.com/rain/a/20250108A01OHT00">修了两块电池、技师被判6个月：40...</a></li>
+<li><a href="https://www.catarc-adc.com/">中 汽 数据</a></li>
+<li><a href="https://landinglawyer.com/research/2119.html">兰迪研究 | 中 企投资摩洛哥 新 能 源 汽 车 市场现状、机遇及相关 法 律 规 定</a></li>
+<li><a href="https://cn.solarbe.com/news/20240227/86422.html">四大战役将决定 新 能 源 汽 车 产 业 竞争 新 格局-碳索储 能 网</a></li>
+<li><a href="https://www.catarc-adc.com/">中 汽 数据</a></li>
+<li><a href="https://finance.sina.com.cn/money/future/fmnews/2020-05-12/doc-iirczymk1106039.shtml">四月 汽 车 产销止跌回升： 新 能 源 市场重 新 洗牌| 新 能 源 _ 新 浪财 经 _ 新 浪网</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese Economy`, `#A-share Market`, `#Automotive Industry`, `#Regulatory Changes`, `#New Energy Vehicles`
+
+---
+
+<a id="item-cn-macro-15"></a>
+### [US Bond Yields Reach Highest Year-End Level Since 1999](https://wallstreetcn.com/articles/3789356) ⭐️ 7.0/10
+
+On the last trading day of 2026, US Treasury yields experienced a significant surge due to inflation expectations and policy changes, impacting global markets. The 10-year US Treasury yield rose by 11 basis points, nearing 5.2%, marking the highest year-end level since 1999. This increase was driven by factors such as the US government&\#x27;s announcement of a 15% tariff on refined copper imports and speculation about a major military strike on Iran, which pushed up oil prices and gold. The rise in yields was also attributed to low market liquidity at the end of the year.
+
+rss · 华尔街见闻 · Jan 1, 01:36
+
+**「Background on US Bond Market Trends」** The US bond market has experienced significant changes in 2026, with yields on US Treasury bonds rising due to inflation expectations and policy changes. This trend has impacted global markets, particularly in the context of the Chinese economy and stock market. The year began with expectations of multiple rate cuts, but as inflation and energy market shocks persisted, market expectations shifted towards tightening. This shift was reflected in the bond market, where the yield on 10-year US Treasury bonds reached a level not seen since 1999, driven by factors such as geopolitical tensions and increased demand for technology sector financing. The rise in yields has also led to higher mortgage rates, impacting the real estate market and increasing the cost of borrowing for corporations and individuals. Additionally, the actual yield on US Treasury bonds, adjusted for inflation, has risen, indicating higher returns for investors but also increased pressure on borrowers. The outlook for 2027 is uncertain, with varying predictions from financial institutions on the direction of bond yields.
+
+**「Impact on Investors and Markets」** The significant increase in US bond yields, driven by inflation expectations and policy changes, is likely to put downward pressure on stock valuations. This is due to the higher actual interest rates, which have become a major factor limiting stock valuations. Investors should be cautious about the potential impact on their portfolios, especially in sectors that are sensitive to interest rate changes.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://m.21jingji.com/article/20260908/herald/edec2ed42ae7f10bff5251e7cd451455.html">分析师警告：10年期 美 债 收 益 率 冲 上 4.8%将导致更广泛问题 - 21财经</a></li>
+<li><a href="https://www.mitrade.com/cn/insights/more-analysis/morning/20260821B01">【财经纵览】：贝森特“加码”难挡长 债 收 益 率 回 升 、WTI...</a></li>
+<li><a href="https://news.biyapay.com/news/qna/2519?topicType=1">收 益 率 曲线变陡是什么意思？ 长 债 收 益 率 上 行为什么更值得看</a></li>
+<li><a href="https://stock.cfi.cn/p20260519000111.html">stock.cfi.cn/p20260519000111.html</a></li>
+<li><a href="https://www.21jingji.com/article/20260824/herald/2878093c3d85b6d1d4285130b42dd194.html">21jingji.com/article/20260824/herald/2878093c3d85b6d1d4285130b42...</a></li>
+<li><a href="https://www.csrc.gov.cn/shanxi/c106408/c7656294/content.shtml">全 球 长 债 收 益 率 持续飙 升 人民币 债 券凸显韧性_山西监管局</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#US bond market`, `#interest rates`, `#inflation`, `#market analysis`, `#economic policy`
+
+---
+
+<a id="item-cn-macro-16"></a>
+### [Chinese Stock Market Outlook 2027](https://wallstreetcn.com/articles/3789364) ⭐️ 7.0/10
+
+In 2027, the Chinese stock market is expected to see a shift towards a more stable and balanced performance. The central economic work conference emphasized stable growth and expansion of domestic demand, with a focus on employment and technology-driven industry changes. The article predicts a moderate growth in exports, a gradual recovery in consumption, and a stable investment environment. The author also highlights the potential impact of global factors, such as the Federal Reserve&\#x27;s monetary policy, on the Chinese stock market.
+
+rss · 华尔街见闻 · Jan 1, 01:15
+
+**「Background on Chinese Stock Market and Macroeconomic Outlook」** The article discusses the Chinese stock market and macroeconomic outlook for 2027, focusing on policy shifts, economic data, and market trends. It references the central economic work conference, which emphasized stable growth and the implementation of expansionary macro policies. The article also mentions the impact of AI on the market and the potential for a return to an alpha era in A-share equity investment. Additionally, it highlights the importance of monitoring global risk preferences and liquidity changes, particularly in the context of the Federal Reserve&\#x27;s policy stance.
+
+**「Impact on Investors」** The analysis suggests that the A-share market is expected to see a return to an Alpha era in 2027. This is driven by factors such as the expected growth in corporate earnings, reasonable valuation levels, and the potential for structural opportunities in sectors like technology and consumer industries. Investors should focus on companies with strong fundamentals and potential for growth, especially in the context of AI advancements and policy support. The outlook indicates a favorable environment for active equity investment strategies, with a potential for positive returns on equity assets in the coming year.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://news.china.com/socialgd/10000169/20261210/50027915_all.html">重磅全文！中央经济工作会议举行 定调2027年经济发展方向</a></li>
+<li><a href="https://www.gov.cn/zhengce/202612/content_7088369.htm">勠力同心、奋发进取 牢牢把握发展主动权——从中央经济工作会议看2027年...</a></li>
+<li><a href="http://www.jjckb.cn/20261210/9259b43d9cd74e1397838ac498cf890d/c.html">中央经济工作会议定调2027：十大要点，20位专家深度解读-经济参考网 _...</a></li>
+<li><a href="https://www.gov.cn/zhengce/202612/content_7088369.htm">勠力同心、奋发进取 牢牢把握发展主动权——从中央经济工作会议看2027年...</a></li>
+<li><a href="https://www.gov.cn/zhengce/202612/content_7088116.htm">推动经济持续向新向优向好发展——从中央政治局会议看2027年经济工作奋...</a></li>
+<li><a href="https://cnews.chinadaily.com.cn/a/202612/11/WS6b1bdbb1e4b0e14252fd0fb2.html">把准方向勇担当 实干笃行开新局——深刻领会2027年经济工作的战略部署与...</a></li>
+<li><a href="https://news.qq.com/rain/a/20260706A02V1F00">五大科技巨头AI资本支出激增，2027年预计占美国GDP的3.2%并首超国防开...</a></li>
+<li><a href="https://www.36kr.com/p/4085808959957382">美银2027年展望：AI投资成美国经济最大变数，美联储料再加息三次-36氪</a></li>
+<li><a href="https://www.cls.cn/detail/2544444">海外研选 | 美银2027年展望：AI投资成美国经济最大变数 美联储料再加...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese Stock Market`, `#Macroeconomic Outlook`, `#Investment Analysis`, `#Policy Shifts`, `#Market Trends`
+
+---
+
+<a id="item-cn-macro-17"></a>
+### [Market Volatility Due to US Tariffs and Iran Tensions](https://wallstreetcn.com/articles/3789302) ⭐️ 7.0/10
+
+The imposition of US tariffs on imported refined copper and the potential for military action in Iran have caused significant market volatility. The New York copper price surged by 18% and the Brent crude oil price increased by 3.5% due to these developments. The US announced a 15% tariff on imported refined copper starting January 1st, leading to a surge in copper prices. Additionally, geopolitical tensions and trade policy risks have heightened, impacting global markets as they enter 2027.
+
+rss · 华尔街见闻 · Dec 31, 23:30
+
+**「Market Background」** In late 2026, geopolitical and trade policy risks intensified, leading to significant volatility in commodity prices and uncertainty in the global market as it approached 2027. The possibility of the United States launching a large-scale military strike against Iran, along with the announcement of tariffs on imported refined copper, were key factors contributing to this market volatility. The US government announced that it would impose a 15% tariff on imported refined copper starting January 1, 2027, which led to a significant surge in copper prices. Additionally, the potential for military action in Iran pushed up oil prices, with Brent crude oil rising by 3.5% to $87.28 per barrel. These developments have had a notable impact on market sentiment and commodity prices.
+
+**「Impact on Investors」** The imposition of tariffs on imported refined copper and the potential for military action in Iran have led to significant market volatility. This has resulted in a surge in copper prices, with the New York copper price skyrocketing by 18% and the London Metal Exchange \(LME\) copper price rising by as much as 8.5%. Additionally, gold, silver, and platinum have also seen increases. This volatility and shift in commodity prices may create challenges for investors, particularly in sectors that are sensitive to changes in metal prices, such as technology and construction. The uncertainty surrounding geopolitical tensions and trade policies could lead to increased risk aversion among investors, potentially affecting broader market sentiment.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.toutiao.com/article/7595468505386959395/">美国对伊朗军事打击的可能性评估：多重因素交织下的战略博弈</a></li>
+<li><a href="https://news.qq.com/rain/a/20260116A04WIK00">美国打击伊朗军事行动可能性分析_腾讯新闻</a></li>
+<li><a href="https://www.bbc.com/zhongwen/articles/c301yq4828yo/simp">分析：美国正准备再次打击伊朗吗？ - BBC News 中文</a></li>
+<li><a href="https://news.qq.com/rain/a/20261231A077BP00">美国精炼铜关税正式落地 自明年1月1日起加征15%关税</a></li>
+<li><a href="https://www.sohu.com/a/1122771002_122014422">美国今起正式对进口精炼铜加征15%关税！2028年将翻倍至30%，全球铜市...</a></li>
+<li><a href="https://www.cls.cn/detail/2578186">美国精炼铜关税正式落地，自明年1月1日起加征15%关税</a></li>
+<li><a href="https://finance.sina.com.cn/hy/hyjz/2022-05-24/doc-imizmscu3108110.shtml">凯雷集团 联 合创始人： 美 国 市 场 对 美 联 储 加 息 反 应 过度_新浪财经_新浪网</a></li>
+<li><a href="https://m.nbd.com.cn/articles/2026-05-23/4406020.html">凯文·沃什正式“掌舵” 美 联 储 ！ 通胀“高烧”不退， 加 息 概率逼近70...</a></li>
+<li><a href="https://www.chaincatcher.com/article/2158045">chaincatcher.com/article/2158045</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#US tariffs`, `#copper prices`, `#Iran military action`, `#market volatility`, `#commodity prices`
+
+---
+
+<a id="item-cn-macro-18"></a>
+### [长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息](https://wallstreetcn.com/articles/3789355) ⭐️ 7.0/10
+
+长江证券分析认为，黄金牛市尚未终结，2027年一季度或筑底，投资者不必等待美联储降息即可布局。
+
+rss · 华尔街见闻 · Dec 31, 23:30
+
+**Tags**: `#黄金市场`, `#中国经济`, `#股市`, `#央行政策`, `#投资策略`
+
+---
+
+<a id="item-cn-macro-19"></a>
+### [2027 January 1st Market Overview](https://wallstreetcn.com/articles/3789352) ⭐️ 7.0/10
+
+The global and Chinese stock markets experienced significant movements. The US dollar and bond yields rose due to the鹰派预期 of the Federal Reserve and rising energy costs. The US stock market ended with a four-day losing streak, marking the worst closing day since 1996. In contrast, the A-share market closed higher, supported by the cybersecurity and non-ferrous metal sectors. The Hong Kong market also saw a slight increase. Crude oil prices surged due to the US imposing a 15% import tax on refined copper and the expectation of military action between the US and Iran. Gold and silver prices rebounded, but still ended the year with significant declines. The Chinese economy showed resilience, with the GDP expected to reach approximately 148 trillion yuan, and the manufacturing and service sectors of the PMI index both rose.
+
+rss · 华尔街见闻 · Dec 31, 23:13
+
+**「Market Overview and Policy Changes」** The global and Chinese stock markets have been influenced by various factors including economic data, policy changes, and market trends. The US imposed tariffs on refined copper, leading to a surge in copper prices and a significant increase in oil prices due to the expectation of military action between the US and Iran and an oil tanker explosion in the Strait of Hormuz. The Federal Reserve&\#x27;s hawkish stance has pushed up US bond yields and the dollar, causing the US stock market to end the year with a four-day losing streak and the worst closing day since 1996. In China, the December PMI showed a comprehensive recovery, with the manufacturing PMI rising to 49.5 and the service sector returning to expansion. The government has emphasized the implementation of employment priority strategy and the importance of high-quality and sufficient employment. Additionally, three important financial laws in China have been completed and modified, and the National People&\#x27;s Congress and the Chinese People&\#x27;s Political Consultative Conference will be held in March 2027.
+
+**「Impact」** The rise in oil prices and the鹰派 stance of the Federal Reserve are likely to increase the cost of living and borrowing for companies, potentially affecting their profitability. The increase in the Chinese stock market, particularly in the cybersecurity and non-ferrous metal sectors, may present investment opportunities for investors in these areas.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://finance.sina.com.cn/roll/2025-08-04/doc-infiuytx0304399.shtml">finance.sina.com.cn/roll/2025-08-04/doc-infiuytx0304399.shtml</a></li>
+<li><a href="https://m.21jingji.com/article/20260910/herald/429f4e4e3cf40119050c981defef6c86.html">据报 美 国 铜 关 税 计划陷入停滞 国 际 铜 价应声重挫 - 21财经</a></li>
+<li><a href="https://www.ccmn.cn/news/ZX003/202606/2e728f51a7844cc99fc37b37ee2eefa9.html">ccmn.cn/news/ZX003/202606/2e728f51a7844cc99fc37b37ee2eefa9.html</a></li>
+<li><a href="https://news.qq.com/rain/a/20260831A09TWP00">美伊冲突引发油价巨震！布油站上90美元，国内化工品批量冲高｜大宗风...</a></li>
+<li><a href="https://www.sohu.com/a/991974763_121119270">美以伊局势将对国际油价造成怎样的影响？_伊朗_风险溢价_供给</a></li>
+<li><a href="https://www3.xinhuanet.com/world/20260303/efcacdc1904149d782b9f7b7eb914a6c/c.html">国际观察丨美以伊战事如何影响全球经济-新华网</a></li>
+<li><a href="https://finance.sina.com.cn/money/forex/hbfx/2026-06-23/doc-iniekeev9786246.shtml">美 联 储 鹰 派 预 期 打压贵金属需求，白银跌破65 美 元 关口创阶段新低</a></li>
+<li><a href="https://news.fx678.com/202608311641089060.shtml">巴克莱转向 鹰 派 ， 预 计 美 联 储 9月 和 12月各加息25...</a></li>
+<li><a href="https://www.bloombergchina.com/blog/southbound-bond-connect-biweekly-more-hawkish-comments-from-fed-interest-rate-cut-is-far-away/">bloombergchina.com/blog/southbound-bond-connect-biweekly-more...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese Stock Market`, `#Economic Data`, `#Policy Changes`, `#Market Trends`, `#Global Market`
+
+---
+
+<a id="item-cn-macro-20"></a>
+### [2026 A-share Market Overview: Dividends Rise, AI Dominates, Total Trading Volume Hits 560 Trillion Yuan](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZ0c0V3B0cjB4VEU4VU9RUHY5UWFRU3Z6alRzLXNBYm9LemhMamZJUWRnQW9tRC0wS0o1YXdOVUZWa0U5a2RnWDZZN1o2UDJPZTdFeHdLX21PazZDclE?oc=5) ⭐️ 7.0/10
+
+The A-share market in 2026 saw a surge in dividends and AI becoming a major player, with the total trading volume reaching a record high of 560 trillion yuan.
+
+google\_news · 证券时报网 · Jan 1, 12:20
+
+**「A-share Market Background」** The A-share market has been experiencing significant changes in recent years. In 2026, the market saw a rise in dividends and the dominance of AI, with a record trading volume of 560 trillion yuan. This trend can be attributed to the evolving policy landscape and economic transformations in China. The government&\#x27;s focus on enhancing market stability and regulatory reforms has played a crucial role in shaping the market dynamics. Additionally, the increasing integration of AI in financial services has contributed to the market&\#x27;s growth and innovation.
+
+**「Market Impact」** The record trading volume suggests a significant market event, potentially benefiting investors in sectors with high AI and dividend yields, but also raises concerns about market volatility and regulatory scrutiny.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://finance.eastmoney.com/a/202612193959718471.html">百亿私募展望2027 年 A 股 投资机会在哪里？ _ 东方财富网</a></li>
+<li><a href="https://news.pedaily.cn/20251125/118859.shtml">“慢牛”行情，很多人却在亏损？ 刘纪鹏 聂庆平谈 2026 ... | 投资界</a></li>
+<li><a href="https://www.youtube.com/watch?v=TlCrejxMzAE">【 2026 -12-26】大摩首席 策 略王滢：2027... - YouTube</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#A-share market`, `#Chinese economy`, `#market trends`, `#trading volume`, `#dividends`, `#AI in finance`
+
+---
+
+<a id="item-cn-macro-21"></a>
+### [2026年A股：从暴涨到暴跌、从科技转向红利 - Caixin Global](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qejd3SVBCLUMzTTE1aEdaanUtYVJINlJTOUEtaE40NXFabzRBUlZpR1BHS2c4MTA2Y0JkZ2I4Y2pIWDk4OElaaDl4VGJiX09EVHRMUXdYbjZWYmhhbk05OV9n?oc=5) ⭐️ 7.0/10
+
+The A-share market in China experienced a transition from a technology-driven boom to a dividend-focused phase, according to a report by Caixin Global.
+
+google\_news · Caixin Global · Dec 31, 14:21
+
+**Tags**: `#A-share market`, `#Chinese economy`, `#market trends`, `#Caixin Global`, `#stock market analysis`
+
+---
+
+<a id="item-cn-macro-22"></a>
+### [Chinese Economy Analysis: Resilience and Vitality](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ROF9oaU9ta2Q4N1M0eVd6SlhnMUx2TmNGRGtLcGlTT001eTZwQzVELVVvUlUxTzFxVjVUbWhCU25aVnFQVGRxRzRabVNQb0tmZy1SeWVWekdDOVBNQ2N6a0JOMzR3SmN3TFVEZTFGbw?oc=5) ⭐️ 7.0/10
+
+The article provides an in-depth analysis of the Chinese economy, emphasizing its resilience and vitality. It is crucial for readers interested in China&\#x27;s economic and stock market trends, offering insights into the current state of the economy.
+
+google\_news · 中国经济网 · Jan 1, 02:39
+
+**「Understanding the Chinese Economy&\#x27;s Resilience and Vitality」** The article from China Economic Net provides an in-depth analysis of the Chinese economy, focusing on its resilience and vitality. This is particularly important for readers interested in China&\#x27;s economic and stock market trends. The analysis likely considers the recent economic indicators, policy measures, and market reactions, offering insights into the factors contributing to the economy&\#x27;s robustness and dynamic nature.
+
+**「Impact」** Investors tracking China&\#x27;s economy and stock market should pay attention to the article&\#x27;s analysis, as it may influence their investment decisions by highlighting potential areas of strength and vulnerability in the Chinese economy.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/office/vba/access/concepts/miscellaneous/sql-specific-query">SQL specific query | Microsoft Learn</a></li>
+<li><a href="https://support.microsoft.com/en-us/access/create-a-simple-select-query">Create a simple select query | Microsoft Support</a></li>
+<li><a href="https://www.ahima.org/media/51ufzhgl/20221212_acdis_practice-brief.pdf">Guidelines for Achieving a Compliant Query Practice - AHIMA</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Chinese Economy`, `#Stock Market`, `#Economic Analysis`, `#Resilience`, `#Vitality`
 
 ---
 
@@ -92,67 +623,137 @@ google\_news · 中国经济网 · Jan 1, 07:09
 <a id="item-global-market-1"></a>
 ### [Evergrande&\#x27;s Main Property Unit Declared Bankrupt](https://reut.rs/3Yfrpos) ⭐️ 9.0/10
 
-China&\#x27;s court has declared Evergrande&\#x27;s main property unit bankrupt, a significant event with global financial implications. This decision affects Evergrande, a major real estate company, and has a substantial impact on global financial markets, particularly in the real estate and bond sectors.
+The Chinese court has declared Evergrande&\#x27;s main property unit bankrupt. This significant event has the potential to reprice global assets, particularly in the real estate and financial sectors.
 
 rss · 路透社 Reuters · Jan 1, 04:12
 
-**「Background on Evergrande&\#x27;s Financial Crisis」** Evergrande Group, a major Chinese real estate company, has been facing a severe financial crisis. This crisis has been ongoing and has significant implications for global financial markets. In response to the default by Evergrande, the People&\#x27;s Bank of China has taken measures to stabilize the market, including lowering the reserve requirement ratio and releasing substantial liquidity. The debt crisis of Evergrande, now exceeding $305 billion, has led to global market volatility and has been a subject of extensive analysis regarding its impact on highly interconnected global financial markets.
+**「Background on Evergrande&\#x27;s Bankruptcy」** Evergrande Group, once one of China&\#x27;s largest real estate developers, faced a severe financial crisis following excessive borrowing in the real estate industry. This crisis was exacerbated by Chinese regulators&\#x27; crackdown on excessive borrowing in 2020, leading to a wave of failures among other developers and a prolonged downturn in the housing market. The situation has been evolving since then, with Evergrande struggling to meet its debt obligations.
 
-**「Impact」** The bankruptcy of Evergrande&\#x27;s main property unit is expected to lead to a significant shake-up in the real estate and bond markets, potentially affecting investor confidence and leading to broader market volatility.
+**「Impact」** The bankruptcy of Evergrande&\#x27;s main property unit may lead to a reassessment of global assets, especially in the real estate and financial sectors, as investors reevaluate their exposure to the company and the broader market implications.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Collapse_of_Evergrande_Group">Collapse of Evergrande Group - Wikipedia</a></li>
-<li><a href="https://www.weforum.org/stories/financial-and-monetary-systems/evergrande-debt-crisis-global-economy">What is the Evergrande debt crisis and why does it matter for ...</a></li>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S1059056025008640">Navigating global financial turbulence: The evergrande ...</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt">Chinese Court Declares Evergrande’s Main Onshore Unit ...</a></li>
+<li><a href="https://apnews.com/article/china-evergrande-hui-property-economy-debt-5a22636d30d3198d53ac6b7faabdf906">Chinese court takes Evergrande bankruptcy case in step toward ...</a></li>
+<li><a href="https://www.cnbc.com/2025/08/25/evergrandes-rise-and-fall-leaves-scars-on-chinas-property-sector.html">Evergrande’s rise and fall leaves scars on China&#x27;s property ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Real Estate`, `#Bond Market`, `#Financial Crisis`, `#Geopolitical Event`, `#Market News`
+**Tags**: `#Real Estate`, `#Financial Markets`, `#Bankruptcy`, `#China`
 
 ---
 
 <a id="item-global-market-2"></a>
-### [Iran Warns of Regional Threat from US Attack](https://reut.rs/4uqxrhZ) ⭐️ 9.0/10
+### [Bond Market Warning for Stocks and Economy](https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories) ⭐️ 7.0/10
 
-Iran has warned that a new US attack would threaten the entire region, potentially impacting global financial markets, particularly in the region.
+The bond market is signaling a potential 5% warning for stocks and the economy, indicating a possible significant market shift before 2027. This warning comes from an economist who predicts a rally in the bond market, suggesting an upcoming market crack.
 
-rss · 路透社 Reuters · Dec 31, 09:17
+rss · MarketWatch Top Stories · Dec 31, 18:43
 
-**「Background on the 2026 Iran War」** The current geopolitical tension between Iran and the United States is part of a broader conflict that escalated since February 28, 2026. This conflict, known as the 2026 Iran War, followed the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war in 2023. The war involves the United States, Israel, and Iran, along with their respective allies, and has significant implications for the entire Middle East region.
+**「Economic Warning from Bond Market」** The bond market has historically been a reliable indicator of economic trends. Economists often analyze bond yields and prices to gauge market sentiment and potential economic shifts. In this context, a 5% warning signal from the bond market suggests a significant shift in market sentiment or economic conditions. This signal is particularly noteworthy as it is being issued ahead of 2027, indicating a potential market shift that could impact stocks and the economy.
 
-**「Impact」** This warning could lead to increased geopolitical risk in the region, potentially affecting currency values and investment flows in the area.
+**「Impact」** This bond market warning could lead to a concrete shift in market sentiment, potentially affecting both stocks and the economy.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Iran_war">2026 Iran war - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Analysis_of_the_2026_Iran_war">Analysis of the 2026 Iran war - Wikipedia</a></li>
-<li><a href="https://www.britannica.com/event/2026-Iran-war">2026 Iran war | Oil, Explained, United States, Israel, Strait ...</a></li>
+<li><a href="https://www.marketwatch.com/">MarketWatch: Stock Market News - Financial News - MarketWatch</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Geopolitical Event`, `#Iran`, `#US Attack`, `#Global Financial Markets`, `#Geopolitical Risk`
+**Tags**: `#Bond Market`, `#Economic Warning`, `#Stock Market`, `#Market Sentiment`, `#Economic Forecast`
 
 ---
 
 <a id="item-global-market-3"></a>
-### [Traders Anticipate Multiple Fed Rate Hikes Due to Inflation](https://reut.rs/4kGBAv0) ⭐️ 8.0/10
+### [Foreign Investment in Indian Bonds Surges](https://reut.rs/4avzCri) ⭐️ 7.0/10
 
-Traders are expecting the Federal Reserve to raise interest rates three times before June, in response to the increasing inflation risks.
+Foreign investment in Indian bonds increased by 65% in 2026. The inclusion of Indian bonds in global indices is anticipated to be a pivotal event in 2027.
 
-rss · 路透社 Reuters · Dec 31, 18:52
+rss · 路透社 Reuters · Jan 1, 11:08
 
-**「Background on Federal Reserve Rate Hikes and Global Market Impact」** The anticipation of the Federal Reserve raising interest rates multiple times before June is a direct response to the increasing inflation risks. This expectation is significant as it has a direct impact on global financial markets and central bank policies. Historically, changes in U.S. interest rates have influenced global economies, impacting trade and affecting currencies worldwide. Studies have shown that the Federal Reserve&\#x27;s interest rate hikes can have a notable influence on global markets, including the Russian market, demonstrating the widespread reach of such policy decisions.
+**「Background on Foreign Investment Surge in Indian Bonds」** In 2026, foreign investment in Indian government bonds experienced a significant surge, with an increase of 65%. This surge was attributed to tax incentives introduced by the Indian government, which aimed to attract foreign capital. The inclusion of Indian government bonds in major emerging market indexes, such as the Bloomberg Global Aggregate Index, was anticipated to be a key event in 2027, further enhancing the attractiveness of Indian bonds to foreign investors.
 
-**「Impact」** This anticipation could lead to a tightening of financial conditions globally, potentially affecting bond yields and currency values.
+**「Impact」** The surge in foreign investment is expected to positively impact the Indian bond market and potentially influence global market indices.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cnbc.com/2026/09/17/fed-rate-hike-impact-globally-currency-yields.html">How the Fed rate hike could ripple across markets globally</a></li>
-<li><a href="https://www.investopedia.com/articles/investing/092415/how-us-interest-rates-move-world-economy.asp">Global Impact of U.S. Interest Rate Changes - Investopedia</a></li>
-<li><a href="https://www.e3s-conferences.org/articles/e3sconf/pdf/2024/63/e3sconf_form2024_04016.pdf">The impact of the Federal Reserve rate hike on global markets</a></li>
+<li><a href="https://www.cnbctv18.com/market/bonds/foreign-buying-of-indian-bonds-jumps-65-pc-in-2026-index-inclusion-key-for-2027-20064215.htm">Foreign buying of Indian bonds jumps 65% in 2026; index ...</a></li>
+<li><a href="https://www.cnbc.com/2026/07/16/fii-buy-india-bonds-sell-nifty.html">Foreign investors sweeten on Indian government bonds as ...</a></li>
+<li><a href="https://www.spglobal.com/en/research-insights/special-reports/india-forward/indias-growing-capital-market-promising-first-steps-to-internationalization">India’s growing capital market: Promising first steps to ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Foreign Investment`, `#Indian Bonds`, `#Market Indices`, `#Economic Growth`
+
+---
+
+<a id="item-global-market-4"></a>
+### [South Korea&\#x27;s Exports Reach Best Annual Performance in Over Half a Century](https://reut.rs/4DvupgE) ⭐️ 7.0/10
+
+South Korea&\#x27;s exports have achieved their best annual performance in over half a century, driven by the AI boom. This significant economic achievement marks a stark deviation from previous trends and has implications for global financial markets.
+
+rss · 路透社 Reuters · Jan 1, 02:20
+
+**「South Korea&\#x27;s Economic Growth and AI Influence」** South Korea&\#x27;s exceptional economic performance, marked by the best annual export results in over half a century, can be attributed to the rapid growth of the AI industry. This trend is supported by various reports and forecasts, such as the South Korea AI in Finance Market Strategic Report &amp; Forecast, which predicts a 13.9% Compound Annual Growth Rate \(CAGR\) for the AI market, reaching USD 6.9 billion by 2031. Additionally, the South Korea AI in Financial Services Market Share report indicates a significant increase in market size, projecting it to grow from USD 25.0 million in 2025 to USD 60.3 million by 2031, with a 15.80% CAGR. These figures highlight the substantial impact of AI on South Korea&\#x27;s economic landscape.
+
+**「Impact」** The strong export performance, particularly in the context of the AI boom, is expected to positively impact global financial markets by boosting investor confidence in South Korea&\#x27;s economy and potentially leading to increased investments in the technology sector.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.knowledge-sourcing.com/report/south-korea-ai-in-finance-market">South Korea AI in Finance Market : Strategic Report &amp; Forecast</a></li>
+<li><a href="https://www.kenresearch.com/south-korea-ai-in-financial-services-market">South Korea AI in Financial Services Market Share, Companies...</a></li>
+<li><a href="https://www.linkedin.com/posts/koreafintechobserver_ken-research-stated-south-koreas-ai-in-financial-activity-7407948391391019008-a_JZ">South Korea AI in Financial Services Market Outlook... | LinkedIn</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Economic Growth`, `#AI Impact`, `#Global Markets`, `#South Korea`, `#Export Data`
+
+---
+
+<a id="item-global-market-5"></a>
+### [U.S. Raises Canadian Passenger Vehicle Tariffs](https://reut.rs/3YaoFbZ) ⭐️ 7.0/10
+
+The U.S. has raised tariffs on Canadian passenger vehicles from 25% to 35%, effective immediately. This decision affects the automotive industry and could have significant economic implications for both countries.
+
+rss · 路透社 Reuters · Dec 31, 22:20
+
+**「Background on U.S.-Canada Trade Relations and CUSMA」** The United States and Canada have a long history of economic integration, which is evident in their trade relationship. The Canada-U.S.-Mexico Agreement \(CUSMA\), previously known as NAFTA, has been a cornerstone of this relationship. The agreement has facilitated trade between the three countries, including the automotive industry. The proposed tariff increase by the U.S. on Canadian passenger vehicles from 25% to 35% is a significant shift in this trade policy. It follows President Donald Trump&\#x27;s threat in August to double import duties on Canadian vehicles, auto parts, and steel. The impact of this policy change is expected to be felt across the automotive industry and potentially on the economies of both countries. The White House has yet to issue formal orders or clarify the status of existing exemptions under the CUSMA.
+
+**「Impact」** The increase in tariffs is expected to lead to higher vehicle prices in the U.S. and potentially disrupt supply chains in the automotive industry, impacting both Canadian and U.S. manufacturers.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/United_States%E2%80%93Mexico%E2%80%93Canada_Agreement">United States– Mexico – Canada Agreement - Wikipedia</a></li>
+<li><a href="https://www.britishcolumbia.ca/news-stories/canada-united-states-mexico-agreement/">Canada -United States- Mexico Agreement - Trade and Invest BC</a></li>
+<li><a href="https://www.cbc.ca/news/world/trump-tariffs-canada-us-mexico-agreement-cusma-usmca-trade-9.7004814">U . S . businesses love CUSMA . Why is Donald Trump... | CBC News</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#trade policy`, `#tariffs`, `#automotive industry`, `#U.S.-Canada relations`, `#economic impact`
+
+---
+
+<a id="item-global-market-6"></a>
+### [Market Anticipates Multiple Fed Rate Hikes](https://reut.rs/4kGBAv0) ⭐️ 7.0/10
+
+Market expectations suggest the Federal Reserve will raise interest rates three times before June, in response to increasing inflation risks.
+
+rss · 路透社 Reuters · Dec 31, 18:52
+
+**「Historical Context of Federal Reserve Rate Hikes」** The anticipation of the Federal Reserve raising interest rates is rooted in the historical pattern of the Federal Open Market Committee \(FOMC\) actions. The FOMC has a history of adjusting rates in response to economic conditions, particularly inflation. Over the years, the federal funds rate has been a key tool used by the Federal Reserve to manage inflation and stimulate or cool down the economy. Understanding this historical context is crucial in analyzing current market expectations for rate hikes. For instance, the federal funds rate history from 1990 to 2026 shows various adjustments made by the Federal Reserve in response to economic shifts, including periods of rate hikes and cuts. This history provides a framework for understanding the current market sentiment and the Federal Reserve&\#x27;s potential policy shifts.
+
+**「Impact」** This anticipation could lead to increased borrowing costs and potentially impact consumer spending and investment decisions.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/History_of_Federal_Open_Market_Committee_actions">History of Federal Open Market Committee actions - Wikipedia</a></li>
+<li><a href="https://www.forbes.com/advisor/investing/fed-funds-rate-history-1/">Federal Funds Rate History 1990 to 2026 – Forbes Advisor</a></li>
+<li><a href="https://www.bankrate.com/banking/federal-reserve/history-of-federal-funds-rate/">Federal Funds Rate History: 1980 Through The Present | Bankrate</a></li>
 
 </ul>
 </details>
@@ -161,120 +762,46 @@ rss · 路透社 Reuters · Dec 31, 18:52
 
 ---
 
-<a id="item-global-market-4"></a>
-### [South Korea&\#x27;s Exports Reach Best Annual Performance in Over Half a Century](https://reut.rs/4DvupgE) ⭐️ 7.0/10
-
-South Korea&\#x27;s exports have reached their best annual performance in over half a century, driven by the AI boom. This significant economic achievement surpasses expectations and marks a notable shift in the country&\#x27;s export landscape.
-
-rss · 路透社 Reuters · Jan 1, 02:20
-
-**「South Korea&\#x27;s Economic Growth and AI Impact」** South Korea&\#x27;s economy has experienced a significant boost, with exports achieving their best annual performance in over half a century. This surge is primarily attributed to the AI boom, which has had a profound impact on various sectors, including technology and manufacturing. The Bank of Korea has forecasted stronger GDP growth in 2026, driven by the increasing demand for semiconductors and technology components linked to AI applications. The global AI investments have directly influenced South Korea&\#x27;s economic growth, leading to a strong and better-than-expected jump in exports.
-
-**「Impact」** The strong export performance is expected to positively impact various sectors, including technology and manufacturing, potentially leading to increased growth and investment in these areas.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://economictimes.indiatimes.com/news/international/us/how-the-ai-boom-is-fueling-the-south-korean-economy-heres-the-breakdown/articleshow/128755794.cms">How AI is boosting South Korea ’ s economy : How the AI boom is...</a></li>
-<li><a href="https://startuphub.today/en/editorial/1813/global-ai-boom-powers-south-korea-s-economy-boosting-growth-forecasts">Global AI Boom Powers South Korea &#x27; s Economy , Boosting Growth...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Economic Growth`, `#AI Impact`, `#South Korea`, `#Export Performance`, `#Financial Markets`
-
----
-
-<a id="item-global-market-5"></a>
-### [U.S. Raises Canadian Passenger Vehicle Tariffs](https://reut.rs/3YaoFbZ) ⭐️ 7.0/10
-
-The U.S. has increased tariffs on Canadian passenger vehicles from 25% to 35%, significantly impacting the automotive industry and global markets. This decision deviates from expectations and could lead to severe disruptions in manufacturing across the border.
-
-rss · 路透社 Reuters · Dec 31, 22:20
-
-**「Background on U.S.-Canada Trade Relations and CUSMA」** The United States and Canada have a long-standing economic relationship, deeply integrated through trade and investment. The Canada-United States-Mexico Agreement \(CUSMA\), which replaced the North American Free Trade Agreement \(NAFTA\), entered into force on July 1, 2020. CUSMA maintains zero tariffs on most goods while updating rules on digital trade, automotive content, labor, and environment. The agreement was signed by U.S. President Donald Trump, Mexican President Enrique Peña Nieto, and Canadian Prime Minister Justin Trudeau, reflecting additional consultations. The agreement aims to support the growth of businesses in North America and govern the largest trade relationship in the continent.
-
-**「Impact」** The increase in tariffs is expected to have a concrete consequence for the automotive industry, potentially leading to higher vehicle prices and reduced sales, affecting both U.S. and Canadian manufacturers.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/United_States%E2%80%93Mexico%E2%80%93Canada_Agreement">United States–Mexico–Canada Agreement - Wikipedia United States-Mexico-Canada Agreement U.S. – Mexico – Canada Agreement (USMCA) | U.S. Customs and ... Canada-United States-Mexico Agreement (CUSMA) The Secretariat - GAC</a></li>
-<li><a href="https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/index.aspx?lang=eng">The Canada-United States-Mexico Agreement (CUSMA)</a></li>
-<li><a href="https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/related-texts-textes-connexes.aspx?lang=eng">The CUSMA agreement and related texts - Affaires mondiales Canada</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#trade policy`, `#tariffs`, `#automotive industry`, `#global markets`, `#U.S.-Canada relations`
-
----
-
-<a id="item-global-market-6"></a>
+<a id="item-global-market-7"></a>
 ### [Federal Reserve Injects $20.5B into Repo Facility](https://reut.rs/4gxClE8) ⭐️ 7.0/10
 
-The Federal Reserve has injected $20.5 billion into the repo facility ahead of the year-end. This action, aimed at managing liquidity, could potentially impact financial markets and central bank operations.
+The Federal Reserve has injected $20.5 billion into the repo facility ahead of the year-end, indicating efforts to manage liquidity in the market.
 
 rss · 路透社 Reuters · Dec 31, 16:45
 
-**「Background on Federal Reserve&\#x27;s Repo Facility Injection」** The Federal Reserve&\#x27;s decision to inject $20.5 billion into the repo facility ahead of the year-end is part of its liquidity management efforts. This action is significant as it indicates the Federal Reserve&\#x27;s ongoing efforts to maintain stability in the financial markets. The repo facility is a tool used by the Federal Reserve to provide short-term funding to financial institutions, and the injection of funds can help ensure that there is sufficient liquidity in the market. This move is in line with the Federal Reserve&\#x27;s historical approach to managing liquidity, particularly during periods of market stress or uncertainty.
+**「Background on Federal Reserve&\#x27;s Repo Facility Injection」** The Federal Reserve&\#x27;s decision to inject $20.5 billion into the repo facility ahead of the year-end is part of its liquidity management efforts. This action is significant as it indicates the central bank&\#x27;s efforts to maintain stability in the financial markets. The repo facility is a tool used by the Federal Reserve to provide short-term funding to financial institutions, and the injection of funds is a response to any potential liquidity shortages. This move follows a period of increased market volatility and is seen as a proactive measure to ensure the smooth functioning of the financial system.
 
-**「Impact」** The injection of $20.5 billion into the repo facility is expected to enhance liquidity in the financial markets, potentially influencing market operations and central bank policies.
+**「Impact」** This action is expected to support market liquidity and potentially influence short-term interest rates.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.hstong.com/news/detail/21072906000110340">美 联 储 决议：经济已朝缩减QE... | 华盛通</a></li>
 <li><a href="https://www.chaincatcher.com/article/2217634">Arthur Hayes... - ChainCatcher</a></li>
+<li><a href="https://www.hstong.com/news/detail/21072906000110340">美 联 储 决议：经济已朝缩减QE... | 华盛通</a></li>
 <li><a href="https://news.qq.com/rain/a/20250827A058CP00?suid=&amp;media_id=">美 联 储 隔夜逆 回 购 工 具 几近枯竭 短期利率控制能力或承压_腾讯新闻</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Federal Reserve`, `#Repo Facility`, `#Liquidity Management`, `#Monetary Policy`, `#Market Operations`
-
----
-
-<a id="item-global-market-7"></a>
-### [India&\#x27;s Bond Market Suffers Worst Year Since 2022](https://reut.rs/4gxwezG) ⭐️ 7.0/10
-
-Indian bonds have experienced their worst year since 2022, primarily due to the impact of oil shocks and recent interest rate hikes. This situation has been influenced by significant economic factors affecting the financial market.
-
-rss · 路透社 Reuters · Dec 31, 15:41
-
-**「Background on Indian Bond Market」** The Indian bond market has been significantly affected by two major economic factors: oil shocks and rate hikes. Historically, Indian bonds have been particularly vulnerable to energy shocks, as highlighted by a Bloomberg report, which notes that they are among the most vulnerable in emerging Asia. This vulnerability is due to the significant impact of oil price surges on the Indian economy. Additionally, the Reserve Bank of India \(RBI\) has implemented a series of rate hikes, with one notable instance being a 50 basis point increase, which led to a rise in yields on India&\#x27;s 10-year bonds. These rate hikes are part of a broader monetary policy aimed at controlling inflation and stabilizing the economy. The impact of these factors on the Indian bond market has been substantial, with the 10-year bond yield experiencing its biggest weekly jump in 15 weeks due to the oil shock, as reported by Economic Times. Furthermore, the relationship between the US Federal Reserve&\#x27;s rate decisions and the Indian bond market has been a point of interest, with Fed rate hikes potentially exerting upward pressure on Indian government bond yields and diminishing foreign appetite for rupee-denominated debt.
-
-**「Impact」** The poor performance of Indian bonds has had a notable impact on the financial market, reflecting the broader economic challenges posed by oil shocks and rate hikes.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.bloomberg.com/news/articles/2022-03-09/cash-dominates-india-playbooks-as-markets-recoil-from-oil-shock?leadSource=uverify+wall">Cash Dominates India Playbooks as Markets Recoil From Oil Shock</a></li>
-<li><a href="https://economictimes.indiatimes.com/markets/bonds/india-10-year-yield-posts-biggest-weekly-jump-in-15-weeks-on-oil-shock/articleshow/129701622.cms">India 10-year yield posts biggest weekly jump in 15 weeks on oil shock</a></li>
-<li><a href="https://www.researchgate.net/publication/374750315_The_pass-through_effects_of_oil_price_shocks_on_sovereign_credit_risks_of_GCC_countries_Evidence_from_the_TVP-SVAR-SV_framework">The pass‐through effects of oil price shocks on sovereign credit risks...</a></li>
-<li><a href="https://economictimes.indiatimes.com/news/newsblogs/rbi-mpc-policy-august-2022-live-news-monetary-policy-shaktikanta-das-latest-updates-5-aug-2022/liveblog/93358376.cms">RBI Monetary Policy Highlights: 50 bps rate hike has become a new...</a></li>
-<li><a href="https://www.kotak.bank.in/en/stories-in-focus/investment/us-fed-rate-hikes-impact-indian-borrowers.html">Us Fed Rate Hikes Impact Indian Borrowers- Kotak Mahindra Bank</a></li>
-<li><a href="https://www.gripinvest.in/bonds/how-us-fed-rate-decisions-affect-indian-bonds">US Fed Rate Decisions and Indian Bonds : Impact in 2026</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Indian bonds`, `#Oil shock`, `#Rate hikes`, `#Financial market`, `#Economic impact`
+**Tags**: `#Federal Reserve`, `#Repo Facility`, `#Liquidity Management`, `#Market News`, `#Central Bank`
 
 ---
 
 <a id="item-global-market-8"></a>
 ### [US Dollar&\#x27;s Best Annual Performance Since 2015](https://reut.rs/3WhK7v8) ⭐️ 7.0/10
 
-The US dollar is on track to achieve its best annual performance since 2015, as reported by Reuters. This development is significant for those tracking global financial markets and currency movements.
+The US dollar is on track to achieve its best annual performance since 2015, according to Reuters. This development is significant for global financial markets.
 
 rss · 路透社 Reuters · Dec 31, 15:41
 
-**「Background on US Dollar&\#x27;s Strong Performance」** The US dollar&\#x27;s strong performance in 2026 has been attributed to various factors, including the anticipation of Federal Reserve rate hikes and concerns over inflation. This trend has been building throughout the year, with the dollar showing significant gains against major currencies such as the yen. The last time the US dollar achieved such a strong annual performance was in 2015, indicating a notable shift in the global financial landscape.
+**「Background on US Dollar&\#x27;s Strong Performance」** The US dollar&\#x27;s potential for its best annual performance since 2015 can be attributed to several factors. The US economy has shown relative strength, and expectations of higher interest rates have contributed to the dollar&\#x27;s resilience. This trend has been evident throughout the year, with the US Dollar Index gaining approximately 8% as of December 23, positioning it for a strong annual performance. Additionally, the dollar&\#x27;s strength has been reflected in the Euro&\#x27;s annual loss against the USD, which stands at 9.2%, the worst since 2015.
 
-**「Impact」** This strong performance of the US dollar could have implications for global currency values and investment strategies, particularly for those with exposure to the USD or affected by currency fluctuations.
+**「Impact」** This strong performance of the US dollar could have a notable impact on various financial assets, influencing currency values and investment strategies worldwide.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9">Dollar on Track for Best Year Since 2015 - The Wall Street ...</a></li>
-<li><a href="https://finance.yahoo.com/markets/currencies/article/the-mighty-ai-dollar-is-nearing-its-best-year-since-2015-023921770.html?fr=sycsrp_catchall">The mighty &#x27;AI dollar&#x27; is nearing its best year since 2015</a></li>
-<li><a href="https://www.globalbankingandfinance.com/dollar-heads-best-year-since-2015/">Dollar Set for Best Year Since 2015 as Fed Weighs Rate Hikes</a></li>
+<li><a href="https://www.tradingview.com/symbols/TVC-DXY/">DXY — U . S . Dollar Index Chart — TradingView</a></li>
+<li><a href="https://www.gtcfx.com/tr/gtc-news/market-daily-updates/euro-headed-for-92-annual-loss-against-us-dollar-worst-since-2015">Euro Faces 9.2% Annual Loss Against USD , Worst Since 2015</a></li>
+<li><a href="https://dinarrecaps.com/our-blog/beyond-currency-a-strong-dollar-today-a-weaker-dollar-tomorrow">Beyond Currency: A Strong Dollar Today... — Dinar Recaps</a></li>
 
 </ul>
 </details>
@@ -286,325 +813,80 @@ rss · 路透社 Reuters · Dec 31, 15:41
 <a id="item-global-market-9"></a>
 ### [中国撤销受调查政治局委员的全国人大职务](https://reut.rs/4uwCs8Y) ⭐️ 7.0/10
 
-China strips Politburo member under investigation of parliamentary post.
+China removes a Politburo member under investigation from his parliamentary post.
 
 rss · 路透社 Reuters · Dec 31, 14:53
 
-**Tags**: `#China`, `#Political`, `#Investigation`, `#Global Markets`, `#Central Bank`
+**Tags**: `#China`, `#Political Scandal`, `#Central Bank`, `#Geopolitical Events`, `#Financial Markets`
 
 ---
 
 <a id="item-global-market-10"></a>
-### [China Country Garden Suspends Over 12B USD Offshore Debt Payments](https://reut.rs/4m7KfaY) ⭐️ 7.0/10
+### [India&\#x27;s Petronet Extends Force Majeure on LNG Supplies](https://reut.rs/4AORpoc) ⭐️ 7.0/10
 
-China&\#x27;s Country Garden has suspended payments on over 12 billion USD of its offshore debt. This action affects the company&\#x27;s ability to meet its financial obligations and has implications for global financial markets.
+India&\#x27;s Petronet has extended its force majeure declaration on liquefied natural gas \(LNG\) supplies due to ongoing disruptions from Qatar. This decision affects the global LNG market and could lead to supply shortages and price increases.
 
-rss · 路透社 Reuters · Dec 31, 13:49
+rss · 路透社 Reuters · Dec 31, 14:53
 
-**「Background on Country Garden&\#x27;s Financial Situation」** Country Garden, a major Chinese property developer, has been facing financial difficulties. In July 2024, the Hong Kong High Court postponed the hearing of Country Garden&\#x27;s liquidation petition to January 20, 2025, to allow the company time to finalize its offshore debt restructuring plan. The company presented a proposal to its offshore creditors aimed at reducing $11.6 billion in debt. As of January 8, 2026, Country Garden&\#x27;s USD17.7 billion offshore debt restructuring took effect, marking one of the largest Chinese restructurings in terms of offshore debt size and creditor diversity. This background information provides context for the recent news of Country Garden suspending payments on over $12 billion of its offshore debt.
+**「Background on Qatar&\#x27;s LNG Supply Disruption」** The ongoing disruption in液化天然气 \(LNG\) supplies from Qatar has been a result of the temporary suspension of natural gas exports. This suspension followed the shutdown of the Strait of Hormuz, which was caused by escalating tensions involving Iran, Israel, and the United States. The closure of the Strait of Hormuz has heightened fears of supply disruptions in global energy markets. Additionally, the outage has led to significant increases in European gas prices and has impacted global LNG markets, embedding a deeper geopolitical premium into the LNG markets and heightening competition for cargoes. Qatar has also declared force majeure on all LNG exports, further impacting global supply.
 
-**「Impact」** The suspension of debt payments by Country Garden is likely to lead to increased volatility in financial markets, particularly in the offshore debt market, as investors reassess the creditworthiness of the company and its impact on the broader Chinese real estate sector.
+**「Impact」** The extension of the force majeure by Petronet is expected to impact the global LNG market, potentially leading to increased prices and supply chain disruptions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Country_Garden">Country Garden - Wikipedia</a></li>
-<li><a href="https://www.reuters.com/markets/asia/chinas-country-garden-suspends-offshore-debt-payments-amid-liquidity-crunch-2026-12-31/">China&#x27;s Country Garden suspends payments on more than $12 ...</a></li>
-<li><a href="https://law.asia/country-garden-debt-restructuring/">Firms act on Country Garden’s USD17.7bn debt restructuring</a></li>
+<li><a href="https://www.nation.com.pk/05-Mar-2026/hormuz-closure-halts-qatar-s-lng-exports-stirring-global-energy-concerns">Hormuz closure halts Qatar’s LNG exports , stirring global energy ...</a></li>
+<li><a href="https://oilprice.com/Energy/Natural-Gas/Qatars-LNG-Blackout-Just-Broke-the-Global-Gas-Market.html">Qatar’s LNG Blackout Just Broke the Global Gas Market | OilPrice.com</a></li>
+<li><a href="https://www.linkedin.com/posts/discovery-alert-australia_qatar-declares-force-majeure-on-all-lng-exports-activity-7435717274235432960-11tr">Qatar declares force majeure on LNG exports , impacting global supply</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#China`, `#Debt Crisis`, `#Financial Market`, `#Corporate News`, `#Offshore Debt`
+**Tags**: `#Energy Market`, `#LNG Supply`, `#Commodity Prices`, `#Petronet`, `#Qatar`
 
 ---
 
 <a id="item-global-market-11"></a>
-### [China&\#x27;s Yuan Currency Basket Adjustment in 2027](https://reut.rs/3WeLZor) ⭐️ 7.0/10
+### [BYD Sets New Sales Record in 2026](https://m.weibo.cn/detail/5382604012653379) ⭐️ 7.0/10
 
-China has announced plans to adjust the yuan currency basket in 2027, with a significant change being the increase in the euro&\#x27;s weighting, surpassing that of the US dollar. This adjustment is expected to have notable implications for global financial markets, particularly for currency tracking and central bank policies.
+BYD has achieved a new sales record of over 4.6 million vehicles in 2026, marking a significant increase in overseas sales, which reached 1.85 million units, a growth of 76.5% year-on-year.
 
-rss · 路透社 Reuters · Dec 31, 10:21
+telegram · zaihuapd · Jan 1, 11:44
 
-**「Background on Yuan Currency Basket Adjustment」** The Chinese yuan currency basket, which is used to assess the value and performance of the yuan against a range of trading partners, has been adjusted periodically. The upcoming adjustment in 2027, where the euro&\#x27;s weighting is set to increase above that of the US dollar, reflects a significant shift in China&\#x27;s foreign exchange policy. This adjustment is expected to have implications for global financial markets, particularly for those tracking currencies and central bank policies.
+**「Background on BYD&\#x27;s 2026 Sales Performance」** BYD, a leading manufacturer in the global automotive industry, has been experiencing significant growth in its sales, particularly in the overseas market. In 2026, BYD achieved a new sales record of over 4.6 million vehicles, marking a 0.073% increase from the previous year. This growth is attributed to the strong performance of its overseas sales, which reached 1.852 million units, a 76.5% increase year-on-year. This substantial growth in overseas sales is a testament to BYD&\#x27;s expanding global presence and its ability to capture a larger market share in new energy vehicles. The company has been actively expanding its overseas sales targets, with its full-year 2026 overseas sales target raised to 1.5 million units. BYD Auto, which has been producing vehicles without internal combustion engines since March 2022, has become the largest automobile manufacturer in China by annual sales.
 
-**「Impact」** The increase in the euro&\#x27;s weighting in the yuan currency basket is likely to strengthen the euro against the US dollar, potentially affecting global currency exchange rates and international trade dynamics.
+**「Impact」** This substantial growth in overseas sales for BYD is expected to have a positive impact on the global automotive industry, particularly in the new energy vehicle sector.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment">China to raise euro weighting in yuan basket in 2027 | The ...</a></li>
-<li><a href="https://www.techflowpost.com/en-US/newsletter/151888/cfets-yuan-basket-2027-euro-weight-overtakes-us-dollar">CFETS RMB currency basket adjusts weights for 2027, with the ...</a></li>
-<li><a href="https://minutemirror.com.pk/chinas-2027-currency-shift-puts-euro-ahead-of-us-dollar-681959/">China’s 2027 currency shift puts Euro ahead of US Dollar</a></li>
+<li><a href="https://en.wikipedia.org/wiki/BYD_Company">BYD Company - Wikipedia</a></li>
+<li><a href="https://cnevpost.com/2027/01/01/byd-sales-dec-2026/">BYD sells 483,860 NEVs in December, full-year 2026 sales flat</a></li>
+<li><a href="https://tridenstechnology.com/byd-sales-statistics/">BYD Sales by Model and Country Statistics (Jul 2026 ) - Tridens</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Currency Adjustment`, `#Yuan Currency Basket`, `#Euro`, `#US Dollar`, `#Central Bank Policy`
-
----
-
-<a id="item-global-market-12"></a>
-### [China Passes Financial Sector Law](https://reut.rs/4lz0Hkk) ⭐️ 7.0/10
-
-China has passed a new financial sector law designed to enhance oversight and investor protection. The law aims to tighten regulatory measures across the financial industry.
-
-rss · 路透社 Reuters · Dec 31, 09:02
-
-**「Background on China&\#x27;s Financial Sector Law」** China&\#x27;s financial sector has undergone significant development over the past few decades, supported by a deepening of the financial system. This growth has been extraordinary, but it has also brought challenges in terms of consolidating these gains and ensuring effective oversight. The China Securities Regulatory Commission, a government agency under the State Council, is responsible for regulating the securities industry in China. The recent passage of a financial sector law is a significant step towards tightening oversight and protecting investors, reflecting the ongoing efforts to strengthen the regulatory framework and ensure stability in the financial markets.
-
-**「Impact」** The implementation of this law is expected to strengthen market oversight and improve investor confidence in China&\#x27;s financial markets.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/China_Securities_Regulatory_Commission">China Securities Regulatory Commission - Wikipedia</a></li>
-<li><a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099062725161051554">People&#x27;s Republic of China - Financial Sector Assessment</a></li>
-<li><a href="https://conventuslaw.com/report/china-financial-technology-and-regulations-monthly/">China Financial Technology And Regulations... - Conventus Law</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Financial Regulation`, `#Investor Protection`, `#China`, `#Legal Update`, `#Market Oversight`
-
----
-
-<a id="item-global-market-13"></a>
-### [Hormuz Strait Tanker Incident](https://reut.rs/3YWOuwk) ⭐️ 7.0/10
-
-Seven oil tankers caught fire in the Hormuz Strait after hitting naval mines, potentially impacting global oil markets and geopolitical relations.
-
-rss · 路透社 Reuters · Dec 31, 07:41
-
-**「Background on the Strait of Hormuz」** The Strait of Hormuz is a strategically important waterway located between Iran, Oman, and the United Arab Emirates. It serves as the only sea channel linking the oil-rich Persian Gulf with the Gulf of Oman and the Arabian Sea. This makes it a critical oil transit choke point, as highlighted by the International Energy Agency. The strait&\#x27;s importance in global oil markets is underscored by its role as a key conduit for oil exports from the Middle East.
-
-**「Impact」** The incident led to a more than 5% increase in oil prices on the last trading day of 2026, as markets reacted to the potential disruption in oil supply.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.britannica.com/place/Strait-of-Hormuz">Strait of Hormuz | Map, Importance , Conflict and Closure... | Britannica</a></li>
-<li><a href="https://www.cfr.org/articles/strait-hormuz-us-iran-maritime-flash-point">The Strait of Hormuz : A U.S.-Iran Maritime Flash Point | Council on...</a></li>
-<li><a href="https://www.thoughtco.com/strait-of-hormuz-1435398">thoughtco.com/ strait -of- hormuz -1435398</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical Event`, `#Oil Market`, `#Hormuz Strait`, `#Tanker Incident`
-
----
-
-<a id="item-global-market-14"></a>
-### [Oil Prices Surge Amid Geopolitical Tensions](https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html) ⭐️ 7.0/10
-
-Oil prices surged more than 5% on the final trading day of 2026, driven by geopolitical tensions and military actions. The U.S. strike on Cuba, tanker attacks on the Strait of Hormuz, and Yemen&\#x27;s Houthis&\#x27; strikes on Saudi energy facilities contributed to the rise. Brent crude oil prices increased by $4.70, reaching $89.02 a barrel.
-
-rss · OilPrice · Dec 31, 11:12
-
-**「Geopolitical Events and Oil Price Volatility」** The recent surge in oil prices is a result of heightened geopolitical tensions and military actions. The U.S. strike on Cuba, tanker attacks in the Strait of Hormuz, and Houthi strikes on Saudi energy facilities have all contributed to the volatility in the oil market. These events have raised concerns about global oil supply and have led to speculation on potential future military actions, particularly against Iran. The situation is further complicated by the unpredictable nature of geopolitical events and their direct impact on oil prices.
-
-**「Impact」** The surge in oil prices is expected to have a significant impact on global financial markets, potentially leading to increased inflation and higher costs for consumers and businesses.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.usatoday.com/story/money/2026/12/28/us-invasion-cuba-gas-prices/93395499007/">Will US strikes on Cuba raise gas prices? Experts weigh in</a></li>
-<li><a href="https://finance.yahoo.com/energy/articles/us-attack-cuba-raise-oil-130100915.html?fr=sycsrp_catchall">Would a US Attack on Cuba Raise Oil Prices? Everything To Know</a></li>
-<li><a href="https://www.forbes.com/sites/frankahrens/2026/12/30/us-strike-on-cuba-4-data-signals-for-oil-and-shipping-risk/">U.S. Strike On Cuba: 4 Data Signals For Oil And Shipping Risk</a></li>
-<li><a href="https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html?fr=sycsrp_catchall">Oil prices dip despite Gulf tanker attacks - Yahoo Finance</a></li>
-<li><a href="https://www.reuters.com/graphics/IRAN-CRISIS/OIL-LNG/mopaokxlypa/">How the Strait of Hormuz closure affects global oil supply</a></li>
-<li><a href="https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/">Oil prices dip despite Gulf tanker attacks | Reuters</a></li>
-<li><a href="https://finance.yahoo.com/energy/articles/oil-prices-surge-houthi-strikes-111355373.html">Oil prices surge after Houthi strikes on Saudi energy facilities</a></li>
-<li><a href="https://www.theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise">Yemen ’s Houthis say Saudi strike kills at least 19 at... | The Guardian</a></li>
-<li><a href="https://oilprice.com/Energy/Energy-General/The-Yemen-War-An-Underestimated-Risk-For-Oil-Prices.html">The Yemen War: An Underestimated Risk For Oil Prices | OilPrice .com</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Geopolitical Events`, `#Oil Prices`, `#Market Tensions`, `#Military Actions`, `#Financial Markets`
-
----
-
-<a id="item-global-market-15"></a>
-### [Europe’s New Russia Sanctions Reveal a Deeper Security Fear](https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html) ⭐️ 7.0/10
-
-Analysis of Europe&\#x27;s new Russia sanctions, highlighting deeper security fears and the response of the &\#x27;Five Eyes&\#x27; security collective and the EU.
-
-rss · OilPrice · Dec 31, 10:36
-
-**Tags**: `#Geopolitical Events`, `#Financial Markets`, `#Security Policies`, `#Russia Sanctions`, `#Global Powers`
+**Tags**: `#Automotive Industry`, `#Sales Growth`, `#BYD`, `#Global Market`, `#New Energy Vehicles`
 
 ---
 
 ## AI Frontier
 
 <a id="item-ai-frontier-1"></a>
-### [Grok 5 AI Model Update](https://spacexsi.com/news/grok-5) ⭐️ 8.0/10
+### [River-1-Base: 2.66T-parameter open-weight model release](https://river.ai/river-1-base) ⭐️ 9.0/10
 
-SpaceX Super Intelligence has announced Grok 5, a 1.8 trillion parameter model, which demonstrates significant improvements in training speed and flexibility compared to its predecessor, Grok 4.5. Grok 5 is the first model using SpaceX&\#x27;s new C++ stack and was trained on 220,000 NVIDIA GPUs in 11 days, showcasing a median rack power usage of 86% during training.
-
-hackernews · jdoliner · Dec 31, 20:43 · [Discussion](https://news.ycombinator.com/item?id=51138528)
-
-**「Grok 5 Model Background」** Grok 5 is a significant update to the Grok model series, which has been developed by SpaceX Super Intelligence. The Grok series of models are known for their application in natural language processing and conversational AI. Grok 5, with its 1.8 trillion parameters, represents a substantial increase in scale compared to its predecessor, Grok 4.5. This new model is designed to offer improved training speed and flexibility, which are crucial for advancing the capabilities of AI in understanding and generating human-like text. The development of Grok 5 is a testament to the ongoing progress in AI research, particularly in the area of transformer models, which are at the heart of many modern AI applications.
-
-**「Impact on Developers and Researchers」** The release of Grok 5, with its significant improvements in training speed and flexibility, offers developers and researchers a more efficient tool for model training. This advancement allows for quicker iteration and experimentation, potentially leading to faster development of new AI applications and solutions.
-
-**「Community Discussion」** Community members have highlighted the impressive training speed improvements of Grok 5, with one user noting that it trained about 20x faster than Grok 4.5. There is also discussion about the potential implications of these speed improvements for the AI industry, with some speculating that it could lead to any firm with sufficient resources being able to train models much faster.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Grok_%28chatbot%29">Grok (chatbot) - Wikipedia</a></li>
-<li><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Grok 5 and River-1-Base | Simon Willison’s Weblog</a></li>
-<li><a href="https://artificialanalysis.ai/models/grok-5">Grok 5 Models - Intelligence , Performance &amp; Price... | Artificial Analysis</a></li>
-<li><a href="https://artificialanalysis.ai/articles/grok-5">Grok 5 scores 60 on the Artificial Analysis... | Artificial Analysis</a></li>
-<li><a href="https://www.researchgate.net/publication/400355020_The_effect_of_AI-based_instruction_on_vocabulary_retention_and_learner_motivation_in_higher_education">(PDF) The effect of AI -based instruction on vocabulary retention and...</a></li>
-<li><a href="https://wireunwired.com/google-deep-learning-authority-dustin-tran-joins-elon-musks-xai-ushering-in-new-era-for-grok-5/">Google Deep Learning Authority Dustin Tran... - WireUnwired Research</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Model Update`, `#Training Speed`, `#Model Flexibility`, `#AI Research`, `#AI Infrastructure`
-
----
-
-<a id="item-ai-frontier-2"></a>
-### [River AI&\#x27;s 2.66T-parameter Open-Weight Model](https://river.ai/river-1-base) ⭐️ 7.0/10
-
-River AI has introduced a 2.66T-parameter open-weight model, which has sparked discussions about its economic implications and potential impact on the AI industry. The model&\#x27;s significant parameter count is a notable technical detail, and its implications for the economics of building frontier models are a subject of interest.
+River AI has released River-1-Base, a 2.66T-parameter open-weight model, marking a significant advancement in the field of AI. This model, built by a team of four in approximately 60 days, is available on Hugging Face under an open weight license.
 
 hackernews · jasondavies · Dec 31, 18:35 · [Discussion](https://news.ycombinator.com/item?id=51136885)
 
-**「Prerequisite Concepts in AI Research and Infrastructure」** The development and deployment of large language models \(LLMs\) have significantly impacted the field of artificial intelligence. These models, such as GPT-2 and others, have transformed the way people interact with computers, moving from code-based interfaces to text and speech. The societal impacts of large, general language models are significant, with applications ranging from AI writing assistants to broader implications for policy and economy. The interpretability of these models is also a critical area of research, as it can lead to safer and more reliable AI systems. This context is crucial for understanding the introduction of River AI&\#x27;s 2.66T-parameter open-weight model and its potential economic implications.
+**「Background on River-1-Base」** River-1-Base is a significant development in the field of AI, as it represents the release of a 2.66T-parameter open-weight model. This model was built by a team of four individuals in approximately 60 days using NVIDIA GB300 GPUs. The training process for this model consumed roughly 1.38M GB300 GPU-hours, which translates to an estimated cost of around $7.5 million. River-1-Base is notable for its large parameter count and the transparency provided regarding its training process and costs.
 
-**「Impact on AI Industry」** The introduction of the 2.66T-parameter open-weight model by River AI could lead to a shift in the economics of building frontier models. The ability to train such large models with a smaller team and in a shorter timeframe may reduce the infrastructure budget required, potentially democratizing access to advanced AI capabilities. This could have significant implications for developers and researchers looking to create and deploy large-scale AI models.
-
-**「Community Discussion」** The community is particularly interested in the economic implications of the model. One user expressed curiosity about whether the model changes the economics of building frontier models by shifting the bottleneck from training to inference. Another user noted that River AI&\#x27;s announcement of roughly $1B in revenue raises questions about the competitive landscape in the AI industry. There is also a discussion about the company&\#x27;s relatively new presence in the AI space and the release of such a large model.
+**「Impact」** The release of River-1-Base is expected to have a concrete impact on AI research and development, providing a new benchmark for large language models and potentially influencing future model designs.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.bis.org/publications/aer-2024/artificial-intelligence-economy-implications-central-banks">III. Artificial intelligence and the economy : implications for central banks</a></li>
-<li><a href="https://openai.com/index/better-language-models/">Better language models and their implications | OpenAI</a></li>
-<li><a href="https://www.anthropic.com/research/mapping-mind-language-model">Mapping the mind of a large language model \ Anthropic</a></li>
-<li><a href="https://news.ycombinator.com/item?id=51136885">River-1-Base: 2 . 66 T - parameter open - weight model | Hacker News</a></li>
-<li><a href="https://intl.cloud.baidu.com/en/article/9568589">Trillion- Parameter Open Model Refreshes Agent Benchmarks: Long...</a></li>
-<li><a href="https://www.forbes.com/sites/geruiwang/2026/07/27/why-kimi-k3-signals-a-convergence-toward-open-weight-models/">Why Kimi K3 Signals A Convergence Toward Open - Weight Models</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Research`, `#AI Infrastructure`, `#Large Language Models`, `#OpenAI`
-
----
-
-<a id="item-ai-frontier-3"></a>
-### [AI Audits in Scientific Papers: Challenges and Ethical Considerations](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) ⭐️ 7.0/10
-
-The use of AI in auditing scientific papers has sparked a debate on the challenges and ethical considerations in academic research. Concerns have been raised about the reliability of AI audits and their impact on the integrity of scientific publications.
-
-hackernews · EA-3167 · Dec 31, 22:05 · [Discussion](https://news.ycombinator.com/item?id=51139415)
-
-**「Ethical Considerations and Challenges in AI Audits」** The use of AI in auditing scientific papers has raised significant ethical considerations and challenges. These include the potential for bias within AI-driven language models, such as GPT-3, which can threaten the integrity of science. Additionally, there are concerns about the operational parameters of decision-making algorithms and AI systems, which can lead to common ethical challenges. These challenges are particularly relevant when it comes to conceptual verification pipelines, as they do not assign error probabilities to science or mathematics, raising questions about the reliability of AI audits in the scientific community.
-
-**「Consequences for Scientific Integrity」** The use of AI in auditing scientific papers has the potential to significantly impact scientific integrity by enabling the detection of errors and inconsistencies at scale. This can lead to a more rigorous and reliable body of scientific research, ultimately enhancing public trust in scientific findings.
-
-**「Community Discussion」** Community discussions highlight the nuanced views on AI audits. Some argue that AI should be a tool for experts to identify potential errors, while others express concerns about the reproducibility of research and the potential for AI to be misused in academic publishing.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.coe.int/en/web/human-rights-and-biomedicine/common-ethical-challenges-in-ai">Common ethical challenges in AI - Human Rights and Biomedicine</a></li>
-<li><a href="https://keldefrawy.github.io/rd-ratchet/ai-audits-scientific-record/">When AI Audits What Science Takes for Granted | Karim Eldefrawy</a></li>
-<li><a href="https://informationmatters.org/2023/03/chatgpt-and-ai-written-research-papers-ethical-considerations-for-scholarly-publishing/">ChatGPT and AI -Written Research Papers : Ethical Considerations ...</a></li>
-<li><a href="https://www.linkedin.com/pulse/how-blockchain-ai-auditing-scientific-research-lex-sokolin-91rme">How Blockchain and AI Are Auditing Scientific Research</a></li>
-<li><a href="https://energyindemand.com/2025/08/22/the-benefits-of-ai-audits-of-published-scientific-research/">The benefits of AI audits of published scientific research</a></li>
-<li><a href="https://www.thenextgentechinsider.com/posts/ai-audits-science-journals-human-oversight-involved">AI Audits Science Journals, Human... | TheNextGenTechInsider</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI in Research`, `#Scientific Integrity`, `#AI Audits`, `#Academic Publishing`, `#Research Methodology`
-
----
-
-<a id="item-ai-frontier-4"></a>
-### [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) ⭐️ 7.0/10
-
-Privacy concerns arise with Claude Desktop sharing plaintext chat titles and location data with a third-party tracker.
-
-hackernews · saaaaaam · Dec 31, 16:22 · [Discussion](https://news.ycombinator.com/item?id=51134890)
-
-**Tags**: `#AI Privacy`, `#Data Security`, `#AI Product`, `#Community Reaction`, `#AI Infrastructure`
-
----
-
-<a id="item-ai-frontier-5"></a>
-### [Home Assistant&\#x27;s Versatile Smart Home Automation](https://dr-knz.net/ha/) ⭐️ 7.0/10
-
-Home Assistant, a smart home platform, is highlighted for its innovative applications in smart home automation. Users are implementing various creative solutions, such as using air quality sensors to control air purifiers and integrating smart home devices with Apple Home, showcasing the platform&\#x27;s versatility and practical applications.
-
-hackernews · knz42 · Dec 31, 14:51 · [Discussion](https://news.ycombinator.com/item?id=51133521)
-
-**「Home Assistant&\#x27;s Evolution in Smart Home Automation」** Home Assistant, a smart home platform, has evolved to encompass a wide range of innovative applications. It allows users to integrate and control various smart home devices, offering features like presence detection, air quality monitoring, and energy management. The platform&\#x27;s versatility is further enhanced by its compatibility with a variety of third-party apps and devices, making it a comprehensive solution for smart home automation.
-
-**「Impact」** Developers and users benefit from Home Assistant&\#x27;s ability to integrate and control a wide range of smart home devices, enhancing their quality of life through features like local monitoring, control, and customization, as well as the ability to track water usage and prevent leaks.
-
-**「Community Discussion」** Community members discuss the practical applications of Home Assistant, such as using it to control air purifiers with local monitoring and repairability, and integrating various smart home devices for a seamless and customized smart home experience.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.home-assistant.io/">Home Assistant</a></li>
-<li><a href="https://blog.homeway.io/15-best-home-assistant-apps-to-make-your-smart-home-smarter/">15 Best Home Assistant Apps to Make Your Smart Home Smarter</a></li>
-<li><a href="https://www.home-assistant.io/apps/">Home Assistant Apps</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Smart Home`, `#Home Assistant`, `#AI Infrastructure`, `#Smart Home Automation`
-
----
-
-<a id="item-ai-frontier-6"></a>
-### [Unkernel: Real Linux Kernel Compiled to WebAssembly](https://simonwillison.net/2026/Dec/31/unkernel/) ⭐️ 7.0/10
-
-Unkernel is a real Linux kernel compiled to WebAssembly, offering a smaller and faster mechanism for syscalls. This project, initiated by Pooya Parsa, creator of Nitro, H3, and UnJS, has the potential to enhance AI infrastructure and server-side code. Unkernel is compatible with WebAssembly engines like Wasmtime and can be used as a robust sandbox for server-side code.
-
-rss · Simon Willison · Dec 31, 23:47
-
-**「Background on Unkernel」** Unkernel is a project that involves compiling a real Linux kernel to WebAssembly, which is a significant development in the integration of WebAssembly with the Linux kernel. This approach allows for a smaller and faster mechanism for handling syscalls, potentially offering benefits in terms of performance and efficiency. The project is led by Pooya Parsa, an experienced open-source developer known for his work on projects like Nitro, H3, and UnJS. Unkernel&\#x27;s ability to run Linux micro-VMs using WebAssembly engines like Wasmtime opens up new possibilities for server-side code and AI infrastructure, as it can be used to run full Linux machines at a lower cost, as demonstrated by its use in Cloudflare&\#x27;s Durable Objects.
-
-**「Impact on AI Infrastructure」** The introduction of unkernel, a real Linux kernel compiled to WebAssembly, offers a smaller and faster mechanism for syscalls, which could significantly enhance AI infrastructure. By providing a robust sandbox for server-side code and enabling the execution of Linux applications in the browser, unkernel could streamline the deployment and management of AI systems, potentially leading to more efficient and scalable AI solutions.
-
-**「Community Discussion」** No community comments available.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/pi0">pi0 ( Pooya Parsa ) · GitHub</a></li>
-<li><a href="https://www.youtube.com/watch?v=seLSN1i8zRw">Piecing it Together w/ Pooya Parsa - YouTube</a></li>
-<li><a href="https://unjs.pages.dev/packages/nitro/">nitro · Packages · UnJS | Create web servers that run anywhere.</a></li>
-<li><a href="https://docs.rs/wasmtime/latest/wasmtime/">wasmtime - Rust</a></li>
-<li><a href="https://github.com/bytecodealliance/wasmtime">GitHub - bytecodealliance/ wasmtime : A lightweight WebAssembly ...</a></li>
-<li><a href="https://bytecodealliance.org/articles/wasmtime-1-0-fast-safe-and-production-ready">Bytecode Alliance — Wasmtime Reaches 1.0: Fast, Safe and...</a></li>
-<li><a href="https://fervorai.dev/articles/unkernel-real-linux-in-a-browser-tab-scratch-machine-for-ai-agents/">unkernel Gives Your AI Agent a Disposable Linux Machine... | Fervor AI</a></li>
-<li><a href="https://tools.thetoolnerd.com/tool/unkernel">unkernel : Features, Pricing &amp; Alternatives — TheToolNerd</a></li>
-<li><a href="https://thetesserapress.com/articles/unkernel-real-linux-kernel-compiled-to-webassembly">Unkernel boots a real Linux kernel in WebAssembly, and AI ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#WebAssembly`, `#Linux Kernel`, `#AI Infrastructure`, `#Open Source`
-
----
-
-<a id="item-ai-frontier-7"></a>
-### [4B开源模型在图像识别任务中胜过GPT-5.4](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247975143&amp;idx=3&amp;sn=91ab83f2d96017c77305d9f12d840bc7) ⭐️ 7.0/10
-
-A new AI model, Qwen3.5-4B, has shown promise in image recognition tasks, achieving an average accuracy of 78.24% on six fine-grained visual evaluation benchmarks. This improvement is attributed to the use of a unique training method called Contrastive Vision On-Policy Distillation \(CV-OPD\), which involves a &\#x27;counter-teacher&\#x27; to enhance the model&\#x27;s performance.
-
-rss · 量子位 · Dec 31, 07:51
-
-**「Background on AI Model Training Techniques」** Visual distillation is a technique used in AI model training, particularly in the context of large language models. It involves using a &\#x27;counter-teacher&\#x27; to improve the accuracy of models in image recognition tasks. This method, known as Contrastive Vision On-Policy Distillation \(CV-OPD\), introduces a negative visual teacher to redesign the supervision signal in visual distillation. This approach has shown promise in enhancing the performance of models like Qwen3.5-4B, achieving an average accuracy of 78.24% on six fine-grained visual evaluation tasks using only 6.2K training data.
-
-**「Impact」** The development of CV-OPD could lead to more accurate and efficient image recognition models, potentially benefiting various applications such as medical imaging, autonomous vehicles, and security systems.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://lewlh.github.io/papers/2026/11/09/SpecOPD-BranchParallel-OnPolicyDistillation-SpeculativeDecoding/">lewlh.github.io/papers/2026/11/09/SpecOPD-BranchParallel...</a></li>
-<li><a href="https://www.themoonlight.io/zh/review/an-rl-view-of-opd-least-square-policy-distillation-for-sample-efficient-llm-reasoning">[论文评述] An RL View of OPD : Least Square Policy Distillation for...</a></li>
-<li><a href="https://www.chatpaper.ai/zh/dashboard/paper/4f32461a-f36c-4957-b9b1-2a3804c584c6">SAF- OPD ：面向 在 线 策 略 蒸 馏 的稳定优势融合 - 论文详情</a></li>
+<li><a href="https://huggingface.co/riverai-org/River-1-Base">riverai-org/River-1-Base · Hugging Face</a></li>
+<li><a href="https://asumetech.com/2027/01/01/river-1-base-open-weight-model-2-66-trillion-parameters/">River-1-Base: 2.66T Open-Weight Model Explained - Asumetech</a></li>
+<li><a href="https://hol.org/blog/river-1-base-open-weight">River-1-Base, a 2.66T open-weight base model from River AI</a></li>
 
 </ul>
 </details>
@@ -613,422 +895,153 @@ rss · 量子位 · Dec 31, 07:51
 
 ---
 
-<a id="item-ai-frontier-8"></a>
-### [Huawei Atlas 650E Breaks Single-Card Decoding Throughput Barrier](https://mp.weixin.qq.com/s/4dKyhn3-nrFmnqk6weLQLw) ⭐️ 7.0/10
+<a id="item-ai-frontier-2"></a>
+### [Grok 5: Enhanced Large Language Model](https://spacexsi.com/news/grok-5) ⭐️ 8.0/10
 
-Huawei&\#x27;s Atlas 650E model achieves a significant breakthrough in single-card decoding throughput, reaching 5,000 tokens per second. This improvement, compared to the previous version, represents a 61.7% increase in pure decoding throughput and a 44.6% increase in end-to-end throughput. The model is based on vLLM-Ascend v0.35.0rc POC and optimized for DeepSeek-V4.1-Flash deployment.
+SpaceX Super Intelligence has released the test version of Grok 5, a large language model featuring significant improvements in training speed and flexibility. Grok 5 is trained on 22,000 NVIDIA GPUs over 11 days and boasts a 20x faster training speed compared to its predecessor, Grok 4.5. The API price for Grok 5 is set at $2 per million input tokens, $6 per million output tokens, and $0.2 per million cache tokens, with a substantial increase in usage limits. The model is compatible with a new C++ stack and has been shown to outperform all publicly available models in SpaceX and Tesla engineering benchmarks.
 
-telegram · zaihuapd · Jan 1, 04:25
+hackernews · jdoliner · Dec 31, 20:43 · [Discussion](https://news.ycombinator.com/item?id=51138528)
 
-**「Background on Atlas 650E and DeepSeek-V4.1-Flash」** The Atlas 650E is a high-performance computing platform developed by Huawei, designed for deep learning and AI applications. It is based on the vLLM-Ascend framework, which is a community-maintained hardware plugin for vLLM on Ascend. The vLLM-Ascend project is continuously monitored for quality through Ascend CI and has various releases, including development branches for new versions. DeepSeek-V4.1-Flash is a large language model developed by DeepSeek, a Chinese AI company known for its open-weight large language models and agentic systems designed for low-cost inference and high efficiency. DeepSeek was founded in 2023 and has been offering open licenses for model parameters since January 2025.
+**「Background on Grok 5」** Grok 5 is a large language model developed by SpaceX Super Intelligence. It represents a significant advancement in the field of AI, particularly in large language models and AI infrastructure. The model is known for its improvements in training speed and flexibility, which are crucial for the development and deployment of AI-powered products. Grok 5 is built on a new C++ stack and has been trained on a large-scale infrastructure of 220,000 NVIDIA GPUs, showcasing the evolution of AI training technologies.
 
-**「Impact on Developers and Researchers」** The breakthrough in single-card decoding throughput of Huawei&\#x27;s Atlas 650E to 5,000 tokens/s significantly enhances the efficiency of large language model processing. This improvement allows developers and researchers to process more data in less time, potentially leading to faster iterations and advancements in AI research and applications.
+**「Impact」** The enhanced training speed and flexibility of Grok 5 are expected to significantly benefit developers and researchers by reducing the time and resources required to train large language models, potentially leading to more frequent updates and innovations in the AI field.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://spacexsi.com/news/grok-5">Introducing Grok 5 | SpaceX Super Intelligence</a></li>
+<li><a href="https://www.nextbigfuture.com/2026/12/all-spacex-investors-must-know-elons-grok-5-master-plan-10x-faster-c-stack.html">ALL SPACEX Investors Must Know Elon’s Grok 5 Master Plan (10x ...</a></li>
+<li><a href="https://aipolix.com/en-us/news/spacex-super-intelligence-grok-5-beta-benchmarks-pricing">SpaceX Super Intelligence details Grok 5 beta: 1.8T looped ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Research`, `#Large Language Models`, `#AI Infrastructure`, `#AI-Powered Products`
+
+---
+
+<a id="item-ai-frontier-3"></a>
+### [Unkernel: Real Linux Kernel Compiled to WebAssembly](https://simonwillison.net/2026/Dec/31/unkernel/) ⭐️ 7.0/10
+
+The &\#x27;unkernel&\#x27; project, initiated by Pooya Parsa, introduces a real Linux kernel compiled to WebAssembly, offering a smaller and faster mechanism for handling syscalls directly by the kernel running as native WASM. This project, which launched in November, is gaining attention for its potential applications in both web and server environments.
+
+rss · Simon Willison · Dec 31, 23:47
+
+**「Background on Unkernel」** Unkernel is a project that involves compiling a real Linux kernel to WebAssembly, allowing it to run in both web and server environments. This innovative approach differs from previous projects like v86, which emulated an entire computer. Unkernel is developed by Pooya Parsa, who has a strong background in open-source projects such as Nitro, H3, and UnJS. The project was launched in November and has already gained attention for its potential applications in both browser-based applications and server-side code. It is supported by a Rust and Python package called unkernel-rs, which uses Wasmtime as the WebAssembly engine. This development builds upon the growing trend of using WebAssembly for running complex software in web environments.
+
+**「Impact」** The unkernel project has the potential to revolutionize the use of WebAssembly in running Linux kernels, providing a robust sandbox for server-side code and enabling the execution of Linux-based applications directly in web browsers.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/pi0">pi0 (Pooya Parsa) · GitHub Pooya Parsa (@_pi0_) / X pi0 (Pooya Parsa) / Repositories · GitHub Proud of the constant community contributions in Nitro, H3 ... h3 - The Web Framework for Modern JavaScript Era Pooya Parsa | Unifying Web Development: Nitro and UnJS ... Vue Fes Japan 2026 - Pooya Parsa</a></li>
+<li><a href="https://x.com/_pi0_">Pooya Parsa (@_pi0_) / X</a></li>
+<li><a href="https://github.com/pi0?tab=repositories">pi0 (Pooya Parsa) / Repositories · GitHub</a></li>
+<li><a href="https://reporanking.com/repo/southpolesteve/computerplease/">southpolesteve/ computerplease : overview, stars &amp; rankings...</a></li>
+<li><a href="https://computerplease.dev/">Computer , please . — computerplease .dev</a></li>
+<li><a href="https://gotburnout.io/en/news/computerplease-lets-you-connect-to-a-cloud-linux-computer-from-3790">ComputerPlease lets you connect to a cloud Linux computer from the...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#WebAssembly`, `#Linux Kernel`, `#AI Infrastructure`, `#AI-Powered Products`
+
+---
+
+<a id="item-ai-frontier-4"></a>
+### [4B开源模型战胜GPT-5.4的秘密：引入‘反面教师’](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247975313&amp;idx=3&amp;sn=ea550caafa7f7f8b2fc61ec41d22549a) ⭐️ 7.0/10
+
+A 4B open-source model has achieved significant advancements in AI capabilities by employing a &\#x27;counter-teacher&\#x27; approach, potentially outperforming GPT-5.4. The model, Qwen3.5-4B, has seen its average accuracy on six fine-grained visual evaluation tasks improved to 78.24% using only 6.2K training data.
+
+rss · 量子位 · Jan 1, 05:01
+
+**「Background on Open-Source AI Models and Visual Distillation」** Open-source AI models have gained significant attention in the field of artificial intelligence, offering researchers and developers access to powerful tools for various applications. Visual distillation, a technique used to transfer knowledge from a large model to a smaller one, has been crucial in enhancing the performance of these models. This technique involves training a smaller model to mimic the behavior of a larger one, often resulting in improved efficiency and reduced computational requirements. The recent development of a &\#x27;counter-teacher&\#x27; approach for a 4B open-source model represents a novel advancement in this area, potentially leading to further improvements in AI capabilities.
+
+**「Impact on AI Capabilities」** The introduction of the CV-OPD framework, which utilizes a &\#x27;counter-teacher&\#x27; approach, has significantly improved the accuracy of the Qwen3.5-4B model in visual tasks. This advancement not only enhances the model&\#x27;s performance but also opens new avenues for research in AI, particularly in the field of visual蒸馏 and multi-modal learning.
 
 **「Community Discussion」** No community comments available.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/vllm-project/vllm-ascend">GitHub - vllm-project/ vllm - ascend : Community maintained hardware...</a></li>
-<li><a href="https://github.com/vllm-project/vllm-ascend/releases">Releases · vllm-project/ vllm - ascend</a></li>
-<li><a href="https://docs.vllm.ai/projects/ascend/en/latest/tutorials/models/Qwen4-35B-A3B.html">Qwen4-35B-A3B - vLLM Ascend</a></li>
-<li><a href="https://en.wikipedia.org/wiki/DeepSeek-V4.1-Flash">DeepSeek-V4.1-Flash</a></li>
-<li><a href="https://grokipedia.com/page/DeepSeek-V41-Flash">DeepSeek-V4.1-Flash</a></li>
-<li><a href="https://www.deepseek.com/en/news/deepseek-v4-1-flash/">DeepSeek | Introducing DeepSeek-V4.1-Flash: smarter, faster ...</a></li>
-<li><a href="https://news.lavx.hu/article/huawei-ascend-atlas-650e-pushes-deepseek-v4-1-flash-decode-past-5-000-tokens-s">Huawei Ascend Atlas 650E Pushes DeepSeek-V4.1-Flash Decode ...</a></li>
-<li><a href="https://www.hylikos.com/articles/huawei-ascend-atlas-650e-pushes-deepseek-decoding-past-5000-tokens-second-20270101-01">Huawei Ascend Atlas 650E pushes DeepSeek decoding past 5000 ...</a></li>
-<li><a href="https://pandaily.com/huawei-ascend-atlas-650e-deepseek-v4-1-flash-inference-optimization">Huawei Says Atlas 650E Pushes DeepSeek-V4.1-Flash Decode ...</a></li>
+<li><a href="https://www.geeksforgeeks.org/artificial-intelligence/top-10-open-source-llm-models/">Open - Source LLMs - GeeksforGeeks</a></li>
+<li><a href="https://www.datacamp.com/blog/top-open-source-llms">11 Top Open - Source LLMs for 2027 and Their Uses | DataCamp</a></li>
+<li><a href="https://universe.roboflow.com/">Roboflow Universe: Free Computer Vision Datasets and Models</a></li>
+<li><a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1744690/full">The contingent impact of artificial intelligence ... - Frontiers</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Infrastructure`, `#Large Language Models`, `#Deep Learning`, `#Benchmarking`
+**Tags**: `#AI Research`, `#AI Model Development`, `#Open Source AI`, `#AI Innovation`
+
+---
+
+<a id="item-ai-frontier-5"></a>
+### [Ant Group&\#x27;s LLaDA3.0-Live Voice AI Model](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247975313&amp;idx=1&amp;sn=dfdfc81ef09c1760e8567c1fbbaec036) ⭐️ 7.0/10
+
+Ant Group has released LLaDA3.0-Live, a voice AI model that showcases advancements in full-duplex communication and multilingual support. The model, with a total parameter of 7.9B and only activating 1.3B, achieves impressive results in full-duplex dialogue dynamic evaluation and other tasks, positioning itself as a leading open-source model in the field.
+
+rss · 量子位 · Jan 1, 05:01
+
+**「Background on LLaDA3.0-Live」** LLaDA3.0-Live is an open-source, full-duplex speech-to-speech model developed by Ant Group. It supports both Chinese and English languages and is designed to handle real-time conversations with human-like interaction. The model architecture includes a streaming audio encoder, a mixture-of-experts language backbone, and an expressive streaming audio decoder. This technology represents a significant advancement in voice AI, allowing for simultaneous listening and speaking, mimicking natural human conversation patterns.
+
+**「Impact」** The release of LLaDA3.0-Live is expected to significantly impact the development of voice AI technology, particularly in the areas of full-duplex communication and multilingual support, offering new possibilities for developers and users alike.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live">inclusionAI/ LLaDA 3 . 0 - Live · Hugging Face</a></li>
+<li><a href="https://neurohive.io/en/news/llada3-0-live-ant-group-open-full-duplex-voice-model/">LLaDA 3 . 0 - Live : Ant Group&#x27;s Open Full - Duplex Voice Model</a></li>
+<li><a href="https://arxiv.org/abs/2612.44721">[2612.44721] LLaDA 3 . 0 - Live : Listening, Speaking, and Delegating in...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Research`, `#AI Infrastructure`, `#Voice AI`, `#Model Release`
+
+---
+
+<a id="item-ai-frontier-6"></a>
+### [Huawei Atlas 650E Breaks Single-Card Decoding Throughput Barrier](https://mp.weixin.qq.com/s/4dKyhn3-nrFmnqk6weLQLw) ⭐️ 7.0/10
+
+Huawei&\#x27;s Atlas 650E model achieves a significant breakthrough in single-card decoding throughput, reaching 5,000 tokens per second with reduced latency. This improvement is achieved through optimizations on the vLLM-Ascend v0.35.0rc POC and DeepSeek-V4.1-Flash deployment, resulting in a 61.7% increase in pure decoding throughput and a 44.6% increase in end-to-end throughput compared to the previous version, vLLM-Ascend v0.34.0rc.
+
+telegram · zaihuapd · Jan 1, 04:25
+
+**「Background on Atlas 650E Performance Improvement」** The Atlas 650E by Huawei has been a key player in the AI infrastructure space. It is designed to support large language models and deep learning applications. The recent breakthrough in single-card decoding throughput, reaching 5,000 tokens/s, is a significant advancement. This improvement is attributed to the deployment and optimization of the DeepSeek-V4.1-Flash model on the Atlas 650E, which utilizes the vLLM-Ascend v0.35.0rc POC. The model&\#x27;s performance has been enhanced with optimizations, particularly in the areas of token throughput and latency reduction. This development is a testament to Huawei&\#x27;s commitment to pushing the boundaries of AI computing capabilities.
+
+**「Impact」** This advancement in the Atlas 650E model&\#x27;s performance offers developers and researchers a more efficient tool for processing large language models, potentially enabling faster and more scalable AI applications.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://docs.vllm.ai/projects/ascend/en/latest/tutorials/models/DeepSeek-V4.1-Flash.html">DeepSeek-V4.1-Flash - vLLM Ascend</a></li>
+<li><a href="https://github.com/vllm-project/vllm-ascend/issues/26650">[Feedback]: v0.35.0rc1 Release Feedback · Issue #26650 · vllm ...</a></li>
+<li><a href="https://docs.vllm.cc/projects/ascend/en/latest/tutorials/models/DeepSeek-V4-Flash.html">DeepSeek-V4-Flash - vLLM Ascend</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Infrastructure`, `#Large Language Models`, `#Model Performance`, `#Deep Learning`, `#Tech News`
 
 ---
 
 ## IT &amp; Open Source
 
 <a id="item-it-opensource-1"></a>
-### [AI-Generated Proof May Solve Part of Langlands Program](https://www.solidot.org/story?sid=86305) ⭐️ 9.0/10
+### [Firefox Gains 8 Million New Users in Europe Due to EU&\#x27;s Browser Choice Law](https://www.solidot.org/story?sid=86310) ⭐️ 7.0/10
 
-An AI-generated proof on GitHub may have resolved a significant part of the Langlands Program, a major unsolved problem in mathematics. The proof, attributed to a suspected Anthropic mathematician, has not been officially verified but has not shown any errors in initial checks.
-
-rss · Solidot · Dec 31, 10:16
-
-**「Background on the Langlands Program」** The Langlands Program is a major unsolved problem in mathematics, initiated by Robert Langlands in 1966. It is considered a grand unified theory of mathematics, aiming to connect number theory, the theory of automorphic forms, and geometry. The program has been a significant focus in modern mathematical research, with its implications reaching beyond pure mathematics to other scientific disciplines. The recent development involves an AI-generated proof on GitHub that may have resolved a significant part of the Langlands Program, which has been a subject of extensive study and conjecture.
-
-**「Impact on the Mathematical Community」** The potential resolution of the Langlands Program by an AI-generated proof could have a significant impact on the mathematical community. This breakthrough could lead to new insights and advancements in number theory, algebraic geometry, and representation theory, potentially unifying these fields in ways that were previously thought impossible.
-
-**「Community Discussion」** No community comments available.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Langlands_program">Langlands program - Wikipedia</a></li>
-<li><a href="https://en.wikiquote.org/wiki/Langlands_program">Langlands program - Wikiquote</a></li>
-<li><a href="https://mathworld.wolfram.com/LanglandsProgram.html">Langlands Program -- from Wolfram MathWorld</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Langlands_program">Langlands program - Wikipedia</a></li>
-<li><a href="https://www.quantamagazine.org/what-is-maths-mysterious-langlands-program-really-about-20260909/">What Is Math’s Mysterious Langlands Program Really About?</a></li>
-<li><a href="https://sciencereader.com/glossary/langlands-program/">Langlands Program: Mathematics&#x27; Bridge Between Worlds</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Mathematics`, `#AI in Mathematics`, `#Langlands Program`, `#Research Breakthrough`, `#Mathematical Proof`
-
----
-
-<a id="item-it-opensource-2"></a>
-### [NSA Confirms Vulnerabilities in ECC, DSA, and Diffie-Hellman Encryption](https://www.solidot.org/story?sid=86304) ⭐️ 9.0/10
-
-The National Security Agency \(NSA\) and multiple U.S. federal agencies have confirmed vulnerabilities in ECC, DSA, and Diffie-Hellman encryption technologies, urging a shift to post-quantum encryption. This includes critical weaknesses in widely used encryption technologies like DSA, Diffie-Hellman parameters, and certain ECC cryptography, which pose a significant threat to cybersecurity.
-
-rss · Solidot · Dec 31, 08:18
-
-**「Background on Post-Quantum Cryptography」** Post-quantum cryptography \(PQC\) refers to cryptographic algorithms that are designed to be secure against attacks by quantum computers. These algorithms are currently believed to be secure, although they have not been proven to withstand such attacks. The National Institute of Standards and Technology \(NIST\) has been leading the effort to develop and implement PQC standards to secure electronic information against the future threat of quantum computers. NIST has already released several PQC standards that can be implemented to secure a wide range of electronic information, including confidential email messages and e-commerce transactions.
-
-**「Impact」** Developers and organizations are advised to accelerate the transition to post-quantum encryption technologies due to the confirmed vulnerabilities in ECC, DSA, and Diffie-Hellman encryption. This action is necessary to mitigate the risks associated with the identified weaknesses in these encryption methods.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">Post-quantum cryptography - Wikipedia</a></li>
-<li><a href="https://csrc.nist.gov/projects/post-quantum-cryptography">Post-Quantum Cryptography | CSRC</a></li>
-<li><a href="https://www.nist.gov/pqc">Post-quantum cryptography | NIST</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Cybersecurity`, `#Encryption`, `#Vulnerability`, `#Post-Quantum Cryptography`, `#Technology`
-
----
-
-<a id="item-it-opensource-3"></a>
-### [Firefox Gains 8 Million New Users in Europe](https://www.solidot.org/story?sid=86310) ⭐️ 7.0/10
-
-Mozilla has gained over 8 million new users in Europe due to the EU&\#x27;s Digital Markets Act, which mandates Apple and Google to display a browser choice screen for EU users starting in 2024. This law has significantly boosted Firefox&\#x27;s user base and revenue.
+Mozilla&\#x27;s Firefox browser has gained over 8 million new users in Europe, attributed to the European Union&\#x27;s Digital Markets Act \(DMA\). The DMA requires Apple and Google to display a browser choice screen to EU users, allowing them to select non-platform default browsers, starting from 2024. This has led to an increase in Firefox&\#x27;s market share in the region.
 
 rss · Solidot · Dec 31, 14:45
 
-**「Background on the Digital Markets Act」** The Digital Markets Act \(DMA\) is a regulatory framework introduced by the European Union to address the market power of large technology companies. It aims to promote fair competition and innovation in the digital market by imposing specific obligations on &\#x27;gatekeepers&\#x27;, which are defined as large digital platforms providing core platform services such as online search engines, app stores, and messaging services. The DMA requires these gatekeepers to provide a browser choice screen to EU users, allowing them to select a non-platform default browser, which is a significant change that has led to an increase in browser market competition and user choice.
+**「Background on the Digital Markets Act」** The Digital Markets Act \(DMA\) is a regulatory framework introduced by the European Union to ensure fairer and more contestable markets in the digital sector. The act requires major platforms like Apple and Google to display browser choice screens to users in the EU, allowing them to select non-platform default browsers. This initiative was introduced to promote competition and give users more control over their digital experiences. The DMA has been a significant development in the browser market, as it has led to increased competition and user choice.
 
-**「Impact」** The implementation of the EU&\#x27;s Digital Markets Act has led to a substantial increase in Firefox&\#x27;s user base, with over 600 million new users attributed to the browser choice screen. This has positively impacted Mozilla&\#x27;s revenue, contributing to a 9% growth in search engine transaction income and a significant increase in investment income.
+**「Impact」** The increase in Firefox users due to the DMA is a significant boost for Mozilla, as it contributes to the growth of their user base and market share, particularly in Europe. This could potentially lead to increased revenue and a stronger position in the browser market.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://usercentrics.com/knowledge-hub/digital-markets-act-dma-compliance-guide-for-companies/">Digital Markets Act (DMA): DMA Compliance for Companies</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/library/impact-assessment-digital-markets-act">Impact assessment of the Digital Markets Act</a></li>
 <li><a href="https://digital-markets-act.ec.europa.eu/index_en">Digital Markets Act</a></li>
-<li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4922400">Is Competition Only One Click Away? The Digital Markets Act Impact ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Browser Market`, `#Mozilla`, `#Digital Markets Act`, `#Open Source`, `#User Growth`
-
----
-
-## Tools &amp; Efficiency
-
-<a id="item-tools-windows-1"></a>
-### [Unsloth Creative Studio](https://www.appinn.com/unsloth-creative-studio/) ⭐️ 7.0/10
-
-Unsloth Creative Studio is a comprehensive AI creation workbench that integrates various AI functionalities such as image, video, music generation, and sound cloning into a single application. It is free, open-source, and supports multiple platforms, including Windows, Apple chip Mac, and Linux, making it a versatile tool for AI creation solutions.
-
-rss · 小众软件 · Jan 1, 05:47
-
-**「Problem Solved by Unsloth Creative Studio」** Unsloth Creative Studio addresses the challenge of managing multiple AI tools for various creative tasks by integrating a suite of AI functionalities into a single application. This eliminates the need for users to install and configure multiple software packages and environments, simplifying the process of accessing and utilizing different AI models for tasks such as image generation, video creation, music composition, and sound cloning. The tool is particularly useful for users who require a comprehensive AI creation solution without the need for high-end hardware, as it supports models that can run on standard CPUs and GPUs.
-
-**「Impact」** Designers, content creators, and tech enthusiasts should adopt Unsloth Creative Studio for its all-in-one AI creation capabilities. The tool is particularly beneficial for those who prefer local AI creation without the need for complex installations or high-end hardware. However, users should be aware of the system requirements for different AI models and the need for sufficient memory and storage.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://unsloth.ai/creative">Unsloth Creative Studio</a></li>
-<li><a href="https://github.com/unslothai/unsloth">GitHub - unslothai/ unsloth : Run and train LLMs and diffusion models...</a></li>
-<li><a href="https://www.youtube.com/watch?v=YIaqW9fhLrY">Meet Unsloth Creative Studio - YouTube</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI Creation`, `#Software Tool`, `#Open Source`, `#Multimedia`, `#Cross-Platform`
-
----
-
-<a id="item-tools-windows-2"></a>
-### [ViewRS - Lightweight Image Viewer](https://www.iplaysoft.com/viewrs.html) ⭐️ 7.0/10
-
-ViewRS is a lightweight and fast image viewer designed for Windows, macOS, and Linux. It offers quick access to images with a remarkable startup time of just 0.12 seconds. This open-source tool is free to use and does not contain any advertisements, making it an efficient choice for viewing and browsing images across different platforms.
-
-rss · 异次元软件世界 · Dec 31, 11:16
-
-**「Problem Addressed by ViewRS」** ViewRS addresses the common issue of slow image loading times in traditional image viewers. It competes with larger, resource-intensive image viewing applications that are often bundled with operating systems, such as Windows 11&\#x27;s &\#x27;Photos&\#x27; app. These default applications can consume significant memory and storage space, which is inefficient for users who frequently access and view images. ViewRS offers a lightweight, fast, and open-source alternative that is compatible with Windows, macOS, and Linux, providing a more efficient and user-friendly image viewing experience.
-
-**「Impact」** ViewRS is ideal for users who require a fast and efficient image viewer without the need for additional features. It is particularly useful for those who frequently access a large number of images and need a tool that can open them quickly. The open-source nature of the tool ensures that it is accessible to a wide range of users, including developers and graphic designers.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Comparison_of_image_viewers">Comparison of image viewers - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Image Viewer`, `#Cross-Platform`, `#Open Source`, `#Windows`, `#macOS`, `#Linux`
-
----
-
-<a id="item-tools-windows-3"></a>
-### [New Products Used by the Editorial Team](https://sspai.com/post/122084) ⭐️ 5.0/10
-
-The editorial team at 少数派 showcases a collection of new products they have recently started using. This includes a variety of items that may be of interest to readers looking for practical tools and gadgets. The products range from tech gadgets to everyday essentials, and the team shares their personal experiences with each item.
-
-rss · 少数派 · Dec 31, 10:29
-
-**「Problem Addressed by the Roundup」** The &\#x27;New Things&\#x27; column aims to address the curiosity of readers who are interested in discovering practical tools. By showcasing the new products used by the editorial team, the column provides insights into the real-world utility and user experience of these tools, which can be beneficial for readers looking for recommendations on practical tools.
-
-**「Impact」** Individuals interested in discovering new and useful products for daily use or professional applications may find this roundup helpful. The lack of detailed information on pricing, availability, and specific use cases might be a limitation for those seeking comprehensive reviews.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://sspai.com/post/80707">新 玩意 151｜ 少 数 派 的 编 辑 们最近买了啥？ - 少 数 派</a></li>
-<li><a href="https://caifuhao.eastmoney.com/news/20260219143542170228950">新 玩意 236｜ 少 数 派 的 编 辑 们最近买了啥？_ 财富号_东方财富网</a></li>
-<li><a href="https://www.kuwanapp.com/blog/tag/shao-shu-pai/">少 数 派 – 酷玩Blog</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#product-review`, `#editorial`, `#technology`, `# roundup`, `#tool-recommendation`
-
----
-
-<a id="item-tools-windows-4"></a>
-### [Epic Christmas Game Giveaways and More](https://www.appinn.com/eggs-christmas-2026/) ⭐️ 5.0/10
-
-Epic Games is hosting a Christmas game giveaway featuring various titles on PC and mobile platforms. This includes the PC game &\#x27;PAYDAY 3&\#x27;, mobile game &\#x27;Mark of the Deep&\#x27;, and additional games and DLCs available for free on Epic Games Store and Steam. The giveaways are time-limited and offer a range of genres from action to adventure.
-
-rss · 小众软件 · Jan 1, 00:14
-
-**「Background」** The tool provides a list of limited-time free games available on various platforms such as Epic Games, Steam, and GOG. It includes details about the games, their platforms, and the duration of the free offer. This service is particularly useful for gamers looking for deals and opportunities to try out new games without cost.
-
-**「Who Should Adopt It」** Gaming enthusiasts and casual players should adopt these free games, especially those interested in cooperative action games, train simulations, and adventure titles. The availability of these games is limited and time-sensitive, so it&\#x27;s best suited for individuals who can quickly take advantage of the offers.
-
-**「Community Discussion」** No community comments available.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.youtube.com/watch?v=QFUK0zY76gE">FREE EPIC GAMES Christmas MysteryGame Event 2026 - YouTube</a></li>
-<li><a href="https://communities.unrealengine.com/events/details/epic-games-helsinki-presents-unreal-christmas-epicgames-unreal-community-helsinki-x-game-designers-of-finland/">See Unreal Christmas @ EpicGames - Unreal Community Helsinki...</a></li>
-<li><a href="https://landofgames.ru/news/games-news/31353-novogodnjaja-razdacha-v-epic-games-store-2026-spisok-besplatnyh-igr.html">Новогодняя раздача в Epic Games Store 2026 : список бесплатных...</a></li>
-<li><a href="https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/">Steam Players Can Officially Claim a Cozy Sim for Free Before 2027</a></li>
-<li><a href="https://www.freesteamgames.now/game/the-holiday-express/">Claim The Holiday Express Free DLC on Steam</a></li>
-<li><a href="https://ximilo.com/en/d/steam-holiday-express-free/">Free on Steam : The Holiday Express (Reg. $6.99, Ends Jan 5, 02:00...)</a></li>
-<li><a href="https://www.gog.com/en/game/annas_quest">Anna&#x27;s Quest 90% off | GOG.COM -90% Anna&#x27;s Quest on GOG.com Anna&#x27;s Quest - GOG Database Anna&#x27;s Quest - PCGamingWiki Anna&#x27;s Quest (2015) - MobyGames Anna&#x27;s Quest - Parents&#x27; Guide &amp; Game Review - Common Sense Media Anna&#x27;s Quest Free on GOG (Regular Price $19.99) - WinningPC</a></li>
-<li><a href="https://www.gog.com/en/game/annas_quest?page=5">-90% Anna&#x27;s Quest on GOG.com</a></li>
-<li><a href="https://www.gogdb.org/product/1434460532">Anna&#x27;s Quest - GOG Database Anna&#x27;s Quest - PCGamingWiki Anna&#x27;s Quest (2015) - MobyGames Anna&#x27;s Quest - Parents&#x27; Guide &amp; Game Review - Common Sense Media Anna&#x27;s Quest Free on GOG (Regular Price $19.99) - WinningPC</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Gaming`, `#Free Games`, `#Epic Games`, `#Steam`, `#GOG`
-
----
-
-<a id="item-tools-windows-5"></a>
-### [Ladybird Browser](https://www.appinn.com/ladybird-browser/) ⭐️ 5.0/10
-
-Ladybird Browser is an open-source web browser with an independent内核, designed for Windows, macOS, and Linux platforms. It stands out for its unique, independent browser内核, which is free and respects user privacy. Currently in Alpha testing, it offers features like privacy browsing, ad filtering, and more, but may have bugs and lacks guaranteed security.
-
-rss · 小众软件 · Dec 31, 09:09
-
-**「Browser Innovation and Privacy Focus」** Ladybird, a new entrant in the browser market, stands out for its independent browser kernel, which is a refreshing change from the widely used Chromium-based engines like those in Chrome, Edge, and Opera. This free and open-source browser, which started as part of the SerenityOS project, aims to offer a privacy-focused experience by not accepting default search engine deals and not monetizing user data. It is currently in Alpha testing, indicating that it is still under development and may have bugs and unguaranteed security. This makes it a unique option for users looking for a browser with a fresh approach to web browsing and a strong emphasis on privacy.
-
-**「Impact」** Developers and tech enthusiasts interested in testing new, independent browser technology should consider Ladybird. However, due to its current Alpha status, it may not be suitable for everyday use as a primary browser due to potential bugs and security concerns.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.infoq.cn/article/bBh2olmjoYofsDa15i6B">从零 开 始的新跨平台 浏 览 器 ： Ladybird 正式起飞 - InfoQ</a></li>
-<li><a href="https://www.oschina.net/news/210084/cross-platform-browser-project-ladybird">SerenityOS 作者新作品：跨平台 Web 浏 览 器 Ladybird - 开 源中国</a></li>
-<li><a href="https://www.cnbeta.com.tw/articles/tech/1436951.htm">浏 览 器 市场终于迎来新鲜血液 Ladybird ... - cnBeta.COM</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Browser`, `#Windows`, `#Open Source`, `#Alpha Release`, `#Web Browsing`
-
----
-
-<a id="item-tools-windows-6"></a>
-### [Ubiquiti UniFi OS Security Update](https://www.appinn.com/unifi-os-security-update-10-vulnerabilities/) ⭐️ 5.0/10
-
-Ubiquiti has released a security update for its UniFi OS system, addressing 10 vulnerabilities, including critical and high-risk issues. This update is crucial for users of UniFi network devices, as it fixes potential security breaches that could lead to unauthorized access and data breaches. The update is available for various UniFi hardware and server software, with specific versions listed for different devices and server types.
-
-rss · 小众软件 · Dec 31, 09:01
-
-**「Background」** Ubiquiti, a renowned network hardware manufacturer, has issued a security update for its UniFi OS system, addressing 10 identified vulnerabilities. These include critical and high-risk issues that could potentially allow attackers to bypass authentication and gain unauthorized access to devices. The affected devices range from Cloud Key to various models of UniFi network devices and servers. The update focuses on the UniFi OS layer, requiring system firmware updates for hardware with UniFi OS and software updates for UniFi OS Server users. This action is crucial for maintaining the security of network infrastructures using Ubiquiti&\#x27;s products.
-
-**「Impact」** All users of UniFi network devices and UniFi OS Server should prioritize this update to ensure the security of their network infrastructure. The update is essential for preventing potential security risks, especially for those using affected devices and server software. It is recommended to update to the latest versions of UniFi OS for hardware devices and UniFi OS Server for server installations.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6">Security Advisory Bulletin | Ubiquiti Community</a></li>
-<li><a href="https://community.ui.com/releases/Security-Advisory-Bulletin-069-069/07e367a7-edec-4d85-a058-f97e5ce9ac9c">Security Advisory Bulletin 069 | Ubiquiti Community</a></li>
-<li><a href="https://www.bleepingcomputer.com/news/security/ubiquiti-patches-three-max-severity-unifi-os-vulnerabilities/">Ubiquiti patches three max severity UniFi OS vulnerabilities</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Security Update`, `#Ubiquiti`, `#UniFi OS`, `#Network Hardware`, `#Software Vulnerabilities`
-
----
-
-<a id="item-tools-windows-7"></a>
-### [Strata 0.2.47 发布，8GB 显卡也能用 GPU 读图了｜但我可能要叛变了](https://www.appinn.com/strata-0-2-47/) ⭐️ 5.0/10
-
-Strata 0.2.47 update improves GPU compatibility for image processing.
-
-rss · 小众软件 · Dec 31, 08:51
-
-**Tags**: `#Software Update`, `#GPU Optimization`, `#Open Source`, `#AI Tools`
-
----
-
-<a id="item-tools-windows-8"></a>
-### [EverDefault v2.2.0 Windows Default Application Setter](https://www.52pojie.cn/thread-2145584-1-1.html) ⭐️ 5.0/10
-
-EverDefault v2.2.0 is a new version of a Windows tool designed to set default applications for various file types and protocols. It is available for free, and this version is specifically tailored for Windows users. The tool is useful for those who want to customize their default applications easily.
-
-rss · 吾爱精品软件区 · Jan 1, 05:40
-
-**「Problem Solved by EverDefault」** EverDefault is designed to help users maintain their default program and system settings on Windows. It acts as a registry guard, locking in user choices and automatically reverting any unwanted changes made by other software. This tool is particularly useful for those who want to ensure their system settings remain consistent without the need for deep technical knowledge of the registry, ProgId, or hash algorithms.
-
-**「Impact」** Windows users who frequently change their default applications or need a more streamlined process to set defaults should consider using EverDefault v2.2.0. The tool is free, so there are no financial barriers to adoption. However, since it is a new version, users should be cautious and ensure compatibility with their system before installing.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/BUGJI/EverDefault">GitHub - BUGJI/EverDefault: 让你的设置永远保持默认</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Windows`, `#Software Update`, `#Tool Release`, `#Software News`
-
----
-
-<a id="item-tools-windows-9"></a>
-### [ZTEPlus v2.4.4](https://www.52pojie.cn/thread-2145546-1-1.html) ⭐️ 5.0/10
-
-ZTEPlus v2.4.4 is a tool for modifying Android devices, compatible with various device models and original firmware versions. It is licensed under the GPL-3.0 open source license, making it freely available. This new version includes updates and improvements, though specific details are not provided.
-
-rss · 吾爱精品软件区 · Jan 1, 01:00
-
-**「Background」** ZTEPlus v2.4.4 is an open-source tool designed for modifying Android devices, specifically compatible with中兴指定型号原厂路由器. It operates as a router management and network enhancement tool, adhering to the GPL-3.0 license. This version of ZTEPlus focuses on platform compatibility and software updates, aiming to provide advanced features and functionalities to users of中兴路由器.
-
-**「Impact」** Developers and enthusiasts interested in modding Android devices should consider adopting ZTEPlus v2.4.4. The tool is open source, so there are no migration costs, but users should be aware of the GPL-3.0 licensing requirements.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.52pojie.cn/thread-2145546-1-1.html">中兴路由器增强工具 ZTEPlus v2.4.4 - 吾爱破解 - 52pojie.cn</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Android`, `#Modding`, `#Software Update`, `#Open Source`, `#GPL-3.0`
-
----
-
-<a id="item-tools-windows-10"></a>
-### [bili-music-core 1.0.0 Review](https://www.52pojie.cn/thread-2145528-1-1.html) ⭐️ 5.0/10
-
-bili-music-core 1.0.0 is a new version of a music-related software for Bilibili users. It is built using Electron and offers enhanced functionality for music enthusiasts. The software is available for download on the specified platform, and while the pricing and licensing details are not provided, it is likely to be free or open source, given the context. This version introduces new features and improvements, catering to the needs of Bilibili users who enjoy music on the platform.
-
-rss · 吾爱精品软件区 · Dec 31, 16:00
-
-**「Background」** bili-music-core 1.0.0 is a music client designed for Bilibili, a popular video-sharing platform in China. It is built using Electron, which allows for cross-platform compatibility. The tool offers features such as playback, search, favorites sync, metadata matching, external playlist import, and dynamic color extraction. It competes with other Bilibili music clients like BiliMusic, which is built with Flutter and supports similar functionalities.
-
-**「Impact」** Users who frequently use Bilibili for music-related activities should consider adopting bili-music-core 1.0.0. The software is designed to enhance the music experience on the platform, potentially offering features not available in the standard Bilibili interface. However, the lack of detailed information about the specific features and platform compatibility may be a catch for some users.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/bd-dxg/bili-music-core">GitHub - bd-dxg/ bili - music - core ...</a></li>
-<li><a href="https://git.hiwiki.org/en/repo/aprdeci/bili-music">bili - music latest version download · custom mirror acceleration...</a></li>
-<li><a href="https://reporank.net/en/repo/jmiao11-bili-music.html">Bili Music : A Login-Free Bilibili Desktop Music Player - Open Source...</a></li>
-<li><a href="https://github.com/bd-dxg/bili-music-core">GitHub - bd-dxg/ bili - music - core ...</a></li>
-<li><a href="https://git.hiwiki.org/en/repo/aprdeci/bili-music">bili - music latest version download · custom mirror acceleration...</a></li>
-<li><a href="https://reporank.net/en/repo/jmiao11-bili-music.html">Bili Music : A Login-Free Bilibili Desktop Music Player - Open Source...</a></li>
-<li><a href="https://github.com/bd-dxg/bili-music-core">GitHub - bd-dxg/ bili - music - core ...</a></li>
-<li><a href="https://git.hiwiki.org/en/repo/aprdeci/bili-music">bili - music latest version download · custom mirror acceleration...</a></li>
-<li><a href="https://aur.archlinux.org/packages/bili-music">AUR (en) - bili - music</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Software Review`, `#Music Software`, `#Software Update`, `#Platform Compatibility`, `#Electron`
-
----
-
-<a id="item-tools-windows-11"></a>
-### [APK Downloader Tool](https://www.52pojie.cn/thread-2145527-1-1.html) ⭐️ 5.0/10
-
-The APK Downloader Tool allows users to download APK files for various applications. It is designed for platforms that support APK installations and is available for free. This tool is particularly useful for those who need to install applications that are not available on official app stores or for users looking to backup their apps.
-
-rss · 吾爱精品软件区 · Dec 31, 15:53
-
-**「Problem Addressed by APK Download Tools」** The tool discussed in the post aims to provide users with a means to download APKs, which is particularly useful for those who need to access or install applications that are not available through official app stores. This can be beneficial for users looking to customize their devices or access apps that are not available in their region. Alternatives to this tool might include manually downloading APKs from the internet, which can be risky due to potential security issues, or using third-party app stores, which may also pose security risks or lack the variety of official stores.
-
-**「Impact」** Users who require alternative app installation methods or need to backup their apps should consider using the APK Downloader Tool. It is suitable for those who prefer not to use official app stores or who are looking for a way to install apps that are not available through standard channels. The tool is free, making it accessible to a wide range of users.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://mt-manager.en.softonic.com/android">MT Manager APK for Android - Download License Compatibility Checker | Utility Matrix Atlas Copco Controller Software Download - Atlas Copco USA MT Manager APK for Android Download - APKPure.com App compatibility in Android - Platform | Android Developers GitHub - bkerler/mtkclient: Mediatek Flash and Repair Utility How to Run Your Existing Android APK on the Tizen Platform</a></li>
-<li><a href="https://utility-matrix.com/oss/tools/license-compatibility-checker/">License Compatibility Checker | Utility Matrix</a></li>
-<li><a href="https://apkpure.com/mt-manager/bin.mt.plus">MT Manager APK for Android Download - APKPure.com App compatibility in Android - Platform | Android Developers GitHub - bkerler/mtkclient: Mediatek Flash and Repair Utility How to Run Your Existing Android APK on the Tizen Platform</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#APK Downloader`, `#Software Tool`, `#Digital-Life`, `#Platform Compatibility`
-
----
-
-<a id="item-tools-windows-12"></a>
-### [VideoConverterX Video Conversion Tool](https://www.52pojie.cn/thread-2145523-1-1.html) ⭐️ 5.0/10
-
-VideoConverterX 1.3.10 is a versatile video conversion tool designed for Windows and macOS users. It allows for format conversion, making it a practical choice for those who need to convert videos for different platforms or devices. The tool is compatible with Windows 11 and macOS, including Final Cut Pro formats, catering to a wide range of users. It is available for both Windows and macOS platforms.
-
-rss · 吾爱精品软件区 · Dec 31, 15:22
-
-**「Background」** VideoConverterX 1.3.10 is a video conversion tool designed for Windows and macOS users. It addresses the need for format conversion, which is a common requirement when dealing with video files that are not compatible with specific devices or platforms. This tool competes with other video conversion software available in the market, such as XConvert, MiniTool Video Converter, and VideoProc Converter AI, which offer similar functionalities. These alternatives provide a range of features including online conversion, AI-enhanced video editing, and batch processing, catering to various user needs.
-
-**「Impact」** Users who frequently need to convert video formats across different platforms, such as Windows 11 and macOS, should consider VideoConverterX. It is particularly useful for those working with Final Cut Pro on macOS who require efficient video format conversion. The tool is suitable for both personal and professional use, though it may involve a cost for certain features or tiers.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.xconvert.com/video-converter">Video Converter — Convert Video Files Online Free | XConvert 9 Best Free Video Converters for Windows &amp; Mac (Tested) Easy &amp; Fast Video Converter, Screen Recorder, Video Downloader VideoProc Converter AI - All-in-One AI Video/Image Enhancer ... Video Converter: Convert videos online for free | Canva</a></li>
-<li><a href="https://www.videoproc.com/media-converter/best-video-converter.htm">9 Best Free Video Converters for Windows &amp; Mac (Tested)</a></li>
-<li><a href="https://www.videoproc.com/video-converting-software/">VideoProc Converter AI - All-in-One AI Video/Image Enhancer ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Video Conversion`, `#Software Review`, `#Windows`, `#macOS`
-
----
-
-<a id="item-tools-windows-13"></a>
-### [FastStone Capture 11.4 Screen Capture Tool](https://www.52pojie.cn/thread-2145494-1-1.html) ⭐️ 5.0/10
-
-FastStone Capture 11.4 is a versatile screen capture tool that supports screen recording, image editing, and OCR recognition. It is designed for users who need a comprehensive solution for capturing and editing screenshots, as well as extracting text from images. The tool is compatible with various platforms and offers a range of features for efficient screen capture and image manipulation.
-
-rss · 吾爱精品软件区 · Dec 31, 11:06
-
-**「Background」** FastStone Capture 11.4 is a versatile screen capture tool designed for Windows users. It offers a range of features including screen recording, image editing, and OCR recognition. The tool is known for its lightweight and full-featured approach, allowing users to capture various screen elements such as windows, objects, menus, full screen, rectangular and freehand regions, as well as scrolling windows and web pages. It also includes a built-in screen recorder that saves videos in MP4 and WMV formats. FastStone Capture is available for a one-time purchase, providing users with a cost-effective solution for their screen capture needs.
-
-**「Impact」** Users who require a robust screen capture and image editing tool, especially those working with screenshots and images regularly, should consider FastStone Capture 11.4. The tool is suitable for both personal and professional use, offering a balance between functionality and ease of use. However, it is important to note that the pricing and licensing details are not specified, which may be a factor for some users.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.faststone.org/FSCaptureDownload.htm">Download FastStone Capture</a></li>
-<li><a href="https://www.faststone.org/">FastStone Image Viewer, Screen Capture, Photo Resizer ...</a></li>
-<li><a href="https://www.majorgeeks.com/files/details/faststone_capture.html">Download FastStone Capture 11.4 - MajorGeeks FastStone Capture - Powerful Screen Capture and Screen Recorder FastStone - Download Center Download FastStone Capture Capture One System Requirements and OS compatibility</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#screen capture`, `#image editing`, `#OCR`, `#FastStone Capture`
+**Tags**: `#Browser Market`, `#Mozilla Firefox`, `#Digital Markets Act`, `#EU Regulation`, `#User Growth`
 
 ---
